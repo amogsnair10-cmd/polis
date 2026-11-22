@@ -84,7 +84,11 @@
  <h2>Daily reminder</h2>
  <div class="remind"><label class="tog"><input type="checkbox" id="pushOn"><span></span></label>
   <div><b>Remind me to study</b><small id="pushNote">A nudge each day, plus a warning at 9 pm if your streak is at risk.</small></div>
-  <select id="pushHour"></select></div></div>
+  <select id="pushHour"></select></div>
+ <div class="remind sub"><div><b>How often</b><small>Lumen has 30 kinds of nudges. Gentle is one a day.</small></div>
+  <select id="pushFreq"><option value="1">Gentle</option><option value="2">Normal</option><option value="3">Chatty</option></select></div>
+ <button class="remind sub prevbtn" id="pushTest"><div><b>Send me one now</b><small>See what a Lumen nudge looks like</small></div><span class="go">Try</span></button>
+ <div class="nprev" id="pushPrev"></div></div>
  <h2 id="subjH">Subjects</h2><div id="subjList"></div>
 </div></div>
 <section id="search" class="view">
@@ -121,5 +125,6 @@
 <script src="livehero.js"></script>
 <script src="app.js"></script>
 <script src="extras.js"></script>
+<script src="nudges.js"></script>
 </body>
 </html>

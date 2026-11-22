@@ -181,4 +181,5 @@ async function openBlitz(){
 }
 window.openBlitz=openBlitz;
 
+window.LBX={dailyDone,todayLessons,goalN};
 })();

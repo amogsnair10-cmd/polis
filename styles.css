@@ -695,3 +695,8 @@ button.badge{font:inherit;color:inherit;text-align:center;cursor:pointer;width:1
 .blz-o:active{transform:scale(.98)}.blz-o.r{background:rgba(80,200,130,.3);border-color:#5fd28f}.blz-o.w{background:rgba(230,90,90,.3);border-color:#e65a5a}
 .blz-end{align-items:center;justify-content:center;text-align:center}.blz-end h2{font:700 44px var(--font-display);margin:4px 0}.blz-xp{color:var(--gold);font-weight:700}
 .blz .x{background:rgba(255,255,255,.1)}
+
+.remind.sub{margin-top:8px}.remind select{font:inherit;font-size:14px;padding:8px 10px;border-radius:10px;border:1px solid var(--opt-line);background:#fff;color:var(--ink)}
+button.remind{width:100%;text-align:left;font:inherit;color:inherit;cursor:pointer}
+.nprev{display:flex;align-items:center;gap:12px;margin-top:8px;padding:12px 14px;border-radius:16px;background:rgba(20,20,30,.92);color:#fff}.nprev:empty{display:none}
+.nprev img{width:46px;height:46px;object-fit:contain;flex:none}.nprev b{display:block;font:600 14px var(--font-body)}.nprev span{display:block;font:400 13px/1.35 var(--font-body);opacity:.8}

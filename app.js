@@ -308,12 +308,18 @@ async function nativeSync(off){const P=Capacitor.Plugins,st=studyState(),studied
   const LN=P.LocalNotifications;if(!LN)return;
   try{const pend=await LN.getPending();if(pend.notifications.length)await LN.cancel({notifications:pend.notifications.map(n=>({id:n.id}))})}catch(e){}
   if(off||ls.get('push')!=='1')return;
-  const h=+pushHour.value,nx=st.next?`“${st.next}”`:'your next lesson',list=[];
-  for(let d=0;d<7;d++){const t=new Date();t.setDate(t.getDate()+d);t.setHours(h,0,0,0);if(t<=new Date()||(d===0&&studied))continue;
-    const sk=st.streak+(d===0?0:0);list.push({id:100+d,title:sk>=2?`🔥 Keep your ${sk}-day streak going`:'💡 Today’s lesson is ready',body:`${st.subject}: ${nx}. About 15 minutes.`,schedule:{at:t,allowWhileIdle:true}})}
-  const w=new Date();w.setHours(21,0,0,0);
-  if(!studied&&st.streak>0&&w>new Date())list.push({id:200,title:`🔥 Your ${st.streak}-day streak ends at midnight`,body:`One lesson saves it: ${nx}.`,schedule:{at:w,allowWhileIdle:true}});
-  if(list.length)await LN.schedule({notifications:list.map(n=>({...n,extra:{url:'./?go=continue'}}))})}
+  const list=(window.LBN?LBN.build(nudgeBase()):[]).map(n=>({id:n.id,title:n.title,body:n.body,largeIcon:'lumen_'+n.img,smallIcon:'ic_stat_bulb',schedule:{at:n.at,allowWhileIdle:true},extra:{url:'./?go=continue',type:n.type}}));
+  if(list.length)await LN.schedule({notifications:list})}
+/* everything the nudge engine needs to know about where you are right now */
+function nudgeBase(){const now=new Date(),st=studyState(),all=[...allDays()].sort(),last=all[all.length-1],ri=runs(),xs=stats(),lv=lvlOf(xs.xp),T=d=>Date.parse(d+'T00:00:00');
+  const gap0=last?Math.max(0,Math.round((T(today())-T(last))/864e5)):1;let prevRun=0;if(last){prevRun=1;for(let i=all.length-2;i>=0&&Math.round((T(all[i+1])-T(all[i]))/864e5)===1;i--)prevRun++}
+  const X=window.LBX||{},g=X.goalN?X.goalN():1,tl=X.todayLessons?X.todayLessons():0;
+  let testReady='';outer:for(let pi=0;pi<MAP.length;pi++)for(let ui=0;ui<MAP[pi].units.length;ui++){const u=MAP[pi].units[ui];if(u[1].length&&u[1].every((_,k)=>S.done[`${pi}-${ui}-${k}`])&&!(S.tests&&S.tests[`${pi}-${ui}-T`])){testReady=u[0];break outer}}
+  const close=badgeState().all.filter(b=>!b.got&&b.need>1&&b.cur/b.need>=.6&&b.need-b.cur<=5).sort((a,b)=>(b.cur/b.need)-(a.cur/a.need))[0],unit={lessons:'lesson',best:'day',perfect:'perfect quiz',tests80:'strong test',tests:'test',rv:'review',learned:'question',mixN:'mixed test',subs:'subject',xp:'XP',dcN:'daily challenge',blitzBest:'point'};
+  let saved=0;try{saved=allS().reduce((n,{p})=>n+(p.sv||[]).filter(x=>!x.x).length,0)}catch(e){}
+  return{now,hour:+pushHour.value,freq:+(ls.get('pushFreq')||2),gap0,streak:ri.cur,bank:ri.bank,prevRun,subject:SUB.title,next:st.next,chapter:st.chapter,chapterLeft:st.chapterLeft,rdue:rdue().length,
+    finished:Object.keys(S.done).filter(i=>!i.endsWith('-T')).length,dailyDone:X.dailyDone?X.dailyDone():false,goalMet:tl>=g,goalLeft:Math.max(0,g-tl),blitzBest:xs.blitzBest,saved,xpLeft:lv.next?lv.next-lv.xp:0,level:lv.n+1,
+    badge:close?close.t:'',badgeLeft:close?`${close.need-close.cur} ${unit[close.unit]||'step'}${close.need-close.cur>1&&close.unit!=='xp'&&close.unit!=='best'?'s':close.unit==='best'&&close.need-close.cur>1?'s':''}`:'',testReady}}
 async function pushSync(off){if(CAP)return nativeSync(off);try{
   if(!('serviceWorker' in navigator)||!('PushManager' in window))return;
   const reg=await navigator.serviceWorker.ready;let sub=await reg.pushManager.getSubscription();
@@ -332,6 +338,13 @@ pushOn.onchange=async()=>{
     if(perm!=='granted'){pushOn.checked=false;pushNote.textContent='Notifications are blocked. Allow them in Chrome’s site settings, then try again.';return}
     ls.set('push','1');pushNote.textContent='On. You’ll get a reminder at '+pushHour.selectedOptions[0].text+'.';pushSync()}
   else{ls.set('push','0');pushNote.textContent='Off.';pushSync(true)}};
+const pushFreq=document.getElementById('pushFreq');if(pushFreq){pushFreq.value=ls.get('pushFreq')||'2';pushFreq.onchange=()=>{ls.set('pushFreq',pushFreq.value);if(pushOn.checked)pushSync()}}
+const pushTest=document.getElementById('pushTest'),pushPrev=document.getElementById('pushPrev');
+if(pushTest)pushTest.onclick=async()=>{const smp=window.LBN?LBN.sample(nudgeBase()):null;if(!smp)return;window.Feel&&Feel.play('open');
+  if(pushPrev)pushPrev.innerHTML=`<img src="art/lumen/${{neutral:'expressions-angles-1',risk:'streak-2',kept:'streak-1',lost:'streak-3'}[smp.img]}.webp" alt=""><div><b>${esc(smp.title)}</b><span>${esc(smp.body)}</span></div>`;
+  if(CAP&&Capacitor.Plugins.LocalNotifications){const LN=Capacitor.Plugins.LocalNotifications;try{const r=await LN.requestPermissions();if(r.display!=='granted'){pushNote.textContent='Notifications are blocked. Allow them in Android settings for Light Bulb.';return}
+    await LN.schedule({notifications:[{id:9001,title:smp.title,body:smp.body,largeIcon:'lumen_'+smp.img,smallIcon:'ic_stat_bulb',schedule:{at:new Date(Date.now()+4000),allowWhileIdle:true},extra:{type:smp.type}}]});pushNote.textContent='Sent. It lands in a few seconds.'}catch(e){pushNote.textContent='Could not schedule the test.'}}
+  else pushNote.textContent='This is how it will look. Real notifications work in the Android app.'};
 pushHour.onchange=()=>{ls.set('pushHour',pushHour.value);if(pushOn.checked){pushNote.textContent='On. You’ll get a reminder at '+pushHour.selectedOptions[0].text+'.';pushSync()}};
 
 /* ---------- shortcuts (?go=continue|test|search) ---------- */
@@ -341,7 +354,9 @@ function handleGo(){const go=new URLSearchParams(location.search).get('go');if(!
   else if(go==='test'&&next){const [p,u]=next.split('-');openTest(+p,+u)}
   else if(go==='search'){show('search');document.getElementById('q').focus()}}
 
-if(CAP&&Capacitor.Plugins.LocalNotifications)Capacitor.Plugins.LocalNotifications.addListener('localNotificationActionPerformed',()=>{const n=ids.find(i=>IDX[i]&&!S.done[i]);if(n)openL(n)});
+if(CAP&&Capacitor.Plugins.LocalNotifications)Capacitor.Plugins.LocalNotifications.addListener('localNotificationActionPerformed',e=>{const t=e&&e.notification&&e.notification.extra&&e.notification.extra.type,n=ids.find(i=>IDX[i]&&!S.done[i]);
+  setTimeout(()=>{if(t==='daily'&&window.openDaily)openDaily();else if(t==='blitz'&&window.openBlitz)openBlitz();else if(t==='review'&&window.openReview)openReview();else if(t==='recap'&&window.openRecap)openRecap();
+    else if(t==='test'&&n){const [p,u]=n.split('-');openTest(+p,+u)}else if(n)openL(n)},400)});
 /* ---------- loading screen ---------- */
 (()=>{const box=document.querySelector('#splash .sp-stars');if(!box)return;let h='';
   for(let i=0;i<45;i++){const z=(Math.random()*2.2+.6).toFixed(1);h+=`<b style="left:${(Math.random()*100).toFixed(2)}%;top:${(Math.random()*100).toFixed(2)}%;--z:${z}px;--t:${(Math.random()*3+2).toFixed(1)}s;--d:${(Math.random()*3).toFixed(1)}s"></b>`}
