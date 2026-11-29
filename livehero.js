@@ -129,7 +129,23 @@ physics:{bg(c,C){const{W,H,A}=C;c.strokeStyle=`rgba(${A},.09)`;c.lineWidth=1;con
   init(C){return{bl:{n:0,l:[]},el:[0,1,2].map(i=>({a:i*PI/3,sp:.0016+i*.0005})),fl:[]}},
   draw(c,t,S,C){const{W,H,A,cx,cy,u}=C;c.globalCompositeOperation='screen';
     S.el.forEach((o,i)=>{const rot=o.a+t*.00018*(i+1);c.strokeStyle=`rgba(${A},.45)`;c.lineWidth=1.5*u;ring(c,cx,cy,W*.46,W*.16,rot);const a=t*o.sp*3,x=cos(a)*W*.46,y=sin(a)*W*.16,rx=cx+x*cos(rot)-y*sin(rot),ry=cy+x*sin(rot)+y*cos(rot);for(let k=0;k<8;k++){const b=a-k*.09,xx=cos(b)*W*.46,yy=sin(b)*W*.16;glow(c,cx+xx*cos(rot)-yy*sin(rot),cy+xx*sin(rot)+yy*cos(rot),(7-k*.7)*u,A,.5*(1-k/8))}glow(c,rx,ry,14*u,A,.8);c.fillStyle='#fff';c.beginPath();c.arc(rx,ry,2.8*u,0,T);c.fill()});
-    const fx=W*.1,fy=H*.04,fw=W*.8;c.strokeStyle=`rgba(${A},.7)`;c.lineWidth=2.4*u;c.beginPath();c.moveTo(fx,fy);c.lineTo(fx+fw,fy);c.stroke();const bw=fw/5,L=H*.15;for(let i=0;i<5;i++){let ang=0;const ph=(t/900)%(T);const s=sin(ph);if(i===0)ang=Math.max(0,-s)*.55;if(i===4)ang=-Math.max(0,s)*.55;const x0=fx+bw*(i+.5),bx=x0+sin(ang)*L,by=fy+cos(ang)*L;c.lineWidth=1*u;c.beginPath();c.moveTo(x0,fy);c.lineTo(bx,by);c.stroke();const g=c.createRadialGradient(bx-3*u,by-3*u,1,bx,by,bw*.48);g.addColorStop(0,'rgba(255,240,210,.95)');g.addColorStop(1,`rgba(${A},.7)`);c.fillStyle=g;c.beginPath();c.arc(bx,by,bw*.46,0,T);c.fill()}
+    /* Newton's cradle: sits below the header buttons. The end ball lifts and falls OUTWARD, hands the hit across, and the ball at the other end lifts in turn. */
+    {const fw=W*.4,fx=(W-fw)/2,fy=W*.175,bw=fw/5,r=bw*.495,L=W*.092,Aw=.66,q=(t/1000)%2;
+      const swing=(i)=>{if(i===0){if(q<.5)return-Aw*cos(PI*q);if(q>=1.5)return-Aw*sin(PI*(q-1.5))}
+        if(i===4){if(q>=.5&&q<1)return Aw*sin(PI*(q-.5));if(q>=1&&q<1.5)return Aw*cos(PI*(q-1))}
+        return 0};
+      const sinceHit=(q+.5)%1;                                               // 0 right after a collision (collisions are at q = .5 and 1.5)
+      c.strokeStyle=`rgba(${A},.75)`;c.lineWidth=2.6*u;c.beginPath();c.moveTo(fx-W*.015,fy);c.lineTo(fx+fw+W*.015,fy);c.stroke();
+      c.fillStyle=`rgba(${A},.9)`;for(const ex of[fx-W*.015,fx+fw+W*.015]){c.beginPath();c.arc(ex,fy,2.6*u,0,T);c.fill()}
+      const pos=[];
+      for(let i=0;i<5;i++){let th=swing(i);if(th===0&&i>0&&i<4)th=.012*sin(t/55+i*1.7)*Math.exp(-sinceHit*5);   // the middle balls tremble right after a hit
+        const x0=fx+bw*(i+.5),d=bw*.2,bx=x0+sin(th)*L,by=fy+cos(th)*L;pos.push([bx,by]);
+        c.strokeStyle=`rgba(${A},.55)`;c.lineWidth=1.1*u;c.beginPath();c.moveTo(x0-d,fy);c.lineTo(bx,by-r*.9);c.moveTo(x0+d,fy);c.lineTo(bx,by-r*.9);c.stroke();
+        const g=c.createRadialGradient(bx-r*.35,by-r*.35,1,bx,by,r);g.addColorStop(0,'rgba(255,246,222,.95)');g.addColorStop(.55,`rgba(${A},.85)`);g.addColorStop(1,'rgba(30,20,6,.65)');
+        c.fillStyle=g;c.beginPath();c.arc(bx,by,r,0,T);c.fill();c.strokeStyle=`rgba(${A},.9)`;c.lineWidth=1.2*u;c.stroke()}
+      /* spark where the balls meet at the moment of the hit */
+      const fl=Math.max(0,1-Math.min(Math.abs(q-.5),Math.abs(q-1.5))/.07);
+      if(fl>0)for(const k of [0,3]){const px=(pos[k][0]+pos[k+1][0])/2,py=fy+L;glow(c,px,py,r*1.6,A,.55*fl);c.fillStyle=`rgba(255,248,225,${fl})`;c.beginPath();c.arc(px,py,3*u,0,T);c.fill()}}
     c.lineWidth=1.2*u;c.setLineDash([6*u,6*u]);c.lineDashOffset=-t/35;c.strokeStyle=`rgba(${A},.5)`;for(let k=1;k<=5;k++){const e=k/5;c.beginPath();c.moveTo(W*.06,H*.66);c.bezierCurveTo(W*.06+W*.3*e,H*.66-H*.56*e,W*.94-W*.3*e,H*.66-H*.56*e,W*.94,H*.66);c.stroke();c.beginPath();c.moveTo(W*.06,H*.66);c.bezierCurveTo(W*.06+W*.3*e,H*.66+H*.2*e,W*.94-W*.3*e,H*.66+H*.2*e,W*.94,H*.66);c.stroke()}c.setLineDash([]);
     glow(c,W*.06,H*.66,26*u,A,.7);glow(c,W*.94,H*.66,26*u,'120,200,255',.7);
     if(((t/70)|0)!==S.fl.k){S.fl.k=(t/70)|0;S.fl.j=Math.random()}c.strokeStyle=`rgba(190,235,255,${.55+.4*S.fl.j})`;c.lineWidth=1.5*u;bolt(c,W*.06,H*.66,W*.94,H*.66,12*u*(.4+S.fl.j));
