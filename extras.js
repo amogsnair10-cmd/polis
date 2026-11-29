@@ -182,4 +182,40 @@ async function openBlitz(){
 window.openBlitz=openBlitz;
 
 window.LBX={dailyDone,todayLessons,goalN};
+
+/* ---------- make sure nudges actually get switched on (the old setup needed you to find a switch) ---------- */
+const isNative=()=>!!(window.Capacitor&&Capacitor.isNativePlatform&&Capacitor.isNativePlatform());
+function askNudges(){
+  if(!isNative()||!Capacitor.Plugins.LocalNotifications)return;
+  const asked=parseInt(lget('lb:nudgeAsked')||'0',10);
+  if(lget('push')==='1'){if(!asked)lset('lb:nudgeAsked',String(Date.now()));return}
+  if(asked&&Date.now()-asked<3*864e5)return;           // said "not now": ask once more after 3 days
+  setTimeout(()=>{if($('xmodal'))return;
+    const m=modal(`<div class="rc-top"><span class="ltile lg">${LUM('streak-1')}</span><div><div class="tag">Reminders</div><h2>Want Lumen to nudge you?</h2></div></div>
+      <p>One reminder a day, a warning before your streak breaks, and the odd "you've got this". Set at 7 pm, and you can change it any time.</p>
+      <div class="rc-btns"><button class="start" id="ngYes">Yes, remind me</button><a class="linkbtn" id="ngNo">Not now</a></div><p class="note" id="ngMsg"></p>`);
+    m.querySelector('#ngNo').onclick=()=>{lset('lb:nudgeAsked',String(Date.now()));m.remove()};
+    m.querySelector('#ngYes').onclick=async()=>{const LN=Capacitor.Plugins.LocalNotifications,msg=m.querySelector('#ngMsg');
+      try{const r=await LN.requestPermissions();if(r.display!=='granted'){msg.textContent='Android blocked it. Open Settings, Apps, Light Bulb, Notifications, and allow them.';return}}catch(e){msg.textContent='Could not ask Android for permission.';return}
+      lset('push','1');if(!lget('pushHour'))lset('pushHour','19');lset('lb:nudgeAsked',String(Date.now()));
+      const po=$('pushOn'),ph=$('pushHour');if(po)po.checked=true;if(ph)ph.value=lget('pushHour')||'19';
+      if(window.pushSync)pushSync();window.Feel&&Feel.play('good');m.remove();toast(`<span class="ltile sm">${LUM('streak-1')}</span><span><small>Reminders on</small><b>Lumen will nudge you at 7 pm</b></span>`)}},7000)}
+window.askNudges=askNudges;
+async function notifHealth(){
+  const el=$('pushHealth');if(!el)return;
+  if(!isNative()||!Capacitor.Plugins.LocalNotifications){el.innerHTML='<p class="note">Reminders work in the installed Android app.</p>';return}
+  const LN=Capacitor.Plugins.LocalNotifications;let perm='unknown',exact='unknown',pend=0;
+  try{perm=(await LN.checkPermissions()).display}catch(e){}
+  try{exact=(await LN.checkExactNotificationSetting()).exact_alarm}catch(e){}
+  try{pend=(await LN.getPending()).notifications.length}catch(e){}
+  const on=lget('push')==='1',row=(ok,t,btn)=>`<div class="hl ${ok?'ok':'bad'}"><span>${ok?'✓':'✕'}</span><div>${t}</div>${btn||''}</div>`;
+  el.innerHTML=row(perm==='granted','Android notifications '+(perm==='granted'?'allowed':'blocked'),perm==='granted'?'':'<button class="hlb" id="hlPerm">Allow</button>')
+    +row(on,'Lumen nudges '+(on?`on (${pend} scheduled)`:'off'),on?'':'<button class="hlb" id="hlOn">Turn on</button>')
+    +row(exact==='granted'||exact==='unknown','Exact timing '+(exact==='granted'?'allowed':exact==='unknown'?'(not needed on this phone)':'not allowed: nudges can arrive late'),exact==='granted'||exact==='unknown'?'':'<button class="hlb" id="hlEx">Allow</button>')
+    +`<details class="hlbat"><summary>Not getting them on OnePlus, Oppo, Xiaomi or Samsung?</summary><p>These phones put apps to sleep and drop reminders. Do all three:</p><ol><li>Settings, Apps, Light Bulb, Battery: choose <b>Don't optimize</b> (or "Unrestricted").</li><li>Same screen: turn on <b>Auto-launch</b> or "Allow background activity".</li><li>Recent apps: pull down on Light Bulb and tap the <b>lock</b> so it is not cleared.</li></ol></details>`;
+  const b1=$('hlPerm');if(b1)b1.onclick=async()=>{try{await LN.requestPermissions()}catch(e){}notifHealth();window.pushSync&&pushSync()};
+  const b2=$('hlOn');if(b2)b2.onclick=async()=>{try{const r=await LN.requestPermissions();if(r.display==='granted'){lset('push','1');const po=$('pushOn');if(po)po.checked=true;window.pushSync&&pushSync()}}catch(e){}notifHealth()};
+  const b3=$('hlEx');if(b3)b3.onclick=async()=>{try{await LN.changeExactNotificationSetting()}catch(e){}setTimeout(notifHealth,1500)}}
+window.notifHealth=notifHealth;
+window.LBX.modal=modal;
 })();

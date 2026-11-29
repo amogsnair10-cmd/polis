@@ -700,3 +700,9 @@ button.badge{font:inherit;color:inherit;text-align:center;cursor:pointer;width:1
 button.remind{width:100%;text-align:left;font:inherit;color:inherit;cursor:pointer}
 .nprev{display:flex;align-items:center;gap:12px;margin-top:8px;padding:12px 14px;border-radius:16px;background:rgba(20,20,30,.92);color:#fff}.nprev:empty{display:none}
 .nprev img{width:46px;height:46px;object-fit:contain;flex:none}.nprev b{display:block;font:600 14px var(--font-body)}.nprev span{display:block;font:400 13px/1.35 var(--font-body);opacity:.8}
+
+.phealth{margin-top:10px;display:flex;flex-direction:column;gap:8px}.phealth:empty{display:none}
+.hl{display:flex;align-items:center;gap:10px;padding:10px 12px;border-radius:14px;background:#fff;border:1px solid var(--opt-line);font-size:14px}.hl>div{flex:1}
+.hl>span{width:22px;height:22px;border-radius:50%;display:grid;place-items:center;font-size:12px;font-weight:700;color:#fff;flex:none}.hl.ok>span{background:#2f7a45}.hl.bad>span{background:#a3362a}.hl.bad{border-color:#e0b5ad}
+.hlb{font:600 13px var(--font-body);padding:7px 12px;border-radius:999px;border:0;background:var(--goldd,#a8792a);color:#fff;cursor:pointer}
+.hlbat{padding:10px 12px;border-radius:14px;background:#fff;border:1px solid var(--opt-line);font-size:13.5px}.hlbat summary{cursor:pointer;font-weight:600}.hlbat ol{margin:8px 0 0 18px;padding:0;display:grid;gap:4px}.hlbat p{margin:8px 0 0}

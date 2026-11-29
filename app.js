@@ -272,7 +272,7 @@ async function loadSubject(id){
   renderHome();
 }
 const sheet=document.getElementById('sheet');
-function openSheet(onlySubj){
+function openSheet(onlySubj){window.notifHealth&&setTimeout(notifHealth,50);
   document.getElementById('sheetAcct').hidden=onlySubj===true;document.getElementById('subjH').textContent=onlySubj===true?'Choose a subject':'Subjects';
   document.getElementById('subjList').innerHTML=SUBJ.map(s=>{const t=THEMES[s.theme]||THEMES.polis,a=t.vars['--gold']||'#c9a45c',b=t.vars['--lapis']||'#13294b';
     return `<button class="choice${s.id===SUB.id?' on':''}" onclick="pickSubject('${s.id}')"><span class="sic" style="--a:${a};--b:${b}">${icon(s.id)}</span><span><strong>${s.title}</strong> · ${s.name}<small>${s.full}</small></span></button>`}).join('');
@@ -354,6 +354,8 @@ function handleGo(){const go=new URLSearchParams(location.search).get('go');if(!
   else if(go==='test'&&next){const [p,u]=next.split('-');openTest(+p,+u)}
   else if(go==='search'){show('search');document.getElementById('q').focus()}}
 
+/* every time the app comes to the front, rebuild the schedule so it never runs dry */
+document.addEventListener('visibilitychange',()=>{if(document.visibilityState==='visible'&&CAP&&ls.get('push')==='1')setTimeout(()=>pushSync(),600)});
 if(CAP&&Capacitor.Plugins.LocalNotifications)Capacitor.Plugins.LocalNotifications.addListener('localNotificationActionPerformed',e=>{const t=e&&e.notification&&e.notification.extra&&e.notification.extra.type,n=ids.find(i=>IDX[i]&&!S.done[i]);
   setTimeout(()=>{if(t==='daily'&&window.openDaily)openDaily();else if(t==='blitz'&&window.openBlitz)openBlitz();else if(t==='review'&&window.openReview)openReview();else if(t==='recap'&&window.openRecap)openRecap();
     else if(t==='test'&&n){const [p,u]=n.split('-');openTest(+p,+u)}else if(n)openL(n)},400)});
@@ -380,7 +382,7 @@ function toggleSave(k){const key=svKey(SUB.id,cur,k),l=L[cur],c=l&&l.cards[k];if
 const dlib=(ids,cls)=>{if(!ids||!ids.length)return '';const one=i=>`<i class="dd ${ids.length>1?'dp':cls.replace(/^dd /,'')}" style="--u:url('art/doodle-lib/${i}.svg')"></i>`;
   return ids.length>1?`<div class="ddpair ${cls.replace(/^dd /,'')}">${ids.slice(0,2).map(one).join('')}</div>`:`<i class="${cls}" style="--u:url('art/doodle-lib/${ids[0]}.svg')"></i>`};
 const ldood=(name,cls)=>SUB&&((DOODLES.lessons||{})[SUB.id]||[]).includes(name)?mk(`art/doodles/${SUB.id}/L/${name}.svg`,cls):'';
-(async()=>{SUBJ=await fetch('subjects.json').then(r=>r.json());DOODLES=await fetch('doodles.json').then(r=>r.json()).catch(()=>({}));fetch('doodle-map.json').then(r=>r.json()).then(j=>DMAP=j).catch(()=>{});fetch('photos.json').then(r=>r.json()).then(j=>PHOTOS=j).catch(()=>{});await loadSubject(ls.get('subject')||SUBJ[0].id);await Promise.race([document.getElementById('heroArt').ready,new Promise(r=>setTimeout(r,3500))]);checkBadges(true);hideSplash();handleGo();prefetchSubjects();import('./account.js').catch(e=>{const a=document.getElementById('acct');if(a)a.innerHTML='<p class="note">Sign-in needs the internet. Your progress is still saved on this phone.</p>'});pushSync()})();
+(async()=>{SUBJ=await fetch('subjects.json').then(r=>r.json());DOODLES=await fetch('doodles.json').then(r=>r.json()).catch(()=>({}));fetch('doodle-map.json').then(r=>r.json()).then(j=>DMAP=j).catch(()=>{});fetch('photos.json').then(r=>r.json()).then(j=>PHOTOS=j).catch(()=>{});await loadSubject(ls.get('subject')||SUBJ[0].id);await Promise.race([document.getElementById('heroArt').ready,new Promise(r=>setTimeout(r,3500))]);checkBadges(true);hideSplash();handleGo();prefetchSubjects();window.askNudges&&askNudges();import('./account.js').catch(e=>{const a=document.getElementById('acct');if(a)a.innerHTML='<p class="note">Sign-in needs the internet. Your progress is still saved on this phone.</p>'});pushSync()})();
 /* ---------- chapter tests: 15 questions drawn from every lesson in the chapter ---------- */
 async function openReview(){const due=rdue().sort((a,b)=>a.due-b.due).slice(0,15),quiz=[];
   try{for(const r of due){const l=await getLesson(r.id);if(l.quiz[r.q])quiz.push({...l.quiz[r.q],_r:r,_t:l.title})}}catch(e){alert('Review could not load. Check your connection.');return}

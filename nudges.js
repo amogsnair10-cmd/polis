@@ -122,7 +122,9 @@ function build(base){
   const out=[],lastDay={},seed=base.now.getFullYear()*1000+base.now.getMonth()*50+base.now.getDate(),r=rng(seed);
   const cap=base.freq>=3?3:base.freq===2?2:1;
   const urgentOrder=['risk-hard','freeze-banked','freeze-pending','risk-soft','risk-last'],urgentAlt=['risk-hard','freeze-banked','freeze-pending','risk-last','risk-soft'];
-  for(let d=0;d<7;d++){
+  const horizon=base.horizon||30;
+  for(let d=0;d<horizon;d++){
+    const far=d>=7,skip=far&&!(d<14?d%2===0:d%3===0);if(skip)continue;
     const c=ctxFor(base,d),day=new Date(base.now);day.setDate(day.getDate()+d);
     const studied=c.gap===0,slots=[];
     /* 1. the main reminder, at the hour the user chose. Coming-back messages beat situational ones beat generic ones. */
@@ -131,13 +133,14 @@ function build(base){
       let pool=comeback.length?comeback:strong.length&&r()<.7?strong:generic;
       let pick=pool.filter(t=>d-(lastDay[t.id]??-9)>=3);if(!pick.length)pick=pool;
       const t=pick[Math.floor(r()*pick.length)];lastDay[t.id]=d;slots.push({t,at:fire(day,'main',base.hour)})}
+    if(far){const k=slots.length?0:0}
     /* 2. streak warnings: only for today and tomorrow, and fewer of them unless you asked for more */
     if(!studied&&d<=1){
       const want=base.freq>=3?2:1;let n=0;
       for(const id of (base.freq>=3&&r()<.5?urgentAlt:urgentOrder)){if(n>=want||slots.length>=cap+(base.freq===1?1:0))break;const t=C.find(x=>x.id===id);if(!t.when(c))continue;if(id==='risk-last'&&base.freq<3)continue;
         const at=place(day,t.slot,slots,40*60*1000);if(!at)continue;slots.push({t,at});n++;lastDay[id]=d}}
     /* 3. everything else, scored by priority with a penalty for what was just used, up to the daily cap */
-    if(base.freq>1){
+    if(base.freq>1&&!far){
       const ex=C.filter(t=>t.slot!=='main'&&!(t.prio>=85)&&t.when(c)&&(t.minFreq||1)<=base.freq&&!(t.id==='late'&&studied));
       const scored=ex.map(t=>({t,sc:(t.prio||12)+r()*14-(d-(lastDay[t.id]??-9)<3?60:0)})).sort((a,b)=>b.sc-a.sc);
       for(const {t,sc} of scored){if(slots.length>=cap||sc<0)break;const at=place(day,t.slot,slots,100*60*1000);if(!at)continue;slots.push({t,at});lastDay[t.id]=d}}
