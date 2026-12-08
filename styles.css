@@ -706,3 +706,27 @@ button.remind{width:100%;text-align:left;font:inherit;color:inherit;cursor:point
 .hl>span{width:22px;height:22px;border-radius:50%;display:grid;place-items:center;font-size:12px;font-weight:700;color:#fff;flex:none}.hl.ok>span{background:#2f7a45}.hl.bad>span{background:#a3362a}.hl.bad{border-color:#e0b5ad}
 .hlb{font:600 13px var(--font-body);padding:7px 12px;border-radius:999px;border:0;background:var(--goldd,#a8792a);color:#fff;cursor:pointer}
 .hlbat{padding:10px 12px;border-radius:14px;background:#fff;border:1px solid var(--opt-line);font-size:13.5px}.hlbat summary{cursor:pointer;font-weight:600}.hlbat ol{margin:8px 0 0 18px;padding:0;display:grid;gap:4px}.hlbat p{margin:8px 0 0}
+
+/* curated cards: a lead-in line, and a quiet ornament on short cards */
+.cb p.lede{font-size:1.1em;line-height:1.55;font-weight:500;color:var(--ink)}
+.cb{transition:none}
+.orn{margin-top:auto;display:flex;align-items:center;justify-content:center;gap:10px;padding-top:14px;opacity:.55;pointer-events:none}
+.orn::before,.orn::after{content:"";width:34%;max-width:120px;height:1px;background:linear-gradient(90deg,transparent,var(--goldd,#a8792a))}
+.orn::after{transform:scaleX(-1)}
+.orn i{width:7px;height:7px;background:var(--goldd,#a8792a);transform:rotate(45deg)}
+/* tighter photo floats so the text column stays readable */
+.ph.sq{width:clamp(112px,35vw,152px);height:clamp(112px,35vw,152px)}
+.ph.tall{width:clamp(104px,32vw,138px);height:clamp(140px,44vw,186px)}
+/* covers: a taller photo, the title block centred in what is left, the credit at the foot */
+.ci.cover:has(.ph.big){justify-content:flex-start}
+.cover .ph.big{height:50%;max-height:none;aspect-ratio:auto;flex:none}
+.cover .ph.big img{object-position:center 28%}
+.ci.cover:has(.ph.big) .tag{margin-top:auto}
+.ci.cover:has(.ph.big) .hint{margin-bottom:auto;margin-top:16px}
+.ci.cover:has(.ph.big) .imgcr{margin-top:0;padding-top:8px}
+/* cover polish: framed photos get breathing room, emoji covers get presence */
+.ci.cover:has(.ph) .tag{margin-top:auto}
+.ci.cover:has(.ph) .hint{margin-bottom:auto;margin-top:16px}
+.ci.cover:has(.ph) .imgcr{margin-top:0;padding-top:8px}
+.cover .ph.card{margin-bottom:20px}
+.cover .em{font-size:clamp(84px,26vw,118px);line-height:1;margin-bottom:14px;filter:drop-shadow(0 8px 18px rgba(0,0,0,.25))}

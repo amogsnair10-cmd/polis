@@ -168,7 +168,7 @@ async function openL(id,card){
     if(info){const sh=info.dia?'card':SH[(k+off)%SH.length],kind=sh.split(' ')[0];ph=photo(key,sh);cr=credit(key);
       /* floated shapes sit inside the text and let it wrap; dome / rectangles sit above, bowl / some rectangles below */
       const inText=/^(sq|semi|tall)$/.test(kind),below=kind==='bowl'||(kind==='card'&&(k+off)%3===2),above=!inText&&!below;
-      h+=`<div class="cd"><div class="ci marble ${c.cls||''}">${bkBtn(k)}${above?ph:''}<div class="cb">${inText?ph:''}<div class="tag">${c.tag}</div><h2>${c.h}</h2>${window.mathify?mathify(c.b):c.b}</div>${cr}${below?ph:''}</div></div>`;return}
+      h+=`<div class="cd"><div class="ci marble ${c.cls||''}">${bkBtn(k)}${above?ph:''}<div class="cb"><div class="tag">${c.tag}</div><h2>${c.h}</h2>${inText?ph:''}${window.mathify?mathify(c.b):c.b}</div>${cr}${below?ph:''}</div></div>`;return}
     /* no photo: a doodle goes above the title */
     d=dlib(DMAP[SUB.id+'/'+key],'dd pt');
     h+=`<div class="cd"><div class="ci marble ${c.cls||''}">${bkBtn(k)}<div class="cb">${d}<div class="tag">${c.tag}</div><h2>${c.h}</h2>${window.mathify?mathify(c.b):c.b}</div></div></div>`});
@@ -178,6 +178,7 @@ async function openL(id,card){
   h+=`<div class="cd"><div class="ci marble cover" id="end"><div class="tag">Answer every question to finish</div></div></div>`;
   deck.innerHTML=h;window.LCOUNT=l.cards.length+(pq&&pq.length?1:0);deck.querySelectorAll('.ci').forEach(c=>io.observe(c));window.ans={};show('lesson');deck.scrollLeft=card>=0?(card+1)*deck.clientWidth:0;upd();deck.querySelectorAll('.ci').forEach(c=>{const g=c.querySelector('.dd.pb');if(g){const body=c.scrollHeight-g.offsetHeight-14,room=c.clientHeight-body-30;if(room<70)g.remove();else if(room<g.offsetHeight)g.style.height=room+'px'}
     c.querySelectorAll('.dd.pt,.dd.pr,.dd.pl').forEach(d=>{if(c.scrollHeight>c.clientHeight+4)d.remove()})});
+  window.fitCards&&fitCards();
   deck.querySelectorAll('.ci').forEach(c=>{if(c.scrollHeight>c.clientHeight+4){const m=document.createElement('div');m.className='more';m.textContent='Scroll down for more';c.parentNode.appendChild(m);c.addEventListener('scroll',()=>{m.classList.toggle('gone',c.scrollTop+c.clientHeight>=c.scrollHeight-30)},{passive:true})}});
 }
 deck.addEventListener('click',e=>{const bk=e.target.closest('.bk');if(bk){const on=toggleSave(+bk.dataset.k);bk.classList.toggle('on',on);window.Feel&&Feel.play(on?'good':'tap');if(on)toast(`<span class="ltile sm">${LUM('study-4')}</span><span><small>Saved</small><b>Find it in Me, Saved cards</b></span>`);return}const b=e.target.closest('.opt');if(!b)return;const q=+b.dataset.q,j=+b.dataset.j;if(ans[q]!==undefined)return;

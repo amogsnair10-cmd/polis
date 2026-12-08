@@ -218,4 +218,29 @@ async function notifHealth(){
   const b3=$('hlEx');if(b3)b3.onclick=async()=>{try{await LN.changeExactNotificationSetting()}catch(e){}setTimeout(notifHealth,1500)}}
 window.notifHealth=notifHealth;
 window.LBX.modal=modal;
+
+/* ---------- curated cards: size each card's content to the space it has ---------- */
+function fitCards(){
+  const deck=document.getElementById('deck');if(!deck)return;
+  deck.querySelectorAll('.cd .ci').forEach(c=>{
+    if(c.classList.contains('cover')||c.id==='end'||c.querySelector('.opt,.pyq'))return;
+    const cb=c.querySelector(':scope>.cb');if(!cb)return;
+    cb.style.zoom='';cb.style.marginTop='';c.querySelectorAll(':scope>.orn').forEach(o=>o.remove());
+    const ps=[...cb.querySelectorAll(':scope>p')],first=cb.querySelector(':scope>h2')&&cb.querySelector(':scope>h2').nextElementSibling;
+    if(ps.length>=2&&first&&first.tagName==='P'&&first.textContent.length<=190){first.classList.add('lede')}else if(first)first.classList.remove('lede')
+    const cs=getComputedStyle(c),pad=parseFloat(cs.paddingTop)+parseFloat(cs.paddingBottom);
+    let other=0;[...c.children].forEach(ch=>{if(ch===cb||getComputedStyle(ch).position==='absolute')return;other+=ch.getBoundingClientRect().height});
+    const avail=c.clientHeight-pad-other-14,h0=cb.getBoundingClientRect().height;
+    if(h0>avail||avail<120)return;                       // already full (it scrolls): leave it alone
+    let z=1;
+    if(h0/avail<.9){z=Math.min(1.3,Math.sqrt(avail*.95/h0));cb.style.zoom=z.toFixed(3);let h=cb.getBoundingClientRect().height,n=0;
+      while(h>avail*.96&&z>1&&n++<12){z-=.03;if(z<1)z=1;cb.style.zoom=z.toFixed(3);h=cb.getBoundingClientRect().height}
+      if(z<1.015)cb.style.zoom=''}
+    const h=cb.getBoundingClientRect().height,free=Math.max(0,avail-h);
+    if(free>150){cb.style.marginTop=Math.round(free*.2)+'px';const o=document.createElement('div');o.className='orn';o.innerHTML='<i></i>';c.appendChild(o)}
+    else if(free>18)cb.style.marginTop=Math.round(free*.34)+'px';
+    c.classList.add('fitted')})}
+window.fitCards=fitCards;
+let _ft=0;addEventListener('resize',()=>{clearTimeout(_ft);_ft=setTimeout(()=>{if(document.body.dataset.view==='lesson')fitCards()},180)});
+if(document.fonts&&document.fonts.ready)document.fonts.ready.then(()=>{if(document.body.dataset.view==='lesson')fitCards()});
 })();
