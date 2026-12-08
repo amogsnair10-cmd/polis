@@ -730,3 +730,9 @@ button.remind{width:100%;text-align:left;font:inherit;color:inherit;cursor:point
 .ci.cover:has(.ph) .imgcr{margin-top:0;padding-top:8px}
 .cover .ph.card{margin-bottom:20px}
 .cover .em{font-size:clamp(84px,26vw,118px);line-height:1;margin-bottom:14px;filter:drop-shadow(0 8px 18px rgba(0,0,0,.25))}
+
+/* wrapped photos never sit on the left; one straight left edge for the text */
+.ph.sq.l,.ph.tall.l{float:right;margin:2px 0 10px 14px}
+.ph.semi.l{float:right;margin:2px calc(-1 * clamp(18px,5.5vw,30px)) 10px 14px;border-radius:999px 0 0 999px;shape-outside:ellipse(100% 50% at 100% 50%)}
+.ph.dome img,.ph.bowl img{object-position:center 20%}
+.cb p{text-align:left}
