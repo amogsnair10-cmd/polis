@@ -21,7 +21,7 @@
   {
    "tag": "Key idea",
    "h": "Commodity money: the thing was the money",
-   "b": "<p><b>Commodity money</b> is a good that is also used as money. Gold, silver, salt and cowrie shells have all served this role in different places. Cowrie shells were used for centuries in parts of Asia and Africa. Early coins were made of precious metal, and their value partly came from the metal they contained.</p><p>The coins of the ancient kingdom of Lydia, in what is now western Turkey, are often cited as among the earliest coins, dating to around the 7th century BCE. Their value rested on the metal and on trust that the coin was genuine.</p><p>Commodity money solves the double coincidence problem, because everyone accepts the good. Its weakness is that supply depends on mining or harvesting. A new gold find can make money cheaper, and a shortage can make it dearer, for reasons unrelated to trade."
+   "b": "<p><b>Commodity money</b> is a good that is also used as money. Gold, silver, salt and cowrie shells have all served this role in different places. Cowrie shells were used for centuries in parts of Asia and Africa. Early coins were made of precious metal, and their value partly came from the metal they contained.</p><p>The coins of the ancient kingdom of Lydia, in what is now western Turkey, are often cited as among the earliest coins, dating to the late 7th century BCE (roughly 630 to 600 BCE; the dates are approximate). Their value rested on the metal and on trust that the coin was genuine.</p><p>Commodity money solves the double coincidence problem, because everyone accepts the good. Its weakness is that supply depends on mining or harvesting. A new gold find can make money cheaper, and a shortage can make it dearer, for reasons unrelated to trade."
   },
   {
    "tag": "Key idea",
@@ -56,7 +56,7 @@
   {
    "tag": "Go deeper",
    "h": "Go deeper: bad money and good money",
-   "b": "<p>Long before modern banks, people noticed a strange pattern. When two kinds of coin circulate at the same face value, but one contains more precious metal than the other, people tend to keep the good coins and spend the poor ones. The poor money drives the good money out of circulation.</p><p>This observation is usually called <b>Gresham's law</b>, after Thomas Gresham, an English merchant and financial adviser of the 16th century. The idea is older than his name, and it is often summed up as \"bad money drives out good\".</p><p>The logic is simple. If a coin has the same legal value as another but is worth more as metal, a rational person will hoard it. The coin worth less as metal stays in everyday use. Over time, the good coins disappear from circulation.</p><p>The law applies when the state fixes the face value of coins by decree and people can see the difference in content. It is a warning about what happens when a currency's stated value and its real value drift apart.</p><p>Modern fiat money does not contain precious metal, so the original mechanism does not apply in the same way. The principle still matters. People always notice which money they trust, and they spend the money they trust least. A currency that loses public trust will circulate in strange ways, and people will look for something else to hold."
+   "b": "<p>Long before modern banks, people noticed a strange pattern. When two kinds of coin circulate at the same face value, but one contains more precious metal than the other, people tend to keep the good coins and spend the poor ones. The poor money drives the good money out of circulation.</p><p>This observation is usually called <b>Gresham's law</b>. The name was coined much later, in 1857 or 1858, by the economist Henry Dunning Macleod. It honours Thomas Gresham, an English merchant and financial adviser of the 16th century, who made a related point in a letter to Queen Elizabeth. The idea is older than his name, and it is often summed up as \"bad money drives out good\".</p><p>The logic is simple. If a coin has the same legal value as another but is worth more as metal, a rational person will hoard it. The coin worth less as metal stays in everyday use. Over time, the good coins disappear from circulation.</p><p>The law applies when the state fixes the face value of coins by decree and people can see the difference in content. It is a warning about what happens when a currency's stated value and its real value drift apart.</p><p>Modern fiat money does not contain precious metal, so the original mechanism does not apply in the same way. The principle still matters. People always notice which money they trust, and they spend the money they trust least. A currency that loses public trust will circulate in strange ways, and people will look for something else to hold."
   },
   {
    "tag": "Recap",
@@ -138,7 +138,7 @@
    "w": "Commodity money is a good used as money. Its value comes from the good itself."
   },
   {
-   "q": "Which ancient kingdom is often cited for coins dating to around the 7th century BCE?",
+   "q": "Which ancient kingdom is often cited for coins dating to the late 7th century BCE?",
    "o": [
     "Rome",
     "Egypt",
@@ -171,7 +171,7 @@
    "w": "The Reserve Bank of India issues currency notes. The government mints coins."
   },
   {
-   "q": "Which English merchant gives his name to the law that bad money drives out good?",
+   "q": "Which English financier is the law that bad money drives out good usually named after?",
    "o": [
     "Adam Smith",
     "William Stanley Jevons",
@@ -179,7 +179,7 @@
     "Thomas Gresham"
    ],
    "a": 3,
-   "w": "Gresham's law is named after Thomas Gresham, a 16th-century English financial adviser."
+   "w": "The label is usually traced to Thomas Gresham, a 16th-century English financier, although the name was coined later by Henry Dunning Macleod."
   }
  ],
  "sources": [
