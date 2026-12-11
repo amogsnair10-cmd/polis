@@ -1,0 +1,193 @@
+{
+ "id": "9-1-2",
+ "title": "Tipping, Insurance and Risk: Sharing the Bad Luck",
+ "emoji": "🛡",
+ "cards": [
+  {
+   "tag": "Why this matters",
+   "h": "Why you tip, and why you insure",
+   "b": "<p>Paying a tip to a waiter and paying an insurance premium look very different. One is a small extra on top of a bill. The other is a regular payment for protection you hope never to use. Yet both are ways of dealing with uncertainty and with the behaviour of people you cannot fully see or control.</p>\n<p>Insurance spreads the cost of bad luck across many people. Tipping ties pay to service, in places where the bill does not fully reward good work. Both raise questions about incentives, fairness and information.</p>\n<p>This lesson looks at how insurance works, where it can fail, and what tipping can and cannot do.</p>"
+  },
+  {
+   "tag": "Core idea",
+   "h": "Risk pooling: many small payments, one big loss",
+   "b": "<p>Insurance works because most people do not suffer a big loss in a given year. Many people pay small premiums into a shared pool. The money pays the few who suffer a loss, such as a fire, an accident or an illness. The pool works because losses are predictable across many people, even though they are not predictable for any one person.</p>\n<p>This is the law of large numbers in practice. A single house may burn down unexpectedly, but across thousands of houses the number of fires is much more stable. The insurer uses this stability to set premiums.</p>\n<p>Insurance does not remove the loss. It spreads the cost, so that no one person has to bear a ruinous bill alone.</p>"
+  },
+  {
+   "tag": "Key idea",
+   "h": "Adverse selection: who buys the policy?",
+   "b": "<p>Adverse selection happens when people who know they are high-risk are more likely to buy insurance than people who are low-risk. If the insurer cannot tell them apart, it must set premiums based on average risk. Low-risk buyers may then find the premium too high and leave, which pushes the average risk up further.</p>\n<p>George Akerlof's 1970 paper \"The Market for Lemons\" showed how information gaps can damage a market. Akerlof used used cars as his example, but the same logic appears in insurance.</p>\n<p>Insurers respond with checks, medical tests and waiting periods, which are attempts to sort risks. These tools reduce the problem but cannot remove it fully.</p>"
+  },
+  {
+   "tag": "Key idea",
+   "h": "Moral hazard: insurance can change behaviour",
+   "b": "<p>Moral hazard happens when having insurance makes a person take more risk or take less care. A driver with full cover may park in a riskier place. A patient with generous health cover may visit a doctor more often. This is not a sign of dishonesty. It is a response to incentives.</p>\n<p>Insurers manage moral hazard with deductibles, co-payments and no-claim bonuses. These make the insured person bear part of the cost, so they keep a stake in avoiding loss.</p>\n<p>The trade-off is real. Too little insurance leaves people exposed. Too much can encourage waste. Good design aims for the middle.</p>"
+  },
+  {
+   "tag": "Key study",
+   "h": "Arrow (1963): medical care is different",
+   "b": "<p>In 1963 the economist Kenneth Arrow published \"Uncertainty and the Welfare Economics of Medical Care\" in the <i>American Economic Review</i>. He argued that medical care differs from ordinary goods. Patients do not know what care they need, doctors have much more information than patients, and illness is uncertain in both timing and cost.</p>\n<p>Arrow's argument was that these features make insurance especially important, and that markets for medical care work poorly without it. He also pointed to the role of trust in the doctor-patient relationship.</p>\n<p>The paper shaped decades of debate on health policy, including the case for public insurance. Arrow shared the Nobel Prize in Economics in 1972 with John Hicks.</p>"
+  },
+  {
+   "tag": "Key idea",
+   "h": "Tipping: a payment for service, or a social rule?",
+   "b": "<p>A tip is a payment beyond the bill, usually given for good service. In some countries tipping is expected, and workers' pay depends partly on it. In others, a service charge is added to the bill, or tipping is not customary.</p>\n<p>Economists see tipping as a way to link pay with effort when the employer cannot easily measure each person's work. A tip can reward a server who is attentive. But tipping also has a social side. People tip to keep good relations, to meet expectations, or to avoid embarrassment, even when they would not choose to.</p>\n<p>Tipping can be a useful signal, or an unwritten charge on customers. Which one it is depends on the rules and customs of the place.</p>"
+  },
+  {
+   "tag": "Debate",
+   "h": "Does tipping work as an incentive?",
+   "b": "<p>Supporters argue that tips motivate good service and let customers reward the people they meet. In some places, tipped pay is a large share of a worker's income, so tips help workers earn a living.</p>\n<p>Critics say the link is weak. Tips may depend more on the customer's mood, how busy the place is, or who is watching, than on the quality of the work. They also note that tipping can hide low base wages and push risk onto workers.</p>\n<p>The honest answer is that tipping does something, but not always what it promises. The evidence depends on the setting, and the debate is ongoing.</p>"
+  },
+  {
+   "tag": "Key idea",
+   "h": "Expected value: why insure at all?",
+   "b": "<p>A simple way to think about risk is expected value. Multiply the chance of a loss by its size. If a loss of one lakh rupees has a 1 in 100 chance, its expected cost is 1,000 rupees a year. A premium above that amount covers the insurer's costs and profit. A premium below it would be a bad bet for the insurer.</p>\n<p>Most people buy insurance not because the expected value is in their favour, but because a large loss would be devastating. Risk aversion means a sure small cost is worth paying to avoid a rare, huge loss.</p>\n<p>This is the core reason insurance is valuable even when it is not a good financial bet on average.</p>"
+  },
+  {
+   "tag": "Indian angle",
+   "h": "Health cover and crop insurance in India",
+   "b": "<p>Ayushman Bharat PM-JAY, launched in 2018, offers hospital cover of up to five lakh rupees per family per year to eligible families. It is designed to protect poorer households from large medical bills, which can push them into debt.</p>\n<p>The Pradhan Mantri Fasal Bima Yojana, launched in 2016, offers crop insurance to farmers against losses from drought, flood and other risks. Farmers pay a small premium, and the government subsidises much of the rest. The design has faced debate about claim payments and coverage.</p>\n<p>These schemes show risk pooling at national scale. The challenge is to keep premiums, coverage and claims settlement fair to both the insured and the insurer.</p>"
+  },
+  {
+   "tag": "In real life",
+   "h": "Checking a policy, and a bill, before you pay",
+   "b": "<p>Insurance can protect you, but only if you read what it covers. Check the sum insured, the exclusions and the waiting period. Ask what the deductible or co-payment is, and how claims are settled. A cheap policy that excludes common illnesses may leave you exposed.</p>\n<p>For tipping, check whether the bill already includes a service charge before adding more. In India, the government has said that service charges added to bills are voluntary, so you can ask for one to be removed if you do not want to pay it.</p>\n<p>Small habits help. Keep an emergency fund and note what each policy costs each year, so you can judge the value of the protection.</p>"
+  },
+  {
+   "tag": "Go deeper",
+   "h": "Go deeper: sorting buyers by the policy they choose",
+   "b": "<p>In 1976 Michael Rothschild and Joseph Stiglitz published \"Equilibrium in Competitive Insurance Markets\" in the <i>Quarterly Journal of Economics</i>. They asked how insurers can sell policies when they cannot see which customers are high-risk.</p>\n<p>Their answer was that a well-designed set of policies can sort people by their own choices. High-risk customers want full cover and will pay for it. Low-risk customers accept less cover at a lower price. If the menu of policies is designed well, each type chooses the policy meant for it, and the choice itself reveals the risk.</p>\n<p>The model also showed a difficulty. Under some conditions, no set of policies can satisfy both insurers and customers, so the market may have no stable outcome. The result helped show how information gaps can shape insurance markets.</p>\n<p>For readers, insurance is not just a product. It is a contract that must deal with hidden information. When you see a policy with several options, one of them may have been designed to separate high-risk from low-risk buyers. Read the options, not only the headline price, and ask what each option leaves out.</p>"
+  },
+  {
+   "tag": "Recap",
+   "h": "Recap: the main points",
+   "b": "<ul><li>Insurance pools many small premiums to cover the few who suffer a loss.</li><li>Adverse selection: high-risk people are more likely to buy, which pushes up premiums.</li><li>Moral hazard: insurance can make people take more risk or take less care.</li><li>Arrow (1963) argued that medical care needs special treatment because of uncertainty and information gaps.</li><li>Expected value shows the average cost, and risk aversion explains why people buy insurance anyway.</li><li>Tipping links pay to service, but it does not always work as intended.</li><li>India's PM-JAY and PMFBY apply risk pooling at national scale.</li></ul>\n<p>Insurance and tipping both deal with uncertainty. Each works best when the rules are clear and the incentives point the right way.</p>"
+  },
+  {
+   "tag": "Exam lens",
+   "cls": "exam",
+   "h": "How exam questions test it",
+   "b": "<p><b>Likely question 1.</b> \"What is adverse selection in insurance? How do insurers try to deal with it?\"<br>Answer outline: definition; information asymmetry; the premium spiral; screening through medical tests and waiting periods; the sorting idea from Rothschild and Stiglitz.</p>\n<p><b>Likely question 2.</b> \"Explain moral hazard. Why is it a challenge for health insurance in India?\"<br>Answer outline: definition; examples; deductibles and co-payments; cover limits under PM-JAY; balancing access against cost.</p>\n<p><b>Likely question 3.</b> \"Crop insurance is a means of risk pooling for farmers. Comment on the Pradhan Mantri Fasal Bima Yojana.\"<br>Answer outline: risk pooling; premiums and subsidy; coverage and claims debates; the role of insurance in farm incomes; other tools for farm risk.</p>"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Consider the following statements:\n1. Insurance works by pooling many small premiums to cover the losses of the few who suffer.\n2. Adverse selection means that insurance makes people take less care once they are covered.\nWhich of the statements given above is/are correct?",
+   "o": [
+    "1 and 2 only",
+    "2 only",
+    "1 only",
+    "Neither 1 nor 2"
+   ],
+   "a": 2,
+   "w": "1 is true: pooling spreads losses across many premiums. 2 is false: that describes moral hazard, while adverse selection is about high-risk people buying more cover."
+  },
+  {
+   "q": "Consider the following statements:\n1. Kenneth Arrow argued in 1963 that medical care differs from ordinary goods because of uncertainty.\n2. Ayushman Bharat PM-JAY was launched in 2016 as a crop insurance scheme.\n3. In India, the government has said that service charges added to bills are voluntary for customers.\nWhich of the statements given above is/are correct?",
+   "o": [
+    "2 and 3 only",
+    "1 and 2 only",
+    "1 and 3 only",
+    "1, 2 and 3"
+   ],
+   "a": 2,
+   "w": "1 is true. 2 is false: PM-JAY is a health scheme launched in 2018. 3 is true: the government has said so."
+  },
+  {
+   "q": "Consider the following pairs:\n1. Kenneth Arrow: Uncertainty and the Welfare Economics of Medical Care (1963)\n2. Pradhan Mantri Fasal Bima Yojana: crop insurance for farmers (launched 2016)\n3. Ayushman Bharat PM-JAY: crop insurance for farmers (launched 2018)\nHow many pairs are correctly matched?",
+   "o": [
+    "Only two",
+    "Only one",
+    "All three",
+    "None"
+   ],
+   "a": 0,
+   "w": "Pairs 1 and 2 are correct. Pair 3 is wrong: PM-JAY is a health scheme, not crop insurance. Two are correct."
+  },
+  {
+   "q": "Consider the following statements:\nStatement-I: Insurers use deductibles and co-payments in health insurance.\nStatement-II: These make the insured person bear part of the cost, which keeps some incentive to avoid loss.\nWhich one of the following is correct in respect of the above statements?",
+   "o": [
+    "Statement-I is true but Statement-II is false",
+    "Both Statement-I and Statement-II are individually true but Statement-II is not the correct explanation of Statement-I",
+    "Both Statement-I and Statement-II are individually true and Statement-II is the correct explanation of Statement-I",
+    "Statement-I is false but Statement-II is true"
+   ],
+   "a": 2,
+   "w": "Both are true. Insurers use these tools to keep the insured person sharing the cost, which is the reason for them."
+  },
+  {
+   "q": "Which one of the following is NOT a tool insurers use against moral hazard?",
+   "o": [
+    "Deductibles",
+    "Medical tests before the policy starts",
+    "Co-payments",
+    "No-claim bonuses"
+   ],
+   "a": 1,
+   "w": "Deductibles, co-payments and no-claim bonuses target moral hazard. Medical tests before the policy starts are used to sort high-risk buyers, which is about adverse selection."
+  },
+  {
+   "q": "What is a premium in insurance?",
+   "o": [
+    "The payment made to buy cover",
+    "The payout after a claim",
+    "The upper limit of cover",
+    "The waiting period before cover starts"
+   ],
+   "a": 0,
+   "w": "A premium is the payment made to buy cover."
+  },
+  {
+   "q": "What is moral hazard?",
+   "o": [
+    "When a buyer lies on the form",
+    "When insurance makes a person take more risk or less care",
+    "When the premium is too high",
+    "When a claim is paid in full"
+   ],
+   "a": 1,
+   "w": "Moral hazard is when insurance makes a person take more risk or less care."
+  },
+  {
+   "q": "Which scheme gives up to five lakh rupees of hospital cover per family per year?",
+   "o": [
+    "Ayushman Bharat PM-JAY",
+    "Pradhan Mantri Fasal Bima Yojana",
+    "Pradhan Mantri Awas Yojana",
+    "Jan Dhan Yojana"
+   ],
+   "a": 0,
+   "w": "Ayushman Bharat PM-JAY offers up to five lakh rupees of hospital cover per family per year."
+  },
+  {
+   "q": "In which year did Kenneth Arrow publish his paper on the economics of medical care?",
+   "o": [
+    "1972",
+    "1970",
+    "2001",
+    "1963"
+   ],
+   "a": 3,
+   "w": "Arrow's paper on medical care was published in 1963."
+  },
+  {
+   "q": "What does expected value multiply together?",
+   "o": [
+    "Premium and deductible",
+    "Cover and interest",
+    "Price and volume",
+    "Chance of a loss and its size"
+   ],
+   "a": 3,
+   "w": "Expected value multiplies the chance of a loss by its size."
+  }
+ ],
+ "sources": [
+  "Arrow, K.J. (1963). Uncertainty and the Welfare Economics of Medical Care. American Economic Review.",
+  "Akerlof, G.A. (1970). The Market for Lemons: Quality Uncertainty and the Market Mechanism. Quarterly Journal of Economics.",
+  "Rothschild, M. and Stiglitz, J. (1976). Equilibrium in Competitive Insurance Markets: An Essay on the Economics of Imperfect Information. Quarterly Journal of Economics.",
+  "Government of India: Ayushman Bharat PM-JAY (launched 2018) and Pradhan Mantri Fasal Bima Yojana (launched 2016), public scheme pages.",
+  "Department of Consumer Affairs, Government of India (2022). Advisory on service charges in restaurant bills."
+ ],
+ "verified": "2026-12-11"
+}
