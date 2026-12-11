@@ -1,0 +1,189 @@
+{
+ "id": "0-0-2",
+ "title": "Research Methods: Experiments and Surveys",
+ "emoji": "🔬",
+ "cards": [
+  {
+   "tag": "Why this matters",
+   "h": "The story that feels true",
+   "b": "<p>Almost everyone has a story that proves a point. A cousin ate one food and felt better. A teacher swears that students learn best in the morning. A friend knows someone who was cured by a quick fix. These stories are vivid, and they stick. That is exactly why they can mislead.</p>\n<p>A single story is an <b>anecdote</b>. It may be true, but it cannot tell us how common something is, or whether the cause was the thing we noticed. Research methods are the tools that turn stories into evidence. They ask how a result was produced, and whether it would appear again.</p>\n<p>In this lesson you will meet the main tools: correlation, the experiment, the survey and the case study. You will also meet famous studies that used them, and the traps each tool can fall into.</p>"
+  },
+  {
+   "tag": "Core idea",
+   "h": "Correlation is not cause",
+   "b": "<p>A <b>correlation</b> means two things move together. Ice cream sales and drowning deaths both rise in summer. If you measured both, you would find a positive correlation. Does ice cream cause drowning? Almost certainly not.</p>\n<p>The likely explanation is a third factor, heat. Hot weather makes people buy ice cream and swim more. Researchers call a hidden factor like this a <b>confounding variable</b>. It can make two unrelated things look linked.</p>\n<p>Correlation can point to a question, but it cannot answer it alone. It shows that two things travel together. It does not show which one drives the other, or whether something else drives both. To answer a cause question, psychologists usually need an experiment.</p>\n<p>When you see a striking correlation in the news, ask whether a third factor could explain both sides. That single question catches a surprising number of misleading headlines.</p>"
+  },
+  {
+   "tag": "Core idea",
+   "h": "The experiment",
+   "b": "<p>An <b>experiment</b> lets the researcher change one thing and watch what happens. The thing changed is the <b>independent variable</b>. The thing measured is the <b>dependent variable</b>. Imagine testing whether a short walk improves mood. The walk is the independent variable, and a mood questionnaire is the dependent variable.</p>\n<p>A <b>control group</b> does not receive the treatment, so the team can compare outcomes. <b>Random assignment</b> means every participant has the same chance of joining either group. Random assignment spreads out differences between people, so that the groups are alike at the start.</p>\n<p>Finally, the researcher must define terms precisely, so that others can repeat the test. If the walk group reports better mood, the team can then ask whether the effect lasts, and whether it holds for people who do not enjoy walking.</p>\n<svg class=\"d\" viewBox=\"0 0 320 150\" role=\"img\" aria-label=\"Diagram of a simple experiment\">\n<defs><marker id=\"ar002\" markerWidth=\"8\" markerHeight=\"8\" refX=\"7\" refY=\"3\" orient=\"auto\"><path d=\"M0,0 L7,3 L0,6 Z\" fill=\"#5d6474\"/></marker></defs>\n<rect x=\"60\" y=\"4\" width=\"200\" height=\"30\" rx=\"6\" fill=\"#dceaec\" stroke=\"#2f6f7a\"/>\n<text x=\"160\" y=\"24\" text-anchor=\"middle\" font-size=\"12\" fill=\"#1d2433\">Random assignment</text>\n<line x1=\"130\" y1=\"34\" x2=\"80\" y2=\"60\" stroke=\"#5d6474\" stroke-width=\"1.5\" marker-end=\"url(#ar002)\"/>\n<line x1=\"190\" y1=\"34\" x2=\"240\" y2=\"60\" stroke=\"#5d6474\" stroke-width=\"1.5\" marker-end=\"url(#ar002)\"/>\n<rect x=\"10\" y=\"62\" width=\"140\" height=\"30\" rx=\"6\" fill=\"#f1e4c6\" stroke=\"#a8792a\"/>\n<text x=\"80\" y=\"82\" text-anchor=\"middle\" font-size=\"12\" fill=\"#1d2433\">Treatment group</text>\n<rect x=\"170\" y=\"62\" width=\"140\" height=\"30\" rx=\"6\" fill=\"#f1e4c6\" stroke=\"#a8792a\"/>\n<text x=\"240\" y=\"82\" text-anchor=\"middle\" font-size=\"12\" fill=\"#1d2433\">Control group</text>\n<line x1=\"80\" y1=\"92\" x2=\"80\" y2=\"118\" stroke=\"#5d6474\" stroke-width=\"1.5\" marker-end=\"url(#ar002)\"/>\n<line x1=\"240\" y1=\"92\" x2=\"240\" y2=\"118\" stroke=\"#5d6474\" stroke-width=\"1.5\" marker-end=\"url(#ar002)\"/>\n<rect x=\"10\" y=\"120\" width=\"140\" height=\"26\" rx=\"6\" fill=\"#fff\" stroke=\"#2f6f7a\"/>\n<text x=\"80\" y=\"137\" text-anchor=\"middle\" font-size=\"12\" fill=\"#1d2433\">Measure outcome</text>\n<rect x=\"170\" y=\"120\" width=\"140\" height=\"26\" rx=\"6\" fill=\"#fff\" stroke=\"#2f6f7a\"/>\n<text x=\"240\" y=\"137\" text-anchor=\"middle\" font-size=\"12\" fill=\"#1d2433\">Measure outcome</text>\n</svg>"
+  },
+  {
+   "tag": "Key idea",
+   "h": "Asch and the pressure to agree",
+   "b": "<p>In 1951, Solomon Asch asked people to judge which of three lines matched a standard line. The task looked easy. Participants sat in a group, but most of the other people in the room were actors who had been told to give a wrong answer on certain trials.</p>\n<p>Many real participants went along with the group at least once. Asch reported that about three in four people conformed on at least one trial. Across all the critical trials, roughly a third of answers were wrong in the same way as the group. A good number never conformed at all.</p>\n<p>The finding showed how strongly social pressure can shape judgments, even about something as plain as line length. It also showed that conformity varies from person to person.</p>"
+  },
+  {
+   "tag": "Key idea",
+   "h": "Milgram and obedience",
+   "b": "<p>In 1963, Stanley Milgram tested obedience to authority. A volunteer, called the teacher, read word pairs to a learner in another room. Each wrong answer brought a shock from a machine, rising in steps up to 450 volts. The learner was an actor, and no real shocks were given, but the teachers did not know that.</p>\n<p>The result was startling. In the original study, 26 of 40 men, about 65 percent, went to the highest level on the machine. Many showed visible stress while continuing. Milgram varied the setup and found that obedience dropped when the experimenter left the room or when the participant could see others refuse.</p>\n<p>The study is famous, but it also raised serious ethical questions about how much distress is acceptable in research. Lesson 0-0-3 returns to those questions.</p>"
+  },
+  {
+   "tag": "Key idea",
+   "h": "Surveys: good at describing",
+   "b": "<p>A <b>survey</b> asks many people the same questions. It is a strong tool for describing a population. How many people sleep under seven hours? How common is worry about money? A well-chosen sample can give a useful picture of a whole group.</p>\n<p>Surveys have traps. The wording can push people toward an answer. People may not remember accurately or may want to look good. A sample that leaves out some groups will give a skewed picture. A survey can say that two things are linked, but it cannot control the other factors, so it cannot show cause.</p>\n<p>A good survey writer tests the questions first, uses clear wording, and checks who answered and who did not. Surveys are most useful when they describe a pattern, and experiments are most useful when they test why the pattern exists.</p>"
+  },
+  {
+   "tag": "Key idea",
+   "h": "Case studies and watching",
+   "b": "<p>Sometimes a single person offers a rare view. In 1848, the doctor John Harlow described Phineas Gage, a railway worker whose brain was damaged by an iron rod. Gage's personality seemed to change after the accident. Later writers expanded the account, and it became a classic case of brain and behaviour linked.</p>\n<p>Case studies can reveal what is possible, but they cannot show how common something is. The same is true of careful watching. In the 1970s, Mary Ainsworth and colleagues used a short procedure called the Strange Situation. A toddler and parent entered a room, the parent left, and a stranger came in. The researchers then watched how the child reacted when the parent returned.</p>\n<p>Ainsworth's observations became a foundation for attachment research. Still, the procedure was built in a lab, and it measured a specific kind of reaction.</p>"
+  },
+  {
+   "tag": "Debate",
+   "h": "Does the lab tell us about real life?",
+   "b": "<p>Critics ask whether lab results carry over to ordinary life. A lab is artificial. People know they are being watched, and tasks are often simple and brief. Psychologists call the question of real-world relevance <b>ecological validity</b>.</p>\n<p>A sharper critique came in 2010, when the researchers Joseph Henrich, Steven Heine and Ara Norenzayan argued that much psychology relies on samples from Western, educated, industrialised, rich and democratic societies. They called these people WEIRD, and they showed that such samples can differ from others on several measures.</p>\n<p>Defenders reply that the lab gives control, and control is what makes cause claims possible. The best answer is to test the same idea in many settings, with many kinds of people. A finding that holds in only one lab is a starting point, not a final answer.</p>"
+  },
+  {
+   "tag": "In real life",
+   "h": "Try it: the Stroop test",
+   "b": "<p>Read the list below aloud, but say the <b>colour of the ink</b>, not the word. Do it as quickly as you can, then compare with a list where the ink matches the word.</p>\n<div class=\"box\"><h4>The test</h4><p>RED &nbsp; BLUE &nbsp; GREEN &nbsp; YELLOW &nbsp; BLUE &nbsp; RED</p><p>(Imagine each word printed in a different ink colour, not matching its name.)</p></div>\n<p>Most people find the mismatched list harder and slower. Your brain reads words automatically, so the word meaning pushes against the colour you need to name. This is the <b>Stroop effect</b>, named after John Ridley Stroop, who described it in 1935.</p>\n<p>The effect is one of the most reliable findings in the field, and it shows how fast automatic reading can interfere with a task you are trying to do.</p>"
+  },
+  {
+   "tag": "Go deeper",
+   "h": "Asch's design and what came later",
+   "b": "<p>Asch's design was clever. Each participant sat near the end of a row, and the others were confederates who announced their answers first. Participants had to say their answer out loud, in front of the group. The line task had clear right answers, so the pressure to agree was not about knowing better. It was about fitting in.</p>\n<p>The design still has limits. The first participants were mostly male college students in the United States, and the stakes were low. A person who gave a wrong answer lost nothing except a moment of social comfort. Asch's trials were also tightly controlled, so the setting did not match many real decisions.</p>\n<p>Later work tested the effect again. In 1996, Rod Bond and Peter Smith reviewed a large set of Asch-style studies from many countries and times. They found that conformity rates varied across cultures and across decades. The core finding held, but its strength depended on the setting. The lesson is that a famous result can be real and still be shaped by who was studied, when and where. Asch's work remains a model of careful design, even as later studies refined its conclusions.</p>"
+  },
+  {
+   "tag": "Recap",
+   "h": "What to remember",
+   "b": "<ul>\n<li>An anecdote is a story. It cannot show how common something is.</li>\n<li>Correlation shows two things move together, not which one causes the other.</li>\n<li>Experiments use independent and dependent variables, control groups and random assignment.</li>\n<li>Surveys describe patterns well, but cannot control other factors to show cause.</li>\n<li>Asch (1951) and Milgram (1963) showed strong social effects, but their samples and settings were narrow.</li>\n<li>Ecological validity and WEIRD samples are reasons to test findings in many settings.</li>\n</ul>\n<p>Every method answers one kind of question well and another kind poorly. A good researcher knows which tool fits which question.</p>\n<p>When you meet a new study, name its method first. Then name its main limit. That two-step habit is the core skill of this lesson, and it will help you read almost any psychology headline with more care.</p>"
+  },
+  {
+   "tag": "Exam lens",
+   "cls": "exam",
+   "h": "Quiz-style revision",
+   "b": "<p><b>1. Why is correlation not enough to show cause?</b></p>\n<ul><li>Two things can move together because of a third, confounding variable.</li><li>Correlation does not show which factor drives the other.</li><li>An experiment with random assignment is needed to test cause.</li></ul>\n<p><b>2. What are the main features of a true experiment?</b></p>\n<ul><li>An independent variable that the researcher changes.</li><li>A dependent variable that is measured, with operational definitions.</li><li>A control group and random assignment.</li></ul>\n<p><b>3. Compare the strengths and limits of surveys and case studies.</b></p>\n<ul><li>Surveys describe how common a pattern is, but cannot show cause.</li><li>Case studies reveal rare possibilities, but one person cannot show how common something is.</li><li>Both are weaker than an experiment for cause claims.</li></ul>\n<p>In your answer, define the terms, give one example, and then name the limit of the method. Clear structure earns marks and makes the answer easy to follow.</p>"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Consider the following statements:\n1. In an experiment, the researcher changes the independent variable and measures the dependent variable.\n2. A survey can show that one factor causes another as reliably as an experiment does.\nWhich of the statements given above is/are correct?",
+   "o": [
+    "1 and 2 only",
+    "2 only",
+    "1 only",
+    "Neither 1 nor 2"
+   ],
+   "a": 2,
+   "w": "1 is true: that is the basic design of an experiment. 2 is false: surveys do not control other factors, so they cannot show cause as reliably."
+  },
+  {
+   "q": "Consider the following statements:\n1. Random assignment gives each participant an equal chance of joining any group.\n2. A control group receives the full treatment being tested.\n3. Operational definitions turn ideas such as anxiety into things that can be measured.\nWhich of the statements given above is/are correct?",
+   "o": [
+    "1 and 3 only",
+    "2 and 3 only",
+    "1 and 2 only",
+    "1, 2 and 3"
+   ],
+   "a": 0,
+   "w": "1 is true: random assignment spreads out differences between people. 2 is false: the control group does not receive the treatment. 3 is true: operational definitions make ideas measurable."
+  },
+  {
+   "q": "Consider the following pairs:\n1. Solomon Asch: conformity in line judgements, 1951\n2. Mary Ainsworth: the Strange Situation procedure\n3. John Ridley Stroop: the Strange Situation procedure, 1935\nHow many pairs are correctly matched?",
+   "o": [
+    "Only one",
+    "Only two",
+    "All three",
+    "None"
+   ],
+   "a": 1,
+   "w": "1 is correct: Asch's line study. 2 is correct: Ainsworth's procedure. 3 is wrong: Stroop described the colour-word interference effect in 1935, and the Strange Situation belongs to Ainsworth. Two are correct."
+  },
+  {
+   "q": "Consider the following statements:\nStatement-I: Surveys are usually weak at showing cause and effect.\nStatement-II: Surveys do not control the other variables, so they cannot show that one factor causes another.\nWhich one of the following is correct in respect of the above statements?",
+   "o": [
+    "Both Statement-I and Statement-II are individually true but Statement-II is not the correct explanation of Statement-I",
+    "Statement-I is true but Statement-II is false",
+    "Statement-I is false but Statement-II is true",
+    "Both Statement-I and Statement-II are individually true and Statement-II is the correct explanation of Statement-I"
+   ],
+   "a": 3,
+   "w": "Both are true. Statement-II gives the reason for the weakness named in Statement-I, so it is the correct explanation."
+  },
+  {
+   "q": "Which one of the following is NOT a feature of a true experiment?",
+   "o": [
+    "Random assignment of participants",
+    "A control group",
+    "Asking people to recall the past",
+    "Manipulating an independent variable"
+   ],
+   "a": 2,
+   "w": "Random assignment, a control group and manipulation of an independent variable are features of experiments. Asking people to recall the past is a survey or interview method."
+  },
+  {
+   "q": "What is the name of the variable that the researcher deliberately changes?",
+   "o": [
+    "Dependent variable",
+    "Control variable",
+    "Random variable",
+    "Independent variable"
+   ],
+   "a": 3,
+   "w": "The independent variable is the one the researcher changes. The dependent variable is the one measured."
+  },
+  {
+   "q": "What term describes a group that does not receive the treatment being tested?",
+   "o": [
+    "Test group",
+    "Control group",
+    "Survey group",
+    "Random group"
+   ],
+   "a": 1,
+   "w": "The control group does not receive the treatment, so outcomes can be compared."
+  },
+  {
+   "q": "In the Asch study, what did participants have to judge?",
+   "o": [
+    "The length of lines",
+    "The colour of cards",
+    "The weight of objects",
+    "The speed of a clock"
+   ],
+   "a": 0,
+   "w": "Participants judged which of three lines matched a standard line."
+  },
+  {
+   "q": "Roughly what share of Milgram's participants went to the highest shock level in his original obedience study?",
+   "o": [
+    "About 10%",
+    "About 25%",
+    "About 65%",
+    "About 90%"
+   ],
+   "a": 2,
+   "w": "In the original study, 26 of 40 participants, about 65 percent, went to the highest level."
+  },
+  {
+   "q": "What is the name of the colour test in which colour words are printed in mismatched ink colours?",
+   "o": [
+    "Stroop test",
+    "Strange Situation",
+    "Asch line test",
+    "Milgram shock test"
+   ],
+   "a": 0,
+   "w": "The Stroop test uses mismatched ink colours and words to show interference, described by John Ridley Stroop in 1935."
+  }
+ ],
+ "sources": [
+  "Asch, S. E. (1951). Effects of group pressure upon the modification and distortion of judgments. In Groups, Leadership and Men. Carnegie Press.",
+  "Milgram, S. (1963). Behavioral study of obedience. Journal of Abnormal and Social Psychology.",
+  "Stroop, J. R. (1935). Studies of interference in serial verbal reactions. Journal of Experimental Psychology.",
+  "Ainsworth, M. D. S., Blehar, M. C., Waters, E., & Wall, S. (1978). Patterns of Attachment: A Psychological Study of the Strange Situation. Erlbaum.",
+  "Henrich, J., Heine, S. J., & Norenzayan, A. (2010). The weirdest people in the world? Behavioral and Brain Sciences.",
+  "Bond, R., & Smith, P. B. (1996). Culture and conformity: A meta-analysis of studies using Asch's line judgment task. Psychological Bulletin."
+ ],
+ "verified": "2026-12-11"
+}

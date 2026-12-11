@@ -1,0 +1,188 @@
+{
+ "id": "2-0-0",
+ "title": "How the Eye Builds a Picture",
+ "emoji": "👀",
+ "cards": [
+  {
+   "tag": "Why this matters",
+   "h": "Your eyes are not cameras",
+   "b": "<p>Most people think the eye works like a camera. That picture is useful but misleading. A camera records an image and stops. The eye turns light into electrical signals, and those signals are sorted, compared and combined long before anything reaches conscious thought.</p><p>Every time you spot a friend in a crowd, a large part of the brain has been busy. Vision is one of the most studied senses, and losing it changes almost everything about daily life. This lesson follows the path of light from the front of the eye to the back of the brain. The next lessons ask what the brain makes of the picture. Here we ask how the picture gets made at all. Every step in that chain changes the signal, and every step can go wrong.</p>"
+  },
+  {
+   "tag": "Core idea",
+   "h": "The path of light",
+   "b": "<p>Light enters through the <b>cornea</b>, the clear front layer. It passes the <b>pupil</b>, the opening whose size the <b>iris</b> adjusts. The <b>lens</b> then bends the light so it focuses on the back of the eye. Changing the shape of the lens is called <b>accommodation</b>. It is how the eye switches focus between near and far things.</p><p>The focused image lands on the <b>retina</b>, a thin layer of light-sensitive cells. There, light is converted into electrical signals. The signals travel out through the <b>optic nerve</b> toward the brain. Damage at any point along this route, from the lens to the visual cortex, changes what a person sees, which is why eye doctors and neurologists check different parts of the path.</p><svg class=\"d\" viewBox=\"0 0 320 70\"><defs><marker id=\"a200\" markerWidth=\"8\" markerHeight=\"8\" refX=\"7\" refY=\"4\" orient=\"auto\"><path d=\"M0,0L8,4L0,8z\" fill=\"#2f6f7a\"/></marker></defs><rect x=\"2\" y=\"15\" width=\"66\" height=\"40\" rx=\"8\" fill=\"#dceaec\" stroke=\"#2f6f7a\"/><text x=\"35\" y=\"40\" text-anchor=\"middle\" font-size=\"12\" fill=\"#1d2433\">Lens</text><line x1=\"70\" y1=\"35\" x2=\"84\" y2=\"35\" stroke=\"#2f6f7a\" stroke-width=\"2\" marker-end=\"url(#a200)\"/><rect x=\"86\" y=\"15\" width=\"66\" height=\"40\" rx=\"8\" fill=\"#dceaec\" stroke=\"#2f6f7a\"/><text x=\"119\" y=\"40\" text-anchor=\"middle\" font-size=\"12\" fill=\"#1d2433\">Retina</text><line x1=\"154\" y1=\"35\" x2=\"168\" y2=\"35\" stroke=\"#2f6f7a\" stroke-width=\"2\" marker-end=\"url(#a200)\"/><rect x=\"170\" y=\"15\" width=\"66\" height=\"40\" rx=\"8\" fill=\"#f1e4c6\" stroke=\"#a8792a\"/><text x=\"203\" y=\"40\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1d2433\">Optic nerve</text><line x1=\"238\" y1=\"35\" x2=\"252\" y2=\"35\" stroke=\"#2f6f7a\" stroke-width=\"2\" marker-end=\"url(#a200)\"/><rect x=\"254\" y=\"15\" width=\"64\" height=\"40\" rx=\"8\" fill=\"#f1e4c6\" stroke=\"#a8792a\"/><text x=\"286\" y=\"40\" text-anchor=\"middle\" font-size=\"12\" fill=\"#1d2433\">Brain</text></svg>"
+  },
+  {
+   "tag": "Core idea",
+   "h": "Rods and cones",
+   "b": "<p>The retina has two main kinds of light receptor. <b>Rods</b> are very sensitive, so they work in dim light. They do not see colour, and they give less sharp detail. Each eye has roughly 120 million rods.</p><p><b>Cones</b> need brighter light. They give sharp detail and carry colour. Each eye has roughly 6 million cones. Most cones are packed into a tiny central pit called the <b>fovea</b>, which is why you turn your eyes to look at something properly.</p><p>The fovea contains no rods. That is why a faint star can vanish when you look straight at it, and become easier to see when you look slightly to one side. Astronomers and night walkers use this trick all the time.</p>"
+  },
+  {
+   "tag": "Core idea",
+   "h": "The blind spot",
+   "b": "<p>Every eye has a <b>blind spot</b>. It is the place where the optic nerve leaves the back of the eye. Because there are no photoreceptors there, no light can be detected in that patch.</p><p>You rarely notice it, for two reasons. Each eye covers for the other, and the brain fills the gap with the surrounding colour and pattern. The gap was described in the 1600s by the French priest and scientist Edme Mariotte, who noticed that things vanished from view at certain distances.</p><p>The blind spot is a clue. The brain does not simply copy the image. It builds a picture, and sometimes it fills in the missing parts. Scientists call this filling-in, and it works best when the surrounding pattern is plain.</p>"
+  },
+  {
+   "tag": "Key thinker",
+   "h": "Young and Helmholtz: three colour signals",
+   "b": "<p>In 1802 the English scientist <b>Thomas Young</b> proposed that the eye has three kinds of light receptor, each tuned to a different band of wavelengths. <b>Hermann von Helmholtz</b> developed the idea in the 1850s and 1860s. Together they gave us the <b>trichromatic theory</b> of colour vision.</p><p>Today we know the eye has three cone types. They respond most strongly to short, medium and long wavelengths, roughly blue, green and red. Colour comes from comparing the three signals. The light itself does not carry colour the way a paint tin does. Your brain builds colour from the pattern of cone responses. Some people have a cone type that is missing or differently tuned, and the colours they see change as a result.</p>"
+  },
+  {
+   "tag": "Key thinker",
+   "h": "Hubel and Wiesel: edges in the cortex",
+   "b": "<p>In the late 1950s and early 1960s, <b>David Hubel</b> and <b>Torsten Wiesel</b> recorded from single nerve cells in the visual cortex of cats. Their 1959 paper showed that many cells fired strongly to a line or edge at a particular angle, in one small place in the visual field. They called these <b>simple cells</b>. Other cells, which they called <b>complex cells</b>, responded to an edge at the right angle anywhere within a larger region.</p><p>This suggested that the brain builds vision from simple features, step by step. The pair shared the 1981 Nobel Prize in Physiology or Medicine with Roger Sperry. Complex cells mattered because they responded to an edge across a region, which hinted at how the brain combines simple features into larger ones.</p>"
+  },
+  {
+   "tag": "Key thinker",
+   "h": "Stratton's upside-down world",
+   "b": "<p>In 1896 the American psychologist <b>George Stratton</b> wore lenses that flipped the image on his retina upside down. At first the world looked chaotic. He stumbled, and even eating was hard. After about a week, the scene looked normal again, and he could move around with ease. When he took the lenses off, the world looked upside down for a short time before settling.</p><p>The retinal image is always upside down, yet we see the world upright. The brain learns to treat the signals as upright. Stratton's result showed that vision is a learned interpretation, not a direct copy of the image. Later prism studies show similar adaptation over days, and Stratton's work remains a classic in the study of adaptation.</p>"
+  },
+  {
+   "tag": "Debate",
+   "h": "Camera, or guesser?",
+   "b": "<p>Helmholtz argued that perception is <b>unconscious inference</b>. The brain makes its best guess about the world from ambiguous signals. <b>James J. Gibson</b> disagreed. He argued that light carries rich information, and that we pick it up more directly. His book <i>The Ecological Approach to Visual Perception</i> (1979) set out this view, which is still debated.</p><p>The modern view mixes both. Hubel and Wiesel's cells show that early vision is tuned to features such as edges. Memory and expectation then shape what we actually see. Few researchers now think the eye is a simple camera, and few think the brain simply guesses everything. The honest answer is a mix, and the balance is still argued over in labs.</p>"
+  },
+  {
+   "tag": "Try it",
+   "h": "Try it: find your blind spot",
+   "b": "<p>You need a page with a cross, and a dot about 5 cm to its right. Close your left eye. Look at the cross with your right eye, and hold the page at arm's length. Slowly move the page closer, then further away. At one distance the dot should vanish.</p><p>Try it with the other eye too. The dot does not fade. It goes. The brain fills the gap with the white page around it, so you see no hole. This is the same process that hides your blind spot every day. Some people find the dot takes a little practice, so do not give up on the first try. The two blind spots sit in different places, which is why each eye covers for the other.</p>"
+  },
+  {
+   "tag": "Go deeper",
+   "h": "Go deeper: how Hubel and Wiesel listened to one cell",
+   "b": "<p>Their method was simple but slow. Cats were anaesthetised, and a fine tungsten electrode was lowered into the visual cortex. The animal faced a screen where spots and bars of light were shown. The team listened for the crackle of one neuron firing. When a cell responded, they moved a bar around until they found the angle and position that drove it best. Then they moved the electrode and started again.</p><p>Many cells responded best to one angle and much less to others. Cells with the same preferred angle were often grouped in columns through the cortex. Later work added more cell types and more detail, and the approach was copied in many labs.</p><p><b>Limitations.</b> The recordings were made in anaesthetised animals, often in short sessions. Anaesthesia can change how cortical cells respond. The animals were cats, and later research in monkeys and humans showed a richer picture. The stimuli were artificial bars on a screen, and real scenes are far more complicated. The idea of a simple chain of edge detectors is now a useful starting point, not the whole story.</p>"
+  },
+  {
+   "tag": "Recap",
+   "h": "Recap: from light to signal",
+   "b": "<ul><li>The cornea and lens focus light. The lens changes shape to focus near and far, which is accommodation.</li><li>The retina holds rods, for dim light and no colour, and cones, for sharp detail and colour.</li><li>The blind spot has no photoreceptors. The brain fills the gap.</li><li>Three cone types, compared by the brain, make colour.</li><li>Hubel and Wiesel found cortical cells tuned to edges at particular angles.</li><li>Stratton showed that the brain learns to read an upside-down image.</li><li>Each step in the chain can fail, and each failure has a different effect on vision.</li></ul><p>Keep the chain in mind: light, lens, retina, nerve, brain. Each step changes the signal. The next lesson takes this signal and asks how the brain sorts it into shapes and objects.</p>"
+  },
+  {
+   "tag": "Exam lens",
+   "cls": "exam",
+   "h": "Exam lens: likely questions",
+   "b": "<p><b>1. Why do we not notice our blind spot?</b> Outline: no photoreceptors where the optic nerve leaves the eye; the other eye covers the gap; the brain fills in using the surrounding colour and pattern.</p><p><b>2. Compare rods and cones.</b> Outline: rods work in dim light, give no colour and less detail, and number about 120 million. Cones need brighter light, give colour and sharp detail, number about 6 million, and cluster in the fovea.</p><p><b>3. What does Stratton's experiment show about perception?</b> Outline: the retinal image is upside down; after about a week the world looked normal again; so the brain learns to interpret the signals, and perception is learned, not a direct copy. In each answer, name the structure or study, give the year where known, and state the main point.</p>"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Consider the following statements:\n1. The blind spot is where the optic nerve leaves the eye, and it contains no photoreceptors.\n2. Rods give sharp detail and carry colour, so they work best in bright daylight.\nWhich of the statements given above is/are correct?",
+   "o": [
+    "2 only",
+    "1 only",
+    "1 and 2 only",
+    "Neither 1 nor 2"
+   ],
+   "a": 1,
+   "w": "1 is true: the blind spot is the optic nerve exit, with no photoreceptors. 2 is false: cones give sharp detail and colour and work in brighter light. Rods work in dim light and do not see colour. Only 1 is correct."
+  },
+  {
+   "q": "Consider the following statements:\n1. Thomas Young proposed in 1802 that the eye has three kinds of light receptor.\n2. Hubel and Wiesel's 1959 paper showed that cortical cells respond to edges at particular angles.\n3. Stratton's 1896 experiment showed that the eye itself corrects the upside-down image.\nWhich of the statements given above is/are correct?",
+   "o": [
+    "2 and 3 only",
+    "1 and 3 only",
+    "1 and 2 only",
+    "1, 2 and 3"
+   ],
+   "a": 2,
+   "w": "1 is true: Young's 1802 proposal. 2 is true: Hubel and Wiesel found edge-tuned cells. 3 is false: the brain learns to interpret the upside-down image, not the eye. So 1 and 2 are correct."
+  },
+  {
+   "q": "Consider the following statements:\n1. The lens changes shape to focus light, a process called accommodation.\n2. There are more rods than cones in each eye.\n3. Cones are the cells that work best in dim light and carry no colour.\nHow many of the statements given above are correct?",
+   "o": [
+    "Only one",
+    "All three",
+    "None",
+    "Only two"
+   ],
+   "a": 3,
+   "w": "1 is correct: accommodation. 2 is correct: about 120 million rods against about 6 million cones. 3 is wrong: that describes rods. Only two are correct."
+  },
+  {
+   "q": "Consider the following statements:\nStatement-I: Most people never notice their blind spot.\nStatement-II: The blind spot is the place where the optic nerve leaves the eye, and it has no photoreceptors.\nWhich one of the following is correct in respect of the above statements?",
+   "o": [
+    "Statement-I is true but Statement-II is false",
+    "Both Statement-I and Statement-II are individually true and Statement-II is the correct explanation of Statement-I",
+    "Both Statement-I and Statement-II are individually true but Statement-II is not the correct explanation of Statement-I",
+    "Statement-I is false but Statement-II is true"
+   ],
+   "a": 2,
+   "w": "Both are true. Statement-II explains why the blind spot exists, but not why we fail to notice it. We miss it because the other eye covers the gap and the brain fills it in."
+  },
+  {
+   "q": "Which one of the following is NOT one of the cone types named in the lesson?",
+   "o": [
+    "Short-wavelength",
+    "Medium-wavelength",
+    "Long-wavelength",
+    "Infrared"
+   ],
+   "a": 3,
+   "w": "Short, medium and long wavelength cones are named in the lesson. Infrared is not one of the three cone types."
+  },
+  {
+   "q": "Which part of the eye changes shape to focus light?",
+   "o": [
+    "Cornea",
+    "Lens",
+    "Iris",
+    "Pupil"
+   ],
+   "a": 1,
+   "w": "The lens changes shape. This is called accommodation."
+  },
+  {
+   "q": "Where do the signals from the retina travel?",
+   "o": [
+    "Out through the optic nerve to the brain",
+    "Back out through the cornea",
+    "Into the iris",
+    "To the pupil"
+   ],
+   "a": 0,
+   "w": "The signals leave the eye by the optic nerve."
+  },
+  {
+   "q": "Where are cones most densely packed?",
+   "o": [
+    "In the fovea",
+    "In the blind spot",
+    "In the cornea",
+    "In the iris"
+   ],
+   "a": 0,
+   "w": "Cones cluster in the fovea, a tiny central pit."
+  },
+  {
+   "q": "Who shared the 1981 Nobel Prize with Hubel and Wiesel?",
+   "o": [
+    "Roger Sperry",
+    "Thomas Young",
+    "James Gibson",
+    "George Stratton"
+   ],
+   "a": 0,
+   "w": "Roger Sperry shared the 1981 prize with Hubel and Wiesel."
+  },
+  {
+   "q": "In Stratton's experiment, what happened after about a week?",
+   "o": [
+    "He lost colour vision",
+    "He could not focus",
+    "The world looked upside down all the time",
+    "The world looked normal again"
+   ],
+   "a": 3,
+   "w": "After about a week the scene looked normal again."
+  }
+ ],
+ "sources": [
+  "Hubel, D. H. and Wiesel, T. N. (1959). Receptive fields of single neurons in the cat's striate cortex. Journal of Physiology.",
+  "Hubel, D. H. and Wiesel, T. N. (1962). Receptive fields, binocular interaction and functional architecture in the cat's visual cortex. Journal of Physiology.",
+  "Stratton, G. M. (1896). Some preliminary experiments on vision without inversion of the retinal image. Psychological Review.",
+  "Gibson, J. J. (1979). The Ecological Approach to Visual Perception. Houghton Mifflin.",
+  "Purves, D. et al. Neuroscience (current edition). Sinauer Associates."
+ ],
+ "verified": "2026-12-11"
+}

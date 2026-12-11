@@ -1,0 +1,189 @@
+{
+ "id": "4-0-1",
+ "title": "Fear, Anxiety and the Amygdala",
+ "emoji": "⚡",
+ "cards": [
+  {
+   "tag": "Why this matters",
+   "h": "A small structure with a big job",
+   "b": "<p>Fear keeps us alive. It makes us jump from a car that swerves toward us and pull a hand away from a hot pan. But fear that fires too easily, or that will not switch off, is at the heart of many anxiety problems, from phobias to panic.</p><p>Much of what scientists know about fear comes from one small structure: the <b>amygdala</b>. It is an almond-shaped group of cells deep in the temporal lobe, with one on each side of the brain. It helps the brain notice what matters and link it to emotion.</p><p>This lesson explains how the amygdala learns fear, what happens when it is damaged, and why fear can come back even after it seems to have been cured. The story is about how the brain learns, not just about one part of it.</p>"
+  },
+  {
+   "tag": "Core idea",
+   "h": "Fear is learned by pairing",
+   "b": "<p>Fear can be learned by association. If a sound is followed by a mild shock, animals soon react to the sound alone. This is classical conditioning, first studied by Ivan Pavlov. Fear conditioning is the form of it that involves fear.</p><p>From the 1980s onward, the neuroscientist Joseph LeDoux used this method in rats. A tone was paired with a mild foot shock until the tone alone made the rat freeze. When the amygdala was damaged, the rats no longer froze to the tone, even though they still felt the shock. The amygdala was central to storing the link between the sound and the fear.</p><p>Early studies of fear learning in people used similar pairings, such as a neutral image followed by a mild shock. Their findings also pointed to the amygdala. Today most research on the mechanism uses animals, while human studies use imaging and physical measures of arousal.</p>"
+  },
+  {
+   "tag": "Key idea",
+   "h": "Klüver and Bucy: when fear switches off",
+   "b": "<p>In 1937 Heinrich Klüver and Paul Bucy reported a dramatic change in monkeys whose temporal lobes had been removed on both sides. The lesions included the amygdala. The monkeys became unusually tame. They showed little fear of objects or people that would normally frighten a monkey, and they put strange things in their mouths.</p><p>The pattern is now called Klüver-Bucy syndrome. It is a reminder that the amygdala does more than fear, and that damage to it changes how an animal reads and responds to its world. Its effects were not limited to fear, and later work showed that the amygdala also helps with social behaviour and attention.</p><p>The 1937 study used a small number of animals and surgery that also affected other structures. Its findings were important, but the exact role of each part of the lesion is still discussed.</p>"
+  },
+  {
+   "tag": "Key idea",
+   "h": "LeDoux's two routes",
+   "b": "<p>In his 1996 book <i>The Emotional Brain</i>, LeDoux described two routes by which a sensory signal can reach the amygdala. The first is a fast but rough route. Signals travel from the thalamus, the brain's relay for senses, straight to the amygdala. This route is quick and gives only a crude picture of what is there.</p><p>The second route is slower. Signals travel from the thalamus to the cortex, which analyses the scene in more detail, and then on to the amygdala. This route gives a clearer picture but takes longer. LeDoux's idea was that we can react fearfully before we know exactly what we are reacting to.</p><p>The fast route is an attractive idea, and it fits everyday experience of jumping at a shadow before recognising it. Its details in humans are less well established than in rats, and some researchers doubt how fast and separate the two routes really are.</p>"
+  },
+  {
+   "tag": "Key study",
+   "h": "Patient SM and the face of fear",
+   "b": "<p>In 1994 Ralph Adolphs and colleagues published a study in <i>Nature</i> about a woman known as SM. She had a rare genetic condition, Urbach-Wiethe disease, which had damaged both of her amygdalae. She had normal intelligence and could recognise many emotions, but her recognition of fear in faces was impaired.</p><p>The team showed her photographs of faces expressing basic emotions and asked her to name them. She had particular trouble identifying fear. Later eye-tracking work by the same group found that she looked less at the eyes, where much of the signal of fear is found. Together, the findings suggested that the amygdala helps people read fear in others.</p><p>The limitation is that the case rests on a single rare patient. Her condition also affected other parts of the brain in small ways. Later studies of her and of other patients showed that fear can still be experienced in some situations, which is why the amygdala is best seen as one part of a larger network.</p>"
+  },
+  {
+   "tag": "Debate",
+   "h": "Is the amygdala the fear centre?",
+   "b": "<p>The simple picture, with the amygdala as the brain's fear centre, has been challenged. Many researchers now argue that the amygdala responds to anything that is important, surprising or novel, whether it is pleasant or unpleasant. Some call it a salience detector rather than a fear module.</p><p>Supporters of the fear-centre view reply that most of the strongest and most consistent data come from threat learning. In that case, the amygdala's role in fear is clear, even if it also responds to other signals. The debate is partly about how wide a role counts as fear, and about whether fear is one system or several.</p><p>Both sides agree that fear depends on a network. The amygdala is central, but the cortex, the hippocampus and the body's own systems all shape what fear feels like and how long it lasts.</p>"
+  },
+  {
+   "tag": "Critique",
+   "h": "Fear, anxiety and the limits of animal models",
+   "b": "<p>Most detailed knowledge of fear circuits comes from rats and mice. Animal fear is a short, sharp response to a clear threat. Human anxiety is often different. It can be a long, diffuse worry about something that might happen, and it may not have an obvious trigger. Many researchers therefore separate fear, which is a response to a present threat, from anxiety, which is the anticipation of a threat.</p><p>Human studies face practical limits. The amygdala is small, and brain imaging can blur small structures. Measures such as skin sweat or heart rate show arousal, but not clearly fear. Human fear-learning studies often use small samples, and results can vary between labs.</p><p>The careful conclusion is that the animal work gives the best mechanistic detail, while human studies test whether those mechanisms matter for anxiety in real people. The bridge between the two is still being built.</p>"
+  },
+  {
+   "tag": "Key idea",
+   "h": "Extinction does not erase the fear",
+   "b": "<p><b>Extinction</b> is the name for the process in which a learned fear fades when the feared cue is repeatedly presented without the threat. If a tone is played many times without any shock, the rat soon stops freezing. It might seem that the fear has been erased.</p><p>Mark Bouton and colleagues argued that extinction creates a new memory. The new memory says that the tone is now safe, and it competes with the old fear memory rather than replacing it. The old memory is still there, which explains why fear can return in certain conditions.</p><p>Bouton's work described three ways fear can return. In <b>renewal</b>, fear comes back when the animal is in a different context from where extinction happened. In <b>spontaneous recovery</b>, fear returns after a delay. In <b>reinstatement</b>, fear returns after a few reminders of the threat. Each result shows that extinction is not the same as forgetting.</p>"
+  },
+  {
+   "tag": "In real life",
+   "h": "Try it: how exposure therapy uses this",
+   "b": "<p>Exposure therapy is one of the best-supported treatments for phobias and many anxiety disorders. It uses the same logic as extinction. A person faces the feared situation, in a planned and gradual way, and learns that the expected harm does not happen.</p><p>A typical plan starts with a list of feared situations from least to most scary. The person works up the list step by step, staying in each situation until the anxiety eases. Each success adds a new memory of safety, and the person can then face the next step.</p><p>This is a process to do with a trained therapist, not alone. Repeated avoidance keeps fear strong, so the aim is to stay with the feeling long enough for new learning to take hold. If fear is stopping you from working, sleeping or going out, talk to a doctor about treatment options.</p>"
+  },
+  {
+   "tag": "Go deeper",
+   "h": "Go deeper: a fear-learning experiment and what it cannot show",
+   "b": "<p>A common design for testing fear in people uses a neutral image, such as a coloured shape, as the conditioned stimulus. Some trials end with a mild, brief electric shock, the unconditioned stimulus. The researcher measures skin conductance, a tiny change in sweat that tracks arousal, on each trial. After repeated pairings, the shape alone produces a larger response than a control shape. That is the sign of learned fear.</p><p>The next phase is extinction. The shape is shown without shocks until the response falls. The design then tests whether fear returns when the person is moved to a new room, or when a few shocks are given again. If it returns, the test shows that extinction is context-dependent, which matches Bouton's account.</p><p>The limitation is that skin conductance measures arousal, not fear as such. A surprising event or a strong new sensation can raise it too. The shock is also unpleasant and must be kept mild for ethical reasons, so the threat is weaker than many real fears. Many fear-learning studies have small samples, and effects differ from lab to lab. Results are strongest when they are repeated in larger, pre-registered studies.</p>"
+  },
+  {
+   "tag": "Recap",
+   "h": "Recap: the main points",
+   "b": "<ul><li>The amygdala is an almond-shaped structure deep in the temporal lobe, one on each side.</li><li>Fear can be learned by pairing a neutral cue with a threat, as in LeDoux's rat studies.</li><li>Klüver and Bucy (1937) found reduced fear after temporal lobe damage, including the amygdala.</li><li>LeDoux's fast and slow routes suggest we can react before we fully understand a threat.</li><li>Patient SM (Adolphs and colleagues, 1994) had trouble recognising fear in faces.</li><li>Extinction creates a new memory that competes with the old fear, so fear can return.</li><li>Exposure therapy uses guided, gradual exposure to build new memories of safety.</li></ul><p>Fear is a network, and its learned traces are not easily erased. The amygdala's role in learning threats is clearest, and its role in anxiety is still being mapped.</p>"
+  },
+  {
+   "tag": "Exam lens",
+   "cls": "exam",
+   "h": "How exam questions test it",
+   "b": "<p><b>Likely question 1.</b> \"Describe the role of the amygdala in fear. Discuss the evidence from animals and humans.\"<br>Answer outline: define the amygdala; describe fear conditioning in rats; cite Klüver and Bucy (1937) and Adolphs and colleagues (1994); note the limits of each source.</p><p><b>Likely question 2.</b> \"Why does fear return after extinction? Explain with examples.\"<br>Answer outline: define extinction as new learning; explain the competing memories; describe renewal, spontaneous recovery and reinstatement; link to exposure therapy.</p><p><b>Likely question 3.</b> \"Distinguish fear from anxiety and discuss the limits of animal models of fear.\"<br>Answer outline: define fear as a response to a present threat and anxiety as anticipation; explain why rats show clearer fear; discuss the measurement problems in human studies.</p>"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Consider the following statements:\n1. In LeDoux's rat studies, the amygdala was central to learned fear of a tone paired with a shock.\n2. Klüver and Bucy (1937) found that monkeys with temporal lobe damage became more aggressive and fearful.\nWhich of the statements given above is/are correct?",
+   "o": [
+    "2 only",
+    "1 and 2 only",
+    "Neither 1 nor 2",
+    "1 only"
+   ],
+   "a": 3,
+   "w": "1 is true: rats with amygdala damage stopped freezing to the tone. 2 is false: the monkeys became unusually tame and showed little fear."
+  },
+  {
+   "q": "Consider the following statements:\n1. Patient SM, with bilateral amygdala damage, had trouble recognising fear in faces.\n2. Extinction of a fear response erases the original fear memory entirely.\nWhich of the statements given above is/are correct?",
+   "o": [
+    "2 only",
+    "1 only",
+    "Neither 1 nor 2",
+    "1 and 2 only"
+   ],
+   "a": 1,
+   "w": "1 is true: SM had particular trouble with fear in faces. 2 is false: extinction creates a competing memory and the original remains."
+  },
+  {
+   "q": "Consider the following statements:\n1. The amygdala is a small structure deep in the temporal lobe, with one on each side of the brain.\n2. Fear and anxiety are identical in every respect and cannot be told apart.\n3. Renewal means fear returns when the animal is tested in a different context from the one where extinction happened.\nHow many of the statements given above are correct?",
+   "o": [
+    "Only one",
+    "Only two",
+    "All three",
+    "None"
+   ],
+   "a": 1,
+   "w": "1 is true. 2 is false: many researchers separate fear, a response to a present threat, from anxiety, the anticipation of threat. 3 is true. Two are correct."
+  },
+  {
+   "q": "Consider the following pairs:\n1. Heinrich Klüver and Paul Bucy: Klüver-Bucy syndrome (1937)\n2. Joseph LeDoux: The Emotional Brain (1996)\n3. Ralph Adolphs and colleagues: study of patient SM (1974)\nHow many pairs are correctly matched?",
+   "o": [
+    "None",
+    "Only one",
+    "Only two",
+    "All three"
+   ],
+   "a": 2,
+   "w": "Pairs 1 and 2 are correct. Pair 3 is wrong: the study of patient SM was published in 1994, not 1974. Two are correct."
+  },
+  {
+   "q": "Consider the following statements:\nStatement-I: A person may still feel fear after an extinction training session.\nStatement-II: Extinction creates a new memory that competes with the original fear memory rather than erasing it.\nWhich one of the following is correct in respect of the above statements?",
+   "o": [
+    "Both Statement-I and Statement-II are individually true and Statement-II is the correct explanation of Statement-I",
+    "Both Statement-I and Statement-II are individually true but Statement-II is not the correct explanation of Statement-I",
+    "Statement-I is true but Statement-II is false",
+    "Statement-I is false but Statement-II is true"
+   ],
+   "a": 0,
+   "w": "Both are true. The competing memory explains why fear can persist after extinction."
+  },
+  {
+   "q": "Which one of the following is NOT a way in which fear can return after extinction, as described in this lesson?",
+   "o": [
+    "Renewal in a new context",
+    "Spontaneous recovery over time",
+    "Reinstatement after a few reminders",
+    "Permanent erasure of the original memory"
+   ],
+   "a": 3,
+   "w": "Renewal, spontaneous recovery and reinstatement are the three routes described. Permanent erasure is not, because extinction leaves the original memory in place."
+  },
+  {
+   "q": "Which 1937 researchers described changes in monkeys after temporal lobe damage?",
+   "o": [
+    "Watson and Rayner",
+    "Pavlov and Skinner",
+    "Klüver and Bucy",
+    "Adolphs and Damasio"
+   ],
+   "a": 2,
+   "w": "Klüver and Bucy reported the changes in 1937. Watson and Rayner worked on infant fear, and Adolphs and colleagues later studied patient SM."
+  },
+  {
+   "q": "What is the name of the small almond-shaped structure deep in the temporal lobe that is central to fear?",
+   "o": [
+    "Hippocampus",
+    "Amygdala",
+    "Thalamus",
+    "Cerebellum"
+   ],
+   "a": 1,
+   "w": "The amygdala is the almond-shaped structure central to fear learning. The thalamus is a relay for senses, not the fear structure."
+  },
+  {
+   "q": "What does exposure therapy use to reduce fear?",
+   "o": [
+    "Repeated, guided exposure to the feared situation",
+    "Punishment for avoidance",
+    "Long-term sedation",
+    "Avoiding all triggers"
+   ],
+   "a": 0,
+   "w": "Exposure therapy uses planned, gradual exposure so that a person learns the feared outcome does not happen. Avoidance keeps fear strong."
+  },
+  {
+   "q": "In the fast route that LeDoux described, which structure sends signals directly to the amygdala?",
+   "o": [
+    "Cerebellum",
+    "Medulla",
+    "Corpus callosum",
+    "Thalamus"
+   ],
+   "a": 3,
+   "w": "In the fast route, signals travel from the thalamus straight to the amygdala. The other structures are not part of this route."
+  }
+ ],
+ "sources": [
+  "LeDoux, J.E. (1996). The Emotional Brain: The Mysterious Underpinnings of Emotional Life. Simon and Schuster.",
+  "Klüver, H. and Bucy, P.C. (1937). 'Psychic blindness' and other symptoms following bilateral temporal lobectomy in Rhesus monkeys. American Journal of Physiology.",
+  "Adolphs, R., Tranel, D., Damasio, H. and Damasio, A. (1994). Impaired recognition of emotion in facial expressions following bilateral damage to the human amygdala. Nature.",
+  "Bouton, M.E., Mineka, S. and Barlow, D.H. (2001). A modern learning theory perspective on the etiology of panic disorder. Psychological Review.",
+  "Phelps, E.A. and LeDoux, J.E. (2005). Contributions of the amygdala to emotion processing: from animal models to human behavior. Neuron.",
+  "Pavlov, I.P. (1927). Conditioned Reflexes. Oxford University Press."
+ ],
+ "verified": "2026-12-11"
+}

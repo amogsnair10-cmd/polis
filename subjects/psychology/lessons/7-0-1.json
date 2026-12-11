@@ -1,0 +1,184 @@
+{
+ "id": "7-0-1",
+ "title": "Confirmation Bias and Motivated Reasoning",
+ "emoji": "🔍",
+ "cards": [
+  {
+   "tag": "Why this matters",
+   "h": "We look for the evidence we already want",
+   "b": "<p>Think about the last time you argued with someone about politics, health or money. Did you notice the facts that supported you, or the facts that did not? Most people notice the first kind more easily, and remember them better. That tendency is at the heart of <b>confirmation bias</b>.</p><p>The bias matters far beyond arguments at the dinner table. Doctors can stick with a first diagnosis. Investors can hold a losing stock for too long. Scientists can favour the results that fit their theory. The same pattern shows up in each case: the mind protects what it already believes.</p><p>This lesson looks at the classic experiments, the deeper idea of motivated reasoning, and how to catch the bias in yourself.</p>"
+  },
+  {
+   "tag": "Core idea",
+   "h": "Seeking, reading and remembering",
+   "b": "<p>Confirmation bias is the tendency to search for, interpret and recall information in a way that supports what we already think. It works at three stages. We <b>seek</b> evidence that fits our view. We <b>interpret</b> ambiguous evidence in our favour. And we <b>remember</b> the supportive cases more clearly than the others.</p><p>In a 1998 review in <i>Review of General Psychology</i>, Raymond Nickerson described confirmation bias as a ubiquitous phenomenon, showing up in many guises across law, science, medicine and everyday talk. His review pulled together decades of research and showed how widespread the pattern is.</p><p>The bias is not a sign of stupidity. It is a general habit of thinking. Clever people do it too, and sometimes they do it more skilfully, because they can build better arguments for what they already believe.</p>"
+  },
+  {
+   "tag": "Key study",
+   "h": "The 2-4-6 puzzle",
+   "b": "<p>In 1960, Peter Wason gave people a simple puzzle. The experimenter had a secret rule about sets of three numbers. The sequence 2, 4, 6 fitted the rule. Participants were asked to discover the rule by proposing their own sequences, and the experimenter told them whether each one fitted.</p><p>Most people quickly guessed a rule such as \"go up by two\", then tested sequences that fitted it, such as 8, 10, 12. They were confident and kept getting yes answers. The true rule was simpler: any three numbers in increasing order. Few participants tested sequences that might break their guess, such as 1, 2, 3 or 3, 2, 1.</p><p>Wason called the result a failure to eliminate hypotheses. People sought confirmation, and they were slow to try the tests that could prove them wrong. Wason's puzzle is still used to teach this point.</p>"
+  },
+  {
+   "tag": "Key study",
+   "h": "Two studies, one topic, opposite conclusions",
+   "b": "<p>In 1979, Charles Lord, Lee Ross and Mark Lepper asked students who strongly supported or opposed the death penalty to read two fictional research studies. One study supported the death penalty as a deterrent. The other found that it did not. The participants then rated how well each study had been done.</p><p>Each side rated the study that matched its view as better designed and more convincing. Both sides also said that their views had grown stronger after reading the mixed evidence. Two people who read the same material came away further apart. The researchers called this <b>biased assimilation</b>.</p><p>The lesson is uncomfortable. Mixed evidence does not always settle a debate. Instead, each side can read the same data as support for what it already believes.</p>"
+  },
+  {
+   "tag": "Thinker",
+   "h": "Kunda and the case for motivated reasoning",
+   "b": "<p>In 1990, Ziva Kunda published \"The case for motivated reasoning\" in <i>Psychological Bulletin</i>. Her key claim was that wishes can shape reasoning. When people want to reach a particular conclusion, they search memory and interpret evidence in ways that lead there.</p><p>Kunda added an important limit. People cannot simply believe whatever they wish. They must build a reason that seems plausible to them, and their reasoning is constrained by the facts they can accept. Motivation bends the process, but it does not remove the need for a story that holds together.</p><p>That is why motivated reasoning can be so convincing from the inside. The person does not feel they are cheating. They feel they are reasoning carefully, and the wish is hidden inside the reasoning.</p>"
+  },
+  {
+   "tag": "Key idea",
+   "h": "The file drawer and the feed",
+   "b": "<p>Confirmation bias also shapes what gets seen at all. In science, a study with a clear positive result is more likely to be published than one with a null result. Robert Rosenthal described this as the <b>file drawer problem</b> in 1979: null results sit unpublished in a drawer, so the published record looks more supportive than it is.</p><p>Today, many people meet information through feeds that rank content by what they have clicked before. A feed that learns your views can keep showing you agreeable material. Each item may be accurate, but the overall picture becomes lopsided.</p><p>Neither effect needs a bad actor. A system built to please, or a field that publishes exciting results, can produce a biased picture without anyone intending it.</p>"
+  },
+  {
+   "tag": "Debate",
+   "h": "Is the bias always a mistake?",
+   "b": "<p>Not every confirmation strategy is foolish. In 1987, Joshua Klayman and Young-Won Ha argued that testing for positive cases, the ones that fit a hypothesis, is often a sensible strategy. In many real settings, the things we are looking for are rare, and a positive case tells us a lot. Wason's puzzle was tricky because the rule was broad, so positive tests were less informative.</p><p>This changes the picture. The problem is not that people look for confirming cases. The problem is that they stop looking, and fail to test the cases that could show their view is wrong. A good thinker asks where the hypothesis could fail, and checks there.</p><p>Critics also note that the label \"confirmation bias\" is used loosely. Some studies that claim to show it are open to other explanations. So treat the bias as a real and common pattern, but read the evidence for each case with care.</p>"
+  },
+  {
+   "tag": "In real life",
+   "h": "Test your own view on purpose",
+   "b": "<p>You cannot switch off confirmation bias, but you can build habits that counter it. The aim is to look for the best case against your view, not the weakest one.</p><p><b>Try it.</b> Pick one belief you hold strongly. Write down the best argument against it, in the strongest form you can manage. Then ask what evidence would change your mind. If you cannot name any, you may be defending a position rather than testing one.</p><p><b>Try it with news.</b> Before you share a story that confirms your view, check one source that you would expect to disagree. Notice whether the story still holds up. If it does, you can share it with more confidence. If not, you have just saved yourself an embarrassment.</p>"
+  },
+  {
+   "tag": "Go deeper",
+   "h": "The Lord, Ross and Lepper design, and its limits",
+   "b": "<p>The 1979 study is a clever design because it holds the topic constant and varies only the direction of the evidence. Each participant read two studies on the same question, one supporting and one opposing the death penalty as a deterrent. The researchers then measured attitude before and after, and asked how well each study was done. Because both studies were fictional, the quality of the methods could be matched so that only the conclusions differed.</p><p>That feature is also a strength for testing bias. If people rate the study that agrees with them as better, the preference is about the conclusion, not the data. The result also shows polarisation, which is more striking than a simple shift in belief.</p><p>There are limits. The participants were students, and the attitudes were strong and well known to them, which may make the effect larger. The materials were short and artificial, so they may not reflect how people read real evidence over months. Later attempts to repeat the effect have found it weaker in some settings, and the exact size of polarisation has been debated. The safe conclusion is that biased reading of mixed evidence is real, and that its strength depends on the people and the topic.</p>"
+  },
+  {
+   "tag": "Recap",
+   "h": "Key points in brief",
+   "b": "<ul><li>Confirmation bias means seeking, interpreting and remembering evidence that fits what we already believe.</li><li>Wason's 2-4-6 task (1960) showed that people test cases that fit their guess and avoid tests that could prove it wrong.</li><li>Lord, Ross and Lepper (1979) found that both sides rated the study that matched their view as better, and became more polarised.</li><li>Kunda (1990) argued that motivation shapes reasoning, but within the limits of plausible stories.</li><li>Rosenthal's file drawer problem (1979) shows how unpublished null results can distort the record.</li><li>Klayman and Ha (1987) showed that testing positive cases is often sensible, but stopping there is the danger.</li></ul><p>The habit to build is simple: ask where your view could fail, and go and look there. That habit is worth more than any single experiment.</p>"
+  },
+  {
+   "tag": "Exam lens",
+   "h": "Likely questions and outlines",
+   "b": "<ol><li><b>What is confirmation bias? Explain with Wason's 2-4-6 task.</b> Outline: define it as seeking, interpreting and remembering supportive evidence. Describe the task. Explain that people test cases that fit their guess and miss the broader rule.</li><li><b>Explain motivated reasoning. How is it different from simple error?</b> Outline: define motivated reasoning. Use Kunda (1990) to show that wishes shape reasoning within plausible limits. Contrast it with a simple mistake that the person would correct on seeing the data.</li><li><b>Does mixed evidence always settle a debate? Discuss with Lord, Ross and Lepper (1979).</b> Outline: say no. Describe biased assimilation and polarisation. Add the limits of the study and the later debate about its size. Close by saying what a careful reader should check before accepting either side.</li></ol>",
+   "cls": "exam"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Consider the following statements:\n1. Nickerson's 1998 review described confirmation bias as a widespread phenomenon.\n2. In the 2-4-6 task, most people tested triples designed to break their rule.\nWhich of the statements given above is/are correct?",
+   "o": [
+    "2 only",
+    "Neither 1 nor 2",
+    "1 and 2 only",
+    "1 only"
+   ],
+   "a": 3,
+   "w": "1 is true: Nickerson called it a ubiquitous phenomenon. 2 is false: most people tested sequences that fitted their guess."
+  },
+  {
+   "q": "Consider the following statements:\n1. Lord, Ross and Lepper (1979) found that people on both sides of the death penalty debate became more convinced of their original view after reading mixed evidence.\n2. Ziva Kunda argued that people are never able to reason toward a conclusion they want.\n3. Klayman and Ha (1987) argued that testing for positive cases is often a useful strategy.\nWhich of the statements given above is/are correct?",
+   "o": [
+    "1 and 2 only",
+    "2 and 3 only",
+    "1 and 3 only",
+    "1, 2 and 3"
+   ],
+   "a": 2,
+   "w": "1 is true. 2 is false: Kunda said motivation shapes reasoning. 3 is true: testing positive cases is often sensible. So 1 and 3 are correct."
+  },
+  {
+   "q": "Consider the following pairs:\n1. Wason: the 2-4-6 task (1960)\n2. Kunda: The case for motivated reasoning (1990)\n3. Kunda: the 2-4-6 task (1960)\nHow many pairs are correctly matched?",
+   "o": [
+    "All three",
+    "Only two",
+    "None",
+    "Only one"
+   ],
+   "a": 1,
+   "w": "1 and 2 are correct. 3 is wrong: Wason devised the 2-4-6 task in 1960. Kunda wrote on motivated reasoning in 1990."
+  },
+  {
+   "q": "Consider the following statements:\nStatement-I: Strong believers in a view often rate evidence that supports their view as better designed.\nStatement-II: People apply more scrutiny to evidence they dislike, so supportive evidence passes more easily.\nWhich one of the following is correct in respect of the above statements?",
+   "o": [
+    "Statement-I is true but Statement-II is false",
+    "Both Statement-I and Statement-II are individually true but Statement-II is not the correct explanation of Statement-I",
+    "Both Statement-I and Statement-II are individually true and Statement-II is the correct explanation of Statement-I",
+    "Statement-I is false but Statement-II is true"
+   ],
+   "a": 2,
+   "w": "Both are true. Biased scrutiny of disliked evidence is the explanation for the better rating of supportive evidence, as in Lord, Ross and Lepper (1979)."
+  },
+  {
+   "q": "Consider the following statements:\nWhich one of the following is NOT one of the three ways confirmation bias shows up, as described in this lesson?",
+   "o": [
+    "Seeking evidence",
+    "Interpreting evidence",
+    "Remembering evidence",
+    "Rejecting all evidence"
+   ],
+   "a": 3,
+   "w": "Seeking, interpreting and remembering are the three stages. Rejecting all evidence is not one of them."
+  },
+  {
+   "q": "Which experiment asked participants to discover a rule for the sequence 2, 4, 6?",
+   "o": [
+    "Wason's 2-4-6 task",
+    "Milgram's shock study",
+    "Tajfel's minimal groups",
+    "Lord's capital punishment study"
+   ],
+   "a": 0,
+   "w": "Wason's 2-4-6 task used that sequence in 1960."
+  },
+  {
+   "q": "What is the title of Ziva Kunda's 1990 paper?",
+   "o": [
+    "Victims of groupthink",
+    "The case for motivated reasoning",
+    "Obedience to authority",
+    "The civic culture"
+   ],
+   "a": 1,
+   "w": "Kunda published \"The case for motivated reasoning\" in 1990."
+  },
+  {
+   "q": "What topic did Lord, Ross and Lepper use in their 1979 study?",
+   "o": [
+    "Capital punishment",
+    "Vaccination",
+    "Smoking",
+    "Nuclear power"
+   ],
+   "a": 0,
+   "w": "Participants read mixed studies on the death penalty."
+  },
+  {
+   "q": "What is confirmation bias?",
+   "o": [
+    "Choosing the newest memory first",
+    "Seeking, reading and remembering evidence that fits what we already think",
+    "Deciding in groups without debate",
+    "Expecting a streak after random results"
+   ],
+   "a": 1,
+   "w": "Confirmation bias is the tendency to seek, interpret and recall supportive evidence."
+  },
+  {
+   "q": "What is the title of Raymond Nickerson's 1998 review?",
+   "o": [
+    "Confirmation Bias: A Ubiquitous Phenomenon in Many Guises",
+    "The Lucifer Effect",
+    "Influence",
+    "Thinking, Fast and Slow"
+   ],
+   "a": 0,
+   "w": "Nickerson's 1998 review had that title."
+  }
+ ],
+ "sources": [
+  "Wason, P. C. (1960) \"On the failure to eliminate hypotheses in a conceptual task\", Quarterly Journal of Experimental Psychology 12(3)",
+  "Nickerson, R. S. (1998) \"Confirmation bias: a ubiquitous phenomenon in many guises\", Review of General Psychology 2(2)",
+  "Lord, C. G., Ross, L. and Lepper, M. R. (1979) \"Biased assimilation and attitude polarization\", Journal of Personality and Social Psychology 37(11)",
+  "Kunda, Z. (1990) \"The case for motivated reasoning\", Psychological Bulletin 108(3)",
+  "Klayman, J. and Ha, Y.-W. (1987) \"Confirmation, disconfirmation, and information in hypothesis testing\", Psychological Review 94(2)",
+  "Rosenthal, R. (1979) \"The file drawer problem and tolerance for null results\", Psychological Bulletin 86(3)"
+ ],
+ "verified": "2026-12-11"
+}

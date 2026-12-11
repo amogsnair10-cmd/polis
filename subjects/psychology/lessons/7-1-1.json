@@ -1,0 +1,192 @@
+{
+ "id": "7-1-1",
+ "title": "Risk, Probability and Choice",
+ "emoji": "🎲",
+ "cards": [
+  {
+   "tag": "Why this matters",
+   "h": "Every choice is a bet on something",
+   "b": "<p>Should you take a job with a steady salary or a riskier one with a share in the company? Should you buy insurance, take a medical treatment with a small chance of serious side effects, or buy a lottery ticket? Each of these is a choice under risk. You do not know the outcome, but you know, or think you know, the chances.</p><p>People are often good at some risks and poor at others. We fear plane crashes more than we fear car crashes, even though driving is far more dangerous per mile. We buy tickets for lotteries whose expected return is negative, yet we often refuse fair bets. Understanding why requires a clear picture of how people weigh chances and outcomes.</p><p>This lesson moves from the classic idea of rational choice to the evidence that people deviate from it, and to the simple changes that help people reason better about risk.</p>"
+  },
+  {
+   "tag": "Core idea",
+   "h": "Expected value and expected utility",
+   "b": "<p>The simplest rule for a gamble is <b>expected value</b>: multiply each outcome by its probability, then add them up. A coin that pays 100 if heads and nothing if tails has an expected value of 50. A rational chooser, on this rule, takes any bet whose expected value is higher than the price of entry.</p><p>Expected value runs into trouble with the St Petersburg game, which Nicolas Bernoulli described in a letter in 1713. The game pays more and more as long as a coin keeps landing heads, and its expected value is infinite, yet few people would pay large sums to play. Daniel Bernoulli's 1738 answer was that value depends on the utility of money, not its size. Each extra pound or dollar is worth a bit less than the last.</p><p>This idea of <b>expected utility</b> became the standard account in economics. John von Neumann and Oskar Morgenstern set out its axioms in 1944. It assumes that people choose consistently, and that they weigh outcomes by their probability and their utility.</p>"
+  },
+  {
+   "tag": "Key study",
+   "h": "The certainty effect",
+   "b": "<p>In their 1979 paper on prospect theory, Kahneman and Tversky gave people a simple choice. Option A was an 80 per cent chance of winning 4,000. Option B was a sure win of 3,000. Option A has the higher expected value, since 80 per cent of 4,000 is 3,200. Yet most people chose the sure 3,000.</p><p>This is the <b>certainty effect</b>. A sure outcome seems much more attractive than an outcome that is very likely but not certain. People give up some expected value to remove the small chance of getting nothing. The effect helps explain why insurance is popular, even though insurers make a profit from it.</p><p>The same pattern runs the other way for losses. People who face a near-certain loss will often gamble to avoid it, even when the gamble has a worse expected outcome. The shape of the preference depends on whether a gain or a loss is at stake.</p>"
+  },
+  {
+   "tag": "Key idea",
+   "h": "Overweighting small chances",
+   "b": "<p>Prospect theory also says that people do not weigh probabilities in a straight line. Very small probabilities are overweighted. A one-in-a-million chance of a large prize feels bigger than it is, and a one-in-a-million chance of a serious loss can feel frightening. Moderate and high probabilities are often underweighted compared with their true size.</p><p>This helps explain the lottery. The expected return from a lottery ticket is usually less than the price, yet the dream of a large prize carries weight far beyond its probability. People buy tickets not because they miscalculate the odds of winning, but because the small chance feels larger than it is.</p><p>Tversky and Kahneman later described a weighting function with an inverse S shape. In their 1992 paper they proposed this curve as a better fit to choices. The exact numbers are debated, but the pattern of overweighting small chances has been widely reproduced.</p>"
+  },
+  {
+   "tag": "Key study",
+   "h": "The disease test problem",
+   "b": "<p>In 1978, Casscells, Schoenberger and Grayboys published a study in the <i>New England Journal of Medicine</i>. They gave doctors and medical staff a simple problem. A disease affects 1 person in 1,000. A test for it is 100 per cent accurate for people who have the disease, and it gives a false positive for 5 per cent of healthy people. A person tests positive. What is the chance that the person has the disease?</p><p>The correct answer is about 2 per cent. Out of 1,000 people, 1 has the disease and will test positive. About 50 of the 999 healthy people will also test positive. So among roughly 51 positive results, only one is a true case.</p><p>Many of the doctors gave an answer close to 95 per cent. They focused on the accuracy of the test and ignored the low base rate of the disease. This is called <b>base rate neglect</b>, and it is one of the most reliable errors in reasoning about risk.</p>"
+  },
+  {
+   "tag": "Key idea",
+   "h": "Natural frequencies make it easier",
+   "b": "<p>In 1995, Gerd Gigerenzer and Ulrich Hoffrage published \"How to Improve Bayesian Reasoning Without Instruction: Frequency Formats\" in <i>Psychological Review</i>. They tested whether the way a problem is presented changes the answer.</p><p>Compare the two versions. The first says that a test has a 5 per cent false positive rate and that a disease has a prevalence of 0.1 per cent. The second says: \"Out of 1,000 people, one has the disease. Of this one, the test finds it. Of the 999 healthy people, about 50 test positive.\" The second version uses <b>natural frequencies</b>, which are counts of real people rather than percentages.</p><p>When the problem is put in counts, far more people reach the correct answer. The reason is that the counts make the base rate visible. Gigerenzer argued that many human reasoning errors are a problem of presentation, and that teaching people to think in frequencies can improve their judgement of medical tests, risk and evidence.</p>"
+  },
+  {
+   "tag": "Debate",
+   "h": "Debate: why do we fear some risks more?",
+   "b": "<p>Risk judgements do not always follow the numbers. In the 1970s and 1980s, Paul Slovic and colleagues studied how ordinary people rank risks. They found that the most feared risks tended to be those that felt <b>dreaded</b>, such as nuclear accidents and chemical leaks, and those that were unknown or hard to control. Familiar and everyday risks, such as driving, were often rated as less dangerous than their actual death toll suggests.</p><p>Gerd Gigerenzer made a related point in a 2004 paper in <i>Psychological Science</i>. He estimated that in the year after the attacks of 11 September 2001, many Americans avoided flying and drove instead. He argued that the extra road travel led to a rise in road deaths, which he estimated at roughly 1,500 more than would otherwise have been expected.</p><p>The lesson is not that people are foolish. Dread, vividness and recent events shape the weight we give a risk, and that weight can be out of line with the numbers. Good decisions need both the feeling and the figures.</p>"
+  },
+  {
+   "tag": "Debate",
+   "h": "Debate: are these errors at all?",
+   "b": "<p>Researchers disagree about what these results mean. Kahneman and Tversky treated many of the patterns as biases, measured against the standard of expected utility and probability theory. On that view, people fall short of an ideal reasoner.</p><p>Gigerenzer and his colleagues take a different view. They argue that people use fast heuristics that are well adapted to the real world, where information is limited and time is short. On this account, a heuristic can be rational in its setting even if it breaks a textbook rule in a laboratory problem.</p><p>A middle position is widely held. Some errors are robust, such as base rate neglect in abstract wording. Others shrink when the problem is clearer or more familiar. The task for the reader is to ask which kind of error is at stake, and whether the setting makes the textbook rule the right one to apply.</p>"
+  },
+  {
+   "tag": "In real life",
+   "h": "Try it: put numbers in a box",
+   "b": "<p>When you face a risk, write it down in counts rather than percentages. Imagine 1,000 people in the same situation. How many would have the bad outcome? How many would get the good one? Seeing the base rate in a number, rather than in a feeling, often changes the answer.</p><p>Then compare the expected value of each option. Multiply the chance by the outcome for each choice, and add them up. Do not stop at the most likely result or the most vivid one. Ask whether you are paying a premium to remove a small chance of loss, and whether that premium feels worth it.</p><p>Finally, check your fear. Is this risk dreaded, unknown or hard to control? If so, the feeling may be louder than the numbers. Write both down, and decide with both in view.</p>"
+  },
+  {
+   "tag": "Go deeper",
+   "h": "Designing the Allais paradox",
+   "b": "<p>One of the most famous challenges to expected utility theory is the Allais paradox, set out by Maurice Allais in 1953 in <i>Econometrica</i>. The design uses two pairs of choices, each with real money prizes, and the clever part is that the same people are asked to choose in both pairs.</p><p>In the first pair, option A is a sure payment of 1 million. Option B is a 10 per cent chance of 5 million, an 89 per cent chance of 1 million, and a 1 per cent chance of nothing. Most people choose A. In the second pair, option C is an 11 per cent chance of 1 million and an 89 per cent chance of nothing. Option D is a 10 per cent chance of 5 million and a 90 per cent chance of nothing. Most people choose D.</p><p>Expected utility theory says that a person who prefers A to B should also prefer C to D, because the two pairs differ only by the same shared element. Yet the usual pattern runs the other way. <b>Limitation.</b> The choices are hypothetical or small in stake, and people may feel regret more strongly when a sure prize is given up. Critics argue that the pattern may reflect framing or regret rather than a pure failure of rationality. The result still shows that the simple rule is not a good description of many people's choices.</p>"
+  },
+  {
+   "tag": "Recap",
+   "h": "Recap: four things to remember",
+   "b": "<p>Here is what to keep from this lesson.</p><ul><li><b>Expected value and utility:</b> a rational gamble weighs outcomes by chance and by how much each is worth to you, as Daniel Bernoulli argued in 1738.</li><li><b>Certainty effect:</b> people often prefer a sure gain to a gamble with a higher expected value (Kahneman and Tversky, 1979).</li><li><b>Small chances:</b> very small probabilities are overweighted, which helps explain lottery tickets.</li><li><b>Base rates:</b> people often ignore how common a condition is. Counting people in natural frequencies makes the right answer easier to see (Gigerenzer and Hoffrage, 1995).</li></ul><p>Each of these is a shortcut to a better decision, not a rule to memorise. Before a risky choice, ask what the expected value is, how common the outcome is, and whether a feeling of dread is doing the work. If the answers point in different directions, that is worth noticing too.</p>"
+  },
+  {
+   "tag": "Exam lens",
+   "cls": "exam",
+   "h": "How the exam asks it",
+   "b": "<p><b>Likely questions.</b></p><ol><li>Explain the concept of expected utility. How far do people's choices under risk depart from it?</li><li>What is prospect theory? Discuss its treatment of probability.</li><li>Why do people often misjudge risks? Comment with examples.</li></ol><p><b>Answer outlines.</b></p><ol><li>Define expected value and expected utility, with Bernoulli (1738) and von Neumann and Morgenstern (1944). Give the certainty effect from the 1979 study and the Allais paradox (1953). Conclude that departures are systematic.</li><li>Describe the value function and the probability weighting function. Give overweighting of small chances and the lottery. Mention the 1992 inverse S-shaped weighting function, and note that its exact shape is debated.</li><li>Cover base rate neglect (Casscells et al., 1978), dread and unknown risks (Slovic), and the post-9/11 driving example (Gigerenzer, 2004). Give the counter-view that heuristics can be adaptive.</li></ol>"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Consider the following statements:\n1. In the 1979 sure-or-gamble example, most people chose the sure 3,000 even though the gamble had a higher expected value.\n2. Daniel Bernoulli's 1738 work is cited to argue that each extra unit of money is valued equally.\nWhich of the statements given above is/are correct?",
+   "o": [
+    "2 only",
+    "1 and 2 only",
+    "1 only",
+    "Neither 1 nor 2"
+   ],
+   "a": 2,
+   "w": "1 is true: the gamble's expected value was 3,200 against a sure 3,000, yet most chose the sure sum. 2 is false: Bernoulli argued that each extra unit is worth a bit less than the last."
+  },
+  {
+   "q": "Consider the following statements:\n1. Prospect theory says very small probabilities tend to be overweighted.\n2. The Casscells study of 1978 found that most doctors gave the correct answer of about 2 per cent.\n3. Natural frequencies make the disease test problem easier to answer correctly.\nHow many of the statements given above are correct?",
+   "o": [
+    "Only one",
+    "All three",
+    "Only two",
+    "None"
+   ],
+   "a": 2,
+   "w": "1 is true: small chances are overweighted. 2 is false: many doctors gave an answer close to 95 per cent. 3 is true. Two are correct."
+  },
+  {
+   "q": "Consider the following pairs:\n1. Allais (1953): a paradox against expected utility theory\n2. Gigerenzer and Hoffrage (1995): natural frequencies\n3. Casscells and colleagues (1978): frequency formats and natural counts\nHow many pairs are correctly matched?",
+   "o": [
+    "All three",
+    "Only one",
+    "None",
+    "Only two"
+   ],
+   "a": 3,
+   "w": "1 is correct. 2 is correct. 3 is wrong: Casscells and colleagues (1978) reported the base rate problem, and frequency formats were Gigerenzer and Hoffrage's work. Two are correct."
+  },
+  {
+   "q": "Consider the following statements:\nStatement-I: Many people buy lottery tickets even though the expected return is lower than the price.\nStatement-II: Prospect theory says people overweight very small probabilities.\nWhich one of the following is correct in respect of the above statements?",
+   "o": [
+    "Both Statement-I and Statement-II are individually true but Statement-II is not the correct explanation of Statement-I",
+    "Statement-I is true but Statement-II is false",
+    "Both Statement-I and Statement-II are individually true and Statement-II is the correct explanation of Statement-I",
+    "Statement-I is false but Statement-II is true"
+   ],
+   "a": 2,
+   "w": "Statement-I is true: lottery tickets usually have a negative expected return. Statement-II is true and explains it: the small chance of a large prize is overweighted."
+  },
+  {
+   "q": "Which one of the following is NOT a feature of prospect theory's probability weighting?",
+   "o": [
+    "Very small probabilities tend to be overweighted",
+    "Certainty is valued more than a very high probability",
+    "Lottery tickets are bought partly because of overweighting",
+    "Probabilities are weighted exactly as stated"
+   ],
+   "a": 3,
+   "w": "The first, second and fourth describe the weighting in the lesson. Weighting is not exact: probabilities are transformed, not used as stated."
+  },
+  {
+   "q": "In the 1979 sure-or-gamble example, what was the sure option?",
+   "o": [
+    "A gamble of 4,000",
+    "A sure win of 3,000",
+    "A chance of 3,200",
+    "An 80 per cent chance of nothing"
+   ],
+   "a": 1,
+   "w": "Option B was a sure win of 3,000. Most people chose it over an 80 per cent chance of 4,000."
+  },
+  {
+   "q": "Who posed the St Petersburg paradox in a letter in 1713?",
+   "o": [
+    "Maurice Allais",
+    "Nicolas Bernoulli",
+    "Paul Slovic",
+    "John von Neumann"
+   ],
+   "a": 1,
+   "w": "Nicolas Bernoulli raised the St Petersburg puzzle in 1713. Daniel Bernoulli's 1738 answer introduced utility."
+  },
+  {
+   "q": "Which economist's 1953 paper described the Allais paradox?",
+   "o": [
+    "Maurice Allais",
+    "Oskar Morgenstern",
+    "Gerd Gigerenzer",
+    "Ralph Hertwig"
+   ],
+   "a": 0,
+   "w": "Maurice Allais published the paradox in Econometrica in 1953. The other names are not linked to the paradox in this lesson."
+  },
+  {
+   "q": "What did Gigerenzer's 2004 study estimate happened after the 9/11 attacks?",
+   "o": [
+    "More people drove and road deaths rose",
+    "More people flew and road deaths fell",
+    "Nothing changed in travel or road deaths",
+    "Road deaths fell because fewer people drove"
+   ],
+   "a": 0,
+   "w": "Many people avoided flying and drove instead. Gigerenzer estimated roughly 1,500 extra road deaths that year."
+  },
+  {
+   "q": "In the disease test problem, how common is the disease?",
+   "o": [
+    "1 in 10",
+    "1 in 1,000",
+    "1 in 20",
+    "Half of all people"
+   ],
+   "a": 1,
+   "w": "The disease affects 1 person in 1,000. The 5 per cent false positive rate is a separate figure, and it is the one doctors focused on."
+  }
+ ],
+ "sources": [
+  "Bernoulli, D. (1738) 'Specimen Theoriae Novae de Mensura Sortis' (trans. 1954, Econometrica)",
+  "von Neumann, J. and Morgenstern, O. (1944) Theory of Games and Economic Behavior",
+  "Allais, M. (1953) 'Le comportement de l'homme rationnel devant le risque', Econometrica",
+  "Kahneman, D. and Tversky, A. (1979) 'Prospect Theory: An Analysis of Decision under Risk', Econometrica",
+  "Tversky, A. and Kahneman, D. (1992) 'Advances in Prospect Theory: Cumulative Representation of Uncertainty', Journal of Risk and Uncertainty",
+  "Casscells, W., Schoenberger, A. and Graboys, T. B. (1978) 'Interpretation by Physicians of Clinical Laboratory Results', New England Journal of Medicine",
+  "Gigerenzer, G. and Hoffrage, U. (1995) 'How to Improve Bayesian Reasoning Without Instruction: Frequency Formats', Psychological Review",
+  "Slovic, P. (1987) 'Perception of Risk', Science",
+  "Gigerenzer, G. (2004) 'Dread Risk, September 11, and Fatal Traffic Accidents', Psychological Science"
+ ],
+ "verified": "2026-12-11"
+}

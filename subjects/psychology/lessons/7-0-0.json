@@ -1,0 +1,183 @@
+{
+ "id": "7-0-0",
+ "title": "Heuristics: Availability and Representativeness",
+ "emoji": "🧭",
+ "cards": [
+  {
+   "tag": "Why this matters",
+   "h": "Fast guesses about chance",
+   "b": "<p>Every day you judge how likely something is. Will this plane be safe? Is that job candidate a good fit? Is this new symptom serious? Most of the time you do not work out the odds. You use a quick rule of thumb, and the rule usually works.</p><p>Psychologists call these rules <b>heuristics</b>. They are efficient, and they often give good answers. The trouble is that they can fail in predictable ways, and those failures are called <i>biases</i>. Knowing the common shortcuts helps you catch yourself when a shortcut is leading you astray.</p><p>Daniel Kahneman and Amos Tversky made this field famous. Their work on judgement under uncertainty changed how economists, doctors and policy makers think about risk.</p>"
+  },
+  {
+   "tag": "Core idea",
+   "h": "Three shortcuts, one famous paper",
+   "b": "<p>In 1974, Amos Tversky and Daniel Kahneman published \"Judgment under Uncertainty: Heuristics and Biases\" in the journal <i>Science</i>. They described three main heuristics that people use when they judge probability:</p><ul><li><b>Representativeness:</b> judging by how well something resembles a typical example.</li><li><b>Availability:</b> judging by how easily examples come to mind.</li><li><b>Anchoring and adjustment:</b> starting from an initial number and adjusting from it, often not far enough.</li></ul><p>The key idea is that these shortcuts are not random errors. They follow patterns, and the patterns can be tested. That is what made the work a research programme rather than a list of tricks. Each shortcut explains a family of everyday errors, from quick medical guesses to money decisions. Keep this list in mind as you read the rest of the course.</p>"
+  },
+  {
+   "tag": "Key idea",
+   "h": "Availability: what comes to mind feels common",
+   "b": "<p>Availability says that events we can recall easily seem more likely. After a dramatic news story about a plane crash, people often feel that flying is more dangerous, even when the statistics say otherwise. The crash is vivid and easy to picture, so the mind treats it as common.</p><p>Tversky and Kahneman described this in a 1973 paper in <i>Cognitive Psychology</i>. Availability is useful in daily life, because things we see often usually are common. But media coverage, personal experience and memorable stories can all distort what is easy to recall.</p><p>The shortcut has a clear cause. The mind does not count examples. It uses the ease of recall as a stand-in for frequency. When recall is easy for reasons unrelated to frequency, the estimate goes wrong.</p>"
+  },
+  {
+   "tag": "Key study",
+   "h": "The letters on the page",
+   "b": "<p>In their 1973 study, Tversky and Kahneman asked people a simple question: are there more English words that start with the letter K, or more words with K as the third letter? People tended to say words starting with K were more common.</p><p>The truth went the other way. Many more English words have K in the third position, such as <i>ask</i> or <i>like</i>. The starting letter is easier to search for in memory, because we usually look up words by their first letter. So the first-letter words came to mind more easily, and felt more frequent.</p><p>The study is a clean demonstration of availability. The participants were not careless. They were using a search strategy that is natural, but that misled them about the real frequencies.</p>"
+  },
+  {
+   "tag": "Key idea",
+   "h": "Representativeness: fitting the picture",
+   "b": "<p>Representativeness says that we judge how likely something is by how well it matches our picture of a typical example. If a description sounds like a librarian, many people will say the person is probably a librarian, even when there are far more farmers in the population.</p><p>This leads to a familiar error called the <b>gambler's fallacy</b>. After five heads in a row, many people feel tails is now due. A fair coin has no memory, so the next flip still has a fifty-fifty chance. The sequence HHHHHH looks less random than HTHTTH, but each of those exact sequences is equally likely.</p><p>Representativeness also makes people ignore <b>base rates</b>, which are how common something is in the first place. The base rate is often the most useful piece of information, and it is the one we forget most easily.</p>"
+  },
+  {
+   "tag": "Key study",
+   "h": "The Linda problem",
+   "b": "<p>In 1983, Tversky and Kahneman described a short story about a woman called Linda. Linda is single, outspoken and very bright. She studied philosophy and cares deeply about social justice and discrimination. Participants were asked which was more probable: that Linda is a bank teller, or that she is a bank teller and active in the feminist movement.</p><p>Most respondents chose the second option. Yet the second option is a combination of two things, so it can never be more probable than the first. Adding a detail that fits the story made it feel more likely, even though logic says that adding a condition can only lower the probability.</p><p>This is the <b>conjunction fallacy</b>. The story was built to fit a picture of a feminist, and the picture overruled the rule of probability.</p>"
+  },
+  {
+   "tag": "Debate",
+   "h": "Are heuristics really biases?",
+   "b": "<p>Gerd Gigerenzer and Daniel Goldstein argued in 1996 that heuristics are not simply errors. They proposed the idea of <b>fast and frugal</b> heuristics, which use little information and still make good decisions in the right environment. A simple rule that uses one good cue can outperform a complicated model when data are limited and uncertain.</p><p>Gigerenzer also argued that the Linda problem invites mistakes because of its wording. In everyday language, \"which is more probable?\" can be read as \"which one fits the story better?\" When the question is asked in frequency terms, such as \"out of 100 women like Linda, how many are bank tellers?\", many people answer more accurately.</p><p>So the debate is not whether heuristics work. It is how well they fit the environment and the way a question is framed.</p>"
+  },
+  {
+   "tag": "In real life",
+   "h": "Check the base rate and the example",
+   "b": "<p>Shortcuts are part of daily life, so the goal is not to stop using them. It is to notice when one is driving a big decision. Three quick checks help.</p><p><b>Try it.</b> The next time a story makes you think something is very common or very dangerous, ask: how many of these are there in total? If you read that a risky activity killed someone, ask how many people do it each year.</p><p><b>Try it with a description.</b> When a person seems to fit a type, ask how common that type is in the group you are judging. A vivid match does not cancel a low base rate. Write the number down before you decide. A quick note on paper is often enough to slow the rush of the first impression.</p>"
+  },
+  {
+   "tag": "Go deeper",
+   "h": "How the experiments were built, and what they show",
+   "b": "<p>Tversky and Kahneman's experiments were simple on purpose. In the letter study, participants were asked to estimate frequencies, not to count words. The question was designed so that the easy route, searching by first letter, gave the wrong answer. This is a classic design: the bias is built into the search strategy, and the question is clean enough to show it.</p><p>The Linda problem used a different method. Participants read a description and ranked several statements. Some groups saw the single statement, others saw the combined statement, and the difference in answers showed the conjunction error. The design was strong because it gave a direct test of the rule of probability.</p><p>The limits are real. Results depend on wording, as Gigerenzer showed, and some participants may have read the question as a request for a plausible story. Many replications have found the basic effect, but its size changes with the framing. Treat the heuristics as robust tendencies, not as fixed laws that appear the same way in every setting. A textbook summary often hides these details, so read the original design where you can, and check the sample size too.</p>"
+  },
+  {
+   "tag": "Recap",
+   "h": "Key points in brief",
+   "b": "<ul><li>Heuristics are fast rules of thumb. They are useful, and they can produce predictable biases.</li><li>Tversky and Kahneman (1974) described three main heuristics: representativeness, availability, and anchoring and adjustment.</li><li>Availability makes easily recalled examples feel more common, as the letter study (1973) showed.</li><li>Representativeness leads to the gambler's fallacy and to ignoring base rates.</li><li>The Linda problem (1983) showed the conjunction fallacy: a detailed story can seem more probable than the simpler claim it contains.</li><li>Gigerenzer and Goldstein (1996) argued that fast and frugal heuristics can work well, and that wording shapes the errors.</li></ul><p>Each example here has the same lesson: a shortcut that feels right can point the wrong way. Use the shortcuts, but check the base rate before you trust the picture.</p>"
+  },
+  {
+   "tag": "Exam lens",
+   "h": "Likely questions and outlines",
+   "b": "<ol><li><b>Explain the availability heuristic with an example.</b> Outline: define it as judging frequency by ease of recall. Use the letter study or the plane crash example. Say why media coverage can distort the estimate. Mention the 1973 study to show the mechanism.</li><li><b>What is the conjunction fallacy? Illustrate with the Linda problem.</b> Outline: define it. Describe Linda and the two options. Explain that adding a detail cannot raise the probability of a combined event. Mention the 1983 paper as the source of the story.</li><li><b>Are heuristics always errors? Discuss.</b> Outline: say no. Cover Gigerenzer's fast and frugal heuristics and the wording effect. Then give the limits: heuristics still produce predictable biases in many settings. Use one concrete example from the lesson and end with a balanced view.</li></ol>",
+   "cls": "exam"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Consider the following statements:\n1. Tversky and Kahneman described three main heuristics: representativeness, availability, and anchoring and adjustment.\n2. Heuristics always give the correct answer, which is why they are reliable.\nWhich of the statements given above is/are correct?",
+   "o": [
+    "2 only",
+    "Neither 1 nor 2",
+    "1 and 2 only",
+    "1 only"
+   ],
+   "a": 3,
+   "w": "1 is true: those are the three heuristics in the 1974 paper. 2 is false: heuristics are efficient rules of thumb that can produce predictable biases."
+  },
+  {
+   "q": "Consider the following statements:\n1. In the letter study, participants judged words starting with K to be more common, even though more English words have K as the third letter.\n2. The availability heuristic is judging likelihood by how similar something is to a typical example.\n3. In the Linda problem, most respondents ranked 'bank teller and feminist' as more probable than 'bank teller'.\nWhich of the statements given above is/are correct?",
+   "o": [
+    "1 and 2 only",
+    "2 and 3 only",
+    "1 and 3 only",
+    "1, 2 and 3"
+   ],
+   "a": 2,
+   "w": "1 is true. 2 is false: judging by similarity to a typical example is representativeness. 3 is true. So 1 and 3 are correct."
+  },
+  {
+   "q": "Consider the following pairs:\n1. Tversky and Kahneman: Judgment under Uncertainty (1974)\n2. Kahneman and Tversky: the Linda problem (1983)\n3. Gigerenzer and Goldstein: the availability heuristic (1973)\nHow many pairs are correctly matched?",
+   "o": [
+    "None",
+    "Only two",
+    "All three",
+    "Only one"
+   ],
+   "a": 1,
+   "w": "1 and 2 are correct. 3 is wrong: the availability heuristic was described by Tversky and Kahneman in 1973. Gigerenzer and Goldstein wrote on fast and frugal heuristics."
+  },
+  {
+   "q": "Consider the following statements:\nStatement-I: People often judge a risk as more likely after a vivid news story about it.\nStatement-II: Vivid examples come easily to mind, and the mind treats easy recall as a sign of frequency.\nWhich one of the following is correct in respect of the above statements?",
+   "o": [
+    "Both Statement-I and Statement-II are individually true and Statement-II is the correct explanation of Statement-I",
+    "Both Statement-I and Statement-II are individually true but Statement-II is not the correct explanation of Statement-I",
+    "Statement-I is true but Statement-II is false",
+    "Statement-I is false but Statement-II is true"
+   ],
+   "a": 0,
+   "w": "Both are true. Statement-II gives the availability reason for the effect in Statement-I."
+  },
+  {
+   "q": "Consider the following statements:\nWhich one of the following is NOT one of the three heuristics in Tversky and Kahneman's 1974 paper?",
+   "o": [
+    "Representativeness",
+    "Availability",
+    "Anchoring and adjustment",
+    "Confirmation"
+   ],
+   "a": 3,
+   "w": "Representativeness, availability, and anchoring and adjustment are the three heuristics. Confirmation is a different bias, covered elsewhere."
+  },
+  {
+   "q": "What is the name for judging something by how closely it resembles a typical example?",
+   "o": [
+    "Representativeness",
+    "Availability",
+    "Hindsight",
+    "Reactance"
+   ],
+   "a": 0,
+   "w": "Representativeness means judging by resemblance to a typical example."
+  },
+  {
+   "q": "In the Linda problem, which option did most respondents rank as more probable?",
+   "o": [
+    "Bank teller and feminist",
+    "Bank teller",
+    "Teacher",
+    "Shop owner"
+   ],
+   "a": 0,
+   "w": "Most chose the combined option, which breaks the rule that a combination cannot be more probable than one of its parts."
+  },
+  {
+   "q": "What is the name for thinking a fair coin is due for tails after a run of heads?",
+   "o": [
+    "Conjunction fallacy",
+    "Gambler's fallacy",
+    "Sunk cost fallacy",
+    "Anchoring"
+   ],
+   "a": 1,
+   "w": "A fair coin has no memory, so the gambler's fallacy is a misreading of chance."
+  },
+  {
+   "q": "Which psychologist argued that fast and frugal heuristics can make good decisions?",
+   "o": [
+    "Stanley Milgram",
+    "Leon Festinger",
+    "Gerd Gigerenzer",
+    "Robert Zajonc"
+   ],
+   "a": 2,
+   "w": "Gigerenzer and Goldstein (1996) described fast and frugal heuristics."
+  },
+  {
+   "q": "In which year did Tversky and Kahneman publish their Science paper on heuristics and biases?",
+   "o": [
+    "1959",
+    "1974",
+    "1983",
+    "1990"
+   ],
+   "a": 1,
+   "w": "The paper \"Judgment under Uncertainty\" appeared in Science in 1974."
+  }
+ ],
+ "sources": [
+  "Tversky, A. and Kahneman, D. (1974) \"Judgment under uncertainty: heuristics and biases\", Science 185",
+  "Tversky, A. and Kahneman, D. (1973) \"Availability: a heuristic for judging frequency and probability\", Cognitive Psychology 5(2)",
+  "Tversky, A. and Kahneman, D. (1983) \"Extensional versus intuitive reasoning: the conjunction fallacy in probability judgment\", Psychological Review 90(4)",
+  "Gigerenzer, G. and Goldstein, D. G. (1996) \"Reasoning the fast and frugal way: models of bounded rationality\", Psychological Review 103(4)",
+  "Kahneman, D. (2011) Thinking, Fast and Slow (Farrar, Straus and Giroux)"
+ ],
+ "verified": "2026-12-11"
+}

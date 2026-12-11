@@ -1,0 +1,193 @@
+{
+ "id": "7-1-0",
+ "title": "Dual Process Thinking: System 1 and System 2",
+ "emoji": "🔀",
+ "cards": [
+  {
+   "tag": "Why this matters",
+   "h": "Two ways of thinking, one mind",
+   "b": "<p>Consider a simple question: what is 2 plus 2? You know the answer at once, without any effort. Now consider 17 times 24. You stop, pick up a pen, and work it through. Both are thinking, but they feel very different. One is quick and automatic. The other is slow and demands attention.</p><p>Much of human error comes from letting the quick kind of thinking handle a problem that needs the slow kind. A doctor may diagnose too fast. A voter may trust a catchy slogan. A shopper may buy on impulse. Knowing how the two modes work helps you choose when to slow down.</p><p>This lesson sets out the dual-process idea, the studies that tested it, and the criticisms that show how much is still uncertain. Treat the idea as a useful map, not a finished picture of the brain.</p>"
+  },
+  {
+   "tag": "Core idea",
+   "h": "Two kinds of processing",
+   "b": "<p><b>Dual-process theories</b> propose that reasoning and judgement draw on two broad kinds of processing. They differ in speed, effort and control.</p><ul><li><b>Fast processes</b> are automatic. They run without conscious effort, they are quick, and they produce intuitions that feel obviously right.</li><li><b>Slow processes</b> are controlled. They need attention and working memory, they take longer, and they can check, compare and reason step by step.</li></ul><p>Most dual-process accounts agree on this contrast. They disagree about how many systems there are, whether they are separate brain structures, and how they interact. This is why the labels are useful but should not be taken as literal parts of the brain.</p><p>Fast processing is usually right, and it is essential. Trouble starts when a fast answer is wrong but feels right, and the slow check never happens.</p>"
+  },
+  {
+   "tag": "Key idea",
+   "h": "Where the labels came from",
+   "b": "<p>Ideas of this kind go back at least to the 1970s. Peter Wason and Jonathan Evans wrote about dual processes in reasoning in 1974. In 1996, Steven Sloman published \"The Empirical Case for Two Systems of Reasoning\" in <i>Psychological Bulletin</i>, which reviewed evidence for a fast, associative process and a slow, rule-based one.</p><p>In 2000, Keith Stanovich and Richard West used the labels <b>System 1</b> and <b>System 2</b> in <i>Behavioral and Brain Sciences</i>. Their paper also looked at individual differences: some people are more likely to use the slow, careful process when it matters.</p><p>Daniel Kahneman then made the labels famous. In his 2011 book <i>Thinking, Fast and Slow</i>, he used System 1 for the fast, automatic mode and System 2 for the slow, effortful one. The book was a bestseller, and the terms are now part of everyday speech. They are also a simplification, as later critics pointed out.</p>"
+  },
+  {
+   "tag": "Key study",
+   "h": "The bat and ball puzzle",
+   "b": "<p>In 2005, Shane Frederick published the <b>Cognitive Reflection Test</b> in the <i>Journal of Economic Perspectives</i>. It has three short questions, and the best-known is the bat and ball puzzle. A bat and a ball together cost 1 dollar and 10 cents. The bat costs 1 dollar more than the ball. How much does the ball cost?</p><p>The quick answer is 10 cents. It feels obvious, and it is wrong. If the ball cost 10 cents, the bat would cost 1 dollar and 10 cents, and the total would be 1 dollar and 20 cents. The correct answer is 5 cents: the ball costs 5 cents and the bat costs 1 dollar and 5 cents.</p><p>Frederick found that many students at selective universities gave the intuitive wrong answer. The puzzle shows the fast process supplying an answer that the slow process would reject, if it were engaged. Scores on the test were also linked to other judgements, such as patience with delayed rewards.</p>"
+  },
+  {
+   "tag": "Key study",
+   "h": "Wason's cards and the logic test",
+   "b": "<p>In 1966, Peter Wason introduced what became known as the <b>selection task</b>. Four cards are on a table. Each has a letter on one side and a number on the other. The visible faces show E, K, 4 and 7. The rule is: if a card has a vowel on one side, it has an even number on the other. Which cards must you turn over to test the rule?</p><p>The logically correct answer is E and 7. A card showing E must be checked, because it could hide an odd number. A card showing 7 must be checked, because it could hide a vowel. The 4 card cannot break the rule, whatever is on its back, and the K card is not relevant.</p><p>Most people choose E and 4, or E alone. Only a small minority choose E and 7. The result has been repeated many times. When the same logic is put in a familiar setting, such as checking the drinking age of people in a bar, far more people solve it. That suggests the fast process is strongly shaped by context.</p>"
+  },
+  {
+   "tag": "Key study",
+   "h": "The Linda problem and the conjunction fallacy",
+   "b": "<p>In 1983, Amos Tversky and Daniel Kahneman published \"Extensional versus Intuitive Reasoning\" in <i>Psychological Review</i>. They introduced the Linda problem. Linda is described as thirty-one years old, single, outspoken and very bright. She studied philosophy and cared deeply about social justice. Participants were then asked which statement is more probable: that Linda is a bank teller, or that Linda is a bank teller and active in the feminist movement.</p><p>Logically, the second statement cannot be more probable than the first. Every feminist bank teller is also a bank teller, so adding a condition can only lower the probability. Yet a large majority of participants chose the second statement. The description made it feel more representative of Linda.</p><p>This is the <b>conjunction fallacy</b>. The fast process judges fit with a story, and the slow process, which would apply the rule that a conjunction cannot be more likely than its parts, is not engaged.</p>"
+  },
+  {
+   "tag": "Key idea",
+   "h": "What System 1 and System 2 are said to do",
+   "b": "<p>Kahneman and Shane Frederick argued in 2002 that many intuitive judgements work by <b>attribute substitution</b>. When a hard question is asked, the mind quietly answers an easier one. Asked how likely a person is to be a librarian, we answer how well they match our picture of a librarian. The substitution is usually fast and often useful. It is also the source of many biases.</p><p>In Kahneman's account, System 1 generates impressions, feelings and quick guesses. System 2 is slower and more deliberate. It can override System 1, but it is lazy. It takes effort, so it often accepts the first plausible answer. The image he used is a busy controller who is easily distracted and does not check every impression.</p><p>The idea helps explain why people feel sure about answers they have not really checked. The fast answer arrives with a sense of ease, and that ease can be mistaken for truth.</p>"
+  },
+  {
+   "tag": "Debate",
+   "h": "Debate: two systems, or many?",
+   "b": "<p>Critics argue that the two-system picture is too neat. In 2009, Gideon Keren and Yaacov Schul wrote in <i>Perspectives on Psychological Science</i> that \"two is not always better than one\". They said the evidence does not show two clearly separate systems with consistent traits. Some tasks seem to involve both fast and slow steps at once, and some slow tasks feel as effortless as fast ones after practice.</p><p>In 2013, Jonathan Evans and Keith Stanovich replied with a revised version. They proposed Type 1 and Type 2 processing, describing types of process rather than fixed boxes in the brain. This keeps the core contrast but makes fewer claims about structure.</p><p>Gerd Gigerenzer and colleagues add a different challenge. In 1999, Ralph Hertwig and Gigerenzer argued that some \"errors\" disappear when the problem is worded as natural frequencies. They also argue that fast heuristics can be sensible in the real world. The debate is still open.</p>"
+  },
+  {
+   "tag": "In real life",
+   "h": "Try it: slow down on purpose",
+   "b": "<p>You do not need a lab to test this. Next time you face a quick decision with a clear price tag or a yes-or-no choice, pause for ten seconds. Say the numbers out loud or write them down. Ask what the fast answer is, and then check it step by step.</p><p>Try the bat and ball puzzle on a friend. Ask them to answer straight away, then to wait thirty seconds and check the total. Many people change their answer once they do the sum. Notice how confident the first answer felt.</p><p>The aim is not to slow everything down. Save the effort for important choices, such as money, health and promises. For everyday questions, trust the fast answer, but ask one check question: what would have to be true for this to be right?</p>"
+  },
+  {
+   "tag": "Go deeper",
+   "h": "Designing the Linda problem",
+   "b": "<p>The Linda problem works because of how it is designed. Tversky and Kahneman gave the description of Linda to one group and asked them to rank several statements by probability. They also used a second method: they asked different participants to judge the probability of the statements one at a time, so the comparison was not visible to them. The conjunction was still judged more probable by many people in the ranking version, which showed that the error was not just careless reading of the list.</p><p>The description is deliberate. Linda's details, such as her interest in social justice and her philosophy degree, point toward the feminist option. The stories are built so that the conjunction seems more like Linda than the bare occupation does. The test separates what seems typical from what is probable.</p><p><b>Limitation.</b> Gerd Gigerenzer and Ralph Hertwig argued in 1999 that the wording matters. When the question is put in terms of frequencies, such as how many of 100 women fit each description, many more people answer correctly. They read the task as a question about a set of people rather than about a single case. This suggests that part of the error reflects how a question is understood, not only a flaw in reasoning. The result is still important, but it does not show that the fast process always fails.</p>"
+  },
+  {
+   "tag": "Recap",
+   "h": "Recap: four things to remember",
+   "b": "<p>Here is what to keep from this lesson.</p><ul><li><b>Two modes:</b> dual-process theories contrast fast, automatic thinking with slow, controlled thinking.</li><li><b>Labels:</b> Stanovich and West (2000) used System 1 and System 2, and Kahneman (2011) made them famous.</li><li><b>Test cases:</b> the bat and ball puzzle (Frederick, 2005) and Wason's cards (1966) show fast answers that feel right and are wrong.</li><li><b>Limits:</b> Keren and Schul (2009) argue the two systems are too neat, and Gigerenzer shows that wording can change the result.</li></ul><p>Two points are worth keeping. First, the fast process is not a fault. It is what lets us act at all, and in familiar settings it is usually right. Second, the slow process is not always available. It needs attention, time and some knowledge of the rule. A person who is tired, rushed or under stress may skip the check even when they know it is needed.</p><p>When a fast answer feels very obvious, that is a reason to check it, not a reason to stop.</p>"
+  },
+  {
+   "tag": "Exam lens",
+   "cls": "exam",
+   "h": "How the exam asks it",
+   "b": "<p><b>Likely questions.</b></p><ol><li>Explain the dual-process theory of reasoning. Does it describe two separate systems?</li><li>What is the conjunction fallacy? Discuss with reference to the Linda problem.</li><li>Heuristics are useful but error-prone. Comment.</li></ol><p><b>Answer outlines.</b></p><ol><li>Define the fast and slow processes. Give Sloman (1996), Stanovich and West (2000) and Kahneman (2011). Then set out the critique by Keren and Schul (2009) and the Type 1 and Type 2 reply (Evans and Stanovich, 2013).</li><li>Define the conjunction fallacy. Describe the Linda problem (1983) and why the conjunction is logically less probable. Link to representativeness and to the Hertwig and Gigerenzer (1999) critique.</li><li>Explain attribute substitution (Kahneman and Frederick, 2002). Show the benefit of fast answers. Conclude that the answer depends on context and on whether a check is triggered.</li></ol>"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Consider the following statements:\n1. In Kahneman's account, System 1 is fast and automatic.\n2. In Kahneman's account, System 2 is fast and effortless.\nWhich of the statements given above is/are correct?",
+   "o": [
+    "2 only",
+    "1 and 2 only",
+    "1 only",
+    "Neither 1 nor 2"
+   ],
+   "a": 2,
+   "w": "1 is true: System 1 is fast and automatic. 2 is false: System 2 is slow and effortful."
+  },
+  {
+   "q": "Consider the following statements:\n1. The bat and ball puzzle's intuitive answer of 10 cents is correct.\n2. Keren and Schul (2009) argue that two-system theories are always right.\n3. Stanovich and West (2000) used the labels System 1 and System 2.\nHow many of the statements given above are correct?",
+   "o": [
+    "Only one",
+    "All three",
+    "None",
+    "Only two"
+   ],
+   "a": 3,
+   "w": "1 is false: the intuitive answer is wrong and the correct answer is 5 cents. 2 is false: Keren and Schul say two is not always better than one. 3 is true. Only one is correct."
+  },
+  {
+   "q": "Consider the following pairs:\n1. Kahneman (2011): Thinking, Fast and Slow\n2. Tversky and Kahneman (1983): the Wason selection task\n3. Frederick (2005): the Cognitive Reflection Test\nHow many pairs are correctly matched?",
+   "o": [
+    "None",
+    "Only one",
+    "Only two",
+    "All three"
+   ],
+   "a": 2,
+   "w": "1 is correct. 2 is wrong: Wason introduced the selection task in 1966, and Tversky and Kahneman wrote on the Linda problem. 3 is correct. Two are correct."
+  },
+  {
+   "q": "Consider the following statements:\nStatement-I: Many people give the wrong answer to the bat and ball puzzle even when they can work out the correct one.\nStatement-II: The quick answer comes from the fast process, which is accepted unless the slow process is engaged to check it.\nWhich one of the following is correct in respect of the above statements?",
+   "o": [
+    "Statement-I is false but Statement-II is true",
+    "Both Statement-I and Statement-II are individually true but Statement-II is not the correct explanation of Statement-I",
+    "Statement-I is true but Statement-II is false",
+    "Both Statement-I and Statement-II are individually true and Statement-II is the correct explanation of Statement-I"
+   ],
+   "a": 3,
+   "w": "Statement-I is true: Frederick found many students gave the intuitive wrong answer. Statement-II is true and explains I: the fast answer is accepted unless the slow process checks it."
+  },
+  {
+   "q": "Which one of the following is NOT a feature of System 1 as described in this lesson?",
+   "o": [
+    "Effortful and slow",
+    "Fast and automatic",
+    "Produces quick intuitive impressions",
+    "Works with little conscious control"
+   ],
+   "a": 0,
+   "w": "The first three describe System 1. Effortful and slow describes System 2, which is the slower controlled process."
+  },
+  {
+   "q": "In the Linda problem, which statement did most participants judge more probable?",
+   "o": [
+    "Linda is a bank teller",
+    "Linda is a bank teller and active in the feminist movement",
+    "Both statements are equally probable",
+    "Neither statement is probable"
+   ],
+   "a": 1,
+   "w": "Most chose the conjunction, which is logically less probable, because the description fitted Linda better. This is the conjunction fallacy."
+  },
+  {
+   "q": "Who created the Cognitive Reflection Test?",
+   "o": [
+    "Keith Stanovich",
+    "Steven Sloman",
+    "Shane Frederick",
+    "Richard Thaler"
+   ],
+   "a": 2,
+   "w": "Shane Frederick published the Cognitive Reflection Test in 2005. Stanovich and West used the System 1 and System 2 labels in 2000."
+  },
+  {
+   "q": "Which book made the labels System 1 and System 2 famous?",
+   "o": [
+    "Nudge",
+    "Thinking, Fast and Slow",
+    "Predictably Irrational",
+    "The Black Swan"
+   ],
+   "a": 1,
+   "w": "Kahneman's 2011 book Thinking, Fast and Slow used the System 1 and System 2 labels for fast and slow thinking."
+  },
+  {
+   "q": "What did Wason's 1966 selection task test?",
+   "o": [
+    "Memory span",
+    "Colour vision",
+    "Reaction time",
+    "Logical reasoning with cards"
+   ],
+   "a": 3,
+   "w": "The selection task used four cards and a rule about vowels and even numbers. It tests logical reasoning."
+  },
+  {
+   "q": "In the bat and ball puzzle, what does the ball cost?",
+   "o": [
+    "10 cents",
+    "5 cents",
+    "1 dollar",
+    "1 dollar and 10 cents"
+   ],
+   "a": 1,
+   "w": "The bat costs 1 dollar more than the ball, and together they cost 1 dollar and 10 cents. The ball costs 5 cents; the intuitive 10 cents is wrong."
+  }
+ ],
+ "sources": [
+  "Wason, P. C. (1966) 'Reasoning', in Foss (ed.), New Horizons in Psychology",
+  "Sloman, S. A. (1996) 'The Empirical Case for Two Systems of Reasoning', Psychological Bulletin",
+  "Stanovich, K. E. and West, R. F. (2000) 'Individual Differences in Reasoning: Implications for the Rationality Debate', Behavioral and Brain Sciences",
+  "Tversky, A. and Kahneman, D. (1983) 'Extensional versus Intuitive Reasoning: The Conjunction Fallacy in Probability Judgment', Psychological Review",
+  "Frederick, S. (2005) 'Cognitive Reflection and Decision Making', Journal of Economic Perspectives",
+  "Kahneman, D. and Frederick, S. (2002) 'Representativeness Revisited: Attribute Substitution in Intuitive Judgment', in Gilovich, Griffin and Kahneman (eds), Heuristics and Biases",
+  "Keren, G. and Schul, Y. (2009) 'Two Is Not Always Better Than One: A Critical Evaluation of Two-System Theories', Perspectives on Psychological Science",
+  "Evans, J. St. B. T. and Stanovich, K. E. (2013) 'Dual-Process Theories of Higher Cognition: Advancing the Debate', Perspectives on Psychological Science",
+  "Hertwig, R. and Gigerenzer, G. (1999) 'The Conjunction Fallacy Revisited: How Intelligent Inferences Look Like Reasoning Errors', Journal of Behavioral Decision Making",
+  "Kahneman, D. (2011) Thinking, Fast and Slow"
+ ],
+ "verified": "2026-12-11"
+}

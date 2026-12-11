@@ -1,0 +1,194 @@
+{
+ "id": "0-0-3",
+ "title": "Ethics and the Replication Crisis",
+ "emoji": "⚖️",
+ "cards": [
+  {
+   "tag": "Why this matters",
+   "h": "Fair and true",
+   "b": "<p>A study can be clever and still be unfair to the people in it. A study can also be honest about its design and still give a false result. This lesson covers both problems. The first is <b>ethics</b>: how researchers treat people. The second is <b>reliability</b>: whether a finding holds up when someone else checks it.</p>\n<p>For a long time, psychology trusted its published results. Journals printed exciting findings, and textbooks repeated them. Then, in the 2010s, researchers started to test famous findings again. Many did not hold up as well as the originals suggested.</p>\n<p>That is not a reason to give up on psychology. It is a reason to understand how it works, and how it can be made more trustworthy.</p>"
+  },
+  {
+   "tag": "Core idea",
+   "h": "Protecting participants",
+   "b": "<p>Modern research with people rests on several protections. Participants give <b>informed consent</b>, meaning they agree after learning what the study involves. They have the right to leave at any time. Their data should be kept <b>confidential</b>. Researchers must avoid unnecessary harm, and must explain the study afterwards in a process called <b>debriefing</b>.</p>\n<p>In the United States, the Belmont Report of 1979 set out three guiding principles: respect for persons, beneficence (doing good and avoiding harm) and justice (fair choice of who takes the risks and who gains the benefits). Professional bodies, including the American Psychological Association, later wrote detailed codes based on ideas like these.</p>\n<p>These rules sound obvious now. They were not always standard, and many of them grew out of studies that went wrong.</p>"
+  },
+  {
+   "tag": "Key idea",
+   "h": "Ethics after the famous studies",
+   "b": "<p>Stanley Milgram's obedience study, described in lesson 0-0-2, caused real distress to many participants. Milgram later reported that most of those he surveyed said they were glad to have taken part. Critics still argued that the stress was too high, and that asking people to harm another person was a serious burden.</p>\n<p>The Stanford Prison Experiment, run by Philip Zimbardo in 1971, was planned for two weeks and stopped after about six days. Student volunteers played guards and prisoners in a mock jail. Later analyses, including a study by the historian Thibault Le Texier published around 2018 to 2019, argued that the guards were encouraged to be harsh and that the study was far less spontaneous than its reports suggested.</p>\n<p>These cases pushed the field to take consent and harm more seriously. They also showed that a striking result can hide weak design and shaped behaviour.</p>"
+  },
+  {
+   "tag": "Key idea",
+   "h": "What replication means",
+   "b": "<p>A <b>replication</b> repeats a study to see whether its result appears again. A <b>direct replication</b> uses the same procedure as the original. A <b>conceptual replication</b> tests the same idea with a different method. Both matter. If a finding only appears once, in one lab, with one group, it is a hint, not a fact.</p>\n<p>Replication also tests the size of an effect, not just whether it exists. A study might find that a treatment works, but the true effect could be large, small or close to zero. Repeating the study with more participants helps researchers estimate the size more carefully.</p>\n<p>Replication is not a trial where the original is judged guilty or innocent. A failed replication is information. It may mean the original was wrong, that the replication differed, or that both were noisy. Good science weighs all three possibilities.</p>"
+  },
+  {
+   "tag": "Key idea",
+   "h": "The 2015 check",
+   "b": "<p>In 2015, the Open Science Collaboration, a group led by Brian Nosek, published a large project in the journal <i>Science</i>. The team chose 100 studies published in 2008 in three psychology journals. They then repeated each one, using the original materials where possible, and often with larger samples.</p>\n<p>The results were sobering. In the replications, about 36 percent produced statistically significant results again. Most of the original studies had reported significant findings. The average size of the effects in the replications was also about half the size of the originals.</p>\n<p>The project did not prove that every original finding was false. It showed that the published record was more fragile than many readers had assumed, and that the field needed better ways to check itself.</p>"
+  },
+  {
+   "tag": "Key idea",
+   "h": "Famous casualties",
+   "b": "<p><b>Ego depletion</b> was the idea that self-control draws on a limited supply of mental energy. Roy Baumeister and colleagues made the case in 1998, and the idea spread widely. Later multi-lab attempts, including a large project published in 2016, found a much smaller effect than the original studies suggested, or none at all.</p>\n<p><b>Power posing</b> was another striking claim. A 2010 study by Dana Carney, Amy Cuddy and Andy Yap argued that holding expansive body postures for a short time changed hormone levels and confidence. Replication attempts did not reproduce the hormone effects reliably. In 2016, Carney publicly stated that she no longer believed the effects were real.</p>\n<p>Neither story proves that people cannot be influenced by their bodies or their willpower. It shows that strong claims need strong evidence, and that a catchy result is not the same thing as a reliable one.</p>"
+  },
+  {
+   "tag": "Key idea",
+   "h": "Why results break",
+   "b": "<p>Several habits make published results look stronger than they are. <b>P-hacking</b> means trying many analyses until one gives a significant result. <b>Publication bias</b> means journals prefer positive findings, so negative results sit unpublished in drawers. Small samples make chance results look dramatic. Flexible decisions about which outcome to report can also tilt the record.</p>\n<p>In 2005, the epidemiologist John Ioannidis argued in <i>PLoS Medicine</i> that, under common conditions, most published research findings may be false. His argument was mainly about medicine, but psychologists saw their own field in it.</p>\n<p>None of these habits requires dishonesty. Many researchers do them without realising, because the rules were never clear. That is why the field now asks for clearer rules.</p>\n<p>Spotting these habits is a useful skill. When a study reports many outcomes but highlights only one, or stops early without saying why, the result deserves a second look.</p>"
+  },
+  {
+   "tag": "Debate",
+   "h": "Crisis or clean-up?",
+   "b": "<p>Some people call this period a crisis. Others call it a clean-up. Defenders say the field is doing what science should do: finding its own errors and fixing them. They point out that the replication projects were themselves careful, public and open to criticism.</p>\n<p>Critics raise fair points too. A replication can differ from the original in its participants, its setting or the skill of the team. Replications can also have low power, so a null result does not prove that the effect is absent. Some critics argue that the tone of the debate sometimes outran the evidence.</p>\n<p>Both sides agree on one thing. Claims should be tested openly, and the rules for testing should be stated in advance. The argument is about how to get there.</p>"
+  },
+  {
+   "tag": "Key idea",
+   "h": "Fixes that are changing the field",
+   "b": "<p><b>Preregistration</b> means writing down the hypothesis, the sample size and the analysis plan before collecting data. The plan is stored publicly, so later changes are visible. <b>Registered reports</b> go further: a journal agrees to publish a study based on its plan, before the results are known.</p>\n<p>Other fixes include larger samples, which reduce chance results, and open data and materials, which let others check the analysis. Some journals now ask authors to report every study they ran, not just the ones that worked.</p>\n<p>These changes take time, and they add work. Still, they make it harder for a flexible analysis to look like a strong finding.</p>\n<p>For a reader, the practical signal is simple. A study with a public plan, a larger sample and open data deserves more trust than one with none of these.</p>"
+  },
+  {
+   "tag": "In real life",
+   "h": "Try it: read a headline like a scientist",
+   "b": "<p>The next time you read that a study found a surprising effect, try a short checklist. Ask how many people took part, and whether there was a comparison group. Ask whether the result has been repeated by others, and whether the claim describes cause or only a link.</p>\n<p>Next, check the size of the effect. A result can be statistically significant and still tiny in real life. Finally, look for the words \"may,\" \"might\" and \"associated with.\" Careful writers use them. Headlines often drop them.</p>\n<p>You do not need to be an expert to do this. You only need the habit of asking what a claim rests on.</p>\n<p>Try this with three headlines this week. Write down the claim, the number of people and whether the result has been repeated. You will be surprised how often the answer is missing.</p>"
+  },
+  {
+   "tag": "Go deeper",
+   "h": "The replication project's design and its limits",
+   "b": "<p>The 2015 project was careful in its design. Each team selected an original study from the chosen set, wrote to the original authors when possible, and followed the original methods. Teams also planned their sample sizes in advance, so that they had a good chance of detecting an effect if it was real. Several criteria were used to judge success. The team looked at statistical significance, at the size of the effect, at whether the replication estimate fell within the original confidence interval, and at subjective ratings of whether the result felt similar.</p>\n<p>The design still had limits. The 100 studies came from only three journals in a single year, so they do not represent all of psychology. Replication teams differed in skill and in the details of their samples, and some originals were hard to reproduce in a new culture or with a new group of students. A replication that differs from the original may test a different question.</p>\n<p>Most importantly, a failed replication does not prove that the original was false. It tells us that the effect is either smaller than reported, or depends on conditions we do not yet understand. The right response is more study, not a verdict.</p>"
+  },
+  {
+   "tag": "Recap",
+   "h": "What to remember",
+   "b": "<ul>\n<li>Ethics protects participants through informed consent, the right to withdraw, confidentiality and debriefing.</li>\n<li>Milgram and Zimbardo raised questions about distress and design that changed the field.</li>\n<li>A replication repeats a study to test whether a result appears again and how large the effect is.</li>\n<li>The 2015 Open Science Collaboration repeated 100 studies and found that about 36 percent gave significant results again.</li>\n<li>P-hacking and publication bias make published results look stronger than they are.</li>\n<li>Preregistration, registered reports and open data help the field check itself.</li>\n</ul>\n<p>A finding is worth trusting when it is open to checking, and when the people who tested it did not hide the parts that failed.</p>\n<p>Those two habits, openness and honest reporting, are the core of trust in any science.</p>"
+  },
+  {
+   "tag": "Exam lens",
+   "cls": "exam",
+   "h": "Quiz-style revision",
+   "b": "<p><b>1. What are the main protections for participants in psychology research?</b></p>\n<ul><li>Informed consent, the right to withdraw, confidentiality, and debriefing.</li><li>Avoiding unnecessary harm, guided by principles such as those in the Belmont Report (1979).</li></ul>\n<p><b>2. What is replication, and what did the 2015 Open Science Collaboration find?</b></p>\n<ul><li>Replication repeats a study to see whether the result appears again.</li><li>The project repeated 100 studies from 2008 and found about 36 percent gave significant results again.</li><li>The replicated effects were about half the original size on average.</li></ul>\n<p><b>3. Why do published results look stronger than they are?</b></p>\n<ul><li>P-hacking and flexible analysis.</li><li>Publication bias, which favours positive results.</li><li>Small samples and chance results. Preregistration is one fix.</li></ul>\n<p>Give one example of each habit, and say how a reader can spot it in a published paper.</p>"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Consider the following statements:\n1. The Belmont Report (1979) set out principles including respect for persons, beneficence and justice.\n2. Informed consent means researchers may hide a study's purpose if the result seems important.\nWhich of the statements given above is/are correct?",
+   "o": [
+    "1 and 2 only",
+    "2 only",
+    "1 only",
+    "Neither 1 nor 2"
+   ],
+   "a": 2,
+   "w": "1 is true: those are the Belmont principles. 2 is false: informed consent means participants agree after being told what the study involves."
+  },
+  {
+   "q": "Consider the following statements:\n1. The Open Science Collaboration tried to repeat 100 published studies in 2015.\n2. About a third of the repeated studies gave significant results again.\n3. The replications matched the original effect sizes exactly.\nWhich of the statements given above is/are correct?",
+   "o": [
+    "2 and 3 only",
+    "1 and 3 only",
+    "1 and 2 only",
+    "1, 2 and 3"
+   ],
+   "a": 2,
+   "w": "1 is true: the project repeated 100 studies. 2 is true: about 36 percent were significant again. 3 is false: effect sizes were about half the original on average."
+  },
+  {
+   "q": "Consider the following statements:\n1. Ego depletion is the idea that self-control draws on a limited supply of mental energy.\n2. Power posing research has been confirmed by large replications in every lab.\n3. P-hacking means analysing data in many ways until one result looks significant.\nHow many of the statements given above are correct?",
+   "o": [
+    "Only one",
+    "Only two",
+    "All three",
+    "None"
+   ],
+   "a": 1,
+   "w": "1 is true: that is the ego depletion idea. 2 is false: replications did not reliably confirm power posing. 3 is true: p-hacking is trying many analyses. Two are correct."
+  },
+  {
+   "q": "Consider the following statements:\nStatement-I: A failed replication can make a whole research area look unreliable.\nStatement-II: Many published results were chosen because they were statistically significant, so the original effects look stronger than they are.\nWhich one of the following is correct in respect of the above statements?",
+   "o": [
+    "Both Statement-I and Statement-II are individually true and Statement-II is the correct explanation of Statement-I",
+    "Both Statement-I and Statement-II are individually true but Statement-II is not the correct explanation of Statement-I",
+    "Statement-I is true but Statement-II is false",
+    "Statement-I is false but Statement-II is true"
+   ],
+   "a": 0,
+   "w": "Both are true. Selection of significant results is the reason original effects look stronger, and that is why replications can look weak, so Statement-II explains Statement-I."
+  },
+  {
+   "q": "Which one of the following is NOT one of the research practices that can produce false positives?",
+   "o": [
+    "Publishing only significant results",
+    "Stopping data collection when the results look good",
+    "Preregistering the hypothesis and analysis plan",
+    "Testing many outcomes until one is significant"
+   ],
+   "a": 2,
+   "w": "Publishing only significant results, stopping when results look good and testing many outcomes all inflate false positives. Preregistration is a fix that reduces them."
+  },
+  {
+   "q": "What do we call a study that repeats an earlier one to see whether its result holds?",
+   "o": [
+    "Debriefing",
+    "Correlation",
+    "Confounding",
+    "Replication"
+   ],
+   "a": 3,
+   "w": "A replication repeats a study to test whether its result appears again."
+  },
+  {
+   "q": "What is informed consent?",
+   "o": [
+    "Participants agree after being told what the study involves",
+    "Researchers tell participants the study's purpose afterwards",
+    "Participants are given a placebo",
+    "Data are kept anonymous"
+   ],
+   "a": 0,
+   "w": "Informed consent means participants agree after learning what the study involves. Debriefing is the afterwards explanation."
+  },
+  {
+   "q": "What is debriefing?",
+   "o": [
+    "Writing up the results for a journal",
+    "Telling participants the true purpose of the study afterwards",
+    "Choosing participants at random",
+    "Repeating the study with a larger sample"
+   ],
+   "a": 1,
+   "w": "Debriefing explains the study to participants after it ends, including its true purpose."
+  },
+  {
+   "q": "What does preregistration mean?",
+   "o": [
+    "Publishing results before peer review",
+    "Paying participants before a study",
+    "Repeating a study with a larger sample",
+    "Writing down the hypothesis and analysis plan before collecting data"
+   ],
+   "a": 3,
+   "w": "Preregistration stores the hypothesis and analysis plan before data are collected, so later changes are visible."
+  },
+  {
+   "q": "In 2005, which researcher argued that most published research findings may be false?",
+   "o": [
+    "Philip Zimbardo",
+    "John Ioannidis",
+    "Stanley Milgram",
+    "Solomon Asch"
+   ],
+   "a": 1,
+   "w": "John Ioannidis made that argument in PLoS Medicine in 2005. The other three names are linked to famous studies, not to this claim."
+  }
+ ],
+ "sources": [
+  "Belmont Report (1979). Ethical Principles and Guidelines for the Protection of Human Subjects of Research. US National Commission.",
+  "Open Science Collaboration (2015). Estimating the reproducibility of psychological science. Science.",
+  "Baumeister, R. F., Bratslavsky, E., Muraven, M., & Tice, D. M. (1998). Ego depletion: Is the active self a limited resource? Journal of Personality and Social Psychology.",
+  "Carney, D. R., Cuddy, A. J. C., & Yap, A. J. (2010). Power posing: Brief nonverbal displays affect neuroendocrine levels and risk tolerance. Psychological Science.",
+  "Ioannidis, J. P. A. (2005). Why most published research findings are false. PLoS Medicine.",
+  "Le Texier, T. (2018/2019). Debunking (again) the Stanford Prison Experiment. American Psychologist."
+ ],
+ "verified": "2026-12-11"
+}

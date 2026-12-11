@@ -1,0 +1,194 @@
+{
+ "id": "7-0-2",
+ "title": "Anchoring, Framing and Loss Aversion",
+ "emoji": "🎯",
+ "cards": [
+  {
+   "tag": "Why this matters",
+   "h": "Why your first guess is not really yours",
+   "b": "<p>Think of a flat you could rent for a month. Before you decide what it is worth, someone mentions a number. Maybe the number is high, maybe low. Afterwards, ask yourself whether it moved your guess. For most people it did. The number acts as an <b>anchor</b>, and everything you estimate after it bends a little toward it.</p><p>This matters because real decisions work the same way. Shop prices sit beside a crossed-out higher price. Salary talks often start from the first figure on the table. Insurance plans come with a default option already ticked. In each case the first thing you see sets the starting point, and your reasoning moves away from it, usually not far enough.</p><p>This lesson covers three effects that psychologists have studied for decades: anchoring, framing and loss aversion. Together they show that people do not weigh choices as calmly as they think they do.</p>"
+  },
+  {
+   "tag": "Core idea",
+   "h": "Shortcuts that feel like judgement",
+   "b": "<p>Daniel Kahneman and Amos Tversky called the quick rules we use under uncertainty <b>heuristics</b>. Heuristics are useful. They give fast answers when a full calculation is too slow or impossible. The trouble is that they go wrong in predictable ways, and a wrong answer produced by a heuristic feels just as confident as a right one.</p><p>In their 1974 paper \"Judgment under Uncertainty: Heuristics and Biases\", published in the journal <i>Science</i>, the two described three main shortcuts. This lesson covers anchoring and two effects linked to it.</p><ul><li><b>Anchoring</b> is about where you start.</li><li><b>Framing</b> is about how a choice is described.</li><li><b>Loss aversion</b> is about how losses feel compared with gains.</li></ul><p>One idea runs through all three: the reference point, the number or description that sets the frame, changes the answer. Change the reference point and the same facts can lead to a different choice.</p>"
+  },
+  {
+   "tag": "Key study",
+   "h": "Anchoring: the rigged wheel",
+   "b": "<p>In their 1974 study, Tversky and Kahneman asked people to estimate the percentage of African countries in the United Nations. Before each answer, participants watched a wheel of fortune spin. The wheel was rigged so that it stopped only on 10 or on 65. Participants saw the number, and they were told it had been chosen by chance.</p><p>The random number still shaped the answers. People who saw 10 gave a median estimate of about 25 per cent. People who saw 65 gave a median of about 45 per cent. The number had nothing to do with the question, yet it pulled the estimates toward it.</p><p>Later work has found anchoring in many settings, including property prices and the judgements of experienced people such as judges. A key detail is that people usually do not know they are being anchored, so they cannot simply correct for it by trying harder.</p>"
+  },
+  {
+   "tag": "Key study",
+   "h": "Framing: same facts, different choice",
+   "b": "<p>In 1981, Tversky and Kahneman published \"The Framing of Decisions and the Psychology of Choice\" in <i>Science</i>. Their best-known example is the Asian disease problem. Imagine an outbreak expected to kill 600 people. Two programmes are offered. Programme A saves 200 people for sure. Programme B has a one-third chance of saving all 600 and a two-thirds chance of saving nobody.</p><p>The two programmes have the same expected number of lives saved. Yet when the options were described as lives saved, about 72 per cent of respondents chose the sure option, A. When the same options were described as deaths, the choice reversed. About 78 per cent picked the gamble, rather than accept a sure loss of 400 lives.</p><p>The lesson is simple and uncomfortable. The wording of a choice can flip it, even when the numbers underneath are identical.</p>"
+  },
+  {
+   "tag": "Key idea",
+   "h": "Prospect theory and the value curve",
+   "b": "<p>In 1979, Kahneman and Tversky published \"Prospect Theory: An Analysis of Decision under Risk\" in the journal <i>Econometrica</i>. It challenged expected utility theory, the standard account in economics, which assumed people simply weigh outcomes by their size and probability.</p><p>Prospect theory says people judge outcomes as gains or losses against a <b>reference point</b>, usually their current position. The value curve is S-shaped. It is steeper for losses than for gains, so a loss hurts more than an equal gain pleases. The theory also says people do not weigh probabilities in a straight line. Very small chances are often overweighted, which helps explain why people buy lottery tickets.</p><p>Kahneman shared the Nobel Memorial Prize in Economic Sciences in 2002 for work of this kind, with Vernon Smith. Tversky had died in 1996, and the prize is not awarded after death.</p>"
+  },
+  {
+   "tag": "Key idea",
+   "h": "Loss aversion and the value curve",
+   "b": "<p><b>Loss aversion</b> is the idea that losses loom larger than equal gains. In prospect theory the loss side of the curve is steeper. In their 1992 follow-up, Tversky and Kahneman estimated the ratio at about 2.25 to 1 on average. Many textbooks simply say that losses feel roughly twice as strong as gains.</p><p>In daily life this explains why people hate giving up things they already have. Someone may be willing to pay only a small sum for a mug, yet demand a much larger sum to give it up once it is theirs. Giving the mug away feels like a loss, and losses hurt more. The same pull keeps investors holding falling shares, hoping to get back to even.</p><p>Loss aversion also shapes wording. A discount described as \"save 20 per cent\" and a surcharge described as \"pay 20 per cent more\" feel very different, even when they cost the same. That is framing working alongside loss aversion.</p>"
+  },
+  {
+   "tag": "Debate",
+   "h": "Debate: anchoring has held up well",
+   "b": "<p>Anchoring is one of the most often reproduced findings in judgement research. In 2014, the Many Labs project, a large effort in which many teams ran the same studies in different countries, reported that its anchoring test replicated well. The result was not a one-off.</p><p>Other studies have pushed the idea further. In 2003, Dan Ariely, George Loewenstein and Drazen Prelec asked students to write down the last two digits of their social security numbers. They then bid for items such as wine and chocolate. Students with higher digits bid higher. The number was irrelevant to the value of the goods, yet it set their bids.</p><p>Critics do not deny that anchoring happens. They argue about how large it is in real markets and how much it depends on the task.</p>"
+  },
+  {
+   "tag": "Debate",
+   "h": "Debate: loss aversion is disputed",
+   "b": "<p>Not every finding is equally solid. Loss aversion is widely accepted, but its size is debated. Critics argue that the effect depends heavily on context. When the stakes are small, or when people trade often, behaviour can look close to neutral.</p><p>John List, in a 2003 field study published in the <i>Quarterly Journal of Economics</i>, found that experienced traders showed much smaller endowment effects than novices. That suggests the effect may partly reflect inexperience rather than a fixed feature of the mind.</p><p>In 2018, Gal and Rucker argued that loss aversion is less universal than popular accounts suggest. Economists and psychologists still disagree about how big it is and where it applies. Larger, clearer replication studies are one way the field is testing these claims.</p>"
+  },
+  {
+   "tag": "In real life",
+   "h": "Try it: spot the anchor",
+   "b": "<p>Next time you see a price, a salary offer or a target, pause before you react. Ask three questions. What number came first? What would I say if I had seen a different number? Is the first number a fact about the thing, or just a starting point someone chose?</p><p>Try a small test on yourself. Write down your guess for the population of a city you know well. Then look up the official figure and compare. Next, take a second guess after reading a random number, such as the last four digits of your phone number. Did the random number move your guess? Many people find that it did, at least a little.</p><p>When you negotiate, make the first offer yourself. When you shop, compare unit prices rather than the crossed-out price. When you choose a default, ask who set it and why.</p>"
+  },
+  {
+   "tag": "Go deeper",
+   "h": "Designing the 1990 mug study",
+   "b": "<p>The best-known test of the endowment effect is the 1990 mug study by Daniel Kahneman, Jack Knetsch and Richard Thaler, published in the <i>Journal of Political Economy</i>. The design was simple, and that is part of its appeal. Students at a university were given a coffee mug. Some were chosen at random to be owners. Owners were asked the lowest price they would accept to give up the mug. Non-owners were asked the highest price they would pay to get one. Random assignment mattered because it meant the two groups should be alike in every other way. Any gap between them could then be put down to ownership.</p><p>The gap was large. Sellers asked roughly twice as much as buyers were willing to pay. The authors also asked people to choose between a mug and money, to see which they preferred when they did not own the mug.</p><p><b>Limitation.</b> The sample was small, the mugs were cheap, and the trading was artificial. In 2005, Charles Plott and Kathryn Zeiler, writing in the <i>American Economic Review</i>, argued that much of the gap came from how the question was asked and how well people understood the procedure. Their work does not prove that loss aversion is absent. It shows that the same result can have several explanations, so a good test must rule out the rival ones.</p>"
+  },
+  {
+   "tag": "Recap",
+   "h": "Recap: four things to remember",
+   "b": "<p>Here is what to keep from this lesson.</p><ul><li><b>Anchoring:</b> the first number seen pulls later estimates toward it, even when the number is random. Tversky and Kahneman showed this with a rigged wheel of fortune in 1974.</li><li><b>Framing:</b> the same outcomes, described as gains or as losses, can flip a choice. The Asian disease problem (1981) is the classic example.</li><li><b>Prospect theory:</b> outcomes are judged against a reference point on an S-shaped curve (1979, <i>Econometrica</i>).</li><li><b>Loss aversion:</b> losses loom roughly twice as large as equal gains, though the size of the effect is debated.</li></ul><p>When a number or a wording seems to shape your choice, ask what the reference point is, and whether a different frame would change your answer.</p>"
+  },
+  {
+   "tag": "Exam lens",
+   "cls": "exam",
+   "h": "How the exam asks it",
+   "b": "<p><b>Likely questions.</b></p><ol><li>Explain how anchoring and framing challenge the assumption of rational choice.</li><li>What is loss aversion? Discuss its role in explaining the endowment effect.</li><li>Critically examine the replicability of classic heuristics and biases studies.</li></ol><p><b>Answer outlines.</b></p><ol><li>Define rational choice. Describe the rigged wheel and the Asian disease problem. Say that choices depend on reference points and wording, not only on outcomes. Conclude that people are only boundedly rational.</li><li>Define loss aversion and the value curve from prospect theory (1979). Give the mug study (1990) and the rough ratio of two to one. Add the rival explanation from Plott and Zeiler (2005).</li><li>Define replication. Cite Many Labs (2014) for anchoring. Set out the debate over loss aversion's size (Gal and Rucker, 2018). Conclude with the need for larger, pre-registered designs.</li></ol>"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Consider the following statements:\n1. In the Asian disease problem, changing the wording from lives saved to deaths changed most people's choice.\n2. Loss aversion means that losses are judged to be about half as painful as equal gains are pleasant.\nWhich of the statements given above is/are correct?",
+   "o": [
+    "1 only",
+    "2 only",
+    "1 and 2 only",
+    "Neither 1 nor 2"
+   ],
+   "a": 0,
+   "w": "1 is true: the wording reversed most choices. 2 is false: losses weigh roughly twice as much as equal gains, not half."
+  },
+  {
+   "q": "Consider the following statements:\n1. In the 1974 wheel of fortune study, participants were told the number was chosen by chance.\n2. In the 1990 mug study, owners and non-owners valued the mug about the same.\n3. In the 1981 framing paper, the same outcomes produced different choices when described differently.\nHow many of the statements given above are correct?",
+   "o": [
+    "All three",
+    "Only two",
+    "Only one",
+    "None"
+   ],
+   "a": 1,
+   "w": "1 is true: the wheel was presented as chance. 2 is false: sellers asked about twice what buyers offered. 3 is true. Two are correct."
+  },
+  {
+   "q": "Consider the following pairs:\n1. Tversky and Kahneman: \"Judgment under Uncertainty\" in Science (1974)\n2. Kahneman, Knetsch and Thaler: the mug study in Econometrica (1990)\n3. Kahneman and Tversky: \"Prospect Theory\" in Econometrica (1979)\nHow many pairs are correctly matched?",
+   "o": [
+    "Only one",
+    "All three",
+    "Only two",
+    "None"
+   ],
+   "a": 2,
+   "w": "1 is correct: Science, 1974. 2 is wrong: the mug study appeared in the Journal of Political Economy. 3 is correct: Econometrica, 1979. Two are correct."
+  },
+  {
+   "q": "Consider the following statements:\nStatement-I: A number that people are told is random can still pull their later estimates toward it.\nStatement-II: Once people know an anchor is random, it no longer affects their estimates.\nWhich one of the following is correct in respect of the above statements?",
+   "o": [
+    "Both Statement-I and Statement-II are individually true and Statement-II is the correct explanation of Statement-I",
+    "Both Statement-I and Statement-II are individually true but Statement-II is not the correct explanation of Statement-I",
+    "Statement-I is true but Statement-II is false",
+    "Statement-I is false but Statement-II is true"
+   ],
+   "a": 2,
+   "w": "Statement-I is true: the rigged wheel still shaped estimates. Statement-II is false: the random anchor still worked, which is the point of the 1974 study."
+  },
+  {
+   "q": "Which one of the following is NOT an example of framing, as this lesson uses the term?",
+   "o": [
+    "Describing a programme as saving 200 lives rather than losing 400",
+    "Presenting a price as a discount rather than as a surcharge",
+    "Seeing a wheel stop on 65 before estimating a percentage",
+    "Describing an outbreak in terms of deaths instead of lives saved"
+   ],
+   "a": 2,
+   "w": "The first, second and fourth options are framing: the same outcome described in different words. A wheel stopping on 65 is anchoring, not framing."
+  },
+  {
+   "q": "What did the 1974 wheel of fortune in Tversky and Kahneman's study show?",
+   "o": [
+    "A random prize for each participant",
+    "The order of the questions asked",
+    "The true percentage of African countries in the UN",
+    "The number 10 or 65 that shaped later estimates"
+   ],
+   "a": 3,
+   "w": "The wheel was rigged to stop only on 10 or 65. The number pulled later estimates toward it, which is anchoring."
+  },
+  {
+   "q": "In the Asian disease problem, which option did about 72 per cent of people choose when it was framed as lives saved?",
+   "o": [
+    "Programme A, the sure option",
+    "Programme B, the gamble",
+    "Both options equally",
+    "Neither option"
+   ],
+   "a": 0,
+   "w": "When framed as lives saved, about 72 per cent chose the sure option A. The framing as deaths reversed the choice."
+  },
+  {
+   "q": "Roughly how much more does loss aversion say a loss hurts, compared with an equal gain?",
+   "o": [
+    "About half as much",
+    "About the same",
+    "About ten times as much",
+    "About twice as much"
+   ],
+   "a": 3,
+   "w": "Loss aversion means losses loom roughly twice as large as equal gains, though the exact size is debated."
+  },
+  {
+   "q": "Which journal published Kahneman and Tversky's 1979 prospect theory paper?",
+   "o": [
+    "Science",
+    "Econometrica",
+    "Psychological Review",
+    "Nature"
+   ],
+   "a": 1,
+   "w": "\"Prospect Theory: An Analysis of Decision under Risk\" appeared in Econometrica in 1979."
+  },
+  {
+   "q": "Which effect did the 1990 mug study test?",
+   "o": [
+    "The endowment effect",
+    "Hindsight bias",
+    "The availability heuristic",
+    "Anchoring in auctions"
+   ],
+   "a": 0,
+   "w": "The mug study tested the endowment effect: owners asked for more to sell than buyers offered to pay."
+  }
+ ],
+ "sources": [
+  "Tversky, A. and Kahneman, D. (1974) 'Judgment under Uncertainty: Heuristics and Biases', Science",
+  "Tversky, A. and Kahneman, D. (1981) 'The Framing of Decisions and the Psychology of Choice', Science",
+  "Kahneman, D. and Tversky, A. (1979) 'Prospect Theory: An Analysis of Decision under Risk', Econometrica",
+  "Tversky, A. and Kahneman, D. (1992) 'Advances in Prospect Theory: Cumulative Representation of Uncertainty', Journal of Risk and Uncertainty",
+  "Kahneman, D., Knetsch, J. L. and Thaler, R. H. (1990) 'Experimental Tests of the Endowment Effect and the Coase Theorem', Journal of Political Economy",
+  "Plott, C. R. and Zeiler, K. (2005) 'The Willingness to Pay-Willingness to Accept Gap, the Endowment Effect, Subject Misconceptions, and Experimental Procedures', American Economic Review",
+  "List, J. A. (2003) 'Does Market Experience Eliminate Market Anomalies?', Quarterly Journal of Economics",
+  "Ariely, D., Loewenstein, G. and Prelec, D. (2003) 'Coherent Arbitrariness', Quarterly Journal of Economics",
+  "Klein, R. A. et al. (2014) 'Investigating Variation in Replicability: The Many Labs Replication Project', Social Psychology",
+  "Gal, D. and Rucker, D. D. (2018) 'The Loss of Loss Aversion', Journal of Consumer Psychology",
+  "Kahneman, D. (2011) Thinking, Fast and Slow"
+ ],
+ "verified": "2026-12-11"
+}

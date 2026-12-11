@@ -1,0 +1,186 @@
+{
+ "id": "7-0-3",
+ "title": "Overconfidence and the Dunning-Kruger Debate",
+ "emoji": "🪞",
+ "cards": [
+  {
+   "tag": "Why this matters",
+   "h": "Why feeling sure is not the same as being right",
+   "b": "<p>Ask a room of drivers whether they are safer than the average driver. Most will say yes. Ask students whether their exam marks will be above the class average. Most will say yes again. Mathematically, only half of any group can be above average, so the answers cannot all be true. Yet the belief keeps coming back, across ages, countries and tasks.</p><p>This is <b>overconfidence</b>, and it matters because it shapes real choices. People invest with too much certainty, start businesses they expect to succeed, and skip checking their work because they feel sure. Doctors, judges and pilots are not immune. Expertise helps, but it does not switch the bias off.</p><p>This lesson looks at what overconfidence is, the classic studies behind it, and the long argument over the Dunning-Kruger effect, which is one of the most famous and most disputed claims in the field.</p>"
+  },
+  {
+   "tag": "Core idea",
+   "h": "Three forms of overconfidence",
+   "b": "<p>In their 2008 review in <i>Psychological Review</i>, Don Moore and Paul Healy separated overconfidence into three distinct forms. Keeping them apart makes the research much easier to follow.</p><ul><li><b>Overestimation</b>: thinking you are better, faster or more capable than you really are.</li><li><b>Overplacement</b>: thinking you are better than other people, for example in skill or in luck.</li><li><b>Overprecision</b>: being too sure that your beliefs are correct, so that your ranges of possible answers are too narrow.</li></ul><p>A person can show one form without the others. Someone may be sure of a narrow forecast, yet not think they are better than their peers. Most studies test one form at a time, which is why results can look contradictory when read together.</p><p>The key idea is calibration: the match between how sure you feel and how often you are actually right. Overconfidence means calibration is off in the direction of too much certainty.</p>"
+  },
+  {
+   "tag": "Key study",
+   "h": "Drivers, students and the better-than-average effect",
+   "b": "<p>In 1981, Ola Svenson published \"Are We All Less Risky and More Skillful than Our Fellow Drivers?\" in the journal <i>Acta Psychologica</i>. He asked students in the United States and in Sweden to rate how safe and skilful they were as drivers, compared with other drivers.</p><p>The large majority, around 80 per cent in both countries, placed themselves in the safer half of drivers. Only a small minority put themselves below the middle. Since roughly half of any group must be below the median, many of these ratings were wrong.</p><p>This pattern is called the <b>better-than-average effect</b>. It appears for traits such as driving, leadership, health and sense of humour. It is strongest when a task feels familiar and under the person's control, and it is one of the most widely reproduced findings in social psychology. Ask someone how they compare, and the answer usually flatters them.</p>"
+  },
+  {
+   "tag": "Key study",
+   "h": "Calibration: how often are you right?",
+   "b": "<p>Calibration is tested by asking people for answers and for how confident they are. A well-calibrated person who says they are 90 per cent sure should be right about nine times in ten. Researchers such as Sarah Lichtenstein, Baruch Fischhoff and Lawrence Phillips reviewed this work in 1982, in a chapter in the book <i>Judgment under Uncertainty</i>, edited by Kahneman, Slovic and Tversky.</p><p>Their review found that people were often overprecise. When asked for ranges that should contain the true answer with 98 per cent confidence, people's ranges caught the truth far less often. In several classic studies the hit rate was closer to 60 per cent. People set their ranges too narrow.</p><p>The good news is that calibration can improve. Feedback on past accuracy, practice with many questions and training all help. The bad news is that these methods reduce overconfidence without always removing it. Feeling sure remains a poor guide to being right, unless you check.</p>"
+  },
+  {
+   "tag": "Key study",
+   "h": "Unskilled and unaware of it",
+   "b": "<p>In 1999, David Dunning and Justin Kruger published \"Unskilled and Unaware of It\" in the <i>Journal of Personality and Social Psychology</i>. They gave university students tests of logical reasoning, grammar and humour. After each test, students estimated their own score and how they ranked among the group.</p><p>The results showed a clear pattern. Students in the bottom quartile of scores, the lowest quarter, estimated their performance well above average. They were far from accurate about their own rank. Students at the top estimated their rank a little low. The top performers were more accurate, though not perfect.</p><p>Dunning and Kruger argued that the same skills needed to produce a good answer are often the skills needed to judge whether an answer is good. People who lack the skill may therefore also lack the means to notice their own errors. This explanation is the core of the Dunning-Kruger effect.</p>"
+  },
+  {
+   "tag": "Key idea",
+   "h": "Why judging skill is itself a skill",
+   "b": "<p>Psychologists call the ability to judge your own thinking <b>metacognition</b>, which means thinking about thinking. Dunning later argued, in a 2011 review in <i>Advances in Experimental Social Psychology</i>, that people who are weak at a task may be doubly handicapped. They do poorly, and they also fail to see how poorly they do.</p><p>An everyday example makes the point. A learner who has just started to write grammar rules may feel confident, because they do not yet know the many exceptions. An expert knows the exceptions and feels less sure. Confidence can rise as knowledge falls, at least in the early stages of learning.</p><p>This idea has real appeal. It suggests that some overconfidence is a gap in knowledge, not just vanity. It also suggests that teaching people to judge their work better may be as important as teaching them the work itself.</p>"
+  },
+  {
+   "tag": "Debate",
+   "h": "Debate: is it really a statistical effect?",
+   "b": "<p>In 2002, Joachim Krueger and Ryan Mueller published \"Unskilled, Unaware, or Both?\" in the <i>Journal of Personality and Social Psychology</i>. They argued that much of the Dunning-Kruger pattern can be explained by the better-than-average effect, which affects people at all skill levels. They also pointed to <b>regression to the mean</b>: when scores are noisy, extreme low scores tend to move back toward the middle, which can make the bottom group look as if it has overrated itself.</p><p>In 2016, Edward Nuhfer and colleagues showed that random numbers, with no skill behind them, can produce a graph that looks very like the famous Dunning-Kruger chart. In 2020, Gignac and Zajenkowski made a similar case, arguing that much of the effect is a statistical artefact.</p><p>Dunning and others have replied that the effect survives some tests that avoid these problems. The argument is unfinished, and the honest summary is that the size and cause of the effect are still disputed.</p>"
+  },
+  {
+   "tag": "In real life",
+   "h": "Try it: a quick confidence check",
+   "b": "<p>You can test your own calibration in ten minutes. Write down ten questions you can answer, such as the year a famous event happened or the height of a well-known building. For each one, give a range that you are 90 per cent sure contains the true answer. Keep the range wide enough to feel honest.</p><p>Then look up the answers. If your ranges are right about nine times in ten, you are well calibrated. If they are right only four or five times, your ranges are too narrow, which is the overprecision pattern from this lesson.</p><p>Use the same check before real decisions. Before a project deadline, write down your estimate with a range. Afterwards, compare it with what happened. Over time you will learn where your confidence runs ahead of your evidence, and you can adjust.</p>"
+  },
+  {
+   "tag": "Go deeper",
+   "h": "Designing the 1999 test of self-assessment",
+   "b": "<p>The 1999 Dunning and Kruger study is a good example of a clever design. Its key move was to ask the same people to do a task and then to judge their own performance, so the researchers could compare each person's estimate with their real result. The tasks were standard skill tests, such as logical reasoning items modelled on a law school admission test, a grammar test, and a test of humour in which students rated how funny jokes were, which was then compared with expert ratings.</p><p>Participants were grouped by actual score into quartiles. For each group the researchers compared the average estimated percentile with the average actual percentile. The gap between them was the core result. In a further experiment, students in the bottom group were given training on the same type of test. They improved their scores and also became better at judging how well they had done.</p><p><b>Limitation.</b> The design relies on measures that are both noisy. When a test and a self-rating are both imperfect, low scorers will tend to look overconfident for purely statistical reasons, and high scorers will look underconfident. Critics argued that the pattern could arise without any special link between skill and self-knowledge. Samples were also small and drawn from university students, so the results may not carry over to other groups or to real tasks outside the lab.</p>"
+  },
+  {
+   "tag": "Recap",
+   "h": "Recap: four things to remember",
+   "b": "<p>Here is what to keep from this lesson.</p><ul><li><b>Three forms:</b> overestimation, overplacement and overprecision (Moore and Healy, 2008).</li><li><b>Better-than-average:</b> most people rate themselves above the middle, as Svenson found in 1981.</li><li><b>Calibration:</b> people's ranges are often too narrow. Feedback helps, but does not always remove the bias.</li><li><b>Dunning-Kruger:</b> the bottom quartile overrated its rank in 1999. The explanation and the size of the effect remain contested.</li></ul><p>Two points are easy to miss. First, overconfidence is common and not only a flaw of fools: experts make it too, and it often shows up most in tasks that feel familiar. Second, the debate about Dunning and Kruger does not mean the basic bias is doubtful. The better-than-average effect and overprecision are better supported than the exact shape of the famous graph.</p><p>When you feel very sure, ask what your track record says, and whether a wider range would be more honest.</p>"
+  },
+  {
+   "tag": "Exam lens",
+   "cls": "exam",
+   "h": "How the exam asks it",
+   "b": "<p><b>Likely questions.</b></p><ol><li>What is overconfidence? Discuss its forms and the evidence for each.</li><li>Critically examine the Dunning-Kruger effect.</li><li>Why is it difficult for people to correct their own errors of judgement?</li></ol><p><b>Answer outlines.</b></p><ol><li>Define overconfidence. Separate overestimation, overplacement and overprecision (Moore and Healy, 2008). Give Svenson (1981) for overplacement and calibration studies (Lichtenstein et al., 1982) for overprecision. Conclude that overconfidence is common across tasks.</li><li>Describe the 1999 study and the pattern it found. Explain metacognition. Then set out the critiques: regression to the mean (Krueger and Mueller, 2002) and the random-data graph (Nuhfer et al., 2016). Give a balanced verdict.</li><li>Cover the limits of feedback and training. Link to the idea that judging skill is itself a skill. Conclude with the value of recording predictions and checking them.</li></ol>"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Consider the following statements:\n1. In Svenson's 1981 study, most drivers placed themselves in the safer half.\n2. In the 1999 Dunning and Kruger study, the bottom quartile estimated its rank accurately.\nWhich of the statements given above is/are correct?",
+   "o": [
+    "1 only",
+    "2 only",
+    "1 and 2 only",
+    "Neither 1 nor 2"
+   ],
+   "a": 0,
+   "w": "1 is true: around 80 per cent placed themselves in the safer half. 2 is false: the bottom quartile estimated its rank well above average."
+  },
+  {
+   "q": "Consider the following statements:\n1. Overprecision means setting ranges that are too narrow for one's real knowledge.\n2. Dunning and Kruger's 1999 study found that the lowest scorers estimated their rank accurately.\n3. Random numbers can produce a graph that looks like the Dunning-Kruger pattern.\nHow many of the statements given above are correct?",
+   "o": [
+    "All three",
+    "Only two",
+    "Only one",
+    "None"
+   ],
+   "a": 1,
+   "w": "1 is true: that is overprecision. 2 is false: the bottom quartile overrated itself. 3 is true, as Nuhfer and colleagues showed in 2016. Two are correct."
+  },
+  {
+   "q": "Consider the following pairs:\n1. Svenson (1981): drivers rating their own safety\n2. Krueger and Mueller (2002): \"Unskilled and Unaware of It\"\n3. Lichtenstein, Fischhoff and Phillips (1982): a review of calibration\nHow many pairs are correctly matched?",
+   "o": [
+    "Only one",
+    "None",
+    "Only two",
+    "All three"
+   ],
+   "a": 2,
+   "w": "1 is correct. 2 is wrong: that title belongs to Dunning and Kruger (1999), and Krueger and Mueller (2002) wrote a critique. 3 is correct. Two are correct."
+  },
+  {
+   "q": "Consider the following statements:\nStatement-I: Most people rate their own driving as safer than average.\nStatement-II: Feedback about past accuracy always removes overconfidence.\nWhich one of the following is correct in respect of the above statements?",
+   "o": [
+    "Both Statement-I and Statement-II are individually true and Statement-II is the correct explanation of Statement-I",
+    "Statement-I is false but Statement-II is true",
+    "Both Statement-I and Statement-II are individually true but Statement-II is not the correct explanation of Statement-I",
+    "Statement-I is true but Statement-II is false"
+   ],
+   "a": 3,
+   "w": "Statement-I is true: the better-than-average effect. Statement-II is false: feedback and training help, but do not always remove overconfidence."
+  },
+  {
+   "q": "Which one of the following is NOT one of the three forms of overconfidence described in this lesson?",
+   "o": [
+    "Overgeneralisation",
+    "Overestimation",
+    "Overplacement",
+    "Overprecision"
+   ],
+   "a": 0,
+   "w": "Moore and Healy's three forms are overestimation, overplacement and overprecision. Overgeneralisation is not among them."
+  },
+  {
+   "q": "In Svenson's 1981 study, how did most drivers rate themselves?",
+   "o": [
+    "As less safe than average",
+    "As about average",
+    "As safer than average",
+    "They refused to answer"
+   ],
+   "a": 2,
+   "w": "Around 80 per cent placed themselves in the safer half of drivers, which is the better-than-average effect."
+  },
+  {
+   "q": "Who published \"Unskilled and Unaware of It\" in 1999?",
+   "o": [
+    "Svenson and Lichtenstein",
+    "Dunning and Kruger",
+    "Moore and Healy",
+    "Krueger and Mueller"
+   ],
+   "a": 1,
+   "w": "David Dunning and Justin Kruger published the 1999 paper. Krueger and Mueller's 2002 paper was a critique of it."
+  },
+  {
+   "q": "In the 1999 study, what did the bottom quartile of performers tend to do?",
+   "o": [
+    "Estimated their rank too low",
+    "Estimated their rank accurately",
+    "Refused to estimate their rank",
+    "Estimated their rank well above average"
+   ],
+   "a": 3,
+   "w": "The lowest quarter estimated its performance well above average, though its actual scores were low."
+  },
+  {
+   "q": "What is calibration?",
+   "o": [
+    "Matching stated confidence to actual accuracy",
+    "Buying and selling probabilities",
+    "Scoring tests quickly",
+    "Averaging several guesses"
+   ],
+   "a": 0,
+   "w": "A calibrated person who is 90 per cent sure should be right about nine times in ten."
+  },
+  {
+   "q": "Which researchers showed in 2016 that random numbers can produce a Dunning-Kruger-like graph?",
+   "o": [
+    "Svenson",
+    "Ariely and colleagues",
+    "Nuhfer and colleagues",
+    "Moore and Healy"
+   ],
+   "a": 2,
+   "w": "Nuhfer and colleagues (2016) showed that random data, with no skill behind it, can produce a similar graph."
+  }
+ ],
+ "sources": [
+  "Moore, D. A. and Healy, P. J. (2008) 'The Trouble with Overconfidence', Psychological Review",
+  "Svenson, O. (1981) 'Are We All Less Risky and More Skillful Than Our Fellow Drivers?', Acta Psychologica",
+  "Lichtenstein, S., Fischhoff, B. and Phillips, L. D. (1982) 'Calibration of Probabilities: The State of the Art to 1980', in Kahneman, Slovic and Tversky (eds), Judgment under Uncertainty",
+  "Dunning, D. and Kruger, J. (1999) 'Unskilled and Unaware of It', Journal of Personality and Social Psychology",
+  "Krueger, J. and Mueller, R. A. (2002) 'Unskilled, Unaware, or Both? The Better-Than-Average Heuristic and Statistical Regression Predict Errors in Estimates of Own Performance', Journal of Personality and Social Psychology",
+  "Dunning, D. (2011) 'The Dunning-Kruger Effect: On Being Ignorant of One's Own Ignorance', Advances in Experimental Social Psychology",
+  "Nuhfer, E. et al. (2016) 'Random Number Simulations Reveal How Random Noise Affects the Measurements and Graphical Portrayals of Self-Assessed Competency', Numeracy",
+  "Gignac, G. E. and Zajenkowski, M. (2020) 'The Dunning-Kruger Effect Is (Mostly) a Statistical Artefact', Intelligence"
+ ],
+ "verified": "2026-12-11"
+}

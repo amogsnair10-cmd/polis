@@ -1,0 +1,202 @@
+{
+ "id": "7-1-2",
+ "title": "Nudges and Choice Architecture",
+ "emoji": "👉",
+ "cards": [
+  {
+   "tag": "Why this matters",
+   "h": "Someone always designs the choice",
+   "b": "<p>Every choice you make is set up by someone. The pension plan you join automatically, the box ticked by default on a form, the order of items on a menu, the number of options on a shelf: each was arranged by a person or a system. Nothing is neutral. Even leaving the default alone is a choice that someone else shaped.</p><p>Because the setup shapes what people do, it can be used to help. A good design can lead people to save for retirement, eat more vegetables or sign up for organ donation, without taking away their options. The same design can also work against people, for example by making cancellation hard. This lesson looks at the idea of nudging, the evidence behind it, and the arguments about whether it works and whether it is fair.</p>"
+  },
+  {
+   "tag": "Core idea",
+   "h": "Choice architecture and the nudge",
+   "b": "<p>Richard Thaler and Cass Sunstein gave the name <b>choice architecture</b> to the way options are presented. In their 2008 book <i>Nudge: Improving Decisions About Health, Wealth, and Happiness</i>, they defined a nudge as any aspect of the choice architecture that alters people's behaviour in a predictable way, without forbidding any options or significantly changing their economic incentives.</p><p>That definition has three parts. A nudge keeps every option open. It does not make things much more expensive, and it does not use a fine or a subsidy as the main tool. A default, a label, a reminder or the order of a list can all count.</p><p>An academic version of the idea came earlier, in Thaler and Sunstein's 2003 article \"Libertarian Paternalism\" in the <i>American Economic Review</i>. The phrase was meant to describe a way of helping people choose better while leaving their freedom to choose intact.</p>"
+  },
+  {
+   "tag": "Key study",
+   "h": "Automatic enrolment in a pension plan",
+   "b": "<p>In 2001, Brigitte Madrian and Dennis Shea published \"The Power of Suggestion: Inertia in 401(k) Participation and Savings Behavior\" in the <i>Quarterly Journal of Economics</i>. They studied a large US company that changed how new employees joined its retirement savings plan. Before the change, new staff had to sign up. After it, they were enrolled automatically unless they opted out.</p><p>The effect was large. Participation among new employees rose from roughly 37 per cent under the old opt-in system to around 86 per cent under automatic enrolment. Nobody was forced to save. Staff could still leave the plan or change their contribution. Most did neither.</p><p>The result shows that the default is often the choice people end up with. It also shows that saving behaviour is strongly shaped by the starting position, not only by how people feel about saving.</p>"
+  },
+  {
+   "tag": "Key idea",
+   "h": "Why defaults are so powerful",
+   "b": "<p>Defaults work for several reasons, and psychologists do not agree on which is the most important. One reason is inertia: changing a setting takes effort, time and attention, and many people do not bother. A second reason is endorsement: people may assume the default is the recommended choice, especially when it comes from an employer, a government or a doctor.</p><p>A third reason links to the previous lesson. Moving away from the default can feel like a loss. If the box is already ticked, unticking it feels like giving something up. Loss aversion makes that step feel more costly than the same step would feel if the box were empty. The reference point, as the theory of the last lesson would predict, is the status quo.</p><p>Defaults also reduce the need to decide at all. For many people, the choice is simply not worth the thought. That is useful when the default is good, and a problem when the default serves someone else.</p>"
+  },
+  {
+   "tag": "Key study",
+   "h": "Presumed consent for organ donation",
+   "b": "<p>In 2003, Eric Johnson and Daniel Goldstein published \"Do Defaults Save Lives?\" in <i>Science</i>. They compared organ donation consent rates across European countries that used different systems. Some countries used opt-in: a person had to actively register to donate. Others used opt-out, or presumed consent: a person was a donor unless they registered a refusal.</p><p>The gap was striking. In Austria, which used presumed consent, almost all residents were recorded as donors. In Germany, which used an opt-in system at the time, only about 12 per cent were. Countries with a similar level of wealth could show very different rates, depending only on which default they used.</p><p>The authors argued that the default itself, not only attitudes to donation, explained much of the difference. Where people had to act to donate, far fewer did, even though the act itself was simple.</p>"
+  },
+  {
+   "tag": "Key idea",
+   "h": "A nudge that helps saving: Save More Tomorrow",
+   "b": "<p>Richard Thaler and Shlomo Benartzi designed a plan called <b>Save More Tomorrow</b>, which they described in a 2004 article in the <i>Journal of Political Economy</i>. Employees agreed, in advance, to direct part of any future pay rise into savings. The first increase took effect only after their next raise, so no take-home pay was lost at the time of signing.</p><p>The plan was tested at a mid-sized US company. Participants stayed in the plan and the contribution rate rose step by step over the following years. Average savings rose from a few per cent of pay to more than 10 per cent, and most participants stayed in the plan rather than opting out.</p><p>The design uses several ideas together. It avoids the sting of an immediate loss, it turns the rise into a default, and it ties saving to a natural moment such as a pay rise. The lesson is that a nudge can be built around how people actually think.</p>"
+  },
+  {
+   "tag": "Key study",
+   "h": "Too many jams: choice overload",
+   "b": "<p>In 2000, Sheena Iyengar and Mark Lepper published \"When Choice Is Demotivating\" in the <i>Journal of Personality and Social Psychology</i>. Their study used a tasting table in an upscale grocery store. Shoppers could sample jams. On one day the table showed 24 varieties of jam. On another day it showed six.</p><p>The large display attracted more visitors. Around 60 per cent of people stopped at the 24-jar table, against about 40 per cent at the six-jar table. But the smaller display sold more. About 30 per cent of those who stopped at the six-jar table bought a jam, compared with about 3 per cent at the larger table.</p><p>The authors concluded that too many options can make choosing harder and less satisfying, so people buy less. This is <b>choice overload</b>. It has become one of the most cited ideas in behavioural science, and it is often used to justify simpler menus and shorter lists.</p>"
+  },
+  {
+   "tag": "Debate",
+   "h": "Debate: does choice overload hold up?",
+   "b": "<p>The choice overload effect has been questioned. In 2010, Rainer Scheibehenne, Benjamin Greifeneder and Peter Todd published a meta-analysis in the <i>Journal of Consumer Research</i>. They combined many studies of choice set size and found that the average effect was close to zero, and that results varied widely between studies.</p><p>Their analysis suggests that more choice is not always worse. It depends on the task, how complex the options are, how much a person already knows, and whether they have a clear preference. A large menu may cause trouble for someone who cannot tell the options apart, and be welcome to someone who knows what they want.</p><p>The best reading is cautious. Simpler choices are sometimes better, but the size of the effect is uncertain, and the original jam result should not be treated as a universal law.</p>"
+  },
+  {
+   "tag": "Debate",
+   "h": "Debate: how big are nudge effects?",
+   "b": "<p>Nudges became popular quickly, and some of their early results were striking. Later reviews have been more sober. Publication bias is a central worry: studies with large, exciting results are more likely to be published, so the published record can overstate the true effect.</p><p>In 2022, Mertens and colleagues published a meta-analysis in <i>PNAS</i> of many choice architecture interventions. They found a real effect overall, but a smaller one once publication bias was considered. In the same year, Maier and colleagues, also in <i>PNAS</i>, argued that once publication bias was corrected, they found little or no evidence that nudges had an effect across the studies they examined.</p><p>The two reviews disagree on how much remains. Both suggest that many published effects are smaller than headlines suggest. Defaults and pension enrolment have the strongest support, while many smaller nudges need more testing.</p>"
+  },
+  {
+   "tag": "Debate",
+   "h": "Debate: is nudging fair?",
+   "b": "<p>Nudging raises ethical questions. Thaler and Sunstein argued for \"libertarian paternalism\": the idea that a designer may steer people toward choices that are good for them, as long as the options remain open and people can easily opt out. The defence is that someone has to set the default, so it is better to set a good one.</p><p>Critics ask who decides what counts as good for people. A default that suits one group may harm another. Nudges can also be used to sell products or to keep people spending, and a hidden default that is hard to change can become a trap. Some writers call this \"sludge\": friction that makes a useful action harder.</p><p>Most people accept nudges that are transparent, reversible and aimed at ends they would endorse. The harder cases involve secret manipulation, or nudges that serve the designer rather than the chooser.</p>"
+  },
+  {
+   "tag": "In real life",
+   "h": "Try it: change one default",
+   "b": "<p>Find one default in your own life and test it. Look at your phone's settings, a subscription you pay for, or a pension or savings option at work. Ask who set the default and whether it serves you. If it does not, change it. Many devices and services let you do this in a few minutes.</p><p>Then try a small nudge on yourself. Set up an automatic transfer to a savings account on the day you are paid. Put a reminder on your phone at the time you normally snack. Remove a shortcut app from your home screen. Notice how much easier the good option becomes once the default changes.</p><p>Finally, check the other direction. Is there a setup that makes it hard to leave a service, cancel a payment or switch off a notification? That is sludge. You can name it, and you can refuse to put up with it.</p>"
+  },
+  {
+   "tag": "Go deeper",
+   "h": "Designing the pension default study",
+   "b": "<p>The 2001 study by Madrian and Shea is a natural experiment. The researchers did not assign people to groups at random. Instead, they used a real change in one company's enrolment rule and compared new hires who joined before the change with new hires who joined after it. The company's records gave them the data on who participated, how much they saved and which funds they chose. Because the change applied to newcomers, they could compare groups that were similar in most other ways.</p><p>The design also looked at the default contribution rate. Employees who were automatically enrolled were placed into a plan at a set starting rate of salary, and many kept that rate for a long time. The researchers were able to show that people's savings behaviour followed the default, not only their stated intentions.</p><p><b>Limitation.</b> The study used one company, so the results may not carry over to other firms, workforces or countries. Because the change happened at one time, other events, such as changes in the economy or in staff, could have affected the comparison, although the authors tried to control for them. The default also carried a signal: employees may have read the starting rate as the company's advice, which is a different effect from simple inertia. The study shows the power of the default, but not exactly why it works.</p>"
+  },
+  {
+   "tag": "Recap",
+   "h": "Recap: four things to remember",
+   "b": "<p>Here is what to keep from this lesson.</p><ul><li><b>Choice architecture:</b> every choice is set up by someone, and a nudge alters behaviour without removing options (Thaler and Sunstein, 2008).</li><li><b>Defaults:</b> automatic enrolment raised pension participation from roughly 37 per cent to around 86 per cent (Madrian and Shea, 2001).</li><li><b>Presumed consent:</b> opt-out systems produced far higher organ donation consent than opt-in systems (Johnson and Goldstein, 2003).</li><li><b>Limits:</b> choice overload is less consistent than first reported (Scheibehenne and colleagues, 2010), and publication bias may inflate nudge effects (Mertens and Maier, both 2022).</li></ul><p>Nudges are not magic, and their effects vary, but the basic lesson is useful. A default is a design choice, not a neutral fact. When you design a choice, or meet one, ask who set the default, whether the options are too many, and whether a good option is easy to pick.</p>"
+  },
+  {
+   "tag": "Exam lens",
+   "cls": "exam",
+   "h": "How the exam asks it",
+   "b": "<p><b>Likely questions.</b></p><ol><li>What is a nudge? Discuss its ethical limits with reference to libertarian paternalism.</li><li>Why do defaults have such a strong effect on choice? Illustrate with an example.</li><li>Is more choice always better? Comment with reference to the evidence.</li></ol><p><b>Answer outlines.</b></p><ol><li>Define a nudge (Thaler and Sunstein, 2008). Set out the three parts of the definition. Describe libertarian paternalism (2003). Discuss transparency, reversibility and the risk of manipulation.</li><li>Explain inertia, endorsement and loss aversion. Use automatic enrolment (Madrian and Shea, 2001) or presumed consent (Johnson and Goldstein, 2003). Conclude that defaults shape behaviour but do not explain every case.</li><li>Describe choice overload (Iyengar and Lepper, 2000). Then the meta-analysis evidence of Scheibehenne and colleagues (2010). Conclude that the effect depends on the task and the chooser.</li></ol>"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Consider the following statements:\n1. Thaler and Sunstein define a nudge as a rule that forbids some options.\n2. Madrian and Shea's 2001 study looked at a company that moved to automatic enrolment in its pension plan.\nWhich of the statements given above is/are correct?",
+   "o": [
+    "1 and 2 only",
+    "1 only",
+    "Neither 1 nor 2",
+    "2 only"
+   ],
+   "a": 3,
+   "w": "1 is false: a nudge keeps every option open. 2 is true: the company switched new hires to automatic enrolment."
+  },
+  {
+   "q": "Consider the following statements:\n1. A nudge, by definition, changes economic incentives significantly.\n2. Iyengar and Lepper found that the 24-jar table led to more jam purchases than the six-jar table.\n3. A default setting can change the choices people make.\nHow many of the statements given above are correct?",
+   "o": [
+    "None",
+    "All three",
+    "Only one",
+    "Only two"
+   ],
+   "a": 2,
+   "w": "1 is false: nudges do not significantly change economic incentives. 2 is false: about 30 per cent bought from the six-jar table against about 3 per cent from the larger one. 3 is true. Only one is correct."
+  },
+  {
+   "q": "Consider the following pairs:\n1. Thaler and Benartzi (2004): Save More Tomorrow\n2. Johnson and Goldstein (2003): \"Do Defaults Save Lives?\"\n3. Madrian and Shea (2001): the jam tasting study of choice overload\nHow many pairs are correctly matched?",
+   "o": [
+    "Only two",
+    "All three",
+    "Only one",
+    "None"
+   ],
+   "a": 0,
+   "w": "1 is correct. 2 is correct. 3 is wrong: the jam study is Iyengar and Lepper (2000), and Madrian and Shea studied pension enrolment. Two are correct."
+  },
+  {
+   "q": "Consider the following statements:\nStatement-I: Nudge effects in the published literature are often larger than the true effects.\nStatement-II: Publication bias means that studies with large, exciting results are more likely to appear in print.\nWhich one of the following is correct in respect of the above statements?",
+   "o": [
+    "Statement-I is true but Statement-II is false",
+    "Both Statement-I and Statement-II are individually true but Statement-II is not the correct explanation of Statement-I",
+    "Both Statement-I and Statement-II are individually true and Statement-II is the correct explanation of Statement-I",
+    "Statement-I is false but Statement-II is true"
+   ],
+   "a": 2,
+   "w": "Statement-I is true: the published record can overstate effects. Statement-II is true and explains it: large, exciting results are more likely to be published."
+  },
+  {
+   "q": "Which one of the following is NOT an example of a default effect described in this lesson?",
+   "o": [
+    "Automatic enrolment in a company pension plan",
+    "Presumed consent for organ donation",
+    "A savings rate that rises automatically with each pay increase",
+    "Six jams on the tasting table instead of 24"
+   ],
+   "a": 3,
+   "w": "The first three are defaults: each sets the starting position people end up with. Six jams is a change in the number of options, which is choice overload."
+  },
+  {
+   "q": "What term did Thaler and Sunstein's 2008 book use for a small push that keeps options open?",
+   "o": [
+    "Shove",
+    "Nudge",
+    "Prime",
+    "Anchor"
+   ],
+   "a": 1,
+   "w": "The 2008 book Nudge defines a nudge as a change to choice architecture that keeps every option open."
+  },
+  {
+   "q": "How many jams did the larger tasting display in Iyengar and Lepper's study show?",
+   "o": [
+    "6",
+    "24",
+    "60",
+    "3"
+   ],
+   "a": 1,
+   "w": "The larger display showed 24 jams, and the smaller one showed six. Fewer people bought from the larger display."
+  },
+  {
+   "q": "Roughly what share of residents in Austria, which used presumed consent, were recorded as organ donors in Johnson and Goldstein's comparison?",
+   "o": [
+    "About 12 per cent",
+    "About 25 per cent",
+    "About 50 per cent",
+    "Close to 100 per cent"
+   ],
+   "a": 3,
+   "w": "Austria, with presumed consent, recorded almost all residents as donors. Germany, with opt-in, recorded about 12 per cent."
+  },
+  {
+   "q": "In Madrian and Shea's study, what did automatic enrolment do to participation among new employees?",
+   "o": [
+    "It fell sharply",
+    "It stayed at about 37 per cent",
+    "It rose sharply",
+    "It reached 100 per cent"
+   ],
+   "a": 2,
+   "w": "Participation rose from roughly 37 per cent under opt-in to around 86 per cent under automatic enrolment."
+  },
+  {
+   "q": "Which 2022 meta-analysis in PNAS argued that little or no nudge effect remained once publication bias was corrected?",
+   "o": [
+    "Scheibehenne and colleagues",
+    "Maier and colleagues",
+    "Thaler and Benartzi",
+    "Johnson and Goldstein"
+   ],
+   "a": 1,
+   "w": "Maier and colleagues (2022) argued that, after correcting for publication bias, little or no evidence of nudge effects remained across the studies they examined."
+  }
+ ],
+ "sources": [
+  "Thaler, R. H. and Sunstein, C. R. (2008) Nudge: Improving Decisions About Health, Wealth, and Happiness",
+  "Thaler, R. H. and Sunstein, C. R. (2003) 'Libertarian Paternalism', American Economic Review",
+  "Madrian, B. C. and Shea, D. F. (2001) 'The Power of Suggestion: Inertia in 401(k) Participation and Savings Behavior', Quarterly Journal of Economics",
+  "Johnson, E. J. and Goldstein, D. (2003) 'Do Defaults Save Lives?', Science",
+  "Thaler, R. H. and Benartzi, S. (2004) 'Save More Tomorrow: Using Behavioral Economics to Increase Employee Saving', Journal of Political Economy",
+  "Iyengar, S. S. and Lepper, M. R. (2000) 'When Choice Is Demotivating: Can One Desire Too Much of a Good Thing?', Journal of Personality and Social Psychology",
+  "Scheibehenne, B., Greifeneder, R. and Todd, P. M. (2010) 'Can There Ever Be Too Many Options? A Meta-Analytic Review of Choice Overload', Journal of Consumer Research",
+  "Mertens, S. et al. (2022) 'The Effectiveness of Nudging: A Meta-Analysis of Choice Architecture Interventions Across Behavioral Domains', PNAS",
+  "Maier, M. et al. (2022) 'No Evidence for Nudging After Adjusting for Publication Bias', PNAS"
+ ],
+ "verified": "2026-12-11"
+}

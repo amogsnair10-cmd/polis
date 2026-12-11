@@ -1,0 +1,191 @@
+{
+ "id": "8-0-0",
+ "title": "What IQ Tests Measure",
+ "emoji": "📏",
+ "cards": [
+  {
+   "tag": "Why this matters",
+   "h": "A single number that shapes lives",
+   "b": "<p>An IQ score is one of the best-known numbers in psychology. It appears in school admissions, in some job selection, in court cases and in newspaper debates about who is clever and why. Many people hear a number like 130 and assume it describes a fixed, complete measure of a person's mind. That assumption is where most of the trouble starts.</p><p>An IQ test is a tool. Like any tool, it is useful for some jobs and poor for others. It can predict certain outcomes well, but it does not measure everything that matters, and it does not explain why a score is what it is. To use the number sensibly, you need to know what it is built from, where it came from and what it cannot tell you.</p><p>This lesson covers what intelligence tests measure, the history behind the first scales, and the evidence about how well the scores predict real outcomes.</p>"
+  },
+  {
+   "tag": "Core idea",
+   "h": "What a test actually samples",
+   "b": "<p>An intelligence test is a set of tasks chosen to sample reasoning and problem-solving. Most modern tests include several kinds of item. Some ask about words and general knowledge. Some ask the test taker to see patterns in shapes or to complete matrices. Some measure working memory, such as repeating digits in reverse. Some measure speed of processing, such as matching symbols under time pressure.</p><p>The score is a summary of performance across these tasks, compared with a reference group of the same age. It is not a direct reading of a brain property. Two people can reach the same total by doing well on different tasks, which is one reason why the single number hides a lot.</p><p>Tests are designed to be reliable, meaning they give similar results when repeated, and to be standardised, meaning they are given the same way to a large reference sample. Those are real achievements. They do not, on their own, prove that the test measures a single underlying ability.</p>"
+  },
+  {
+   "tag": "Key study",
+   "h": "Binet's scale for schoolchildren",
+   "b": "<p>In 1905, Alfred Binet and Théodore Simon published a new kind of test in France, in the journal <i>L'Année Psychologique</i>. The French government had asked for a way to identify children who needed extra help in school. Binet and Simon built a set of about thirty tasks, arranged roughly from easy to hard, such as following a simple instruction, naming objects and completing sentences.</p><p>A child's performance was compared with what was typical for each age. If a child managed the tasks that most children of seven could do, but not those of eight, their result was described in terms of a <b>mental age</b> of about seven. The method was practical and it worked for its purpose.</p><p>Binet himself was cautious. He warned that the scale measured a current level of school-related skill, which could be improved by good teaching. He did not think it captured a fixed, innate intelligence that could be ranked for all purposes. His warning is often forgotten in later debates.</p>"
+  },
+  {
+   "tag": "Key idea",
+   "h": "From mental age to the IQ score",
+   "b": "<p>In 1912, the German psychologist William Stern proposed dividing mental age by chronological age and multiplying by 100. The result was called the intelligence quotient, or IQ. A ten-year-old with a mental age of twelve had an IQ of 120. The ratio worked for children, but it broke down for adults, whose mental age stops rising.</p><p>Lewis Terman at Stanford adapted Binet's scale for American use in 1916, creating the Stanford-Binet test. Later, David Wechsler developed adult scales, beginning with the Wechsler-Bellevue scale in 1939. Wechsler used a <b>deviation IQ</b> instead of the ratio. Scores are compared with others of the same age, and the average is set at 100, with a standard deviation of 15.</p><p>Modern tests such as the Wechsler scales report several index scores, such as verbal comprehension and working memory, as well as a full-scale score. The full-scale number is the one most often quoted.</p>"
+  },
+  {
+   "tag": "Key study",
+   "h": "The Flynn effect",
+   "b": "<p>In 1984, James Flynn published \"The Mean IQ of Americans: Massive Gains 1932 to 1978\" in <i>Psychological Bulletin</i>. He compared the performance of Americans on several tests over time. The newer test-takers scored much higher than the earlier ones, on the same norms. The average gain was about 3 points per decade.</p><p>Flynn found similar gains in many other countries. Since the tests are normed to a fixed average of 100, a steady rise means that the reference group has changed. Scores are relative, so a rise cannot be explained only by better genes in a few years. It points to changes in schooling, nutrition, health and the kinds of problems people meet in daily life.</p><p>In some countries, the gains have slowed or even reversed in recent cohorts. A 2018 study by Bratsberg and Rogeberg, in <i>PNAS</i>, reported such a reversal in Norway. The pattern shows that environment matters for scores, and that trends can change.</p>"
+  },
+  {
+   "tag": "Key study",
+   "h": "Do scores predict real outcomes?",
+   "b": "<p>Intelligence tests have one strength that is hard to dispute: they predict certain outcomes. Frank Schmidt and John Hunter published a major review in 1998 in <i>Psychological Bulletin</i>. They combined findings from many studies of employee selection and concluded that general mental ability was among the better single predictors of job performance across many kinds of work.</p><p>Scores also predict school results. Students with higher scores tend to do better in exams, to stay longer in education and to learn new material more quickly. The relationship is far from perfect. Motivation, health, schooling and luck all matter, and many people with average scores do very well.</p><p>Prediction is not the same as explanation. A test can predict job performance without showing what causes it. Good scientists keep the two claims apart, and so should readers of test results.</p>"
+  },
+  {
+   "tag": "Debate",
+   "h": "Debate: culture, schooling and fairness",
+   "b": "<p>Critics have long argued that tests reflect the culture and schooling of the people who write them. Items that depend on vocabulary, familiar problem types or test-taking habits can favour some groups over others. Test anxiety and unfamiliarity with the test format can also lower scores without reducing real ability.</p><p>These criticisms have led to better test design, with more care over translation, norming and item bias. Still, the basic point stands. A score depends on the test, the person and the conditions. Scores from different groups cannot be compared as if the situation were the same for everyone.</p><p>The debate is therefore not only about whether tests work, but about what they are used for, and who bears the cost when a score is used as a gatekeeper.</p>"
+  },
+  {
+   "tag": "Debate",
+   "h": "Debate: the misuse of intelligence testing",
+   "b": "<p>The history of intelligence testing includes serious misuse. In the early twentieth century, scores were used to justify decisions about immigration, sterilisation and the placement of pupils. Some researchers claimed that test differences showed fixed differences between races. These claims were scientifically weak and were used to support harmful policies.</p><p>Stephen Jay Gould's 1981 book <i>The Mismeasure of Man</i> set out these abuses and criticised the idea that intelligence could be reduced to a single number ranked on a single scale. His book is still read, and some of its specific claims have been challenged. Its central warning, that a number can be treated as more precise than it is, is widely accepted.</p><p>The lesson for students is caution. Test scores can be useful when they are used for the purpose they were built for, and read with their limits in view.</p>"
+  },
+  {
+   "tag": "In real life",
+   "h": "Try it: read a score with care",
+   "b": "<p>Suppose you see a score of 115 on a report. Start by asking what test it is and which reference group was used. Then ask whether the score is a full-scale figure or one index, such as working memory. A single subtest can look very different from the total.</p><p>Next, ask about the margin of error. Every test has a measurement error, so a score is better read as a range. A difference of a few points between two scores is usually within the noise of the test. Ask when the test was taken, because the Flynn effect shows that norms change over time.</p><p>Finally, ask what decision the score is being used for. A score that predicts school results well may say little about creativity, motivation or character. The right question is not \"how smart am I?\" but \"what does this test tell me, and what does it leave out?\"</p>"
+  },
+  {
+   "tag": "Go deeper",
+   "h": "Designing the Binet and Simon scale",
+   "b": "<p>The 1905 scale was designed around a practical goal, which shaped its method. Binet and Simon did not start with a theory of intelligence. They started with a question: which children, in a classroom, are falling behind in ways that need help? They collected tasks that teachers and psychologists considered relevant to school life, such as understanding a sentence, copying a figure, or counting coins. They tested children of different ages and then selected tasks that most children at a given age could complete.</p><p>The key design choice was the age norm. Each task was placed at the age where most children passed it. A child's score was then the highest age level they could reliably reach. This made the test easy to score and useful for teachers, but it depended on a sample of Parisian children, which was small and specific to one place and time.</p><p><b>Limitation.</b> The scale had no clear theory of what it measured. Its tasks were chosen for school success, so the test measured a mix of skills, some of them learned. The later American adaptations changed the tasks and the norms. Critics have argued that the early scale's usefulness for schooling says little about innate ability. Binet's own caution about this is a good reminder of what the score can and cannot mean.</p>"
+  },
+  {
+   "tag": "Recap",
+   "h": "Recap: four things to remember",
+   "b": "<p>Here is what to keep from this lesson.</p><ul><li><b>Purpose:</b> Binet and Simon (1905) built a practical school test, and Binet warned against reading it as fixed innate intelligence.</li><li><b>Scores:</b> IQ moved from Stern's ratio (1912) to Wechsler's deviation scale, with an average of 100 and a standard deviation of 15.</li><li><b>Change over time:</b> the Flynn effect (1984) shows gains of about 3 points per decade, which points to environment.</li><li><b>Prediction:</b> scores predict school and job results, but prediction is not explanation (Schmidt and Hunter, 1998).</li></ul><p>Some of the strongest evidence on this topic is also the most modest. Scores predict some outcomes well, change over generations, and depend on the test and the setting. None of that makes the test useless. It makes the test one piece of evidence rather than a final verdict.</p><p>Treat any single score as a range, read it in its context, and ask what decision it is being used for.</p>"
+  },
+  {
+   "tag": "Exam lens",
+   "cls": "exam",
+   "h": "How the exam asks it",
+   "b": "<p><b>Likely questions.</b></p><ol><li>Critically examine the concept of intelligence as measured by IQ tests.</li><li>What is the Flynn effect? What does it imply for the nature versus nurture debate?</li><li>Discuss the uses and limits of intelligence testing in education and employment.</li></ol><p><b>Answer outlines.</b></p><ol><li>Define the test as a sample of tasks. Cover reliability and standardisation. Trace Binet (1905), Stern (1912) and Wechsler (1939). Conclude that the score is useful but not a complete measure of mind.</li><li>Define the effect and give Flynn (1984). Note that norms are relative, so gains point to environment. Mention the reversal reported by Bratsberg and Rogeberg (2018). Conclude that scores are shaped by surroundings.</li><li>Give the predictive value (Schmidt and Hunter, 1998) and its limits. Cover cultural bias, test anxiety and misuse (Gould, 1981). Conclude with careful, purpose-based use.</li></ol>"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Consider the following statements:\n1. Binet and Simon's 1905 scale was designed to help identify children who needed extra help in French schools.\n2. Binet argued that his scale measured a fixed, innate intelligence that could be ranked for all purposes.\nWhich of the statements given above is/are correct?",
+   "o": [
+    "2 only",
+    "Neither 1 nor 2",
+    "1 only",
+    "1 and 2 only"
+   ],
+   "a": 2,
+   "w": "1 is true: the scale was built for school placement. 2 is false: Binet warned that the scale measured a current, school-related level of skill."
+  },
+  {
+   "q": "Consider the following statements:\n1. Stern's 1912 ratio divides mental age by chronological age and multiplies by 100.\n2. Wechsler's deviation IQ sets the average at 50.\n3. Flynn found that average scores rose across decades in many countries.\nHow many of the statements given above are correct?",
+   "o": [
+    "Only one",
+    "Only two",
+    "All three",
+    "None"
+   ],
+   "a": 1,
+   "w": "1 is true: that is Stern's ratio. 2 is false: the average is set at 100. 3 is true: the Flynn effect. Two are correct."
+  },
+  {
+   "q": "Consider the following pairs:\n1. Binet and Simon (1905): a graded scale of school-related tasks\n2. Flynn (1984): the Flynn effect, with gains of about 3 points per decade\n3. Terman (1916): the Wechsler adult scales\nHow many pairs are correctly matched?",
+   "o": [
+    "All three",
+    "None",
+    "Only one",
+    "Only two"
+   ],
+   "a": 3,
+   "w": "1 is correct. 2 is correct. 3 is wrong: Terman adapted Binet's scale in 1916, and Wechsler developed the adult scales from 1939. Two are correct."
+  },
+  {
+   "q": "Consider the following statements:\nStatement-I: Intelligence test scores predict school and job performance to a useful degree.\nStatement-II: Tests sample tasks that reflect skills valued in schooling and work.\nWhich one of the following is correct in respect of the above statements?",
+   "o": [
+    "Both Statement-I and Statement-II are individually true but Statement-II is not the correct explanation of Statement-I",
+    "Statement-I is true but Statement-II is false",
+    "Both Statement-I and Statement-II are individually true and Statement-II is the correct explanation of Statement-I",
+    "Statement-I is false but Statement-II is true"
+   ],
+   "a": 2,
+   "w": "Statement-I is true: Schmidt and Hunter (1998) found general mental ability is among the better predictors. Statement-II is true and explains it: tests sample tasks that overlap with school and work skills."
+  },
+  {
+   "q": "Which one of the following is NOT an IQ scale or method mentioned in this lesson?",
+   "o": [
+    "Stern's mental age ratio",
+    "Wechsler's deviation IQ",
+    "Binet's graded school scale",
+    "Spearman's tetrad difference test"
+   ],
+   "a": 3,
+   "w": "The first three are IQ scales or scoring methods described in this lesson. Spearman's tetrad difference is a factor-analysis test, not an IQ scale."
+  },
+  {
+   "q": "Who worked with Théodore Simon to create the first practical intelligence scale in 1905?",
+   "o": [
+    "Lewis Terman",
+    "Alfred Binet",
+    "David Wechsler",
+    "James Flynn"
+   ],
+   "a": 1,
+   "w": "Alfred Binet and Théodore Simon published the 1905 scale for French schoolchildren."
+  },
+  {
+   "q": "Which book by Stephen Jay Gould criticised the misuse of intelligence testing?",
+   "o": [
+    "The Bell Curve",
+    "Frames of Mind",
+    "The Mismeasure of Man",
+    "Thinking, Fast and Slow"
+   ],
+   "a": 2,
+   "w": "Gould's 1981 book The Mismeasure of Man set out the abuses of intelligence testing and criticised reducing intelligence to one number."
+  },
+  {
+   "q": "By roughly how many points per decade did average scores rise in the Flynn effect?",
+   "o": [
+    "About 3",
+    "About 15",
+    "About 0.3",
+    "About 30"
+   ],
+   "a": 0,
+   "w": "Flynn's 1984 study found an average gain of about 3 points per decade, which points to environmental change."
+  },
+  {
+   "q": "What is the average score set at in Wechsler's deviation IQ?",
+   "o": [
+    "50",
+    "100",
+    "70",
+    "120"
+   ],
+   "a": 1,
+   "w": "Wechsler's deviation IQ compares scores with same-age peers and sets the average at 100, with a standard deviation of 15."
+  },
+  {
+   "q": "In which journal did James Flynn publish his 1984 paper on massive gains in American IQ?",
+   "o": [
+    "Science",
+    "Nature",
+    "Journal of Personality and Social Psychology",
+    "Psychological Bulletin"
+   ],
+   "a": 3,
+   "w": "Flynn's 1984 paper on American IQ gains from 1932 to 1978 appeared in Psychological Bulletin."
+  }
+ ],
+ "sources": [
+  "Binet, A. and Simon, T. (1905) 'Méthodes nouvelles pour le diagnostic du niveau intellectuel des anormaux', L'Année Psychologique",
+  "Stern, W. (1912) Die psychologischen Methoden der Intelligenzprüfung",
+  "Terman, L. M. (1916) The Measurement of Intelligence",
+  "Wechsler, D. (1939) The Measurement of Adult Intelligence",
+  "Flynn, J. R. (1984) 'The Mean IQ of Americans: Massive Gains 1932 to 1978', Psychological Bulletin",
+  "Schmidt, F. L. and Hunter, J. E. (1998) 'The Validity and Utility of Selection Methods in Personnel Psychology', Psychological Bulletin",
+  "Bratsberg, B. and Rogeberg, O. (2018) 'Flynn Effect and Its Reversal Are Both Environmentally Caused', PNAS",
+  "Gould, S. J. (1981) The Mismeasure of Man"
+ ],
+ "verified": "2026-12-11"
+}
