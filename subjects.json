@@ -130,5 +130,15 @@
   "dir": "subjects/anthropology",
   "theme": "ember",
   "foot": ""
+ },
+ {
+  "id": "sociology",
+  "name": "Sociology",
+  "full": "UPSC optional: society, institutions and change (Paper I & II)",
+  "title": "Socius",
+  "motto": "One lesson a day.<br>The whole sociology optional, step by step.",
+  "dir": "subjects/sociology",
+  "theme": "agora",
+  "foot": ""
  }
 ]

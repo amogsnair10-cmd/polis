@@ -16,7 +16,7 @@ Mythology and Comparative Religion, Geology, Brain and Mind. Work across session
 ## Queue (order = build order)
 | # | id | name | kind | syllabus | lessons written |
 |---|----|------|------|----------|-----------------|
-| 1 | sociology | Sociology | UPSC optional | todo | 0 |
+| 1 | sociology | Sociology | UPSC optional | done | 53/53 written, NOT yet web fact-checked |
 | 2 | polity | Indian Polity | UPSC GS-II | todo | 0 |
 | 3 | economy | Indian Economy | UPSC GS-III | todo | 0 |
 | 4 | psychology | Psychology | fun | todo | 0 |
@@ -27,4 +27,5 @@ Mythology and Comparative Religion, Geology, Brain and Mind. Work across session
 | 9 | brain | The Human Brain and Mind | fun | todo | 0 |
 
 ## Done
+- sociology: syllabus + 53 lessons + theme (Socius) written; next step is a web-search fact-check pass (list of unsure facts: Kothari 6% GDP, NHP 2017 2.5%, Article 45 wording, Erikson-Goldthorpe 1992, Crenshaw 1989, Dalit Panthers 1972, BKU 1978, Paper I/II split vs current UPSC syllabus).
 - anthropology (94 lessons, pushed 8b37f6a). Fact-check audit of it was in progress (6 checkers; batch 0 done from memory only).
