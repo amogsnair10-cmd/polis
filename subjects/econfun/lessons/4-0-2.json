@@ -1,0 +1,194 @@
+{
+ "id": "4-0-2",
+ "title": "Auctions and Bidding Strategy",
+ "emoji": "🔨",
+ "cards": [
+  {
+   "tag": "Why this matters",
+   "h": "Why do winners sometimes pay too much?",
+   "b": "<p>Auctions set prices for many things: artwork, flowers, government licences and online ads. Bidding looks simple, since the highest bid wins. Yet the best bidder is not always the one who wins, and some winners regret the price.</p><p>This lesson explains the main auction types and why the rules change what is smart to bid. It shows how a clever rule can make honest bidding the best choice. It also shows how a winner can lose.</p><p>We will look at a Dutch clock, a famous 1961 idea, a problem called the winner’s curse, a debate about which auction earns most, and India’s spectrum sales.</p>"
+  },
+  {
+   "tag": "Core idea",
+   "h": "Four common auction types",
+   "b": "<p>In an <b>English auction</b>, the price rises as bidders call out higher offers, until only one bidder is left. In a <b>Dutch auction</b>, the price starts high and falls until a buyer accepts.</p><p>In a <b>first-price sealed-bid auction</b>, each bidder writes one private bid, and the highest bidder pays that bid. In a <b>second-price sealed-bid auction</b>, the highest bidder still wins, but pays the second-highest bid.</p><p>The format matters. The same item can raise different amounts under different rules, and the best bidding strategy changes with them.</p>"
+  },
+  {
+   "tag": "Key idea",
+   "h": "The Dutch clock in the flower market",
+   "b": "<p>At Aalsmeer, near Amsterdam in the Netherlands, one of the world’s largest flower auctions runs on a descending clock. The clock starts at a high price and ticks down. The first buyer to stop the clock wins the lot at that price.</p><p>This format is fast. Many lots can be sold in a short time, because each sale ends as soon as one buyer responds. A buyer must act as soon as the price reaches their limit, with little time to think.</p><p>The Dutch format shows that speed, not only price, is part of an auction’s design.</p>"
+  },
+  {
+   "tag": "Key idea",
+   "h": "Vickrey: bid what it is worth",
+   "b": "<p>In 1961 the economist William Vickrey published a paper in the <i>Journal of Finance</i> on sealed-bid auctions. He showed that in a second-price sealed-bid auction, the best move is to bid your true value. Bidding more risks winning at a price above your value. Bidding less risks losing an item you would have bought at a fair price.</p><p>Why? Your bid decides whether you win, but the price you pay is set by the second-highest bid. So your own bid cannot lower your price. Honest bidding is therefore a dominant strategy.</p><p>Vickrey shared the 1996 Nobel Memorial Prize in Economic Sciences for his work on incentives under uncertainty. His idea is still used in theory and in some online systems.</p>"
+  },
+  {
+   "tag": "Key idea",
+   "h": "Private values and common values",
+   "b": "<p>Auction items fall into two broad types. With a <b>private value</b>, each bidder knows what the item is worth to them. A painting bought to hang at home is an example. With a <b>common value</b>, the item has one true worth that nobody knows for sure, such as an oil field or a set of mineral rights.</p><p>In common-value auctions, every bidder estimates the same unknown value. Estimates differ, and the highest estimate tends to be the most optimistic. That is the seed of the winner’s curse.</p><p>Knowing which type you face changes what you should bid. In a private-value sale, your own taste matters most. In a common-value sale, you must also think about what the other bidders know.</p>"
+  },
+  {
+   "tag": "Key study",
+   "h": "The winner’s curse in oil bidding",
+   "b": "<p>In 1971 three oil industry researchers, E. C. Capen, R. V. Clapp and W. M. Campbell, published a paper on competitive bidding for drilling rights in high-risk areas. They argued that winning companies often overpaid. Winners were often the bidders who had overestimated the oil in the ground.</p><p>This is the winner’s curse. Winning the auction is itself a signal that your estimate was the highest. If you do not correct for that, you will tend to overpay.</p><p>Careful bidders shade their bids down. They ask not only what the item is worth to them, but what winning would reveal about their own estimate.</p>"
+  },
+  {
+   "tag": "Debate",
+   "h": "Which auction earns the most money?",
+   "b": "<p>A famous result in auction theory, called revenue equivalence, says that under simple assumptions, several standard auction formats can earn the seller the same average amount. If those assumptions hold, the choice of format would not change expected revenue.</p><p>Real markets break those assumptions. Bidders may be cautious about risk, may collude, or may have very different information. Then the format matters, and sellers can gain by choosing carefully.</p><p>Some economists favour English auctions because the price is discovered openly. Others favour second-price rules because they make honest bidding easy. The debate is about which assumptions hold in a given market.</p>"
+  },
+  {
+   "tag": "Critique",
+   "h": "Auctions can be gamed",
+   "b": "<p>Auctions are only as fair as their rules. Bidders can agree in secret to hold back, so that one of them wins cheaply. This is called collusion, and it is often illegal. Sellers can also plant bids through friends, a practice known as shill bidding.</p><p>Online auctions face their own problems. Some sellers use fake accounts, and some buyers snipe, placing a bid in the final seconds to avoid a bidding war. Sites respond with rules, reserve prices and identity checks.</p><p>The lesson for curious readers is that an auction is a game with rules. Good design makes honest play pay and cheating costly.</p>"
+  },
+  {
+   "tag": "Indian angle",
+   "h": "Spectrum auctions in India",
+   "b": "<p>Radio spectrum, the airwaves that mobile phones use, is a scarce public resource. In 2008 India’s government gave many licences on a first-come, first-served basis. A later audit by the Comptroller and Auditor General argued that the government lost large sums this way. The size of the loss estimate was widely reported and later debated.</p><p>From 2010 the government moved to auctions for spectrum. In 2012 the Supreme Court cancelled many of the 2008 licences, which shows how legal and policy questions can run alongside auction design.</p><p>The Indian case shows that the format matters, and that estimates of what a public asset was worth can themselves be disputed. Clear rules and open processes are the best defence.</p>"
+  },
+  {
+   "tag": "In real life",
+   "h": "Bid like a pro online",
+   "b": "<p>Many online sites let you set a maximum bid in advance. This is often called proxy bidding. The system bids for you only as high as needed to stay ahead of rivals, up to the limit you set. Setting a maximum you can afford, before the excitement starts, is a simple way to avoid overpaying.</p><p>The idea is close to second-price logic. You do not need to raise your bid every time someone outbids you. Your best bid is the real amount you would be willing to pay.</p><p>Watch out for emotion. A bidding war can push you past your value. Decide your limit first, then stick to it.</p>"
+  },
+  {
+   "tag": "Go deeper",
+   "h": "Go deeper: auctions for ads and airwaves",
+   "b": "<p>Auction theory has moved from art and flowers to some of the biggest markets in the economy. Many online advertising systems sell space in an auction held in a fraction of a second. Many of these use rules close to second-price logic, where the winner pays just above the next bid, so bidders are encouraged to bid their real value.</p><p>Governments also use auctions. Spectrum licences for mobile networks are often sold this way, and designing these sales is a serious engineering job. Rules must stop one firm from blocking others and must handle many items at once.</p><p>In 2020 the Nobel Memorial Prize in Economic Sciences went to Paul Milgrom and Robert Wilson for improvements to auction theory and new auction formats. Their work helped governments design sales that raise money while keeping markets open.</p><p>The big lesson is that auction design can change outcomes a great deal. A small change in the rules can shift who wins, what they pay and whether the seller is satisfied.</p>"
+  },
+  {
+   "tag": "Recap",
+   "h": "Recap: the main points",
+   "b": "<ul><li>The main formats are English, Dutch, first-price sealed bid and second-price sealed bid.</li><li>In a second-price sealed-bid auction, bidding your true value is the best move.</li><li>Common-value items bring the winner’s curse, where winners tend to overpay.</li><li>Revenue equivalence says many formats earn the same under simple assumptions, but real markets differ.</li><li>Collusion, shill bidding and sniping show that rules matter.</li><li>India’s spectrum history shows why auction design and public accountability matter.</li></ul><p>Auctions reward careful thinking about value, rules and rivals. Know what the item is worth to you before the bidding starts.</p>"
+  },
+  {
+   "tag": "Exam lens",
+   "h": "How this shows up in exams",
+   "b": "<p><b>Likely question 1.</b> “Explain why honest bidding is the best strategy in a second-price sealed-bid auction.”<br>Answer outline: define the format; show that the price depends on the second-highest bid; argue that bidding above or below true value cannot help; note the limits when values are uncertain.</p><p><b>Likely question 2.</b> “What is the winner’s curse? Give an example.”<br>Answer outline: define common-value items; explain that the winner tends to be the most optimistic bidder; use the oil bidding example; describe how careful bidders shade their bids.</p><p><b>Likely question 3.</b> “Does the choice of auction format matter for government revenue?”<br>Answer outline: state revenue equivalence and its assumptions; show how real markets break them; use the spectrum example; conclude with design and transparency.</p>",
+   "cls": "exam"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Consider the following statements:\n1. In a Dutch auction, the price starts high and falls until a buyer accepts.\n2. In a second-price sealed-bid auction, the winner pays their own highest bid.\nWhich of the statements given above is/are correct?",
+   "o": [
+    "1 only",
+    "2 only",
+    "1 and 2 only",
+    "Neither 1 nor 2"
+   ],
+   "a": 0,
+   "w": "1 is true: that is the Dutch clock. 2 is false: the winner pays the second-highest bid, not their own."
+  },
+  {
+   "q": "Consider the following statements:\n1. William Vickrey’s second-price sealed-bid auction gives bidders a reason to bid their true value.\n2. In an English auction, the price falls until a bidder accepts.\n3. The winner’s curse describes winners who overpay when the item’s value is uncertain.\nWhich of the statements given above is/are correct?",
+   "o": [
+    "1 and 2 only",
+    "1 and 3 only",
+    "2 and 3 only",
+    "1, 2 and 3"
+   ],
+   "a": 1,
+   "w": "1 is true: honest bidding is the best move in that format. 2 is false: that describes the Dutch auction; in an English auction the price rises. 3 is true: winners in high-risk oil bidding often overpaid."
+  },
+  {
+   "q": "Consider the following statements:\n1. The Aalsmeer flower auction in the Netherlands uses a descending clock.\n2. In a second-price sealed-bid auction, the winner pays exactly their own bid.\n3. A painting bought only for personal enjoyment is an example of a common-value item.\nHow many of the statements given above are correct?",
+   "o": [
+    "Only two",
+    "Only one",
+    "All three",
+    "None"
+   ],
+   "a": 1,
+   "w": "1 is true: the first buyer to stop the clock wins. 2 is false: the winner pays the second-highest bid. 3 is false: a painting bought for personal use is a private-value item. One is correct."
+  },
+  {
+   "q": "Consider the following statements:\nStatement-I: Bidders in a second-price sealed-bid auction have little reason to bid above or below their true value.\nStatement-II: The winner pays the second-highest bid, so the winner’s price does not depend on their own bid.\nWhich one of the following is correct in respect of the above statements?",
+   "o": [
+    "Both Statement-I and Statement-II are individually true but Statement-II is not the correct explanation of Statement-I",
+    "Statement-I is true but Statement-II is false",
+    "Both Statement-I and Statement-II are individually true and Statement-II is the correct explanation of Statement-I",
+    "Statement-I is false but Statement-II is true"
+   ],
+   "a": 2,
+   "w": "Both are true, and the second explains the first. Because the price does not depend on the winner’s own bid, honest bidding is the best choice."
+  },
+  {
+   "q": "Which one of the following is NOT a type of auction described in this lesson?",
+   "o": [
+    "English auction",
+    "Dutch auction",
+    "First-price sealed bid",
+    "Winner’s curse"
+   ],
+   "a": 3,
+   "w": "English, Dutch and first-price sealed-bid are auction formats. The winner’s curse is a problem that winners can face, not a type of auction."
+  },
+  {
+   "q": "In a Dutch auction, which way does the price move?",
+   "o": [
+    "It rises until only one bidder is left",
+    "It falls until a buyer accepts",
+    "It stays fixed throughout",
+    "The buyer sets it at the start"
+   ],
+   "a": 1,
+   "w": "The price starts high and falls until a buyer accepts. In the English auction, by contrast, the price rises."
+  },
+  {
+   "q": "What is the winner’s curse?",
+   "o": [
+    "Winners often overpay when the item’s true value is uncertain",
+    "Losers always pay the most",
+    "Sellers always lose money in auctions",
+    "Bidders never change their bids"
+   ],
+   "a": 0,
+   "w": "The winner tends to be the bidder who overestimated the value, which is why winners can overpay."
+  },
+  {
+   "q": "Who first described the second-price sealed-bid auction in a 1961 paper?",
+   "o": [
+    "Thomas Schelling",
+    "Robert Axelrod",
+    "William Vickrey",
+    "Ronald Coase"
+   ],
+   "a": 2,
+   "w": "William Vickrey’s 1961 paper described the second-price sealed-bid auction, where honest bidding is the best choice."
+  },
+  {
+   "q": "On an online site with proxy bidding, what does the system do with your maximum bid?",
+   "o": [
+    "Bids your full maximum at once",
+    "Cancels your bid if others bid higher",
+    "Divides your bid among all bidders",
+    "Bids for you only as high as needed, up to your limit"
+   ],
+   "a": 3,
+   "w": "Proxy bidding raises your bid only as far as needed to stay ahead, up to the maximum you set."
+  },
+  {
+   "q": "In India’s 2008 spectrum allocation, how were licences given out?",
+   "o": [
+    "First come, first served",
+    "By a sealed-bid auction",
+    "By a Dutch clock",
+    "By a lottery"
+   ],
+   "a": 0,
+   "w": "In 2008 the licences were given out first come, first served. Auctions were used for spectrum from 2010."
+  }
+ ],
+ "sources": [
+  "Vickrey, W. (1961). Counterspeculation, auctions, and competitive sealed tenders. Journal of Finance.",
+  "Capen, E. C., Clapp, R. V. and Campbell, W. M. (1971). Competitive bidding in high-risk situations. Journal of Petroleum Technology.",
+  "NobelPrize.org. William Vickrey, Prize in Economic Sciences 1996.",
+  "NobelPrize.org. Paul Milgrom and Robert Wilson, Prize in Economic Sciences 2020.",
+  "Comptroller and Auditor General of India (2010). Report on spectrum allocation.",
+  "Supreme Court of India, judgment on 2G spectrum licences (2012)."
+ ],
+ "verified": "2026-12-11"
+}

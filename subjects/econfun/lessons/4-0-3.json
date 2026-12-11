@@ -1,0 +1,194 @@
+{
+ "id": "4-0-3",
+ "title": "Commitment, Threats and Credibility",
+ "emoji": "🧱",
+ "cards": [
+  {
+   "tag": "Why this matters",
+   "h": "Why a threat only works if it is believable",
+   "b": "<p>A parent says, “One more shout and there is no park trip.” The child tests it. If the parent never follows through, the threat stops working, and the child learns the words are empty.</p><p>Governments, firms and friends face the same problem. A threat or promise is only useful if the other side believes it will be carried out. Belief depends on whether following through is in your interest when the time comes.</p><p>This lesson looks at credibility, the tools people use to make threats and promises believable, and the game theory behind them.</p>"
+  },
+  {
+   "tag": "Core idea",
+   "h": "Credibility: will you really do it?",
+   "b": "<p>A threat is <b>credible</b> if carrying it out is in your interest when the time comes. A promise is credible on the same test. Words alone do not do the job. What matters is whether the other side believes you will act.</p><p>Thomas Schelling’s book <i>The Strategy of Conflict</i> (1960) made this idea central to strategy. He argued that the power to hurt someone often depends on making your threat believable. Sometimes that means giving up some of your own options.</p><p>This is called <b>commitment</b>. By tying your own hands, you can make the other side believe you will act. Commitment can look like giving up power, yet it can make a threat stronger.</p>"
+  },
+  {
+   "tag": "Key idea",
+   "h": "Burning the ships",
+   "b": "<p>A well-known story says that in 1519 the Spanish conqueror Hernán Cortés burned his ships after landing in Mexico. His troops had no ships to return to. The only way home was forward, and the other side could see that.</p><p>The details of the story are debated, and historians do not agree on every point. Still, it is often used as a clear picture of commitment. Removing the option to retreat can make an advance more believable.</p><p>The cost is real. A commitment that cannot be undone also removes flexibility if things go wrong.</p>"
+  },
+  {
+   "tag": "Key study",
+   "h": "Schelling and the tools of commitment",
+   "b": "<p>Schelling described several ways to make a commitment believable. A public promise makes backing down embarrassing. A reputation for keeping your word makes others trust you. Burning bridges removes the option to retreat. Each tool works by raising the cost of changing your mind.</p><p>Schelling shared the 2005 Nobel Memorial Prize in Economic Sciences with Robert Aumann, for work that deepened our understanding of conflict and cooperation through game theory.</p><p>His key insight is that having fewer options can sometimes be an advantage, because others then have to take your word seriously.</p>"
+  },
+  {
+   "tag": "Key idea",
+   "h": "Selten: the threat must still make sense later",
+   "b": "<p>Reinhard Selten asked a sharp question. Suppose a rival enters the market and you threaten a price war. When the rival has already entered, would a price war really be in your interest? If not, the threat is not credible, even if it sounds tough.</p><p>Selten developed the idea of a <b>subgame perfect equilibrium</b>. A strategy is subgame perfect if it stays sensible at every point in the game, not just at the start. He shared the 1994 Nobel Memorial Prize with John Nash and John Harsanyi.</p><p>Selten’s test is simple to state. Ask, “At the moment I must act, do I still want to do this?” If the answer is no, the other side should not believe the threat.</p>"
+  },
+  {
+   "tag": "Key idea",
+   "h": "Entry deterrence in business",
+   "b": "<p>Imagine an established shop facing a new rival. The shop threatens to cut prices hard if the rival opens. Would the threat work? It depends on whether the shop can cut prices profitably after the rival enters. If it has already built spare capacity, the threat is more believable.</p><p>Economists use this logic to study entry deterrence. Firms may build extra capacity or sign long contracts to show they can and will fight. Building capacity is itself a costly commitment, which is why it makes the threat credible.</p><p>The same logic applies to any rival who is watching what you have already committed to.</p>"
+  },
+  {
+   "tag": "Debate",
+   "h": "Can the chain store game deter entry?",
+   "b": "<p>In 1978 Reinhard Selten described the chain store paradox. A chain store faces a series of entrants, one town at a time. Logic, working backwards from the last town, suggests the chain should accept each entrant, since fighting is costly and a threat would not be credible later.</p><p>Yet in experiments people often expect the chain to fight the first entrants. Players seem to value a reputation for toughness, even when the simple logic says it is not worth the cost.</p><p>The debate is about which model describes real people. Some argue that reputation matters enough to change the logic. Others say the lab results show that people do not always reason backwards perfectly.</p>"
+  },
+  {
+   "tag": "Critique",
+   "h": "Credibility is a matter of belief",
+   "b": "<p>Game theory says a threat must be credible, but credibility lives in the other side’s mind. Players must guess what you will do and what you think of them. Those beliefs can be wrong. A threat that looks rational to one side may look like a bluff to the other.</p><p>Critics also point out that many threats are costly to carry out, so people may avoid them. A threat that would hurt you as much as the other side is hard to believe. Yet threats are made anyway, which suggests reputation, emotion and habit play a part.</p><p>The careful view is that commitment and credibility work well in simple settings. In messy settings, the tools may help, but outcomes depend on beliefs that are hard to observe.</p>"
+  },
+  {
+   "tag": "Indian angle",
+   "h": "The RBI’s inflation promise",
+   "b": "<p>India has a clear public commitment on inflation. In 2016 the government and the Reserve Bank of India agreed a flexible inflation target. The target for consumer price inflation is 4%, with a tolerance band of 2% on either side. The Monetary Policy Framework Agreement sets out this promise.</p><p>Why does a public target matter? If the central bank states its goal and explains its actions, people are more likely to believe it will act. Belief can help bring prices into line, since wage setters and businesses plan with that goal in mind.</p><p>A target is not a guarantee. The bank can miss it, and a shock such as a poor harvest can push inflation outside the band. Credibility builds over time through steady, explained action.</p>"
+  },
+  {
+   "tag": "In real life",
+   "h": "Make your promises count",
+   "b": "<p>You can use commitment in daily life. Tell a friend your plan, so backing out is embarrassing. Pay a deposit that you lose if you miss a deadline. Set up a standing arrangement, such as a monthly transfer, rather than a promise to save later.</p><p>Be careful with threats. A threat you will not carry out teaches others to ignore you. Make threats rarely, keep them small and say only what you would really do.</p><p>A simple rule: make a promise only if you are ready to keep it when the moment comes. Your word is worth more when it is easy to check and costly to break.</p>"
+  },
+  {
+   "tag": "Go deeper",
+   "h": "Go deeper: the game of chicken and the steering wheel",
+   "b": "<p>Schelling used a vivid image to explain commitment in the game of chicken. Two drivers race toward each other, and the first to swerve loses face. Each driver wants the other to swerve. The question is who can make swerving look less attractive to themselves.</p><p>Schelling described a driver who could convince the other that he would not swerve. For example, he might throw his steering wheel out of the window, so turning away is no longer possible. The other driver then has to swerve, because the first driver has truly removed his choice.</p><p>The example is vivid, but Schelling’s point is general. Visible commitment changes what the other side expects, but only if they see it and believe it.</p><p>Real-world versions include public treaties and promises made before an audience. The danger is that two sides can both commit at once. Then the collision happens. Commitment can make conflict more likely as well as less.</p>"
+  },
+  {
+   "tag": "Recap",
+   "h": "Recap: the main points",
+   "b": "<ul><li>A threat or promise is credible only if carrying it out makes sense when the time comes.</li><li>Schelling (1960) showed that commitment, such as public promises and burning bridges, can make threats believable.</li><li>Selten’s test asks whether a threat still makes sense at the moment it must be carried out.</li><li>Entry deterrence works when the incumbent has already committed resources.</li><li>The chain store game shows that people often expect a fight, which points to reputation.</li><li>India’s 4% inflation target, with a band of 2% either side, is a public commitment.</li></ul><p>Credibility is a matter of belief, and belief depends on what others see you do.</p>"
+  },
+  {
+   "tag": "Exam lens",
+   "h": "How this shows up in exams",
+   "b": "<p><b>Likely question 1.</b> “What is a credible threat? Explain with an example.”<br>Answer outline: define credibility; apply Selten’s test of whether the threat still makes sense later; use the entry deterrence example; note how belief and reputation matter.</p><p><b>Likely question 2.</b> “What is commitment? How does it help in strategic interaction?”<br>Answer outline: define commitment; list Schelling’s tools such as public promises and burning bridges; explain how they raise the cost of backing down; mention the risks of inflexibility.</p><p><b>Likely question 3.</b> “Discuss the role of central bank credibility in controlling inflation.”<br>Answer outline: explain a public inflation target, using India’s 4% target with a 2% band; show how credibility shapes expectations; note that shocks and missed targets test it.</p>",
+   "cls": "exam"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Consider the following statements:\n1. A threat is credible if carrying it out is in the threatener’s interest when the time comes.\n2. A promise is credible only if it is made in writing.\nWhich of the statements given above is/are correct?",
+   "o": [
+    "2 only",
+    "1 and 2 only",
+    "1 only",
+    "Neither 1 nor 2"
+   ],
+   "a": 2,
+   "w": "1 is true: that is the test of credibility. 2 is false: credibility comes from interest when the time comes, not from writing."
+  },
+  {
+   "q": "Consider the following statements:\n1. Schelling’s The Strategy of Conflict was published in 1960.\n2. The RBI’s inflation target was set at 6%, with no band.\n3. Selten argued that a threat which would not be in the threatener’s interest to carry out later is not credible.\nWhich of the statements given above is/are correct?",
+   "o": [
+    "1 and 3 only",
+    "1 and 2 only",
+    "2 and 3 only",
+    "1, 2 and 3"
+   ],
+   "a": 0,
+   "w": "1 is true: the book appeared in 1960. 2 is false: the target is 4%, with a band of 2% either side. 3 is true: Selten’s test asks whether a threat still makes sense when it must be carried out."
+  },
+  {
+   "q": "Consider the following statements:\n1. Burning the ships removes the option to retreat.\n2. Commitment means keeping as many options open as possible, so the other side must guess.\n3. The chain store paradox shows that experiments always match the simple backwards logic.\nHow many of the statements given above are correct?",
+   "o": [
+    "Only two",
+    "Only one",
+    "All three",
+    "None"
+   ],
+   "a": 1,
+   "w": "1 is true: no retreat is possible. 2 is false: commitment removes options to make a threat believable. 3 is false: people in the chain store experiments often expect a fight. One is correct."
+  },
+  {
+   "q": "Consider the following statements:\nStatement-I: Some incumbent firms build spare capacity to deter new entrants.\nStatement-II: A threat to cut prices after entry is more believable when the capacity to do so already exists.\nWhich one of the following is correct in respect of the above statements?",
+   "o": [
+    "Both Statement-I and Statement-II are individually true but Statement-II is not the correct explanation of Statement-I",
+    "Both Statement-I and Statement-II are individually true and Statement-II is the correct explanation of Statement-I",
+    "Statement-I is true but Statement-II is false",
+    "Statement-I is false but Statement-II is true"
+   ],
+   "a": 1,
+   "w": "Both are true, and the second explains the first. Existing capacity makes the price-cutting threat believable."
+  },
+  {
+   "q": "Which one of the following is NOT a commitment tool named in this lesson?",
+   "o": [
+    "Public promises",
+    "Burning bridges",
+    "Reputation",
+    "Quietly keeping every option open"
+   ],
+   "a": 3,
+   "w": "Public promises, reputation and burning bridges all make a threat or promise harder to back away from. Keeping options open does the opposite."
+  },
+  {
+   "q": "What makes a threat credible?",
+   "o": [
+    "The other side believes you will carry it out",
+    "It is shouted loudly",
+    "It is made in secret",
+    "It costs you nothing"
+   ],
+   "a": 0,
+   "w": "A threat is credible when carrying it out is in your interest at the time, so the other side believes it."
+  },
+  {
+   "q": "In which year did Schelling publish The Strategy of Conflict?",
+   "o": [
+    "1948",
+    "1960",
+    "1994",
+    "2016"
+   ],
+   "a": 1,
+   "w": "The book was published in 1960."
+  },
+  {
+   "q": "What inflation target did the government and the RBI agree in 2016?",
+   "o": [
+    "2%, with no band",
+    "6%, with no band",
+    "4%, with a band of 2% either side",
+    "10%, with a band of 1%"
+   ],
+   "a": 2,
+   "w": "The target is 4% consumer price inflation, with a tolerance band of 2% on either side."
+  },
+  {
+   "q": "Which economist’s subgame idea tests threats at the moment they must be carried out?",
+   "o": [
+    "Thomas Schelling",
+    "Robert Axelrod",
+    "Herbert Simon",
+    "Reinhard Selten"
+   ],
+   "a": 3,
+   "w": "Selten’s subgame idea asks whether a threat is still in the threatener’s interest when it must be carried out."
+  },
+  {
+   "q": "Who is said to have burned his ships in 1519?",
+   "o": [
+    "Hernán Cortés",
+    "Vasco da Gama",
+    "Christopher Columbus",
+    "Ferdinand Magellan"
+   ],
+   "a": 0,
+   "w": "The story says Cortés burned his ships so his troops had no way back. The details are debated."
+  }
+ ],
+ "sources": [
+  "Schelling, T. C. (1960). The Strategy of Conflict. Harvard University Press.",
+  "Selten, R. (1965). Spieltheoretische Behandlung eines Oligopolmodells mit Nachfrageträgheit. Zeitschrift für die gesamte Staatswissenschaft.",
+  "Selten, R. (1978). The chain store paradox. Theory and Decision.",
+  "NobelPrize.org. Thomas Schelling and Robert Aumann, Prize in Economic Sciences 2005.",
+  "NobelPrize.org. Reinhard Selten, John Nash and John Harsanyi, Prize in Economic Sciences 1994.",
+  "Government of India and Reserve Bank of India (2016). Monetary Policy Framework Agreement."
+ ],
+ "verified": "2026-12-11"
+}

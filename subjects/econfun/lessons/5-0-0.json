@@ -1,0 +1,194 @@
+{
+ "id": "5-0-0",
+ "title": "Rational Choice vs Real Behaviour",
+ "emoji": "🧠",
+ "cards": [
+  {
+   "tag": "Why this matters",
+   "h": "Are you as logical as you think?",
+   "b": "<p>Economics often assumes people choose logically. Given two options, the rational person picks the one that gives the most. Yet most of us have bought something on impulse, stayed in a bad deal, or put off a sensible choice.</p><p>Behavioural economics asks how people actually decide. It uses insights from psychology and experiments to explain choices that the simple model misses. It does not reject the model, but it adds realism.</p><p>This lesson sets out the standard model, an early challenge from Herbert Simon, and some well-known experiments. It ends with how to test your own choices.</p>"
+  },
+  {
+   "tag": "Core idea",
+   "h": "The rational choice model",
+   "b": "<p>The standard model treats a person as a rational chooser. Preferences are stable, options are weighed by their costs and benefits, and the best option is picked. Economists sometimes call this <b>homo economicus</b>, a fully logical, self-interested decision maker.</p><p>The model is useful. It predicts that when a good gets cheaper, people tend to buy more of it. It helps explain markets, prices and many large patterns, even if individual people are not perfectly logical.</p><p>The question is how far the model can go before it misses what real people do.</p>"
+  },
+  {
+   "tag": "Key idea",
+   "h": "Bounded rationality",
+   "b": "<p>Herbert Simon, an American economist and psychologist, argued in the 1950s that people have limited information, limited time and limited ability to compute. He called this <b>bounded rationality</b>. People do their best within those limits.</p><p>Simon also suggested that people often <b>satisfice</b>. They settle for an option that is good enough, rather than searching for the very best. That is sensible when searching costs time and effort.</p><p>Bounded rationality does not say people are foolish. It says that good decisions depend on the setting, the information and the time available.</p>"
+  },
+  {
+   "tag": "Key study",
+   "h": "Allais and the broken rule",
+   "b": "<p>In 1953 the French economist Maurice Allais showed that people’s choices between risky options can break a standard rule of expected utility theory. His examples set up pairs of gambles. Many people chose in ways the rule could not explain, and Allais argued the rule was too narrow.</p><p>Allais won the Nobel Memorial Prize in Economic Sciences in 1988, partly for his work on markets and the efficient use of resources. His risk example remains a classic test of how people handle uncertainty.</p><p>The lesson is not that people are random. It is that the simple rule for weighing risk can miss patterns in how people actually decide.</p>"
+  },
+  {
+   "tag": "Key idea",
+   "h": "Prospect theory (1979)",
+   "b": "<p>In 1979 Daniel Kahneman and Amos Tversky published <i>Prospect Theory</i> in the journal <i>Econometrica</i>. They proposed a different picture of how people decide under risk. Unlike the standard rule that people maximise expected value, they argued that choices depend on gains and losses measured from a reference point.</p><p>Three features stand out. People feel losses more strongly than equal gains. They weigh small chances in unusual ways, sometimes overreacting to a tiny risk. And their judgements depend on how a choice is framed.</p><p>Prospect theory became one of the most influential ideas in behavioural economics. Kahneman shared the 2002 Nobel Memorial Prize in Economic Sciences for this kind of work. Tversky had died in 1996 and could not share it.</p>"
+  },
+  {
+   "tag": "Key study",
+   "h": "The ultimatum game",
+   "b": "<p>In 1982 the economists Werner Güth, Rolf Schmittberger and Bernd Schwarze ran a simple bargaining game. One player, the proposer, splits a sum of money with a second player, the responder. The responder can accept the split, and both get the money, or reject it, and both get nothing.</p><p>The simple model predicts that the proposer offers a tiny amount and the responder accepts, since something is better than nothing. Many experiments find otherwise. Proposers often offer something close to an even split, and responders often reject low offers that feel unfair.</p><p>People appear to care about fairness, and some are willing to give up money to punish an unfair offer. That is a clear example of behaviour the simple model misses.</p>"
+  },
+  {
+   "tag": "Debate",
+   "h": "Are the mistakes random or systematic?",
+   "b": "<p>Some economists accept the model’s broad predictions but say that individual mistakes cancel out. Some people overpay, others underpay, and markets punish errors over time. On this view, the standard model still works well for most purposes.</p><p>Behavioural economists reply that the mistakes are often systematic. Losses loom larger, defaults stick and people lean towards the present. Those patterns do not cancel out, and they can shape prices, savings and policy.</p><p>The debate is partly about evidence and partly about the purpose of the model. A model can be useful for prediction even if it is not a full description of the mind.</p>"
+  },
+  {
+   "tag": "Critique",
+   "h": "Simple models still earn their keep",
+   "b": "<p>Behavioural critiques should not throw out the standard model. Its simplicity is its strength. It gives clear predictions about prices, supply and demand, and it is easy to test. Many findings in behavioural economics are themselves tests of the standard model.</p><p>Some critics go further and say the new experiments depend too much on lab settings, small samples and unusual framing. Replication has been a concern in behavioural research, so it is wise to check results before relying on them.</p><p>A balanced view uses both. The standard model is a good first guess. Behavioural insight helps explain where the first guess goes wrong.</p>"
+  },
+  {
+   "tag": "Indian angle",
+   "h": "Festival sales and the rush to buy",
+   "b": "<p>Think of the Diwali sale season. Shop windows show “limited time” offers, and the discount seems too good to miss. Many buyers come home with more than they planned, and some buy a bargain they would not have wanted at full price.</p><p>Behavioural ideas help explain this. A discount sets a reference point that makes the price feel like a gain. A deadline creates urgency, which can make a careful choice feel rushed. Bundles can make it hard to tell what each item costs.</p><p>None of this means festival sales are bad. Some buyers gain real value. The aim is to ask whether the purchase was planned or pushed by the setting.</p>"
+  },
+  {
+   "tag": "In real life",
+   "h": "A quick bias check",
+   "b": "<p>Try a short check before a big decision. First, ask what you would choose if the same options were presented neutrally, without the sale tag or the deadline. Second, ask whether a cost you have already paid is driving the choice. Money already spent should not decide what you do next.</p><p>Third, pause for a day when the choice is large. Simon’s idea of good enough can help. Decide what would make an option acceptable, and stop searching once you find it.</p><p>These steps will not make you perfectly rational. They make it more likely that your choice reflects what you want, not only the setting in which you met the option.</p>"
+  },
+  {
+   "tag": "Go deeper",
+   "h": "Go deeper: two ways of thinking",
+   "b": "<p>In 2011 the psychologist Daniel Kahneman published <i>Thinking, Fast and Slow</i>. He popularised a simple picture of two modes of thought. The fast mode is quick and intuitive. It judges at a glance and often feels obvious. The slow mode is deliberate. It checks, calculates and weighs evidence.</p><p>Kahneman stressed that these are useful labels, not literal parts of the brain. Fast thinking is often right, especially with familiar problems. It can also make predictable errors, such as framing effects and the pull of a vivid example. Slow thinking can correct these, but it costs effort.</p><p>The book drew on decades of work with Amos Tversky. Their experiments showed that many people rely on shortcuts that can mislead. Kahneman shared the 2002 Nobel prize; Tversky had died in 1996.</p><p>For an everyday reader, the takeaway is practical. When a choice matters, ask whether the fast answer is being driven by the way the choice was presented.</p>"
+  },
+  {
+   "tag": "Recap",
+   "h": "Recap: the main points",
+   "b": "<ul><li>The rational choice model assumes stable preferences and weighs costs and benefits.</li><li>Simon (1950s) showed that people have limited information and often satisfice.</li><li>Allais (1953) showed a pattern in risky choices that the standard rule could not explain.</li><li>Kahneman and Tversky (1979) built prospect theory around gains, losses and reference points.</li><li>The ultimatum game (1982) shows that people care about fairness.</li><li>Behavioural economics adds realism, and the standard model remains a useful first guess.</li></ul><p>Real choices are shaped by the setting, the framing and the time available, as well as by logic.</p>"
+  },
+  {
+   "tag": "Exam lens",
+   "h": "How this shows up in exams",
+   "b": "<p><b>Likely question 1.</b> “Explain the concept of bounded rationality. How does it differ from the rational choice model?”<br>Answer outline: state the rational choice model; define bounded rationality and satisficing; contrast the assumptions; give an everyday example; conclude that the standard model is a useful first guess.</p><p><b>Likely question 2.</b> “Discuss the ultimatum game and what it reveals about human behaviour.”<br>Answer outline: describe the game and the standard prediction; report typical offers and rejections; explain the role of fairness; discuss what the result means for models of self-interest.</p><p><b>Likely question 3.</b> “Prospect theory challenges expected utility theory. Comment.”<br>Answer outline: state the expected value rule; list the features of prospect theory (reference points, loss aversion, probability weighting, framing); assess the challenge and its limits.</p>",
+   "cls": "exam"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Consider the following statements:\n1. Herbert Simon argued that people have limited information and limited time to decide.\n2. In the ultimatum game, offers always match the standard model’s prediction.\nWhich of the statements given above is/are correct?",
+   "o": [
+    "1 only",
+    "2 only",
+    "1 and 2 only",
+    "Neither 1 nor 2"
+   ],
+   "a": 0,
+   "w": "1 is true: that is the idea of bounded rationality. 2 is false: many offers are close to even splits, so the standard prediction is not always matched."
+  },
+  {
+   "q": "Consider the following statements:\n1. Maurice Allais showed in 1953 that people’s choices can break a standard rule.\n2. Prospect theory was published in 1982 by Kahneman and Tversky.\n3. Güth and colleagues described the ultimatum game in 1982.\nWhich of the statements given above is/are correct?",
+   "o": [
+    "1 and 2 only",
+    "2 and 3 only",
+    "1 and 3 only",
+    "1, 2 and 3"
+   ],
+   "a": 2,
+   "w": "1 is true: Allais’s 1953 result. 2 is false: prospect theory is from 1979. 3 is true: the ultimatum experiment dates from 1982."
+  },
+  {
+   "q": "Consider the following statements:\n1. Bounded rationality means people often settle for a choice that is good enough.\n2. The rational choice model weighs costs and benefits before picking the best option.\n3. Prospect theory treats losses and gains as equally painful.\nHow many of the statements given above are correct?",
+   "o": [
+    "Only one",
+    "All three",
+    "None",
+    "Only two"
+   ],
+   "a": 3,
+   "w": "1 is true: good-enough choices. 2 is true: the model compares costs and benefits. 3 is false: prospect theory says losses feel more strongly than equal gains. Two are correct."
+  },
+  {
+   "q": "Consider the following statements:\nStatement-I: Many people turn down small unfair offers in the ultimatum game, even when accepting would give them money.\nStatement-II: Many people care about fairness, so they may reject an offer that feels too low.\nWhich one of the following is correct in respect of the above statements?",
+   "o": [
+    "Both Statement-I and Statement-II are individually true but Statement-II is not the correct explanation of Statement-I",
+    "Both Statement-I and Statement-II are individually true and Statement-II is the correct explanation of Statement-I",
+    "Statement-I is true but Statement-II is false",
+    "Statement-I is false but Statement-II is true"
+   ],
+   "a": 1,
+   "w": "Both are true, and the second explains the first. Fairness concerns make many responders reject low offers."
+  },
+  {
+   "q": "Which one of the following is NOT a feature of prospect theory described in this lesson?",
+   "o": [
+    "Gains and losses are judged against a reference point",
+    "Losses are felt more strongly than equal gains",
+    "People always follow the expected-value rule",
+    "People weigh small chances in unusual ways"
+   ],
+   "a": 2,
+   "w": "Reference points, stronger feelings about losses and unusual weighting of small chances are features. Following the expected-value rule is the standard view that prospect theory challenges."
+  },
+  {
+   "q": "What does the term homo economicus describe?",
+   "o": [
+    "A fully rational, self-interested decision maker in the standard model",
+    "A type of early human ancestor",
+    "A central bank policy",
+    "A market crash"
+   ],
+   "a": 0,
+   "w": "It is the simple model of a perfectly logical, self-interested chooser. Real people often differ."
+  },
+  {
+   "q": "Which economist is linked with the idea of bounded rationality?",
+   "o": [
+    "Maurice Allais",
+    "Herbert Simon",
+    "Daniel Kahneman",
+    "Amos Tversky"
+   ],
+   "a": 1,
+   "w": "Herbert Simon argued in the 1950s that people have limited information and time."
+  },
+  {
+   "q": "In the ultimatum game, what can the responder do with the offer?",
+   "o": [
+    "Make the final split",
+    "Keep the whole sum regardless",
+    "Set the total amount",
+    "Accept or reject it"
+   ],
+   "a": 3,
+   "w": "The responder can accept, and both get the split, or reject, and both get nothing."
+  },
+  {
+   "q": "In which year did Kahneman and Tversky publish their prospect theory paper?",
+   "o": [
+    "1979",
+    "1953",
+    "1982",
+    "2011"
+   ],
+   "a": 0,
+   "w": "The prospect theory paper appeared in 1979. 1953 is Allais, 1982 is the ultimatum experiment, and 2011 is Thinking, Fast and Slow."
+  },
+  {
+   "q": "Which 2011 book by Kahneman popularised these ideas?",
+   "o": [
+    "Descartes’ Error",
+    "Nudge",
+    "Thinking, Fast and Slow",
+    "How Emotions Are Made"
+   ],
+   "a": 2,
+   "w": "Thinking, Fast and Slow (2011) brought these ideas to general readers."
+  }
+ ],
+ "sources": [
+  "Simon, H. A. (1955). A behavioral model of rational choice. Quarterly Journal of Economics.",
+  "Allais, M. (1953). Le comportement de l’homme rationnel devant le risque. Econometrica.",
+  "Kahneman, D. and Tversky, A. (1979). Prospect theory: An analysis of decision under risk. Econometrica.",
+  "Güth, W., Schmittberger, R. and Schwarze, B. (1982). An experimental analysis of ultimatum bargaining. Journal of Economic Behavior and Organization.",
+  "Kahneman, D. (2011). Thinking, Fast and Slow. Farrar, Straus and Giroux.",
+  "NobelPrize.org. Maurice Allais, Prize in Economic Sciences 1988; Daniel Kahneman, Prize in Economic Sciences 2002."
+ ],
+ "verified": "2026-12-11"
+}

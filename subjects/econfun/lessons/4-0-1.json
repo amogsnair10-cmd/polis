@@ -1,0 +1,196 @@
+{
+ "id": "4-0-1",
+ "title": "The Prisoner's Dilemma and Cooperation",
+ "emoji": "🤝",
+ "cards": [
+  {
+   "tag": "Why this matters",
+   "h": "Why do two shops sometimes both lose?",
+   "b": "<p>Picture two shops on the same road. Each could cut prices a little and win customers from the other. If both cut prices, both earn less, and neither gains the customers it wanted. Each shopkeeper can see the trap, yet each may still cut prices.</p><p>Economists use a short story called the prisoner’s dilemma to explain this kind of trap. It shows why people who could all do well together often end up doing worse. It also shows what helps them cooperate.</p><p>This lesson covers the game itself, a famous computer contest, and the simple rule that did best. It ends with where the idea works and where it fails.</p>"
+  },
+  {
+   "tag": "Core idea",
+   "h": "The game: two players, two choices",
+   "b": "<p>In the classic story, two people are arrested for a crime. The police hold them in separate rooms and offer each the same deal. Each can stay silent or confess and name the other.</p><p>Here is one common version, using years in prison. If both stay silent, each gets one year. If one confesses and the other stays silent, the confessor goes free and the silent one gets ten years. If both confess, each gets five years.</p><p>Neither prisoner can talk to the other, so each must choose without knowing what the other will do. The story is a model, not a court case, but its logic appears in many everyday choices.</p>"
+  },
+  {
+   "tag": "Key idea",
+   "h": "Why confessing looks best to each player",
+   "b": "<p>Take the view of one prisoner. If the other stays silent, confessing sets you free, which beats one year. If the other confesses, confessing gets you five years, which beats ten. Whatever the other does, confessing gives you the better result.</p><p>Economists call this a <b>dominant strategy</b>. Because both prisoners reason the same way, both confess, and each gets five years.</p><p>That result is a <b>Nash equilibrium</b>, named after John Nash. No player can do better by changing their choice alone. Both confessing is stable, even though silence would leave both better off.</p>"
+  },
+  {
+   "tag": "Key idea",
+   "h": "Where the story came from",
+   "b": "<p>In 1950 Merrill Flood and Melvin Dresher, two researchers at the RAND Corporation, tested a version of this game to see how people cooperate when they have a choice. The name “prisoner’s dilemma” came soon after, from the mathematician Albert Tucker, who gave the game its story of two prisoners.</p><p>The idea spread quickly. It became a standard tool for thinking about arms races, price wars and any situation where a shared gain depends on trust. It was also a reminder that individual reason and group welfare can point in different directions.</p><p>The game is simple on purpose. A simple model can show a clear logic that is harder to see in a messy real case.</p>"
+  },
+  {
+   "tag": "Key study",
+   "h": "Axelrod’s contests: who wins a repeated game?",
+   "b": "<p>In the early 1980s the political scientist Robert Axelrod invited experts to enter computer programs in a round-robin tournament. Each program played the prisoner’s dilemma many times against every other program. The goal was to find the strategy that scored best over repeated rounds.</p><p>The winner was the simplest entry. It was called Tit for Tat, and it was submitted by the game theorist Anatol Rapoport. It cooperated on the first move, then copied whatever the other player had done on the previous move.</p><p>Axelrod described the results in his book <i>The Evolution of Cooperation</i> (1984). He argued that cooperation can emerge among self-interested players when they meet again and again.</p>"
+  },
+  {
+   "tag": "Key idea",
+   "h": "Tit for Tat: nice, retaliatory and forgiving",
+   "b": "<p>Tit for Tat has three useful features. It is <b>nice</b>, because it never defects first. It is <b>retaliatory</b>, because it punishes a defection straight away. And it is <b>forgiving</b>, because it returns to cooperation as soon as the other player does.</p><p>These features make it hard to exploit. A player who cheats gains once, then faces retaliation. A player who cooperates gets cooperation back. Over many rounds, mutual cooperation can beat the rewards of constant cheating.</p><p>Axelrod pointed out that the rule is easy to read and easy to predict. Others can see quickly that cooperation pays. Simple, clear rules help trust grow.</p>"
+  },
+  {
+   "tag": "Debate",
+   "h": "Does the future make cooperation possible?",
+   "b": "<p>Axelrod’s central point is that the future matters. When players expect to meet again, a betrayal today can cost them later. He called this the <b>shadow of the future</b>. In a one-off game there is no later round to punish or reward, so the logic of confessing is stronger.</p><p>Some scholars argue that the shadow of the future is not the only force. Reputation, friendship, shared values and social norms can all support cooperation even when the next meeting is far away. Others stress that enforcement by a third party, such as a court, is often needed.</p><p>The debate is about which force does most of the work in a given case. Most economists agree that cooperation is easier when people can see each other’s behaviour and expect a return visit.</p>"
+  },
+  {
+   "tag": "Critique",
+   "h": "Lab results and the limits of the model",
+   "b": "<p>The pure model predicts that, in a single round, rational players should confess. Many experiments do not match this. Across many studies, people cooperate more often in one-shot prisoner’s dilemma games than the simple model predicts, although rates vary a lot with the wording, the payoffs and who the players are.</p><p>Researchers offer several explanations. Some think people care about fairness or about others’ welfare. Others think people apply habits from repeated life even in a one-off game. Still others point to reputation, since others may be watching.</p><p>The careful conclusion is that the model is a useful starting point, not a complete account. Real people bring values, habits and beliefs into a game, and these can change the result.</p>"
+  },
+  {
+   "tag": "Indian angle",
+   "h": "Shared groundwater and the village commons",
+   "b": "<p>Many Indian villages share resources such as groundwater, ponds, pastures and forests. Each family gains from taking a little more. If every family takes more, the resource runs down, and everyone loses. The ecologist Garrett Hardin called this the “tragedy of the commons” in a 1968 essay in the journal <i>Science</i>.</p><p>Hardin argued that shared land ends in ruin unless outside rules or private ownership control it. Elinor Ostrom disagreed. She studied communities around the world that had managed common resources for generations, often with their own local rules for monitoring, sanctions and settling disputes.</p><p>Ostrom shared the 2009 Nobel Memorial Prize in Economic Sciences for this work. Her research suggests cooperation can work when a community has clear boundaries, shared rules and ways to check who follows them.</p>"
+  },
+  {
+   "tag": "In real life",
+   "h": "Build cooperation in your own life",
+   "b": "<p>You can use the logic of the game in everyday dealings. Cooperation is more likely when you expect to deal with the same person again. Make your own behaviour visible, so others can see that you keep your word. Reward fair play quickly, and do not hold a grudge after one small slip.</p><p>Think of a shared flat, a car pool or a group chat that splits bills. If one person always pays late, a clear rule and a regular check-in can help. A simple agreement is often enough, because it makes the future matter.</p><p>The aim is not to be a pushover. Tit for Tat is nice, but it does respond to betrayal. Keep your own limits, and return to cooperation when the other person does.</p>"
+  },
+  {
+   "tag": "Go deeper",
+   "h": "Go deeper: cooperation beyond humans",
+   "b": "<p>Cooperation is not only a human puzzle. In 1984 the biologist Gerald Wilkinson published a study of vampire bats in <i>Nature</i>. A bat that fails to feed for a night or two can starve. In his observations, bats that had fed sometimes regurgitated blood to roost-mates that had not, and the sharing tracked who had shared before.</p><p>Wilkinson found that bats were more likely to share with bats that had helped them earlier, and that many helpers were not close relatives. This looks like a biological version of reciprocity, close to the logic of Tit for Tat, though bats do not run a computer rule.</p><p>Biologists also ask which strategies can survive in a population. In 1973 John Maynard Smith and George Price introduced the idea of an evolutionarily stable strategy, one that a rare alternative cannot beat once most members use it. They applied game logic to contests between animals, such as fights over territory.</p><p>The lesson is that the logic of repeated interaction travels far, from people to animals and even firms. A simple model can carry a long way, but each setting still needs its own evidence.</p>"
+  },
+  {
+   "tag": "Recap",
+   "h": "Recap: the main points",
+   "b": "<ul><li>The prisoner’s dilemma: each player’s best move leads both to a worse result than mutual cooperation.</li><li>Confessing is a dominant strategy, and mutual confession is a Nash equilibrium.</li><li>Flood, Dresher and Tucker gave the game its early form at RAND in 1950.</li><li>Axelrod’s contests found that Tit for Tat, a nice, retaliatory and forgiving rule, won.</li><li>The shadow of the future makes cooperation easier.</li><li>Lab experiments show more cooperation than the simple model predicts.</li><li>Ostrom showed that communities can manage shared resources with local rules.</li></ul><p>Cooperation is a choice that the future, clear rules and trust can make easier.</p>"
+  },
+  {
+   "tag": "Exam lens",
+   "h": "How this shows up in exams",
+   "b": "<p><b>Likely question 1.</b> “Explain the prisoner’s dilemma. Why do rational players sometimes end up worse off?”<br>Answer outline: set out a simple two-player game; show that confessing is a dominant strategy for each; explain the Nash equilibrium; compare with mutual silence; link to real examples such as price wars.</p><p><b>Likely question 2.</b> “Cooperation can emerge without a central authority. Discuss.”<br>Answer outline: cite Axelrod’s tournaments and Tit for Tat; explain the shadow of the future; add Ostrom’s work on common resources; note the limits of both.</p><p><b>Likely question 3.</b> “Is the tragedy of the commons inevitable?”<br>Answer outline: state Hardin’s argument; present Ostrom’s counter-evidence; mention conditions for success such as clear boundaries and monitoring; conclude that outcomes depend on institutions.</p>",
+   "cls": "exam"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Consider the following statements:\n1. In the common version of the prisoner’s dilemma, confessing is the best choice for each player whatever the other player does.\n2. Mutual confession leaves both players better off than mutual silence.\nWhich of the statements given above is/are correct?",
+   "o": [
+    "2 only",
+    "1 only",
+    "1 and 2 only",
+    "Neither 1 nor 2"
+   ],
+   "a": 1,
+   "w": "1 is true: confessing is a dominant strategy in the common version. 2 is false: mutual silence gives each prisoner one year, but mutual confession gives five."
+  },
+  {
+   "q": "Consider the following statements:\n1. Tit for Tat never cooperates on the first move.\n2. Axelrod’s tournaments were computer contests in which programs played repeated rounds.\n3. Elinor Ostrom shared the 2009 Nobel Memorial Prize in Economic Sciences.\nWhich of the statements given above is/are correct?",
+   "o": [
+    "1 and 2 only",
+    "1 and 3 only",
+    "2 and 3 only",
+    "1, 2 and 3"
+   ],
+   "a": 2,
+   "w": "1 is false: Tit for Tat is nice and cooperates first. 2 is true: the contests were round-robin tournaments of repeated games. 3 is true: Ostrom shared the 2009 prize for her work on common resources."
+  },
+  {
+   "q": "Consider the following statements:\n1. Axelrod argued that cooperation is easier when players expect to meet again.\n2. Hardin argued that shared land is always protected without outside rules or private ownership.\n3. Many lab experiments find more cooperation than the simplest one-shot model predicts.\nHow many of the statements given above are correct?",
+   "o": [
+    "Only one",
+    "All three",
+    "None",
+    "Only two"
+   ],
+   "a": 3,
+   "w": "1 is true: the shadow of the future. 2 is false: Hardin said shared land ends in ruin unless outside rules or private ownership control it. 3 is true: many one-shot experiments show more cooperation than predicted. Two are correct."
+  },
+  {
+   "q": "Consider the following statements:\nStatement-I: Tit for Tat was hard for other players to exploit.\nStatement-II: Tit for Tat punishes a defection straight away and returns to cooperation once the other player does.\nWhich one of the following is correct in respect of the above statements?",
+   "o": [
+    "Both Statement-I and Statement-II are individually true and Statement-II is the correct explanation of Statement-I",
+    "Both Statement-I and Statement-II are individually true but Statement-II is not the correct explanation of Statement-I",
+    "Statement-I is true but Statement-II is false",
+    "Statement-I is false but Statement-II is true"
+   ],
+   "a": 0,
+   "w": "Both are true, and the second explains the first. Punishing defection and forgiving quickly are why Tit for Tat is hard to exploit."
+  },
+  {
+   "q": "Which one of the following is NOT a feature of Tit for Tat?",
+   "o": [
+    "It is nice",
+    "It is retaliatory",
+    "It is forgiving",
+    "It always defects first"
+   ],
+   "a": 3,
+   "w": "Tit for Tat is nice (it never defects first), retaliatory and forgiving. Defecting first is not one of its features."
+  },
+  {
+   "q": "What is a dominant strategy?",
+   "o": [
+    "A move that is best whatever the other player does",
+    "A move that gives both players the best result",
+    "A move made only after the other player has moved",
+    "A move that always leads to mutual silence"
+   ],
+   "a": 0,
+   "w": "A dominant strategy is the best choice whatever the other player chooses. Confessing is one in the classic story."
+  },
+  {
+   "q": "In the common version of the story, what is each prisoner’s sentence if both stay silent?",
+   "o": [
+    "Five years each",
+    "Ten years each",
+    "One year each",
+    "No sentence for either"
+   ],
+   "a": 2,
+   "w": "If both stay silent, each gets one year. Five years each is the result if both confess."
+  },
+  {
+   "q": "Who gave the prisoner’s dilemma its name?",
+   "o": [
+    "Robert Axelrod",
+    "Albert Tucker",
+    "Garrett Hardin",
+    "Elinor Ostrom"
+   ],
+   "a": 1,
+   "w": "The mathematician Albert Tucker gave the game its story of two prisoners and its name."
+  },
+  {
+   "q": "Which 1984 book did Robert Axelrod write about his tournament results?",
+   "o": [
+    "The Wealth of Nations",
+    "The Tragedy of the Commons",
+    "The Strategy of Conflict",
+    "The Evolution of Cooperation"
+   ],
+   "a": 3,
+   "w": "Axelrod’s The Evolution of Cooperation (1984) described the results of his tournaments and what they suggest."
+  },
+  {
+   "q": "In Hardin’s 1968 essay, what did shared land tend to end in without outside rules or private ownership?",
+   "o": [
+    "Ruin",
+    "Steady growth",
+    "Equal sharing",
+    "Lower prices"
+   ],
+   "a": 0,
+   "w": "Hardin argued that shared land ends in ruin unless outside rules or private ownership control it."
+  }
+ ],
+ "sources": [
+  "Flood, M. M. (1952). Some experimental games. RAND Corporation research memorandum.",
+  "Axelrod, R. and Hamilton, W. D. (1981). The evolution of cooperation. Science.",
+  "Axelrod, R. (1984). The Evolution of Cooperation. Basic Books.",
+  "Hardin, G. (1968). The tragedy of the commons. Science.",
+  "Ostrom, E. (1990). Governing the Commons. Cambridge University Press.",
+  "NobelPrize.org. Elinor Ostrom, Prize in Economic Sciences 2009.",
+  "Wilkinson, G. S. (1984). Reciprocal food sharing in the vampire bat. Nature.",
+  "Maynard Smith, J. and Price, G. R. (1973). The logic of animal conflict. Nature."
+ ],
+ "verified": "2026-12-11"
+}
