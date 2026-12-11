@@ -1,0 +1,226 @@
+[
+ {
+  "p": "Part I",
+  "t": "Neurons and Signals",
+  "units": [
+   [
+    "Cells and Signals",
+    [
+     "Neurons, Dendrites and Axons",
+     "The Action Potential: Electric Spikes",
+     "Synapses and Neurotransmitters",
+     "Glia: The Brain's Support Cells"
+    ],
+    1
+   ]
+  ]
+ },
+ {
+  "p": "Part II",
+  "t": "Brain Regions",
+  "units": [
+   [
+    "Major Structures",
+    [
+     "Brainstem: Breathing, Heart and Reflexes",
+     "Cerebellum and Movement Coordination",
+     "Limbic System: Hippocampus and Amygdala"
+    ],
+    1
+   ],
+   [
+    "Hemispheres and Imaging",
+    [
+     "Left and Right Hemispheres: Myths and Facts",
+     "Split-Brain Patients",
+     "Mapping the Brain: fMRI, EEG and PET"
+    ],
+    1
+   ]
+  ]
+ },
+ {
+  "p": "Part III",
+  "t": "Senses",
+  "units": [
+   [
+    "Vision",
+    [
+     "From Retina to Visual Cortex",
+     "Colour Vision and Colour Blindness",
+     "Visual Illusions and Brain Shortcuts"
+    ],
+    1
+   ],
+   [
+    "Other Senses",
+    [
+     "Hearing: The Cochlea and Pitch",
+     "Touch, Pain and the Body Map",
+     "Taste, Smell and Flavour"
+    ],
+    1
+   ]
+  ]
+ },
+ {
+  "p": "Part IV",
+  "t": "Sleep and Dreams",
+  "units": [
+   [
+    "Sleep",
+    [
+     "Circadian Rhythm and the Body Clock",
+     "Sleep Stages and REM",
+     "Why We Sleep: Memory and Repair"
+    ],
+    1
+   ],
+   [
+    "Dreams",
+    [
+     "Theories of Dreaming: Freud to Activation-Synthesis",
+     "Lucid Dreaming",
+     "Nightmares and Sleep Paralysis"
+    ],
+    1
+   ]
+  ]
+ },
+ {
+  "p": "Part V",
+  "t": "Memory",
+  "units": [
+   [
+    "Memory Systems",
+    [
+     "Sensory and Working Memory",
+     "Explicit and Implicit Long-Term Memory",
+     "The Hippocampus and Memory Formation"
+    ],
+    1
+   ],
+   [
+    "Memory Failures",
+    [
+     "Forgetting and Interference",
+     "False Memories and Eyewitnesses",
+     "Amnesia: The Case of H.M."
+    ],
+    1
+   ]
+  ]
+ },
+ {
+  "p": "Part VI",
+  "t": "Emotion and Attention",
+  "units": [
+   [
+    "Emotion",
+    [
+     "The Amygdala and Fear Circuits",
+     "Emotion and Reasoning: Damasio's Patients",
+     "Reward, Dopamine and Pleasure"
+    ],
+    1
+   ],
+   [
+    "Attention",
+    [
+     "Spotlight and Filter Models of Attention",
+     "Attention Networks and Neglect",
+     "Multitasking: Myths and Limits"
+    ],
+    1
+   ]
+  ]
+ },
+ {
+  "p": "Part VII",
+  "t": "Language and Development",
+  "units": [
+   [
+    "Language",
+    [
+     "Broca's Area and Speech Production",
+     "Wernicke's Area and Comprehension",
+     "Reading, Dyslexia and the Brain"
+    ],
+    1
+   ],
+   [
+    "Growing Brain",
+    [
+     "Prenatal Brain Development",
+     "Synaptic Pruning in Childhood",
+     "The Adolescent Brain and Risk-Taking"
+    ],
+    1
+   ]
+  ]
+ },
+ {
+  "p": "Part VIII",
+  "t": "Plasticity and Consciousness",
+  "units": [
+   [
+    "Changing Brain",
+    [
+     "Neuroplasticity and Experience",
+     "Recovery After Stroke",
+     "Neurogenesis in the Adult Brain"
+    ],
+    1
+   ],
+   [
+    "Awareness",
+    [
+     "What Is Consciousness? The Hard Problem",
+     "Neural Correlates of Consciousness",
+     "Anaesthesia and Unconsciousness"
+    ],
+    1
+   ]
+  ]
+ },
+ {
+  "p": "Part IX",
+  "t": "Brain Disorders",
+  "units": [
+   [
+    "Neurological Disorders",
+    [
+     "Epilepsy and Seizures",
+     "Parkinson's and Dopamine Loss",
+     "Alzheimer's Disease and Tau"
+    ],
+    1
+   ],
+   [
+    "Mental Health",
+    [
+     "Depression and Brain Networks",
+     "Schizophrenia and the Dopamine Hypothesis",
+     "Addiction and the Reward System"
+    ],
+    1
+   ]
+  ]
+ },
+ {
+  "p": "Part X",
+  "t": "AI and the Brain",
+  "units": [
+   [
+    "Brains and Machines",
+    [
+     "Artificial Neurons and Neural Networks",
+     "Deep Learning and the Visual Cortex",
+     "Brain-Computer Interfaces",
+     "Neuromorphic Chips and the Limits of Analogy"
+    ],
+    1
+   ]
+  ]
+ }
+]

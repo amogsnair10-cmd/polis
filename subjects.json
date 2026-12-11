@@ -150,5 +150,82 @@
   "dir": "subjects/polity",
   "theme": "lex",
   "foot": ""
+ },
+ {
+  "id": "economy",
+  "name": "Indian Economy",
+  "full": "GS Paper III: growth, money and policy",
+  "title": "Fiscus",
+  "motto": "One lesson a day.<br>The whole subject, step by step.",
+  "dir": "subjects/economy",
+  "theme": "fiscus",
+  "foot": "",
+  "soon": true
+ },
+ {
+  "id": "psychology",
+  "name": "Psychology",
+  "full": "Why we think, feel and act",
+  "title": "Psyche",
+  "motto": "One lesson a day.<br>The whole subject, step by step.",
+  "dir": "subjects/psychology",
+  "theme": "psyche",
+  "foot": "",
+  "soon": true
+ },
+ {
+  "id": "philosophy",
+  "name": "Philosophy",
+  "full": "The big questions, east and west",
+  "title": "Sophia",
+  "motto": "One lesson a day.<br>The whole subject, step by step.",
+  "dir": "subjects/philosophy",
+  "theme": "sophia",
+  "foot": "",
+  "soon": true
+ },
+ {
+  "id": "econfun",
+  "name": "Economics for Curious People",
+  "full": "Money, markets and human behaviour",
+  "title": "Oikos",
+  "motto": "One lesson a day.<br>The whole subject, step by step.",
+  "dir": "subjects/econfun",
+  "theme": "oikos",
+  "foot": "",
+  "soon": true
+ },
+ {
+  "id": "mythology",
+  "name": "Mythology and Religion",
+  "full": "Gods, heroes and the stories we live by",
+  "title": "Mythos",
+  "motto": "One lesson a day.<br>The whole subject, step by step.",
+  "dir": "subjects/mythology",
+  "theme": "mythos",
+  "foot": "",
+  "soon": true
+ },
+ {
+  "id": "geology",
+  "name": "Geology and Earth Science",
+  "full": "Rocks, quakes and deep time",
+  "title": "Strata",
+  "motto": "One lesson a day.<br>The whole subject, step by step.",
+  "dir": "subjects/geology",
+  "theme": "strata",
+  "foot": "",
+  "soon": true
+ },
+ {
+  "id": "brain",
+  "name": "The Human Brain and Mind",
+  "full": "Neurons, memory, sleep and consciousness",
+  "title": "Cortex",
+  "motto": "One lesson a day.<br>The whole subject, step by step.",
+  "dir": "subjects/brain",
+  "theme": "cortex",
+  "foot": "",
+  "soon": true
  }
 ]

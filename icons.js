@@ -13,5 +13,12 @@ biology:'<path d="M7 3c0 6 10 6 10 12s-10 3-10 6M17 3c0 6-10 6-10 12s10 3 10 6"/
 anthropology:'<circle cx="12" cy="7" r="3.5"/><path d="M5 21c0-5 3-8 7-8s7 3 7 8M9 6.5h.01M15 6.5h.01"/>',
 sociology:'<circle cx="8" cy="8" r="2.6"/><circle cx="17" cy="9" r="2.2"/><path d="M3 20c0-4 2.2-6 5-6s5 2 5 6M13 20c0-3 1.6-5 4-5s4 2 4 5"/>',
 polity:'<path d="M12 3v18M6 21h12M5 7h14M5 7l-2.5 7h5zM19 7l-2.5 7h5z"/>',
+economy:'<path d="M4 20V10M10 20V4M16 20v-8M22 20H2"/>',
+psychology:'<circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/>',
+philosophy:'<path d="M3 9h18M5 9v9M9.5 9v9M14.5 9v9M19 9v9M3 20h18M12 3 3 8h18z"/>',
+econfun:'<circle cx="12" cy="12" r="8"/><path d="M12 7v10M9.5 9.5c0-1.5 5-1.5 5 .5s-5 1-5 3 5 1.5 5 0"/>',
+mythology:'<path d="M12 2v20M7 6c0 4 5 4 5 8M17 6c0 4-5 4-5 8M5 22h14"/>',
+geology:'<path d="M3 20 9 7l4 8 3-4 5 9z"/>',
+brain:'<path d="M9 4a3 3 0 0 0-3 3 3 3 0 0 0-2 5 3 3 0 0 0 2 5 3 3 0 0 0 6 1V4a3 3 0 0 0-3 0zM15 4a3 3 0 0 1 3 3 3 3 0 0 1 2 5 3 3 0 0 1-2 5 3 3 0 0 1-6 1"/>',
 quantum:'<path d="M2 12c2-6 4-6 6 0s4 6 6 0 4-6 6 0 2 3 2 3"/><circle cx="12" cy="12" r="9" stroke-dasharray="2 3"/>'};
 const icon=(id,cls='ic')=>`<svg class="${cls}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${ICONS[id]||ICONS.psir}</svg>`;

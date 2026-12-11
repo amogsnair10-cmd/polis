@@ -26,6 +26,11 @@ Mythology and Comparative Religion, Geology, Brain and Mind. Work across session
 | 8 | geology | Geology and Earth Science | fun | todo | 0 |
 | 9 | brain | The Human Brain and Mind | fun | todo | 0 |
 
+## Status 11 Dec (wiring done for the remaining 7)
+Subjects economy, psychology, philosophy, econfun, mythology, geology, brain are WIRED (subjects.json with "soon": true, theme, icon, hero scene, syllabus.json) but have NO lessons. Reused Lumen poses until the owner sends sheets C and D (docs/LUMEN_NEW_SUBJECTS_PROMPTS.txt).
+To build one: write lessons in batches of 8 (Haiku writers; job lists = list the next 8 missing lesson ids from `node scripts/progress.js` logic / syllabus), then remove `"soon": true` from its subjects.json entry only when ALL lessons exist, then fact-check with web search.
+Photos: art/photo_queries/<id>.json is made by a Haiku agent per subject after the lessons exist (docs/PHOTO_QUERY_BRIEF.md); doodle matches go to art/doodle-lib/map-<id>.json then merge into doodle-map.json.
+
 ## Done
 - polity: syllabus + 56 lessons + theme (Lex) written; next step is a web fact-check pass (Haiku checkers, must web-search). Unsure facts: Kesavananda/Golaknath bench splits, Indra Sawhney details, 2023 EC appointment law, electoral bonds 2024 reasoning, Art 370 2023 verdict, Samatha, Bommai, One Nation One Election status, Third Judges Case, committee sizes (PAC 22, COPU 22, Estimates 30).
 - sociology: syllabus + 53 lessons + theme (Socius) written; web fact-check done (4 Haiku checkers); old note: (list of unsure facts: Kothari 6% GDP, NHP 2017 2.5%, Article 45 wording, Erikson-Goldthorpe 1992, Crenshaw 1989, Dalit Panthers 1972, BKU 1978, Paper I/II split vs current UPSC syllabus).
