@@ -1,0 +1,194 @@
+{
+ "id": "8-0-2",
+ "title": "The 2008 Financial Crisis",
+ "emoji": "🏠",
+ "cards": [
+  {
+   "tag": "Why this matters",
+   "h": "How did a US housing problem become a world crisis?",
+   "b": "<p>In 2008 the financial system nearly stopped. Banks stopped lending to each other, big firms failed or were rescued, and millions of people lost their jobs and homes. The trouble began with American house loans, yet it reached factories, shops and governments across the world.</p><p>The crisis shows how a financial system can magnify losses. A problem that looks small in one market can spread through banks, funding and confidence until it hits the wider economy.</p><p>This lesson explains how the crisis built up, how it spread, how governments responded, and what it meant for India.</p>"
+  },
+  {
+   "tag": "Core idea",
+   "h": "Cheap money and risky loans",
+   "b": "<p>In the early 2000s, interest rates in many rich countries were low. Lenders in the United States made large numbers of <b>subprime</b> mortgages, which are loans to borrowers with weak credit records. Many of these loans had low starting rates that rose later.</p><p>Lenders were willing to take the risk because house prices had been rising. If a borrower could not pay, the house could be sold for more than the loan. That assumption worked while prices rose, and it failed when they fell.</p><div class=\"box\"><h4>The hidden assumption</h4><p>The whole system depended on house prices continuing to rise. When they stopped, borrowers could not refinance, defaults rose, and the risk came back to the lenders.</p></div>"
+  },
+  {
+   "tag": "Key idea",
+   "h": "Packaging and selling the risk",
+   "b": "<p>Banks did not keep most of the mortgages they made. They packaged them into securities, a process called <b>securitisation</b>. Investors bought <b>mortgage-backed securities</b>, and some of these were then bundled again into more complex products.</p><p>The idea was that spreading risk across many loans made the whole package safer. In practice, many loans were tied to the same housing market. When that market fell, the losses were correlated, and the spread-out risk turned into shared losses.</p><p>Banks around the world bought these securities, so the problem was not only American.</p>"
+  },
+  {
+   "tag": "Key idea",
+   "h": "Ratings that looked too safe",
+   "b": "<p>Credit rating agencies rate debt by how likely it is to be repaid. Many mortgage-backed securities received the top rating, AAA, which is normally given to very safe debt. Investors, including pension funds and banks, relied heavily on these ratings.</p><p>The agencies were often paid by the firms that issued the securities. That created a conflict of interest, and many ratings proved too high when defaults rose. Investors who had trusted the ratings found that they held assets worth much less than they had assumed.</p><p>The episode taught a simple lesson. A rating is an opinion based on assumptions, and the assumptions can be wrong.</p>"
+  },
+  {
+   "tag": "Key study",
+   "h": "Bear Stearns and Lehman Brothers, 2008",
+   "b": "<p>In March 2008 the investment bank Bear Stearns was in trouble. JPMorgan Chase agreed to buy it, with support from the Federal Reserve. That rescue calmed markets for a while, but it did not solve the underlying problem.</p><p>On 15 September 2008 the investment bank Lehman Brothers filed for bankruptcy. The US government had decided not to rescue it. Money markets froze, and banks became unwilling to lend to each other. The shock spread quickly across the world.</p><p>Lehman's failure is often seen as the moment when the crisis moved from a housing problem to a full banking panic.</p>"
+  },
+  {
+   "tag": "Key idea",
+   "h": "Leverage: small losses, big damage",
+   "b": "<p>Many banks funded their investments mostly with borrowed money. The ratio of borrowing to the bank's own equity is called <b>leverage</b>. A bank with high leverage can make large profits in good times, but a small fall in asset values can wipe out its equity.</p><p>Lehman Brothers, for example, was highly leveraged, with borrowing many times its equity. When its asset values fell, there was little cushion to absorb the losses. Other banks with similar exposures were at risk too.</p><p>High leverage is one reason why the crisis spread so fast. It turned losses that might have been manageable into threats to the banks themselves.</p>"
+  },
+  {
+   "tag": "Key idea",
+   "h": "Short-term funding and bank runs",
+   "b": "<p>Many banks funded themselves with short-term borrowing in wholesale markets, not only with deposits. They had to roll over this borrowing often. When lenders became worried about the value of the assets, they refused to renew it.</p><p>That is a form of bank run. A bank can fail not because its assets are worthless, but because it cannot find funding in the short run. The problem is one of confidence and timing.</p><p>Central banks stepped in as lenders of last resort, providing cash to banks that could not borrow elsewhere. Without this support, the damage would have been far worse.</p>"
+  },
+  {
+   "tag": "Key idea",
+   "h": "The government response",
+   "b": "<p>In October 2008 the US Congress passed the Emergency Economic Stabilization Act, which created the Troubled Asset Relief Program, known as TARP. It authorised about 700 billion dollars to support banks and other firms. Governments in Europe and elsewhere also injected capital and guaranteed debts.</p><p>In December 2008 the Federal Reserve cut its policy rate to a range of between 0 and 0.25 per cent. It later bought large amounts of bonds to support lending. In 2010 the Dodd-Frank Act tightened rules on banks, including capital requirements and oversight of large firms.</p><p>These measures calmed the panic, but they were controversial. Many people felt that banks were rescued while ordinary borrowers lost their homes.</p>"
+  },
+  {
+   "tag": "Debate",
+   "h": "Who was to blame?",
+   "b": "<p>Many explanations have been offered. Some blame lenders and borrowers who took on too much risk. Some blame regulators who did not police the system. Others point to rating agencies, to loose monetary policy in the early 2000s, or to large inflows of savings from abroad.</p><p>Economists disagree about how much weight to give each factor. The careful view is that several things came together: cheap credit, weak lending standards, complex securities, high leverage and fragile funding.</p><p>Carmen Reinhart and Kenneth Rogoff's 2009 book <i>This Time Is Different</i> showed that financial crises are often followed by long and painful slumps. The lesson is that crises are common enough to plan for.</p>"
+  },
+  {
+   "tag": "Indian angle",
+   "h": "India: hit through trade and markets, not subprime loans",
+   "b": "<p>India had limited direct exposure to US subprime mortgages. Its banks were not heavily invested in those securities, and its regulators had kept tight limits on some risky lending. The crisis reached India through other channels.</p><p>Export demand fell as the world economy slowed. Foreign investors pulled money out of Indian shares. Credit became harder to get for some firms. Growth slowed in 2008 and 2009, but the economy recovered within a few years.</p><p>For a curious reader, the lesson is that a country can be shielded from a crisis's origin but still be hit by its effects on trade, capital and confidence.</p>"
+  },
+  {
+   "tag": "Go deeper",
+   "h": "Go deeper: why a sound bank can still fail",
+   "b": "<p>In 1983 the economists Douglas Diamond and Philip Dybvig published a model of <b>bank runs</b>. Their central insight is that a bank that borrows short and lends long can be vulnerable even when its loans are sound.</p><p>Here is the logic. Depositors know that the bank does not keep all their money in cash. If a depositor believes others will withdraw, the rational move is to withdraw too, before the bank runs out of cash. If enough people act this way, the bank fails. The fear itself causes the failure, which is why the model has two possible outcomes: a good one where no one panics, and a bad one where everyone runs.</p><p>The model also explains two policy tools. Deposit insurance reduces the reason to run, because depositors know they will be paid even if the bank fails. A lender of last resort can lend against good collateral, so the bank does not have to sell assets in a panic.</p><p>The same logic applied in 2008, but in wholesale markets rather than retail deposits. Lenders to banks were the ones who ran. In 2022 Diamond and Dybvig shared the Nobel Prize in Economic Sciences with Ben Bernanke, who had studied the crisis as chair of the Federal Reserve.</p><p>The lesson is that a banking system depends on confidence. That is why rules, insurance and central bank support matter so much.</p>"
+  },
+  {
+   "tag": "Recap",
+   "h": "Recap: the main points",
+   "b": "<ul><li>Low interest rates and subprime lending fuelled a US housing boom.</li><li>Securitisation spread the loans to investors around the world, and high ratings encouraged buyers.</li><li>Bear Stearns was rescued in March 2008, and Lehman Brothers failed in September 2008.</li><li>Leverage and short-term funding made banks fragile, so losses turned into panic.</li><li>TARP, rate cuts and Dodd-Frank (2010) were the main responses.</li><li>India was hit through trade, capital flows and confidence, not through subprime loans.</li></ul><p>The crisis is a lesson in how confidence, debt and trust hold a financial system together.</p>"
+  },
+  {
+   "tag": "Exam lens",
+   "cls": "exam",
+   "h": "How exam questions test it",
+   "b": "<p><b>Likely question 1.</b> \"Analyse the causes of the 2008 global financial crisis.\"<br>Answer outline: cover cheap credit and subprime lending; securitisation; rating agencies; leverage and short-term funding; end with the role of regulation and confidence.</p><p><b>Likely question 2.</b> \"Why did the failure of one investment bank spread so widely in 2008?\"<br>Answer outline: explain the links between banks; describe the freeze in short-term funding after Lehman's failure; mention leverage and falling asset values; conclude with the bank run logic of Diamond and Dybvig.</p><p><b>Likely question 3.</b> \"How did India fare in the 2008 crisis? What does this teach about financial linkages?\"<br>Answer outline: note the limited direct exposure to subprime loans; describe the trade, capital flow and credit channels; give the slowdown and recovery; conclude that financial linkages work through trade and confidence as well as through direct holdings.</p>"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Consider the following statements:\n1. Subprime mortgages were loans made to borrowers with weak credit records.\n2. Rating agencies gave most mortgage-backed securities low ratings, which warned investors early.\nWhich of the statements given above is/are correct?",
+   "o": [
+    "1 only",
+    "2 only",
+    "1 and 2 only",
+    "Neither 1 nor 2"
+   ],
+   "a": 0,
+   "w": "1 is true: subprime loans went to borrowers with weak credit. 2 is false: many securities received top AAA ratings, and the ratings proved too high."
+  },
+  {
+   "q": "Consider the following statements:\n1. The TARP programme of October 2008 authorised about 700 billion dollars to support banks and other firms.\n2. Bear Stearns was rescued by JPMorgan Chase in September 2008.\n3. Indian banks held large direct holdings of US subprime mortgages.\nHow many of the statements given above are correct?",
+   "o": [
+    "All three",
+    "Only two",
+    "Only one",
+    "None"
+   ],
+   "a": 2,
+   "w": "1 is true: TARP authorised about 700 billion dollars. 2 is false: the Bear Stearns rescue was in March 2008. 3 is false: India had limited direct exposure. Only one is correct."
+  },
+  {
+   "q": "Consider the following pairs:\n1. Douglas Diamond and Philip Dybvig: model of bank runs (1993)\n2. Mortgage-backed securities: bundles of mortgages sold to investors\n3. Lehman Brothers: filed for bankruptcy on 15 September 2008\nHow many pairs are correctly matched?",
+   "o": [
+    "Only one",
+    "Only two",
+    "None",
+    "All three"
+   ],
+   "a": 1,
+   "w": "1 is wrong: the Diamond and Dybvig model appeared in 1983. 2 is correct: securitisation bundles loans into securities. 3 is correct. Two are correct."
+  },
+  {
+   "q": "Consider the following statements:\nStatement-I: The 2008 crisis spread quickly from US housing to banks around the world.\nStatement-II: Banks around the world held mortgage-backed securities and depended on short-term funding.\nWhich one of the following is correct in respect of the above statements?",
+   "o": [
+    "Statement-I is false but Statement-II is true",
+    "Both Statement-I and Statement-II are individually true but Statement-II is not the correct explanation of Statement-I",
+    "Both Statement-I and Statement-II are individually true and Statement-II is the correct explanation of Statement-I",
+    "Statement-I is true but Statement-II is false"
+   ],
+   "a": 2,
+   "w": "Both are true. Banks holding the same securities and relying on short-term funding explains how the problem spread across borders."
+  },
+  {
+   "q": "Which one of the following is NOT a factor behind the 2008 crisis?",
+   "o": [
+    "Low interest rates and risky lending",
+    "Rating agencies giving top ratings to risky securities",
+    "Banks using very high leverage",
+    "Central banks sharply raising interest rates in the years before 2008"
+   ],
+   "a": 3,
+   "w": "The first three are factors the lesson names. Interest rates were low in the early 2000s, not sharply raised, so the fourth is not a factor."
+  },
+  {
+   "q": "What does 'leverage' mean in banking?",
+   "o": [
+    "Lending only to the government",
+    "Holding only cash",
+    "Borrowing heavily relative to equity",
+    "Paying the highest deposit rate"
+   ],
+   "a": 2,
+   "w": "Leverage is the ratio of borrowing to the bank's own equity. High leverage means a small fall in asset values can wipe out the equity."
+  },
+  {
+   "q": "Which 2010 US law tightened financial rules after the crisis?",
+   "o": [
+    "Glass-Steagall Act",
+    "Smoot-Hawley Act",
+    "Social Security Act",
+    "Dodd-Frank Act"
+   ],
+   "a": 3,
+   "w": "The Dodd-Frank Act of 2010 tightened rules on banks, including capital requirements and oversight of large firms."
+  },
+  {
+   "q": "Who shared the 2022 Nobel Prize in Economic Sciences with Diamond and Dybvig?",
+   "o": [
+    "Milton Friedman",
+    "Ben Bernanke",
+    "Robert Shiller",
+    "Joseph Stiglitz"
+   ],
+   "a": 1,
+   "w": "Ben Bernanke shared the 2022 prize with Diamond and Dybvig, for work on banks and financial crises."
+  },
+  {
+   "q": "What did the Federal Reserve set its policy rate near in December 2008?",
+   "o": [
+    "Between 0 and 0.25 per cent",
+    "About 5 per cent",
+    "About 10 per cent",
+    "About 2 per cent"
+   ],
+   "a": 0,
+   "w": "In December 2008 the Federal Reserve cut its policy rate to a range of between 0 and 0.25 per cent."
+  },
+  {
+   "q": "What is the name for pooling loans and selling them to investors as securities?",
+   "o": [
+    "Securitisation",
+    "Monopsony",
+    "Deflation",
+    "Hedging"
+   ],
+   "a": 0,
+   "w": "Securitisation packages loans, such as mortgages, into securities that are sold to investors."
+  }
+ ],
+ "sources": [
+  "Diamond, D.W. and Dybvig, P.H. (1983). Bank Runs, Deposit Insurance, and Liquidity. Journal of Political Economy.",
+  "Reinhart, C.M. and Rogoff, K.S. (2009). This Time Is Different: Eight Centuries of Financial Folly. Princeton University Press.",
+  "Lewis, M. (2010). The Big Short. W.W. Norton.",
+  "Emergency Economic Stabilization Act of 2008, United States.",
+  "Dodd-Frank Wall Street Reform and Consumer Protection Act (2010), United States.",
+  "Royal Swedish Academy of Sciences (2022). Prize in Economic Sciences 2022: press release."
+ ],
+ "verified": "2026-12-11"
+}
