@@ -1,0 +1,192 @@
+{
+ "id": "9-1-3",
+ "title": "Reading Economic News Like a Pro",
+ "emoji": "📰",
+ "cards": [
+  {
+   "tag": "Why this matters",
+   "h": "A headline is only the start of the story",
+   "b": "<p>Headlines like “economy grows”, “prices rise again” or “rupee hits a new low” sound clear. But one number can mislead if you do not know what it measures, what it is compared with, and who produced it.</p><p>This lesson gives you a short set of questions to ask each time you meet a number in the news. You do not need a maths degree. You need to slow down for thirty seconds and check three or four things. Most misleading stories depend on one of these checks being skipped.</p>"
+  },
+  {
+   "tag": "Core idea",
+   "h": "Nominal or real? Ask whether prices are included",
+   "b": "<p>A <b>nominal</b> figure is measured in the money of the day. A <b>real</b> figure removes the effect of price changes.</p><p>Imagine a small shop whose sales rose from ₹10 lakh to ₹11 lakh in a year. That sounds like a 10 percent rise. But suppose market prices also rose by 10 percent. The shop sold about the same amount of goods as before. Its nominal sales rose, but its real sales did not.</p><p>Economists do the same with national output. <b>Nominal GDP</b> is measured at current prices. <b>Real GDP</b> is measured at constant prices from a base year, so it tracks how much is actually produced. When a report says the economy grew, ask whether the figure is real. A growth figure in rupees alone can mostly reflect higher prices.</p>"
+  },
+  {
+   "tag": "Key idea",
+   "h": "Percent or percentage points?",
+   "b": "<p>A rate is already a percentage. So when it moves from one percentage to another, the gap is measured in <b>percentage points</b>.</p><p>Take a rate that rises from 5 percent to 6 percent. The rise is one percentage point. In relative terms, though, the rise is 20 percent, because one point is a fifth of the starting 5.</p><p>Both descriptions are true, yet they sound very different. Headlines often use the bigger-sounding one. When you see a change in a rate, ask whether the writer means the gap in points or the change in relative terms. Interest rates, inflation rates and unemployment rates all have this problem.</p>"
+  },
+  {
+   "tag": "Key idea",
+   "h": "Compare like with like",
+   "b": "<p>Every economic number is a comparison. The question is: compared with what?</p><ul><li><b>Month on month</b> compares this month with last month.</li><li><b>Year on year</b> compares this month with the same month a year earlier.</li></ul><p>Month-on-month figures can be thrown off by regular patterns. Festival shopping, harvests and school terms come back every year. Year-on-year figures remove most of that, but they bring another trap: the <b>base effect</b>. If last year’s comparison month was unusually high, this year’s change can look small even when prices are still rising.</p><p>Inflation shows this clearly. A fall in year-on-year inflation means prices are rising more slowly than before. It does not mean prices have fallen. <b>Headline inflation</b> covers the whole basket of goods and services. <b>Core inflation</b> strips out volatile items, usually food and fuel, to show the underlying trend. Neither one is exactly the price your household pays, so read them as different signals.</p>"
+  },
+  {
+   "tag": "Key idea",
+   "h": "Averages can mislead",
+   "b": "<p>The <b>mean</b> is the ordinary average. You add all the values and divide by how many there are. The <b>median</b> is the middle value when everything is lined up in order.</p><p>Imagine five people earn ₹20,000, ₹20,000, ₹25,000, ₹30,000 and ₹5,00,000. The mean is ₹1,19,000. The median is ₹25,000. The mean looks high only because one very large income pulls it up. Most people in the group earn far less than the mean suggests.</p><p>So a headline such as “average income rises” can be true while most people see little change. The rise may come from a few people at the top. Use the median when a few very large or very small values could distort the picture. Check which kind of average a story uses, because the word “average” alone does not tell you.</p>"
+  },
+  {
+   "tag": "Key idea",
+   "h": "First numbers get revised, and seasons distort",
+   "b": "<p>Many official figures are first estimates. Early data is incomplete. Returns arrive late, surveys are still being processed, and some records are missing. So statistical offices often revise a figure later as fuller data comes in. A quarter’s growth figure can be revised up or down.</p><p>Seasonal patterns add another layer. Festival buying, harvests and weather make some months busier than others every year. Statisticians use <b>seasonal adjustment</b> to remove these regular patterns, so the underlying trend can be seen. A “seasonally adjusted” series lets you compare one month with the next without the festival spike getting in the way.</p><p>When you read a fresh figure, treat it as provisional. If a story compares this quarter’s first estimate with last year’s final figure, the comparison may not be fair.</p>"
+  },
+  {
+   "tag": "Debate",
+   "h": "Is it a recession? It depends on the rule",
+   "b": "<p>A common rule of thumb says an economy is in a <b>technical recession</b> after two quarters in a row of falling real GDP. Newspapers often use this rule because it is simple and easy to check.</p><p>It is not the whole story. In the United States, recessions are formally dated by the National Bureau of Economic Research. Its committee looks at several measures, including jobs, incomes and output, and considers how deep and widespread a downturn is. GDP alone does not decide it.</p><p>Economists debate this. Some like the rule because it is clear and quick. Others say a single quarterly number can lag behind what people feel. Job losses may come before GDP falls, and a short dip may not show up clearly in two quarters. The practical lesson: when a headline says “recession”, ask which definition is being used.</p>"
+  },
+  {
+   "tag": "Critique",
+   "h": "Two things moving together is not proof",
+   "b": "<p>Two numbers can rise together without one causing the other. Ice cream sales and drowning deaths both rise in summer. Heat drives both, so neither causes the other. A third factor is driving both.</p><p>Economic news often reports a link between two trends and then implies cause. Before accepting it, check three things. Is there a mechanism, a clear reason why one would affect the other? Is there a comparison group? Does the supposed cause come before the effect in time?</p><p>Figures from surveys also carry a <b>margin of error</b>. A survey of a few thousand households can estimate a national pattern, but the true figure may lie within a range. A small change inside that range may be noise, not news.</p><p>Finally, check the chart. A vertical axis that starts well above zero can make a small change look like a boom. Look at the numbers on the scale before you react.</p>"
+  },
+  {
+   "tag": "Indian angle",
+   "h": "Crore, lakh and where the numbers come from",
+   "b": "<p>Indian news uses <b>lakh</b> (one hundred thousand) and <b>crore</b> (ten million). One crore is one hundred lakh. A headline about ₹500 crore is five billion rupees in international terms. Mixing these units up is one of the easiest ways to misread a story, so check the unit before you check the size.</p><p>Dollar figures add another layer. A rupee amount converted into dollars changes when the exchange rate moves. If the rupee weakens, the same rupee amount is worth fewer dollars, even though nothing about the underlying business has changed.</p><p>For official figures, the main source is the National Statistical Office, under the Ministry of Statistics and Programme Implementation (MoSPI). It publishes GDP and CPI estimates. The Reserve Bank of India publishes its own data and monetary policy statements. The <b>Consumer Price Index (CPI)</b> measures prices paid by households. The <b>Wholesale Price Index (WPI)</b> tracks prices at the wholesale stage. They are different, so do not swap them. Base years are changed from time to time, so compare carefully when reading older numbers.</p>"
+  },
+  {
+   "tag": "In real life",
+   "h": "A five-question checklist for any headline",
+   "b": "<p>Use these five questions the next time a headline gives you a number.</p><ol><li>Is it <b>nominal</b> or <b>real</b>? Has the effect of prices been removed?</li><li>Compared with <b>what</b>: last month, last quarter, or the same month last year?</li><li>Is the change a <b>percentage</b> or a <b>percentage point</b>?</li><li>Is it an <b>average</b>, a <b>median</b>, or a single figure?</li><li>Who produced it, and is it a <b>first estimate</b> that may be revised?</li></ol><p>You do not need to answer every question in depth. Asking them is enough to catch most misleading stories. The habit matters more than any formula. Look for what the story leaves out, and you will read the news more accurately.</p>"
+  },
+  {
+   "tag": "Go deeper",
+   "h": "Go deeper: Darrell Huff and the gee-whiz graph",
+   "b": "<p>In 1954 Darrell Huff published <i>How to Lie with Statistics</i>, a short book written for ordinary readers. Huff wanted people to see the tricks that statistics can hide. He described charts that exaggerate a change by stretching the scale. He called these “gee-whiz” graphs, because the reader is meant to say “gee whiz” at a dramatic rise that is not really there.</p><p>One common trick is the vertical axis. If it starts well above zero, a small change fills most of the height of the chart and looks like a boom. Starting the axis at zero shows the same change at its true size. Huff also showed how the choice of average can suggest a story, and how a sample picked by the researcher can produce the result the researcher wanted.</p><p>Why does this matter for the news? Charts are often made quickly, and default settings can stretch the scale without anyone meaning to. The same trick works on inflation, jobs and sales figures. Before you react to a dramatic chart, check three things: where the axis starts, what the unit is, and whether the time period was chosen to make the trend look better.</p><p>Huff’s message is simple. A number is not a conclusion. The way a figure is shown is part of the argument, and a careful reader asks what has been left out. That habit is more useful than any single formula.</p>"
+  },
+  {
+   "tag": "Recap",
+   "h": "Recap: the main points",
+   "b": "<ul><li>Nominal figures use the prices of the day. Real figures remove the effect of price changes.</li><li>A change in a rate can be a gap in percentage points or a relative change in percent. Check which one is meant.</li><li>Year-on-year comparisons can be shaped by base effects. Falling inflation is not the same as falling prices.</li><li>Headline inflation covers everything. Core inflation strips out volatile items, usually food and fuel.</li><li>A few large values can pull the mean up. The median shows the middle.</li><li>First estimates get revised. Seasonal adjustment removes regular patterns.</li><li>The rule of thumb for a technical recession is two quarters of falling real GDP. Official dating uses more than GDP.</li><li>Two trends moving together do not prove cause. Check the mechanism, the comparison and the axis.</li><li>One crore is one hundred lakh. Check the unit and the official source.</li></ul><p>Reading economic news well is a skill, not a talent. Slow down, check the comparison, and ask who produced the number.</p>"
+  },
+  {
+   "tag": "Exam lens",
+   "cls": "exam",
+   "h": "How this could come up in exams",
+   "b": "<p>These are practice questions written for this course, not past papers.</p><p><b>Practice question 1.</b> “Distinguish between nominal and real GDP. Why is the real measure preferred when comparing growth over time?”<br>Answer outline: define each; explain constant prices and the base year; give a simple example; conclude that real GDP tracks the volume of output.</p><p><b>Practice question 2.</b> “Explain base effects in inflation data. How can year-on-year inflation fall even while prices are still rising?”<br>Answer outline: define year-on-year comparison; explain how an unusually high base month makes the change look smaller; note that a fall in the rate means slower price rises, not falling prices.</p><p><b>Practice question 3.</b> “Statistics can inform as well as mislead. Comment with examples.”<br>Answer outline: cover averages, selective base periods, truncated axes, revisions and correlation presented as cause; end with a balanced view on the role of official data and critical reading.</p>"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Consider the following statements:\n1. Nominal GDP is measured at current prices.\n2. Nominal GDP removes the effect of price changes.\nWhich of the statements given above is/are correct?",
+   "o": [
+    "2 only",
+    "1 only",
+    "1 and 2 only",
+    "Neither 1 nor 2"
+   ],
+   "a": 1,
+   "w": "1 is true: nominal GDP is measured at current prices. 2 is false: removing the effect of price changes is what real GDP does, using constant prices."
+  },
+  {
+   "q": "Consider the following statements about inflation figures:\n1. Year-on-year inflation compares this month’s prices with the same month a year earlier.\n2. A fall in year-on-year inflation always means that prices have fallen.\n3. Core inflation leaves out volatile items such as food and fuel.\nWhich of the statements given above is/are correct?",
+   "o": [
+    "1 and 2 only",
+    "2 and 3 only",
+    "1 and 3 only",
+    "1, 2 and 3"
+   ],
+   "a": 2,
+   "w": "1 and 3 are true. 2 is false: a fall in year-on-year inflation means prices are rising more slowly, not that they have fallen."
+  },
+  {
+   "q": "Consider the following statements about averages:\n1. The median is the middle value when all values are arranged in order.\n2. The mean is always the best measure when a few very large values are present.\n3. A rise in the average income can come from a few very high incomes.\nHow many of the statements given above are correct?",
+   "o": [
+    "Only two",
+    "All three",
+    "Only one",
+    "None"
+   ],
+   "a": 0,
+   "w": "1 is true: the median is the middle value. 2 is false: a few large values pull the mean up, so the median can be better. 3 is true: a few high incomes can lift the average. Two are correct."
+  },
+  {
+   "q": "Consider the following statements:\nStatement-I: Two consecutive quarters of falling real GDP is a common rule of thumb for a technical recession.\nStatement-II: The official dating of recessions in the United States uses real GDP alone.\nWhich one of the following is correct in respect of the above statements?",
+   "o": [
+    "Both Statement-I and Statement-II are individually true and Statement-II is the correct explanation of Statement-I",
+    "Both Statement-I and Statement-II are individually true but Statement-II is not the correct explanation of Statement-I",
+    "Statement-I is false but Statement-II is true",
+    "Statement-I is true but Statement-II is false"
+   ],
+   "a": 3,
+   "w": "Statement-I is true: the two-quarter rule is a common rule of thumb. Statement-II is false: the National Bureau of Economic Research uses several measures, not GDP alone."
+  },
+  {
+   "q": "Which one of the following is NOT a reason to doubt that one economic trend caused another?",
+   "o": [
+    "Two series moved together with no mechanism given",
+    "A third factor could be driving both",
+    "The article gives a clear mechanism and a comparison group",
+    "The supposed cause does not come before the effect in time"
+   ],
+   "a": 2,
+   "w": "The first, second and fourth are reasons for doubt. A clear mechanism and a comparison group are reasons to trust the link, so the third is the answer."
+  },
+  {
+   "q": "How many lakh make one crore?",
+   "o": [
+    "10",
+    "100",
+    "1,000",
+    "10,000"
+   ],
+   "a": 1,
+   "w": "One crore is ten million and one lakh is one hundred thousand, so one crore is one hundred lakh."
+  },
+  {
+   "q": "A central bank rate rises from 5 percent to 6 percent. By how many percentage points has it risen?",
+   "o": [
+    "20",
+    "5",
+    "0.5",
+    "1"
+   ],
+   "a": 3,
+   "w": "The gap from 5 to 6 is one percentage point. The 20 percent figure is the relative change, not the gap in points."
+  },
+  {
+   "q": "Which items are usually stripped out to get core inflation?",
+   "o": [
+    "Rent",
+    "Education",
+    "Food and fuel",
+    "Clothing"
+   ],
+   "a": 2,
+   "w": "Core inflation strips out volatile items, usually food and fuel, to show the underlying trend."
+  },
+  {
+   "q": "Which of these best describes a seasonally adjusted figure?",
+   "o": [
+    "A figure that ignores all price changes",
+    "A figure with regular patterns removed so months can be compared",
+    "A figure collected only in summer",
+    "A figure that is never revised"
+   ],
+   "a": 1,
+   "w": "Seasonal adjustment removes regular patterns such as festival spending, so one month can be compared with the next."
+  },
+  {
+   "q": "Why do statistical offices often revise a first estimate?",
+   "o": [
+    "Early data is incomplete, and fuller data arrives later",
+    "The government changes prices after publication",
+    "The first estimate is always too high",
+    "Statistics are never revised after publication"
+   ],
+   "a": 0,
+   "w": "Early data is incomplete. As fuller data arrives, offices revise the first estimate up or down."
+  }
+ ],
+ "sources": [
+  "Huff, D. (1954). How to Lie with Statistics.",
+  "National Statistical Office, Ministry of Statistics and Programme Implementation (MoSPI), Government of India: GDP and Consumer Price Index releases.",
+  "Reserve Bank of India: monetary policy statements and publications.",
+  "National Bureau of Economic Research, Business Cycle Dating Committee: how US recession dates are set."
+ ],
+ "verified": "2026-12-11"
+}
