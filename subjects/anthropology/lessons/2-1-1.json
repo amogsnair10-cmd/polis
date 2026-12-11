@@ -1,0 +1,188 @@
+{
+ "id": "2-1-1",
+ "title": "Chromosomal Aberrations and Genetic Disorders",
+ "emoji": "🧫",
+ "cards": [
+  {
+   "tag": "Why this matters",
+   "h": "When the chromosomes go wrong",
+   "b": "<p>Most genetic disorders come from single genes, but some come from whole chromosomes in the wrong number or shape. These are chromosomal aberrations. They explain Down syndrome, Turner syndrome and Klinefelter syndrome, which UPSC asks about in nearly every cycle.</p><p>Learn the karyotypes, the names behind each syndrome and the cause (nondisjunction). Then add the Indian laws on prenatal testing.</p>"
+  },
+  {
+   "tag": "Core idea",
+   "h": "Normal human karyotype",
+   "b": "<p>Humans have 46 chromosomes, 22 pairs of autosomes and one pair of sex chromosomes (XX or XY). The correct number was settled only in 1956 by Joe Hin Tjio and Albert Levan. Before that, textbooks said 48.</p><p>A karyotype is a picture of all chromosomes arranged by size. Banding methods (Q, G and C bands) allow each chromosome to be identified and structural changes to be spotted. Cells are usually taken from blood, amniotic fluid or chorionic villi.</p>"
+  },
+  {
+   "tag": "Cause",
+   "h": "Nondisjunction",
+   "b": "<p>Chromosomal errors arise mostly in meiosis. <b>Nondisjunction</b> is failure of chromosomes (or chromatids) to separate. One gamete gets an extra chromosome and the other lacks one.</p><p>When such a gamete meets a normal one, the child has <b>trisomy</b> (three copies, 2n+1) or <b>monosomy</b> (one copy, 2n-1). The risk of trisomy rises with maternal age, because eggs are held in meiosis for decades.</p><p>A change in whole sets is called polyploidy (for example triploidy), which is almost always fatal in humans.</p>"
+  },
+  {
+   "tag": "Autosomal",
+   "h": "Down, Patau and Edwards",
+   "b": "<ul><li><b>Down syndrome (trisomy 21):</b> described by Langdon Down in 1866, and the extra chromosome 21 found by Jerome Lejeune in 1959. Features: short stature, flat face, upward slanting eyes, a single palmar crease and intellectual disability. Most cases come from maternal nondisjunction; a few from Robertsonian translocation.</li><li><b>Edwards syndrome (trisomy 18)</b> and <b>Patau syndrome (trisomy 13)</b>, described in 1960. Both are severe and most babies die early.</li></ul>Only these three autosomal trisomies commonly survive to birth."
+  },
+  {
+   "tag": "Sex chromosomes",
+   "h": "Turner, Klinefelter and others",
+   "b": "<ul><li><b>Turner syndrome (45,X):</b> described by Henry Turner (1938); the karyotype was found by Charles Ford in 1959. Females, short, with sexual infertility and a webbed neck.</li><li><b>Klinefelter syndrome (47,XXY):</b> Harry Klinefelter (1942); karyotype by Patricia Jacobs and John Strong in 1959. Males, tall, small testes, infertile.</li><li><b>XYY males</b> are often tall and usually normal. The 1960s claim that they were prone to crime was not supported by later studies.</li><li><b>Triple X (47,XXX)</b> females are usually healthy.</li></ul>"
+  },
+  {
+   "tag": "Structural",
+   "h": "Deletion, duplication, inversion, translocation",
+   "b": "<p>Chromosomes may also break.</p><p><ul><li><b>Deletion:</b> a segment is lost. Cri-du-chat (5p minus), described by Lejeune in 1963, is a deletion of the short arm of chromosome 5; the baby cries like a cat.</li><li><b>Duplication:</b> a segment repeats.</li><li><b>Inversion:</b> a segment flips.</li><li><b>Translocation:</b> a segment moves to another chromosome. The Philadelphia chromosome, a 9;22 translocation found by Peter Nowell and David Hungerford in 1960, is linked to chronic myeloid leukaemia.</li></ul></p>"
+  },
+  {
+   "tag": "Sex chromatin",
+   "h": "Barr bodies and Lyon",
+   "b": "<p>Murray Barr and Ewart Bertram (1949) noticed a dark spot in female nerve cells: the Barr body, an inactive X. Mary Lyon (1961) explained it: in females one X is randomly switched off in each cell.</p><p>A simple rule: number of Barr bodies equals number of X chromosomes minus one. Normal males and Turner females have none, normal females and Klinefelter males have one, and triple X females have two.</p>"
+  },
+  {
+   "tag": "Detection",
+   "h": "Prenatal testing and law in India",
+   "b": "<p>Tests include amniocentesis (from about 15 weeks), chorionic villus sampling (about 10 to 13 weeks), ultrasound and blood screens. Prenatal diagnosis can find Down syndrome, Turner syndrome and others.</p><p>In India, the PCPNDT Act 1994 (amended 2003) bans sex selection and the use of prenatal tests to find the sex of a foetus. The Medical Termination of Pregnancy Act 1971 permits abortion within limits; the 2021 amendment raised the upper limit to 24 weeks for certain groups. Anthropologists point out the ethical problem: tests help families but can also encourage discrimination.</p>"
+  },
+  {
+   "tag": "Indian angle",
+   "h": "India and chromosomal disorders",
+   "b": "<p>Down syndrome is among the commonest chromosomal conditions seen in Indian clinics. Because many births occur at home or in poor settings, many cases are not diagnosed early. Genetic centres at institutions such as AIIMS and Sanjay Gandhi PGI offer cytogenetic testing.</p><p>The Rights of Persons with Disabilities Act 2016 covers intellectual disability and so recognises persons with Down syndrome. Anthropologists add that stigma and family explanations (karma, curses) shape care, so counselling must be culturally sensitive.</p>"
+  },
+  {
+   "tag": "Go deeper",
+   "h": "Distinguishing Turner from Klinefelter",
+   "b": "<p>Candidates often confuse the two. Use a sharp four-point comparison.</p><p><b>Karyotype:</b> Turner is 45,X (monosomy; one X and no Y). Klinefelter is 47,XXY (trisomy; an extra X with a Y).</p><p><b>Sex:</b> Turner individuals are phenotypic females; Klinefelter individuals are phenotypic males. The Y chromosome carries the male-determining gene, so even with two X chromosomes a person with a Y is male.</p><p><b>Stature:</b> Turner women are short; Klinefelter men tend to be tall with long limbs.</p><p><b>Barr bodies:</b> Turner has none; Klinefelter has one, because there are two X chromosomes.</p><p>A worked example: a buccal smear shows one Barr body in a person with male genitalia. The Barr-body rule (X minus one) gives two X chromosomes, so XXY, Klinefelter. A smear with no Barr body in a female suggests Turner.</p><p>Remember that Down, Turner and Klinefelter all come from nondisjunction, and that trisomy risk rises with maternal age. In an answer, always give the karyotype, the sex, one body feature and the Barr body count; four facts per syndrome earn full marks. A small table with the three syndromes in columns and these rows is the neatest way to present the answer in the limited time available.</p>"
+  },
+  {
+   "tag": "Recap",
+   "h": "Recap",
+   "b": "<ul><li>46 chromosomes: Tjio and Levan, 1956.</li><li>Nondisjunction causes trisomy and monosomy; risk of trisomy rises with maternal age.</li><li>Down: trisomy 21 (Lejeune, 1959). Edwards: 18. Patau: 13.</li><li>Turner 45,X (Ford, 1959). Klinefelter 47,XXY (Jacobs and Strong, 1959).</li><li>Barr body count equals X minus one. Lyon, 1961.</li><li>India: PCPNDT Act 1994; MTP Act 1971.</li></ul>"
+  },
+  {
+   "tag": "Exam lens",
+   "h": "How UPSC asks it",
+   "b": "<p><b>PYQ-style questions</b></p><ul><li>Describe the chromosomal basis and clinical features of Down, Turner and Klinefelter syndromes.</li><li>What is nondisjunction? How does it lead to aneuploidy?</li><li>Discuss the social and ethical issues of prenatal diagnosis in India.</li></ul><p><b>Answer plan:</b> normal karyotype; mechanism; three syndromes in a table; structural changes; Barr body; Indian laws and ethics.</p>",
+   "cls": "exam"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Consider the following statements:\n1. The correct human chromosome number of 46 was established in 1956 by Tjio and Levan.\n2. Down syndrome is a trisomy of chromosome 18.\nWhich of the statements given above is/are correct?",
+   "o": [
+    "2 only",
+    "1 only",
+    "1 and 2 only",
+    "Neither 1 nor 2"
+   ],
+   "a": 1,
+   "w": "1 true. 2 false: Down is trisomy 21; trisomy 18 is Edwards syndrome."
+  },
+  {
+   "q": "Consider the following statements:\n1. Turner syndrome has the karyotype 45,X.\n2. Klinefelter syndrome has the karyotype 47,XXY and the person is a phenotypic female.\n3. The risk of trisomy rises with maternal age.\nWhich of the statements given above is/are correct?",
+   "o": [
+    "1 and 2 only",
+    "2 and 3 only",
+    "1 and 3 only",
+    "1, 2 and 3"
+   ],
+   "a": 2,
+   "w": "1 true. 2 false: Klinefelter individuals are phenotypic males. 3 true: eggs wait in meiosis for decades."
+  },
+  {
+   "q": "Consider the following pairs:\n1. Cri-du-chat: deletion on the short arm of chromosome 5\n2. Philadelphia chromosome: 9;22 translocation\n3. Barr body: described by Mary Lyon in 1949\nHow many pairs are correctly matched?",
+   "o": [
+    "Only two",
+    "Only one",
+    "All three",
+    "None"
+   ],
+   "a": 0,
+   "w": "1 and 2 are correct. 3 is wrong: Barr and Bertram described it in 1949; Lyon explained it in 1961."
+  },
+  {
+   "q": "Consider the following statements:\nStatement-I: A person with male genitalia and one Barr body is likely to have Klinefelter syndrome.\nStatement-II: The number of Barr bodies equals the number of X chromosomes minus one.\nWhich one of the following is correct in respect of the above statements?",
+   "o": [
+    "Both Statement-I and Statement-II are individually true and Statement-II is the correct explanation of Statement-I",
+    "Both Statement-I and Statement-II are individually true but Statement-II is not the correct explanation of Statement-I",
+    "Statement-I is true but Statement-II is false",
+    "Statement-I is false but Statement-II is true"
+   ],
+   "a": 0,
+   "w": "Both true; one Barr body means two X chromosomes, so XXY."
+  },
+  {
+   "q": "Which one of the following is NOT an autosomal trisomy?",
+   "o": [
+    "Down syndrome",
+    "Edwards syndrome",
+    "Patau syndrome",
+    "Klinefelter syndrome"
+   ],
+   "a": 3,
+   "w": "Klinefelter involves sex chromosomes."
+  },
+  {
+   "q": "Which Indian law bans prenatal sex determination (1994, amended 2003)?",
+   "o": [
+    "PCPNDT Act",
+    "MTP Act 1971",
+    "Immoral Traffic Act 1956",
+    "Hindu Marriage Act 1955"
+   ],
+   "a": 0,
+   "w": "PCPNDT Act 1994, amended 2003."
+  },
+  {
+   "q": "Who found the extra chromosome 21 in Down syndrome in 1959?",
+   "o": [
+    "Charles Ford",
+    "Jerome Lejeune",
+    "Peter Nowell",
+    "Mary Lyon"
+   ],
+   "a": 1,
+   "w": "Lejeune, 1959."
+  },
+  {
+   "q": "What is nondisjunction?",
+   "o": [
+    "Loss of a chromosome segment",
+    "Swap of segments between chromosomes",
+    "Failure of chromosomes to separate in meiosis",
+    "Doubling of all chromosome sets"
+   ],
+   "a": 2,
+   "w": "It is failure to separate."
+  },
+  {
+   "q": "In what year did the MTP amendment raise the upper limit to 24 weeks for certain groups?",
+   "o": [
+    "1971",
+    "1994",
+    "2021",
+    "2003"
+   ],
+   "a": 2,
+   "w": "The MTP (Amendment) Act of 2021."
+  },
+  {
+   "q": "How many Barr bodies does a triple X female have?",
+   "o": [
+    "None",
+    "One",
+    "Three",
+    "Two"
+   ],
+   "a": 3,
+   "w": "X minus one gives two."
+  }
+ ],
+ "sources": [
+  "Strachan and Read, Human Molecular Genetics",
+  "Stanford, Austin and Maxim, Biological Anthropology",
+  "B. M. Das, Outlines of Physical Anthropology",
+  "Haviland et al., Anthropology: The Human Challenge",
+  "Government of India, PCPNDT Act 1994 and MTP Act 1971 (amended 2021)"
+ ],
+ "verified": "2026-12-11"
+}

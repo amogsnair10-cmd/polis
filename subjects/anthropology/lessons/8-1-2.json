@@ -1,0 +1,189 @@
+{
+ "id": "8-1-2",
+ "title": "Forensic Anthropology and Dermatoglyphics",
+ "emoji": "🔍",
+ "cards": [
+  {
+   "tag": "Why this matters",
+   "h": "Bones and ridges that identify people",
+   "b": "<p>Forensic anthropology identifies people from skeletal remains and helps courts. Dermatoglyphics, the study of skin ridge patterns on fingers, palms and soles, is used both to identify individuals and to study population and genetic questions. Paper II treats both as applied physical anthropology.</p>"
+  },
+  {
+   "tag": "Core idea",
+   "h": "The biological profile",
+   "b": "<p>From a skeleton, the forensic anthropologist builds a profile: <b>sex, age at death, stature, ancestry</b> and any marks of injury, disease or work. The pelvis is the most reliable bone for sex; the skull is next. Age comes from growth and wear. Stature is estimated from long bone length.</p>"
+  },
+  {
+   "tag": "Key idea",
+   "h": "Methods for age, sex and stature",
+   "b": "<ul><li><b>Sex:</b> wide sciatic notch and a subpubic angle in the female pelvis; larger brow ridges and mastoids in males.</li><li><b>Age:</b> in the young, tooth eruption and fusion of epiphyses; in adults, changes in the pubic symphysis (T.W. Todd, 1920), cranial sutures and tooth wear.</li><li><b>Stature:</b> regression formulae from the length of long bones, such as Karl Pearson's (1899) and Trotter and Gleser's (1952) formulae. The femur gives the best estimate.</li></ul><p>Wilton Krogman's <i>The Human Skeleton in Forensic Medicine</i> (1962) is a classic text.</p>"
+  },
+  {
+   "tag": "Key idea",
+   "h": "From Bertillon to fingerprints",
+   "b": "<p>Alphonse Bertillon introduced <i>anthropometric</i> identification (bertillonage) in France in 1879, using body measurements. It was replaced because fingerprints proved more reliable. William Herschel used finger impressions on contracts in Hooghly, Bengal, from 1858. Henry Faulds wrote in <i>Nature</i> (1880) about their use in identification. Francis Galton's <i>Finger Prints</i> (1892) showed they are permanent and unique and described the types.</p>"
+  },
+  {
+   "tag": "Key idea",
+   "h": "The Henry system and India",
+   "b": "<p>Edward Henry, Inspector General of Police in Bengal, developed a classification system with two Indian police officers, Azizul Haque and Hem Chandra Bose. India's first fingerprint bureau opened in Calcutta in 1897, and the system was adopted across British India. Henry published <i>Classification and Uses of Finger Prints</i> in 1900. The same system is the basis of fingerprint filing in much of the world.</p><p>This is the most examined Indian link of the lesson.</p>"
+  },
+  {
+   "tag": "Key idea",
+   "h": "Dermatoglyphics: basics",
+   "b": "<p>The term <i>dermatoglyphics</i> was coined by Harold Cummins and Charles Midlo in 1926. Ridges form between about the 13th and 19th weeks of foetal life and stay fixed. Fingertip patterns are of three types: <b>arch</b>, <b>loop</b> (ulnar or radial) and <b>whorl</b>. On the palm, triradii are named a, b, c, d and the <b>atd angle</b> is measured. The <b>total finger ridge count (TFRC)</b> sums ridge counts of all ten fingers.</p><p>Palmar features include the main lines and the flexion creases such as the simian crease.</p>"
+  },
+  {
+   "tag": "Key idea",
+   "h": "Indices",
+   "b": "<ul><li><b>Dankmeijer's index:</b> arches divided by whorls, times 100.</li><li><b>Furuhata index:</b> whorls divided by loops, times 100.</li><li><b>Pattern Intensity Index (PII):</b> (2 x whorls + loops) divided by the number of fingers counted.</li></ul><p>Indices let anthropologists compare populations on a single number.</p>"
+  },
+  {
+   "tag": "Debate",
+   "h": "Uses and limits",
+   "b": "<p>Dermatoglyphic changes appear in chromosomal conditions: in Down syndrome, there is an increase in atd angle, more ulnar loops and a simian crease. Turner and Klinefelter syndromes also show altered ridge counts. But these are indicators, not diagnoses; a karyotype is needed. Forensic estimates have error ranges and depend on reference samples from the same population, so formulae from one group may not suit another.</p>"
+  },
+  {
+   "tag": "Indian angle",
+   "h": "Law and databases",
+   "b": "<p>The Central Finger Print Bureau works under the National Crime Records Bureau. The Identification of Prisoners Act 1920 was replaced by the Criminal Procedure (Identification) Act, 2022, which allows collection of fingerprints, palm prints, footprints, iris and retina scans, biological samples and other measurements from convicts and certain arrested persons. Aadhaar (2010 onward) uses fingerprints and iris scans for identity, and its privacy side was tested in the 2017 right to privacy case.</p>"
+  },
+  {
+   "tag": "Go deeper",
+   "h": "Worked example: using the indices",
+   "b": "<p>Suppose a sample shows these digit counts for one person: 4 whorls, 5 loops and 1 arch among the ten fingers.</p><div class=\"box\"><h4>Calculations</h4><ul><li><b>Furuhata index</b> = whorls divided by loops x 100 = 4/5 x 100 = 80.</li><li><b>Dankmeijer's index</b> = arches divided by whorls x 100 = 1/4 x 100 = 25.</li><li><b>PII</b> = (2 x 4 + 5) / 10 = 1.3.</li></ul></div><p>Averaged over a sample, higher whorl frequency gives a higher Furuhata index and PII. Populations differ in these values, so such indices help to compare groups. It is a sharp distinction that a dermatoglyphic index describes a <i>population trend</i>, while a fingerprint match identifies an <i>individual</i>.</p><p><b>Exam traps:</b> (1) Fingerprints do not change with age, injury heals back to the same pattern unless the deep layer is destroyed. (2) Identical twins share genes but have different fingerprints, because ridge formation also depends on the womb environment. (3) Dankmeijer's index has arches on top; Furuhata's has whorls on top. (4) In a forensic case, a partial print is matched on minutiae such as ridge endings and bifurcations (forks), not on pattern type alone, because many people share a loop or a whorl.</p>"
+  },
+  {
+   "tag": "Recap",
+   "h": "Remember this",
+   "b": "<ul><li>Biological profile: sex, age, stature, ancestry.</li><li>Bertillon 1879; Herschel 1858; Faulds 1880; Galton 1892.</li><li>Henry system; Haque and Bose; Calcutta bureau 1897.</li><li>Dermatoglyphics: Cummins and Midlo 1926; arch, loop, whorl; TFRC; atd angle.</li><li>Dankmeijer, Furuhata, PII.</li><li>Criminal Procedure (Identification) Act 2022.</li></ul>"
+  },
+  {
+   "tag": "Exam lens",
+   "h": "How to answer",
+   "b": "<p><b>Likely questions:</b> Discuss the role of anthropology in forensic identification. What is dermatoglyphics and what are its applications? Describe the Henry system and India's role.</p><p><b>Structure:</b> define; methods of age, sex, stature; history from Bertillon to Henry; dermatoglyphic traits and indices; applications in genetics and population studies; legal and ethical issues (2022 Act, privacy).</p>",
+   "cls": "exam"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Consider the following statements:\n1. The pelvis is the most reliable bone for determining sex.\n2. Stature is best estimated from skull measurements alone.\nWhich of the statements given above is/are correct?",
+   "o": [
+    "2 only",
+    "1 only",
+    "1 and 2 only",
+    "Neither 1 nor 2"
+   ],
+   "a": 1,
+   "w": "1 is true. 2 is false: stature is estimated from long bone length, with the femur best."
+  },
+  {
+   "q": "Consider the following statements:\n1. Bertillon introduced anthropometric identification in 1879.\n2. India's first fingerprint bureau opened in Calcutta in 1897.\nWhich of the statements given above is/are correct?",
+   "o": [
+    "1 only",
+    "2 only",
+    "1 and 2 only",
+    "Neither 1 nor 2"
+   ],
+   "a": 2,
+   "w": "Both are true."
+  },
+  {
+   "q": "Consider the following pairs:\n1. Cummins and Midlo: coined the term dermatoglyphics (1926)\n2. Galton: Finger Prints (1892)\n3. Todd: classification of loops, whorls and arches\nHow many pairs are correctly matched?",
+   "o": [
+    "Only one",
+    "Only two",
+    "All three",
+    "None"
+   ],
+   "a": 1,
+   "w": "1 and 2 are correct. 3 is wrong: Todd (1920) studied the pubic symphysis for age. Two are correct."
+  },
+  {
+   "q": "Consider the following statements:\nStatement-I: Identical twins can have different fingerprints.\nStatement-II: Ridge formation depends on the womb environment as well as genes.\nWhich one of the following is correct in respect of the above statements?",
+   "o": [
+    "Both Statement-I and Statement-II are individually true and Statement-II is the correct explanation of Statement-I",
+    "Both Statement-I and Statement-II are individually true but Statement-II is not the correct explanation of Statement-I",
+    "Statement-I is true but Statement-II is false",
+    "Statement-I is false but Statement-II is true"
+   ],
+   "a": 0,
+   "w": "Both are true; environmental influence explains the difference."
+  },
+  {
+   "q": "Which one of the following is NOT a fingertip pattern?",
+   "o": [
+    "Arch",
+    "Loop",
+    "Whorl",
+    "Simian"
+   ],
+   "a": 3,
+   "w": "Simian is a palmar crease; the others are fingertip patterns."
+  },
+  {
+   "q": "Who assisted Edward Henry in developing the classification system?",
+   "o": [
+    "Birbal Sahni and B.S. Guha",
+    "S.C. Roy and Elwin",
+    "Herschel and Faulds",
+    "Azizul Haque and Hem Chandra Bose"
+   ],
+   "a": 3,
+   "w": "Haque and Bose were Indian police officers."
+  },
+  {
+   "q": "Which index is whorls divided by loops times 100?",
+   "o": [
+    "Dankmeijer's index",
+    "Furuhata index",
+    "Pattern Intensity Index",
+    "Total ridge count"
+   ],
+   "a": 1,
+   "w": "Furuhata has whorls on top."
+  },
+  {
+   "q": "Between which weeks of foetal life do ridges form?",
+   "o": [
+    "1st to 4th",
+    "5th to 8th",
+    "13th to 19th",
+    "25th to 30th"
+   ],
+   "a": 2,
+   "w": "Ridges form about the 13th to 19th weeks."
+  },
+  {
+   "q": "Which 2022 law replaced the Identification of Prisoners Act 1920?",
+   "o": [
+    "Aadhaar Act",
+    "DNA Technology Bill",
+    "Criminal Procedure (Identification) Act",
+    "IT Act"
+   ],
+   "a": 2,
+   "w": "It allows wider body measurements."
+  },
+  {
+   "q": "Which dermatoglyphic sign is linked to Down syndrome?",
+   "o": [
+    "Increased atd angle",
+    "Decreased TFRC to zero",
+    "Only arches",
+    "Missing triradii"
+   ],
+   "a": 0,
+   "w": "Down syndrome shows an increased atd angle and a simian crease."
+  }
+ ],
+ "sources": [
+  "Krogman and Iscan, The Human Skeleton in Forensic Medicine",
+  "Cummins and Midlo, Finger Prints, Palms and Soles (1943)",
+  "Galton, Finger Prints (1892)",
+  "Stanford, Bagley and others, Biological Anthropology",
+  "Ember and Ember, Anthropology",
+  "Criminal Procedure (Identification) Act, 2022"
+ ],
+ "verified": "2026-12-11"
+}

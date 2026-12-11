@@ -1,0 +1,189 @@
+{
+ "id": "6-1-1",
+ "title": "Indian Population: Biological Diversity",
+ "emoji": "🩸",
+ "cards": [
+  {
+   "tag": "Why this matters",
+   "h": "Biology adds to the story",
+   "b": "<p>Racial types describe how people look. Genetic markers describe how populations are related. Paper II asks about both: blood groups, haemoglobin variants, adaptation, and the new DNA results about who the Indians are.</p><p>This lesson links older anthropometry to modern population genetics and to health issues that affect tribes.</p>"
+  },
+  {
+   "tag": "Core idea",
+   "h": "Sources of biological variation",
+   "b": "<p>Variation arises from mutation, selection, drift and gene flow. In India, <b>endogamy</b> (marriage within caste or tribe) has kept groups small and genetically distinct for many generations.</p><p>Because groups marry within, rare gene variants can reach high frequency. This is why tribal and caste groups differ more in some markers than neighbouring populations would elsewhere.</p>"
+  },
+  {
+   "tag": "Key study",
+   "h": "Mahalanobis and the Indian measures",
+   "b": "<p>P. C. Mahalanobis, in 'On the Generalized Distance in Statistics' (1936), gave the measure D squared to compare groups using many traits at once. His earlier study of Anglo-Indians of Calcutta (1922) was an early use of such statistics on body measures.</p><p>These tools were used in the Indian anthropometric surveys, and they remain part of physical anthropology.</p>"
+  },
+  {
+   "tag": "Genetic markers",
+   "h": "Blood groups and haemoglobin",
+   "b": "<p>The ABO system is not evenly spread. Blood group B is more common in north India, while O and A vary by tribe and region. The Rh-negative type is rare in India compared with Europe.</p><p><b>Sickle cell trait</b> is common in tribal groups of central and south India, including the Nilgiris, because it gives some protection against malaria. <b>Thalassaemia</b> and G6PD deficiency are other variants with malaria links.</p><p>These cases show natural selection in a human population.</p>"
+  },
+  {
+   "tag": "Genetic markers",
+   "h": "Ancestral North and South Indians",
+   "b": "<p>Reich, Thangaraj, Patterson, Price and Singh (<i>Nature</i>, 2009) used genome data to show that most Indian groups are mixtures of two ancestral populations: <b>Ancestral North Indians (ANI)</b>, related to West Eurasians, and <b>Ancestral South Indians (ASI)</b>, distinct from all groups outside India.</p><p>ANI share is higher in upper castes and Indo-European speakers; ASI share is higher in tribal and lower-ranked groups. Mixing between the two stopped in many groups at some point, after which strict endogamy took hold.</p>"
+  },
+  {
+   "tag": "Genetic markers",
+   "h": "Later work: Narasimhan et al. (2019)",
+   "b": "<p>Narasimhan and colleagues (<i>Science</i>, 2019) studied ancient DNA from South and Central Asia. They found that the Indus Valley population carried ancestry from Iranian-related farmers and from South Asian hunter-gatherers, and that Steppe pastoralist ancestry arrived later in the second millennium BCE.</p><p>This suggested that present Indians came from several streams over time. Interpretations about languages remain debated, and anthropologists treat the results with care.</p>"
+  },
+  {
+   "tag": "Adaptation",
+   "h": "Climate, altitude and body form",
+   "b": "<p>Body form follows climate rules in part. Bergmann's rule says larger bodies are more common in colder regions; Allen's rule says shorter limbs are common in cold.</p><p>In India, groups of the Himalaya and Tibetan fringe show adaptation to high altitude, while many tribal groups of hot, humid regions have lighter builds. Skin colour varies with ultraviolet exposure.</p><p>Such traits show <b>adaptation</b>, not racial superiority.</p>"
+  },
+  {
+   "tag": "Debate",
+   "h": "Race, caste and genetics",
+   "b": "<p>Genetic findings fit two social facts: gene flow in the past, and endogamy after caste formed. This undermines both 'pure race' claims and the view that caste has a biological basis.</p><p>Ethical issues also arise. Sampling of tribal groups needs consent, and studies of isolated groups must protect the community from stigma.</p><p>Anthropologists urge that variation be described in terms of population history, not hierarchy.</p>"
+  },
+  {
+   "tag": "Indian angle",
+   "h": "Health and policy",
+   "b": "<p>The Sickle Cell Anaemia Elimination Mission was launched in 2023 to cover tribal areas, with a goal of elimination by 2047.</p><p>The ASI's work and the Human Genome-related studies of Indian groups feed into health planning. The Expert Committee on Tribal Health (2018) pointed to genetic and nutritional disorders as an urgent concern.</p><p>Biological diversity is also protected by respecting tribal privacy: isolated groups such as the Sentinelese and Jarawa must not be sampled.</p>"
+  },
+  {
+   "tag": "Go deeper",
+   "h": "Worked example: why sickle cell frequency is high in some tribes",
+   "b": "<p>Sickle cell haemoglobin (HbS) is produced by a single base change in the beta globin gene. A person with two copies has sickle cell disease. A person with one copy has the trait and is usually healthy.</p><p>In regions where falciparum malaria is common, carriers of the trait are less likely to die of severe malaria. So the gene is kept in the population: this is <b>balanced polymorphism</b>. The cost is that some children in each generation are born with the disease.</p><p>In India the trait is found at high rates in parts of central India, the Deccan and the Nilgiris, mostly in tribal and some other groups. These are regions with forest and malaria. Because tribal groups marry within the group, the variant remains concentrated.</p><p>Now link it to the exam. This one example shows three ideas: natural selection (malaria), endogamy (concentration), and public health (the 2023 mission). It also corrects a common trap. High frequency in a tribe does not prove that the tribe is 'older' or 'more primitive'. It reflects a local selection history and a pattern of marriage.</p><p>When you write on biological diversity, use this as your worked case. State the cause, the geography, the social factor that keeps it concentrated, and the policy response.</p>"
+  },
+  {
+   "tag": "Recap",
+   "h": "Quick recap",
+   "b": "<div class=\"box\"><h4>Remember</h4><ul><li>Mahalanobis: D squared (1936).</li><li>ABO: B higher in the north; Rh-negative rare.</li><li>Sickle cell: malaria selection; tribes of central and south India.</li><li>Reich et al. 2009: ANI and ASI.</li><li>Narasimhan et al. 2019: Iranian farmer, hunter-gatherer and Steppe streams.</li><li>Endogamy keeps groups distinct.</li></ul></div>"
+  },
+  {
+   "tag": "Exam lens",
+   "h": "How this is asked",
+   "b": "<p><b>Past-style questions:</b> 'Discuss biological variation in the Indian population.' 'Explain the genetic basis and distribution of sickle cell anaemia.' 'What does genetics say about the Indian race debate?'</p><p><b>Answer plan:</b> source of variation; markers with examples; adaptation; ANI-ASI; critique of racial typology; policy point on sickle cell.</p>",
+   "cls": "exam"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Consider the following statements:\n1. Reich et al. (2009) described Ancestral North Indians and Ancestral South Indians.\n2. Sickle cell trait gives some protection against malaria.\nWhich of the statements given above is/are correct?",
+   "o": [
+    "1 only",
+    "2 only",
+    "1 and 2 only",
+    "Neither 1 nor 2"
+   ],
+   "a": 2,
+   "w": "Both true as stated."
+  },
+  {
+   "q": "Consider the following statements:\n1. The ANI share is generally higher in upper castes and Indo-European speakers.\n2. Mahalanobis gave D squared in 1922.\nWhich of the statements given above is/are correct?",
+   "o": [
+    "1 only",
+    "2 only",
+    "1 and 2 only",
+    "Neither 1 nor 2"
+   ],
+   "a": 0,
+   "w": "1 is true. 2 is false: D squared dates from 1936; 1922 is the Anglo-Indian study."
+  },
+  {
+   "q": "Consider the following statements:\n1. Endogamy has helped keep groups genetically distinct.\n2. Blood group B is more common in north India.\n3. Sickle cell trait is found only outside India.\nHow many of the statements given above are correct?",
+   "o": [
+    "All three",
+    "None",
+    "Only one",
+    "Only two"
+   ],
+   "a": 3,
+   "w": "1 and 2 are true; 3 is false since it is common in tribal groups of central and south India."
+  },
+  {
+   "q": "Consider the following statements:\nStatement-I: Sickle cell frequency is high in some tribal groups of central and south India.\nStatement-II: The trait gives some protection against malaria and endogamy keeps it concentrated.\nWhich one of the following is correct in respect of the above statements?",
+   "o": [
+    "Statement-I is false but Statement-II is true",
+    "Both Statement-I and Statement-II are individually true and Statement-II is the correct explanation of Statement-I",
+    "Both Statement-I and Statement-II are individually true but Statement-II is not the correct explanation of Statement-I",
+    "Statement-I is true but Statement-II is false"
+   ],
+   "a": 1,
+   "w": "Both true; II explains I."
+  },
+  {
+   "q": "Which one of the following is NOT an example of a variant linked with malaria?",
+   "o": [
+    "G6PD deficiency",
+    "Rh-negative blood type",
+    "Sickle cell",
+    "Thalassaemia"
+   ],
+   "a": 1,
+   "w": "Rh-negative is a blood group, not a malaria-linked variant."
+  },
+  {
+   "q": "Who proposed the generalized distance D squared in 1936?",
+   "o": [
+    "B. S. Guha",
+    "D. N. Majumdar",
+    "Egon von Eickstedt",
+    "P. C. Mahalanobis"
+   ],
+   "a": 3,
+   "w": "Mahalanobis gave it."
+  },
+  {
+   "q": "In which year was the Sickle Cell Anaemia Elimination Mission launched?",
+   "o": [
+    "2023",
+    "2009",
+    "2014",
+    "2019"
+   ],
+   "a": 0,
+   "w": "It was launched in 2023 with a target of 2047."
+  },
+  {
+   "q": "Which journal carried Narasimhan et al.'s 2019 ancient DNA study?",
+   "o": [
+    "Man in India",
+    "Current Anthropology",
+    "Science",
+    "Nature"
+   ],
+   "a": 2,
+   "w": "It appeared in Science."
+  },
+  {
+   "q": "Which rule says larger bodies are more common in colder regions?",
+   "o": [
+    "Allen's rule",
+    "Gloger's rule",
+    "Mendel's rule",
+    "Bergmann's rule"
+   ],
+   "a": 3,
+   "w": "Bergmann's rule."
+  },
+  {
+   "q": "The balance between disease cost and malaria protection is called",
+   "o": [
+    "Founder effect",
+    "Balanced polymorphism",
+    "Genetic drift",
+    "Gene flow"
+   ],
+   "a": 1,
+   "w": "This is balanced polymorphism."
+  }
+ ],
+ "sources": [
+  "Reich et al., Nature, 2009",
+  "Narasimhan et al., Science, 2019",
+  "Stanford, Allen and Antón, Exploring Biological Anthropology",
+  "Ember and Ember, Anthropology",
+  "Kottak, Anthropology: Appreciating Human Diversity",
+  "Vidyarthi and Rai, The Tribal Culture of India, 1976"
+ ],
+ "verified": "2026-12-11"
+}

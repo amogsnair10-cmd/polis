@@ -1,0 +1,188 @@
+{
+ "id": "2-1-4",
+ "title": "Genetic Counselling, Eugenics and Twin Studies",
+ "emoji": "👯",
+ "cards": [
+  {
+   "tag": "Why this matters",
+   "h": "Heredity, ethics and choice",
+   "b": "<p>Genetics became a tool for planning human lives, sometimes with terrible results. This topic joins three things: counselling that helps families, eugenics that tried to improve populations by state action, and twin studies that try to separate nature from nurture.</p><p>UPSC asks for definitions, history, the twin method and Indian laws. The ethical side is as important as the science.</p>"
+  },
+  {
+   "tag": "Core idea",
+   "h": "Genetic counselling",
+   "b": "<p>Genetic counselling is the process of advising families about the chance of an inherited condition, what it means, and the options available. The term was coined by Sheldon Reed in 1947.</p><p>Steps: confirm the diagnosis; draw the pedigree; estimate the risk; explain it clearly; support the family's own decision. Good counselling is <b>non-directive</b>: it informs but does not tell people what to do.</p><p>Typical cases: a couple who are both carriers of thalassaemia, a woman over 35, a family with Huntington disease or haemophilia, or first cousins planning marriage.</p>"
+  },
+  {
+   "tag": "Tools",
+   "h": "Prenatal and carrier testing",
+   "b": "<ul><li><b>Carrier screening</b> (for example, thalassaemia or sickle cell) before or early in marriage.</li><li><b>Prenatal diagnosis:</b> amniocentesis, chorionic villus sampling, ultrasound.</li><li><b>Newborn screening</b> for PKU and other treatable conditions.</li><li><b>Pre-implantation testing</b> with IVF.</li></ul>In India, the PCPNDT Act 1994 (amended 2003) bans sex determination. Counsellors must follow it. Testing for disease, not sex, is allowed."
+  },
+  {
+   "tag": "History",
+   "h": "Eugenics: Galton to the Nazis",
+   "b": "<p>Francis Galton coined 'eugenics' in 1883, after his Hereditary Genius (1869) argued that talent runs in families. <b>Positive eugenics</b> encourages 'fit' people to breed; <b>negative eugenics</b> discourages or prevents the 'unfit'.</p><p>In the United States, many states passed sterilisation laws, upheld in Buck v. Bell (1927). In Germany, the Law for the Prevention of Hereditarily Diseased Offspring (1933) led to forced sterilisation, and later to the murder of disabled people.</p><p>Today the science is rejected: most traits are complex, social and not simply inherited, and the policies were cruel.</p>"
+  },
+  {
+   "tag": "Twin studies",
+   "h": "The twin method",
+   "b": "<p>Galton (1875) first used twins. <b>Monozygotic (MZ)</b> twins share all genes; <b>dizygotic (DZ)</b> twins share about half, like ordinary siblings.</p><p>If MZ twins are more alike (higher concordance) than DZ twins, genes matter. Holzinger's formula (1929): H = (CMZ - CDZ) / (100 - CDZ), where C is the percentage concordance. H close to 1 means strong heredity.</p><p>Newman, Freeman and Holzinger (Twins: A Study of Heredity and Environment, 1937) studied MZ twins reared apart. The Minnesota Study of Twins Reared Apart (Thomas Bouchard and colleagues, from 1979 and published in 1990) found striking similarity in personality and interests.</p>"
+  },
+  {
+   "tag": "Other methods",
+   "h": "Adoption, family and pedigree",
+   "b": "<p>Adoption studies compare adopted children with their biological and adoptive parents. Family studies show clustering but cannot separate genes from shared home. Pedigrees work well for single-gene conditions.</p><p>Each method has a weakness. Twin studies assume that MZ and DZ twins share their environment equally, which is doubtful; MZ twins are often treated more alike. Adoption studies face selective placement. The best approach uses several methods together.</p>"
+  },
+  {
+   "tag": "Heritability",
+   "h": "What heritability means",
+   "b": "<p>Heritability is the share of variation in a trait, within a particular population and environment, that is due to genetic differences. It is not about one individual and not about the whole trait.</p><p>A high heritability does not mean a trait cannot be changed. Height has high heritability, but average height has risen across generations because of nutrition. And PKU is entirely genetic, but a special diet prevents its harm.</p><p>Heritability also cannot explain differences between groups. This is a common error in claims about race and intelligence.</p>"
+  },
+  {
+   "tag": "Critique",
+   "h": "Cyril Burt and misuse",
+   "b": "<p>Cyril Burt published twin IQ data that seemed to prove high heritability of intelligence; after his death in 1971, critics (notably Leon Kamin) alleged his data were unreliable. The story is a warning about misuse of twin data.</p><p>Similarly, early IQ tests were used to support racist immigration laws. The UNESCO statements on race (1950 and later) answered such claims by stating that race has no scientific basis for ranking peoples.</p>"
+  },
+  {
+   "tag": "Indian angle",
+   "h": "Counselling and eugenics in India",
+   "b": "<p>India's 1952 family planning programme was the first in the world run by a government. During the Emergency (1975-77) mass sterilisation drives were coercive, and they remain a standing warning about state power over bodies.</p><p>Genetic counselling is available at centres such as AIIMS and Sanjay Gandhi PGI, and thalassaemia screening is promoted in states such as Gujarat and Punjab. Anthropologists also study cultural views: marriage within caste and kin is valued, even when it raises risk, so counselling must work with those values. The Hindu Marriage Act 1955 prohibits marriages within the sapinda degrees.</p>"
+  },
+  {
+   "tag": "Go deeper",
+   "h": "Worked example: Holzinger's H and its traps",
+   "b": "<p>Suppose a study of a condition finds 80 per cent concordance in MZ twins and 20 per cent concordance in DZ twins.</p><p>H = (80 - 20) / (100 - 20) = 60 / 80 = 0.75.</p><p>This suggests a strong, but not total, genetic contribution. If the figures were 50 and 40, H = 10 / 60 = about 0.17, a weak genetic role. If MZ equals DZ, H is zero: environment explains the similarity.</p><p>Now the traps examiners set. First, <b>H is not the same as heritability</b> in the technical sense, but a rough index for a particular sample. Second, it is not about <i>an individual</i>: it does not say 75 per cent of one person's trait comes from genes. Third, a high H does not imply that the trait is fixed or that intervention is useless: dietary treatment of PKU shows the opposite. Fourth, concordance among MZ twins is never 100 per cent for most diseases, which proves environment and chance also matter.</p><p>When writing, give the formula, one worked number, one limit and one ethical caution.</p>"
+  },
+  {
+   "tag": "Recap",
+   "h": "Recap",
+   "b": "<ul><li>Genetic counselling: non-directive advice; term from Sheldon Reed (1947).</li><li>Galton coined eugenics (1883): positive and negative. Buck v. Bell (1927); German law of 1933.</li><li>Twins: MZ share all genes, DZ about half. Holzinger H = (CMZ - CDZ) / (100 - CDZ).</li><li>Heritability concerns variation in a population, not individuals, and does not mean fixed.</li><li>India: PCPNDT Act 1994; Emergency sterilisation (1975-77).</li></ul>"
+  },
+  {
+   "tag": "Exam lens",
+   "h": "How UPSC asks it",
+   "b": "<p><b>PYQ-style questions</b></p><ul><li>What is genetic counselling? Discuss its ethical issues in the Indian context.</li><li>Critically examine eugenics.</li><li>How are twin studies used to separate heredity and environment? What are their limits?</li></ul><p><b>Answer plan:</b> define; steps and ethics; history of eugenics with Galton, Buck v. Bell and 1933; twin method with the formula; heritability caveats; Indian laws and the Emergency.</p>",
+   "cls": "exam"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Consider the following statements:\n1. Galton coined the term eugenics in 1883.\n2. Monozygotic twins share about half their genes.\nWhich of the statements given above is/are correct?",
+   "o": [
+    "2 only",
+    "1 and 2 only",
+    "Neither 1 nor 2",
+    "1 only"
+   ],
+   "a": 3,
+   "w": "1 true. 2 false: MZ twins share all their genes; DZ twins share about half."
+  },
+  {
+   "q": "Consider the following statements:\n1. Genetic counselling is generally non-directive.\n2. Heritability is a statement about one individual's trait.\n3. The term genetic counselling was coined by Sheldon Reed in 1947.\nWhich of the statements given above is/are correct?",
+   "o": [
+    "1 and 2 only",
+    "2 and 3 only",
+    "1 and 3 only",
+    "1, 2 and 3"
+   ],
+   "a": 2,
+   "w": "1 true. 2 false: it concerns variation in a population. 3 true."
+  },
+  {
+   "q": "Consider the following pairs:\n1. Buck v. Bell: 1927\n2. Holzinger: twin formula, 1929\n3. Minnesota Study of Twins Reared Apart: 1883\nHow many pairs are correctly matched?",
+   "o": [
+    "Only one",
+    "Only two",
+    "All three",
+    "None"
+   ],
+   "a": 1,
+   "w": "1 and 2 are correct. 3 is wrong: that study began in 1979; 1883 is Galton's coining of eugenics."
+  },
+  {
+   "q": "Consider the following statements:\nStatement-I: A high heritability does not mean a trait cannot be changed.\nStatement-II: Height has high heritability, yet average height has risen across generations because of nutrition.\nWhich one of the following is correct in respect of the above statements?",
+   "o": [
+    "Both Statement-I and Statement-II are individually true and Statement-II is the correct explanation of Statement-I",
+    "Both Statement-I and Statement-II are individually true but Statement-II is not the correct explanation of Statement-I",
+    "Statement-I is true but Statement-II is false",
+    "Statement-I is false but Statement-II is true"
+   ],
+   "a": 0,
+   "w": "Both true; the height example explains the point."
+  },
+  {
+   "q": "Which one of the following is NOT a method used to separate heredity from environment?",
+   "o": [
+    "Cephalic index measurement",
+    "Twin study",
+    "Adoption study",
+    "Family and pedigree study"
+   ],
+   "a": 0,
+   "w": "Twin, adoption and family studies are used."
+  },
+  {
+   "q": "If MZ concordance is 80 and DZ concordance is 20, what is H?",
+   "o": [
+    "0.25",
+    "0.75",
+    "0.60",
+    "1.00"
+   ],
+   "a": 1,
+   "w": "(80-20)/(100-20)."
+  },
+  {
+   "q": "In which year was the German Law for the Prevention of Hereditarily Diseased Offspring passed?",
+   "o": [
+    "1927",
+    "1947",
+    "1952",
+    "1933"
+   ],
+   "a": 3,
+   "w": "1933."
+  },
+  {
+   "q": "Which Indian law bans sex determination before birth?",
+   "o": [
+    "Hindu Marriage Act 1955",
+    "Immoral Traffic Act 1956",
+    "PCPNDT Act 1994",
+    "Family Planning Act 1952"
+   ],
+   "a": 2,
+   "w": "PCPNDT 1994."
+  },
+  {
+   "q": "Who first used twins in research in 1875?",
+   "o": [
+    "Francis Galton",
+    "Cyril Burt",
+    "Thomas Bouchard",
+    "Sheldon Reed"
+   ],
+   "a": 0,
+   "w": "Galton, 1875."
+  },
+  {
+   "q": "Which period saw coercive mass sterilisation in India?",
+   "o": [
+    "The Quit India period",
+    "The Emergency (1975-77)",
+    "The first Five Year Plan",
+    "The Green Revolution"
+   ],
+   "a": 1,
+   "w": "The Emergency."
+  }
+ ],
+ "sources": [
+  "Stanford, Austin and Maxim, Biological Anthropology",
+  "Haviland et al., Anthropology: The Human Challenge",
+  "Newman, Freeman and Holzinger, Twins: A Study of Heredity and Environment (1937)",
+  "Daniel Kevles, In the Name of Eugenics (1985)",
+  "B. M. Das, Outlines of Physical Anthropology"
+ ],
+ "verified": "2026-12-11"
+}

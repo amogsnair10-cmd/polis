@@ -1,0 +1,188 @@
+{
+ "id": "2-1-3",
+ "title": "Genetic Markers and Blood Groups",
+ "emoji": "🩸",
+ "cards": [
+  {
+   "tag": "Why this matters",
+   "h": "Markers that map our past",
+   "b": "<p>A genetic marker is an inherited trait with a known pattern that can be tracked in populations. Blood groups were the first markers used to compare human groups. Today anthropologists add DNA markers.</p><p>UPSC asks for the ABO and Rh systems, how blood groups vary by region, and what markers say about race and origins. Indian questions often use the Bombay phenotype, Rh frequency and tribal studies.</p>"
+  },
+  {
+   "tag": "Core idea",
+   "h": "What makes a good marker",
+   "b": "<p>A good marker is polymorphic (several common variants), clearly inherited (usually Mendelian), stable over life and easy to test.</p><p><ul><li><b>Classical markers:</b> blood groups, serum proteins (haptoglobin), red cell enzymes (G6PD), haemoglobin variants (HbS, HbE, HbC) and HLA types.</li><li><b>DNA markers:</b> RFLPs, microsatellites or STRs, SNPs, mitochondrial DNA (maternal line) and Y chromosome (paternal line).</li></ul>The shift from classical to DNA markers gave far more detail and allowed ancient DNA work.</p>"
+  },
+  {
+   "tag": "Key idea",
+   "h": "ABO system",
+   "b": "<p>Karl Landsteiner (1901) discovered the ABO groups and won the Nobel Prize in 1930. People are A, B, AB or O depending on antigens on red cells and antibodies in plasma.</p><p>Felix Bernstein (1924) showed that the groups are controlled by three alleles at one locus: IA and IB are codominant, and i is recessive. So O people are ii, while A people are IAIA or IAi.</p><p>O is the universal donor for red cells and AB the universal recipient. The Bombay phenotype, described in 1952 by Bhende, Deshpande, Bhatia and colleagues in Bombay, lacks the H antigen and reacts as O but cannot receive normal O blood.</p>"
+  },
+  {
+   "tag": "Key idea",
+   "h": "Rh and MN",
+   "b": "<p>Landsteiner and Alexander Wiener (1940) found the Rh factor using rhesus monkey blood. Rh-negative mothers carrying Rh-positive babies can form antibodies, causing haemolytic disease of the newborn in later pregnancies. This is prevented by anti-D injection.</p><p>The MN system (Landsteiner and Levine, 1927) is a simple codominant system, so heterozygotes show both antigens, and was used widely in anthropological surveys.</p><p>Rh-negative frequency is around 15 per cent in Europeans, but only about 5 per cent in much of India and lower still in East Asia.</p>"
+  },
+  {
+   "tag": "Anthropology",
+   "h": "Hirszfeld and geography of blood",
+   "b": "<p>Ludwik and Hanka Hirszfeld (1919) studied soldiers of many nationalities at the Salonika front in the First World War. They found that group A was commoner in Europeans and B commoner in people from India and parts of Asia. They proposed a 'biochemical race index' (A + AB) / (B + AB).</p><p>Arthur Mourant (The Distribution of the Human Blood Groups, 1954) compiled world data. A pattern emerged: B rises from west to east, and many Native American groups are nearly all group O.</p>"
+  },
+  {
+   "tag": "Key idea",
+   "h": "Other marker systems",
+   "b": "<ul><li><b>Diego (1956):</b> found frequently in East Asian and Native American groups, rare in Europeans and Africans, so useful for tracing the peopling of the Americas.</li><li><b>Duffy-negative:</b> common in Africans; protects against Plasmodium vivax.</li><li><b>HbS, HbE and thalassaemias:</b> follow past malarial belts.</li><li><b>PTC tasting and lactase persistence.</b></li></ul>L. L. Cavalli-Sforza, Paolo Menozzi and Alberto Piazza (The History and Geography of Human Genes, 1994) mapped hundreds of gene frequencies across the world."
+  },
+  {
+   "tag": "Debate",
+   "h": "Race and the limits of markers",
+   "b": "<p>Richard Lewontin (1972) found that about 85 per cent of human genetic variation lies within populations, and only a small share between major 'races'. Blood group frequencies vary as smooth gradients (clines), not as sharp racial boundaries.</p><p>For these reasons, markers show history and descent, not fixed race types. Modern scholars use them for migration and adaptation studies. The 'biochemical race index' is now seen as an outdated idea.</p>"
+  },
+  {
+   "tag": "Indian angle",
+   "h": "India's markers",
+   "b": "<p>Surveys by Indian anthropologists and haematologists show that group B is relatively frequent in India, and that group O is common in many tribal populations. Rh-negative is rare. The Bombay phenotype was first found in Bombay (1952) and is still reported in India more than in many other places because of consanguinity.</p><p>The Anthropological Survey of India (set up in 1945 by Biraja Sankar Guha, and later part of the Ministry of Culture) has collected blood group and haemoglobin data from many communities, and CCMB Hyderabad and others use DNA markers in studies of Indian origins.</p>"
+  },
+  {
+   "tag": "Uses",
+   "h": "Applications",
+   "b": "<p>Markers help in:</p><p><ul><li>mapping population relationships and migration;</li><li>testing disputed parentage (non-exclusion by blood groups, now DNA);</li><li>forensic work: DNA fingerprinting invented by Alec Jeffreys in 1984, and used in India since the late 1980s;</li><li>screening for thalassaemia and sickle cell in tribal belts;</li><li>blood transfusion safety.</li></ul></p>"
+  },
+  {
+   "tag": "Go deeper",
+   "h": "Exam trap: clines, indexes and misuse",
+   "b": "<p>The hardest part of this topic is knowing what markers can and cannot prove.</p><p>A <b>cline</b> is a gradual change in frequency across space. If you plot group B across Eurasia, the value climbs steadily from west to east. There is no line where it jumps. This is why scientists reject the older view that blood groups mark racial boundaries.</p><p>The Hirszfelds' <b>biochemical index</b> (A + AB) / (B + AB) gave high values, above 2, for Europeans and lower values, near 1 or below, for parts of Asia and India. They used it to claim two ancient 'types'. Later work showed that frequencies are produced by drift, selection and gene flow, so the index shows geography, not purity.</p><p>A <b>worked example</b>: a mother with Rh-negative blood and a father with Rh-positive blood may have an Rh-positive child. The first pregnancy is usually fine; antibodies develop after birth. A second Rh-positive baby is at risk unless anti-D is given.</p><p>In your answer, give one example of use (Diego for the Americas) and one of misuse (the race index). That balance of use and caution is what examiners look for.</p>"
+  },
+  {
+   "tag": "Recap",
+   "h": "Recap",
+   "b": "<ul><li>Landsteiner: ABO (1901), Rh with Wiener (1940), MN (1927).</li><li>Bernstein (1924): three alleles at one locus.</li><li>Hirszfelds (1919): Salonika front; biochemical race index.</li><li>Mourant (1954): world distribution of blood groups.</li><li>Cavalli-Sforza et al. (1994): History and Geography of Human Genes. Lewontin (1972): 85 per cent within groups.</li><li>India: Bombay phenotype (1952), group B frequent, Rh-negative rare.</li></ul>"
+  },
+  {
+   "tag": "Exam lens",
+   "h": "How UPSC asks it",
+   "b": "<p><b>PYQ-style questions</b></p><ul><li>Discuss the ABO and Rh systems and their anthropological value.</li><li>What are genetic markers? How are they used to study population relationships?</li><li>Do blood group studies support the idea of biological races?</li></ul><p><b>Answer plan:</b> define marker; ABO and Rh facts with names and years; geographic patterns; Lewontin and clines; India (Bombay phenotype, DNA studies); conclude on use and misuse.</p>",
+   "cls": "exam"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Consider the following statements:\n1. Landsteiner discovered the ABO groups in 1901 and received the Nobel Prize in 1930.\n2. Bernstein (1924) showed that the groups are controlled by two alleles at one locus.\nWhich of the statements given above is/are correct?",
+   "o": [
+    "1 only",
+    "2 only",
+    "1 and 2 only",
+    "Neither 1 nor 2"
+   ],
+   "a": 0,
+   "w": "1 true. 2 false: Bernstein showed three alleles at one locus."
+  },
+  {
+   "q": "Consider the following statements:\n1. The Hirszfelds studied soldiers at the Salonika front.\n2. Rh-negative frequency is higher in India than in Europe.\n3. The Diego group is frequent in East Asian and Native American groups.\nWhich of the statements given above is/are correct?",
+   "o": [
+    "1 and 2 only",
+    "2 and 3 only",
+    "1 and 3 only",
+    "1, 2 and 3"
+   ],
+   "a": 2,
+   "w": "1 true. 2 false: it is about 15 per cent in Europeans and about 5 per cent in much of India. 3 true."
+  },
+  {
+   "q": "Consider the following pairs:\n1. Landsteiner and Wiener (1940): Rh factor\n2. Mourant (1954): The Distribution of the Human Blood Groups\n3. Cavalli-Sforza (1972): about 85 per cent of variation within populations\nHow many pairs are correctly matched?",
+   "o": [
+    "Only one",
+    "Only two",
+    "All three",
+    "None"
+   ],
+   "a": 1,
+   "w": "1 and 2 are correct. 3 is wrong: that finding is Lewontin's (1972); Cavalli-Sforza's book is 1994."
+  },
+  {
+   "q": "Consider the following statements:\nStatement-I: Blood group frequencies cannot be used to draw sharp racial boundaries.\nStatement-II: Frequencies change gradually across space, forming clines.\nWhich one of the following is correct in respect of the above statements?",
+   "o": [
+    "Both Statement-I and Statement-II are individually true and Statement-II is the correct explanation of Statement-I",
+    "Both Statement-I and Statement-II are individually true but Statement-II is not the correct explanation of Statement-I",
+    "Statement-I is true but Statement-II is false",
+    "Statement-I is false but Statement-II is true"
+   ],
+   "a": 0,
+   "w": "Both true; the gradual change explains why there are no sharp lines."
+  },
+  {
+   "q": "Which one of the following is NOT a classical genetic marker?",
+   "o": [
+    "Blood group",
+    "Haptoglobin",
+    "G6PD enzyme",
+    "Single nucleotide polymorphism"
+   ],
+   "a": 3,
+   "w": "SNPs are DNA markers."
+  },
+  {
+   "q": "Where was the Bombay phenotype first described, in 1952?",
+   "o": [
+    "Bombay",
+    "Calcutta",
+    "Madras",
+    "Delhi"
+   ],
+   "a": 0,
+   "w": "Bhende and colleagues, Bombay."
+  },
+  {
+   "q": "What is the biochemical race index of the Hirszfelds?",
+   "o": [
+    "(A + O) / (B + O)",
+    "(A + AB) / (B + AB)",
+    "(A + B) / O",
+    "AB / (A + B)"
+   ],
+   "a": 1,
+   "w": "The formula is (A + AB) / (B + AB)."
+  },
+  {
+   "q": "Who invented DNA fingerprinting in 1984?",
+   "o": [
+    "Karl Landsteiner",
+    "Felix Bernstein",
+    "Alec Jeffreys",
+    "Arthur Mourant"
+   ],
+   "a": 2,
+   "w": "Jeffreys, 1984."
+  },
+  {
+   "q": "Which marker follows only the maternal line?",
+   "o": [
+    "Y chromosome",
+    "HLA",
+    "Mitochondrial DNA",
+    "Rh factor"
+   ],
+   "a": 2,
+   "w": "mtDNA is maternal."
+  },
+  {
+   "q": "Which injection prevents Rh haemolytic disease of the newborn?",
+   "o": [
+    "Anti-A",
+    "Anti-D",
+    "Anti-H",
+    "Insulin"
+   ],
+   "a": 1,
+   "w": "Anti-D given to Rh-negative mothers."
+  }
+ ],
+ "sources": [
+  "Mourant, Kopec and Domaniewska-Sobczak, The Distribution of the Human Blood Groups and Other Polymorphisms (1976)",
+  "Cavalli-Sforza, Menozzi and Piazza, The History and Geography of Human Genes (1994)",
+  "Stanford, Austin and Maxim, Biological Anthropology",
+  "B. M. Das, Outlines of Physical Anthropology",
+  "Lewontin, The Apportionment of Human Diversity (1972)"
+ ],
+ "verified": "2026-12-11"
+}

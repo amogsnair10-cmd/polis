@@ -1,0 +1,184 @@
+{
+ "id": "1-0-2",
+ "title": "Synthetic Theory and Evolutionary Forces",
+ "emoji": "⚙️",
+ "cards": [
+  {
+   "tag": "Why this matters",
+   "h": "Darwin plus Mendel",
+   "b": "<p>The <b>synthetic theory</b> (also called the modern synthesis or neo-Darwinism) joins Darwin's natural selection with Mendelian genetics. It is the working theory of evolution today.</p><p>UPSC asks for the <b>forces of evolution</b>: mutation, selection, drift, gene flow and non-random mating, with examples. Be ready to show <i>one Indian example</i> for each.</p>"
+  },
+  {
+   "tag": "Core idea",
+   "h": "How the synthesis was built",
+   "b": "<p>In the 1920s and 1930s, <b>R.A. Fisher</b>, <b>J.B.S. Haldane</b> and <b>Sewall Wright</b> showed mathematically that Mendelian genes and natural selection fit together. Then field and laboratory workers extended the idea.</p><ul><li><b>Theodosius Dobzhansky</b>, <i>Genetics and the Origin of Species</i> (1937).</li><li><b>Julian Huxley</b>, <i>Evolution: The Modern Synthesis</i> (1942).</li><li><b>Ernst Mayr</b>, <i>Systematics and the Origin of Species</i> (1942), on species and speciation.</li><li><b>G.G. Simpson</b>, <i>Tempo and Mode in Evolution</i> (1944), on fossils.</li></ul><p>The core claim: evolution is a <b>change in gene frequencies in populations</b> over generations.</p>"
+  },
+  {
+   "tag": "Key idea",
+   "h": "Mutation and gene flow",
+   "b": "<p><b>Mutation</b> is a change in DNA. It is the ultimate source of new variation. Most mutations are neutral or harmful; a few help. It happens at low, steady rates and is random with respect to need.</p><p><b>Gene flow</b> (migration) moves genes between populations when individuals breed across groups. It makes populations more alike. Barriers such as mountains, language or caste endogamy reduce it.</p><p>Gene flow can introduce new alleles faster than mutation can.</p>"
+  },
+  {
+   "tag": "Key idea",
+   "h": "Natural selection and non-random mating",
+   "b": "<p><b>Natural selection</b> changes gene frequencies because carriers of some alleles leave more offspring. It is the only force that consistently produces <i>adaptation</i>. Forms of selection include directional, stabilising and disruptive.</p><p><b>Non-random mating</b> changes genotype frequencies without changing allele frequencies on its own. Two types: <b>assortative mating</b> (choosing similar mates) and <b>inbreeding</b> (mating of relatives), which raises the chance of rare recessive traits showing.</p>"
+  },
+  {
+   "tag": "Key idea",
+   "h": "Genetic drift",
+   "b": "<p><b>Genetic drift</b> is random change in allele frequencies, strongest in small populations.</p><ul><li><b>Founder effect</b>: a small group founds a new population and carries only a sample of the parent gene pool.</li><li><b>Bottleneck</b>: a population shrinks sharply by disaster, then regrows from few survivors.</li></ul><p>Small, endogamous tribal groups can show unusual allele frequencies through drift and not only through selection. That is why anthropologists study isolates carefully.</p>"
+  },
+  {
+   "tag": "Key idea",
+   "h": "Hardy-Weinberg principle and speciation",
+   "b": "<p>In 1908, <b>G.H. Hardy</b> and <b>Wilhelm Weinberg</b> showed that in a large, randomly mating population with no mutation, selection, migration or drift, allele and genotype frequencies stay constant: <b>p&sup2; + 2pq + q&sup2; = 1</b>. It is the <i>null model</i>; any departure shows an evolutionary force at work.</p><p><b>Speciation</b> occurs when populations become reproductively isolated. <b>Allopatric</b> speciation follows geographic separation; <b>sympatric</b> occurs without it. Isolating mechanisms can be geographic, behavioural or genetic.</p>"
+  },
+  {
+   "tag": "Debate",
+   "h": "Gradualism or punctuated change?",
+   "b": "<p>The synthetic theory favours <b>gradual</b> change. In 1972 <b>Niles Eldredge and Stephen Jay Gould</b> proposed <b>punctuated equilibrium</b>: species stay stable for long periods, then change quickly in short bursts, often in small isolated populations.</p><p>Both views agree on selection and genetics. The disagreement is about the <i>tempo</i> of change as read from the fossil record.</p><p>Another debate: how much of molecular change is neutral, as suggested by Motoo Kimura's neutral theory (1968).</p>"
+  },
+  {
+   "tag": "Indian angle",
+   "h": "Sickle-cell and Indian populations",
+   "b": "<p>The sickle-cell allele is common among tribal groups in parts of central and western India and the Nilgiris. Heterozygotes (carriers) resist severe malaria, so selection keeps the allele in malarial areas even though homozygotes suffer disease. This is <b>balanced polymorphism</b> through <i>heterozygote advantage</i>.</p><p>Indian tribes also show how endogamy and small size increase drift. Studies of blood groups and haemoglobin variants by the Anthropological Survey of India map this variation.</p>"
+  },
+  {
+   "tag": "Go deeper",
+   "h": "A Hardy-Weinberg worked example",
+   "b": "<p>Take a recessive trait. Suppose <b>q</b>, the frequency of the recessive allele, is 0.1. Then <b>p</b> = 1 - 0.1 = 0.9.</p><ul><li>Homozygous dominant: p&sup2; = 0.81 (81 percent).</li><li>Carriers (heterozygotes): 2pq = 2 x 0.9 x 0.1 = 0.18 (18 percent).</li><li>Homozygous recessive (affected): q&sup2; = 0.01 (1 percent).</li></ul><p>The lesson: <b>most copies of a rare recessive allele hide in carriers</b>. Here only 1 percent are affected, but 18 percent carry the allele. That is why removing affected people does not remove the allele quickly.</p><p><b>Exam trap.</b> Hardy-Weinberg does not say evolution never happens. It tells you what <i>would</i> happen if nothing were acting. When real data depart from it, you ask which assumption failed: small size (drift), migration, mutation, selection or non-random mating.</p><p>Also separate two statements often mixed: <i>selection</i> produces adaptation, while <i>drift</i> changes frequencies by chance without improving fit.</p>"
+  },
+  {
+   "tag": "Recap",
+   "h": "Remember",
+   "b": "<ul><li>Synthetic theory = natural selection + Mendelian genetics: Fisher, Haldane, Wright; Dobzhansky 1937; Mayr and Huxley 1942; Simpson 1944.</li><li>Forces: mutation, selection, gene flow, drift, non-random mating.</li><li>Drift: founder effect, bottleneck.</li><li>Hardy-Weinberg 1908: p&sup2; + 2pq + q&sup2; = 1.</li><li>Punctuated equilibrium: Eldredge and Gould, 1972.</li></ul>"
+  },
+  {
+   "tag": "Exam lens",
+   "h": "How UPSC asks it",
+   "b": "<p><b>Likely questions.</b> 'Discuss the synthetic theory of evolution.' 'Explain the role of genetic drift and gene flow in human populations.' 'What is the Hardy-Weinberg principle? Why is it important?'</p><p><b>Answer structure.</b></p><ol><li>Define the synthetic theory and name the architects.</li><li>Describe each force with a one-line example.</li><li>Include the Hardy-Weinberg equation.</li><li>Add an Indian example such as sickle-cell.</li><li>Mention punctuated equilibrium as a refinement.</li></ol>",
+   "cls": "exam"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Who wrote Genetics and the Origin of Species (1937)?",
+   "o": [
+    "Theodosius Dobzhansky",
+    "Ernst Mayr",
+    "G.G. Simpson",
+    "Julian Huxley"
+   ],
+   "a": 0,
+   "w": "Dobzhansky's 1937 book was a pillar of the synthesis."
+  },
+  {
+   "q": "Consider the following statements:\n1. Mutation is the ultimate source of new genetic variation.\n2. Gene flow generally makes populations more different from each other.\nWhich of the statements given above is/are correct?",
+   "o": [
+    "2 only",
+    "1 only",
+    "1 and 2 only",
+    "Neither 1 nor 2"
+   ],
+   "a": 1,
+   "w": "1 is true. 2 is false: gene flow generally makes populations more alike."
+  },
+  {
+   "q": "Consider the following statements:\n1. The founder effect is a type of genetic drift.\n2. Genetic drift is strongest in large populations.\n3. The Hardy-Weinberg principle was formulated in 1908.\nWhich of the statements given above is/are correct?",
+   "o": [
+    "1 and 2 only",
+    "2 and 3 only",
+    "1 and 3 only",
+    "1, 2 and 3"
+   ],
+   "a": 2,
+   "w": "1 and 3 are true. 2 is false: drift is strongest in small populations."
+  },
+  {
+   "q": "Consider the following pairs:\n1. Mayr: Systematics and the Origin of Species (1942)\n2. Simpson: Tempo and Mode in Evolution (1944)\n3. Eldredge and Gould: punctuated equilibrium (1972)\nHow many pairs are correctly matched?",
+   "o": [
+    "Only one",
+    "Only two",
+    "None",
+    "All three"
+   ],
+   "a": 3,
+   "w": "All three are correctly matched."
+  },
+  {
+   "q": "Consider the following statements:\nStatement-I: Carriers of the sickle-cell allele may be favoured in malarial regions.\nStatement-II: Heterozygotes resist severe malaria.\nWhich one of the following is correct in respect of the above statements?",
+   "o": [
+    "Both Statement-I and Statement-II are individually true but Statement-II is not the correct explanation of Statement-I",
+    "Statement-I is true but Statement-II is false",
+    "Both Statement-I and Statement-II are individually true and Statement-II is the correct explanation of Statement-I",
+    "Statement-I is false but Statement-II is true"
+   ],
+   "a": 2,
+   "w": "Both are true, and II explains I: heterozygote advantage keeps the allele common."
+  },
+  {
+   "q": "Which one of the following is NOT a force of evolution in the synthetic theory?",
+   "o": [
+    "Use and disuse",
+    "Genetic drift",
+    "Gene flow",
+    "Mutation"
+   ],
+   "a": 0,
+   "w": "Use and disuse is Lamarckian; the other three are forces of the synthetic theory."
+  },
+  {
+   "q": "If q is 0.1 in a Hardy-Weinberg population, what share of people are carriers (2pq)?",
+   "o": [
+    "1 percent",
+    "81 percent",
+    "9 percent",
+    "18 percent"
+   ],
+   "a": 3,
+   "w": "2pq = 2 x 0.9 x 0.1 = 0.18."
+  },
+  {
+   "q": "Which term describes a population regrowing from a few survivors after a disaster?",
+   "o": [
+    "Founder effect",
+    "Bottleneck",
+    "Gene flow",
+    "Assortative mating"
+   ],
+   "a": 1,
+   "w": "A bottleneck follows a sharp drop in population size."
+  },
+  {
+   "q": "Speciation following geographic separation is called",
+   "o": [
+    "Sympatric speciation",
+    "Punctuated equilibrium",
+    "Allopatric speciation",
+    "Assortative mating"
+   ],
+   "a": 2,
+   "w": "Allopatric speciation follows geographic isolation."
+  },
+  {
+   "q": "Which term describes the advantage of carriers (heterozygotes) in the sickle-cell case?",
+   "o": [
+    "Founder effect",
+    "Balanced polymorphism",
+    "Inbreeding depression",
+    "Directional selection"
+   ],
+   "a": 1,
+   "w": "Heterozygote advantage keeps both alleles in the population."
+  }
+ ],
+ "sources": [
+  "Stanford, C., Allen, J. and Antón, S. Biological Anthropology (Pearson)",
+  "Haviland, W.A. Anthropology: The Human Challenge (Cengage)",
+  "Kottak, C.P. Anthropology: The Exploration of Human Diversity (McGraw-Hill)",
+  "Ember, C.R. and Ember, M. Anthropology (Pearson)",
+  "Dobzhansky, T. Genetics and the Origin of Species (1937)",
+  "Mayr, E. Systematics and the Origin of Species (1942)"
+ ],
+ "verified": "2026-12-11"
+}

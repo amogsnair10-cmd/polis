@@ -1,0 +1,188 @@
+{
+ "id": "3-0-1",
+ "title": "Dating Methods",
+ "emoji": "⏳",
+ "cards": [
+  {
+   "tag": "Why this matters",
+   "h": "Putting dates on the past",
+   "b": "<p>A tool or a skull is nearly meaningless without a date. Dating methods turn sequences into a timeline and let us ask when farming began or when people reached India.</p><p>UPSC asks for the two families of methods, the working of radiocarbon and potassium-argon, and their limits. Learn the range of each method, and attach an Indian site.</p>"
+  },
+  {
+   "tag": "Core idea",
+   "h": "Relative and absolute dating",
+   "b": "<b>Relative dating</b> says whether something is older or younger than another: stratigraphy, typology, seriation, fluorine and nitrogen tests, pollen analysis. <b>Absolute (chronometric) dating</b> gives a date in years, with an error margin: radiocarbon, potassium-argon, thermoluminescence, dendrochronology and others.\n\nA good study uses both: relative methods to order the layers, and absolute methods to anchor the order in calendar time."
+  },
+  {
+   "tag": "Relative",
+   "h": "Relative methods",
+   "b": "<ul><li><b>Stratigraphy:</b> lower is older (undisturbed).</li><li><b>Fluorine test:</b> bones absorb fluorine from groundwater, so bones in the same deposit have similar fluorine. Kenneth Oakley used it, and it helped expose the Piltdown forgery in 1953 (Weiner, Oakley and Le Gros Clark).</li><li><b>Pollen analysis (palynology):</b> Lennart von Post (1916) used pollen in peat to reconstruct vegetation and climate zones in sequence.</li><li><b>Varve counting:</b> Gerard De Geer (1912) counted yearly clay layers in Swedish lakes, which gives an absolute count in some places.</li></ul>"
+  },
+  {
+   "tag": "Key idea",
+   "h": "Radiocarbon dating",
+   "b": "<p>Willard Libby (1949) developed the method and won the Nobel Prize in Chemistry in 1960. Cosmic rays make carbon-14, which living things take up. When an organism dies, intake stops and C-14 decays with a half-life of about 5,730 years.</p><p>Measure what is left, and you get the age. It works for organic material (charcoal, bone, wood, shell) up to about 50,000 years. Beyond that too little C-14 remains.</p><p>Dates are given as years <b>BP</b> (before present, with 1950 as zero) with a standard error. They must be <b>calibrated</b>, because atmospheric C-14 has varied; the tree-ring record supplies the calibration curve.</p>"
+  },
+  {
+   "tag": "Key idea",
+   "h": "Tree rings and potassium-argon",
+   "b": "<b>Dendrochronology:</b> A. E. Douglass (from 1929, Arizona) matched the pattern of wide and narrow rings across timbers to build a calendar sequence. It gives exact years, but needs suitable trees and so is regional. It is also used to calibrate radiocarbon.\n\n<b>Potassium-argon (K-Ar) and argon-argon:</b> potassium-40 in volcanic rock decays to argon with a half-life of about 1.25 billion years. It dates volcanic layers older than about 100,000 years, up to millions. Garniss Curtis and Jack Evernden dated the Olduvai Gorge hominin site at about 1.75 million years in 1961."
+  },
+  {
+   "tag": "Key idea",
+   "h": "Luminescence, ESR and others",
+   "b": "<ul><li><b>Thermoluminescence (TL):</b> measures trapped energy in heated pottery or burnt flint since last heating.</li><li><b>Optically stimulated luminescence (OSL):</b> measures when sediment grains were last exposed to light.</li><li><b>Electron spin resonance (ESR):</b> dates tooth enamel and shell.</li><li><b>Uranium-series:</b> dates cave deposits (speleothems) and bone.</li><li><b>Fission track:</b> counts damage tracks from uranium in volcanic glass.</li><li><b>Obsidian hydration:</b> thickness of the water-absorbed rind on obsidian (Friedman and Smith, 1960).</li><li><b>Palaeomagnetism</b> matches past reversals of Earth's field.</li></ul>"
+  },
+  {
+   "tag": "Choosing",
+   "h": "Which method for which sample",
+   "b": "<ul><li>Charcoal or bone under 50,000 years: radiocarbon.</li><li>Volcanic ash layers above Pleistocene hominin finds: K-Ar or Ar-Ar.</li><li>Burnt pottery or stone: thermoluminescence.</li><li>Sediment, the burial date of a tool: OSL.</li><li>Teeth beyond radiocarbon range: ESR or U-series.</li></ul>No method is perfect. Contamination, a bad link between sample and artefact, and errors all matter, so careful labs give several dates for the same layer."
+  },
+  {
+   "tag": "Indian angle",
+   "h": "Dating in India",
+   "b": "<p>Indian radiocarbon labs include those at the Tata Institute of Fundamental Research (Bombay), the Birbal Sahni Institute of Palaeosciences (Lucknow) and the Physical Research Laboratory (Ahmedabad), where luminescence work is done.</p><p>At Attirampakkam (Tamil Nadu), a study by Shanti Pappu and colleagues published in Nature in 2018 gave about 385,000 years for a shift from Acheulian to Middle Palaeolithic tools, using burial dating. Petraglia and colleagues (2007) found tools below and above Toba ash at Jwalapuram (Andhra Pradesh). At Keeladi (Tamil Nadu), radiocarbon dates for charcoal point to around the sixth century BCE (as of 2019-20 reports).</p>"
+  },
+  {
+   "tag": "Critique",
+   "h": "Pitfalls",
+   "b": "<ul><li>Contamination by younger carbon gives dates that are too young.</li><li>The 'old wood' problem: the date is that of the tree's death, not of the building.</li><li>Marine reservoir effect makes shells appear older.</li><li>Uncalibrated dates are younger than true calendar dates.</li><li>Error margins mean that a single date is not proof.</li></ul>Archaeologists therefore date many samples and use chronological modelling."
+  },
+  {
+   "tag": "Go deeper",
+   "h": "Worked example and trap: half-lives",
+   "b": "<p>A sample of charcoal has 25 per cent of its original carbon-14. After one half-life (5,730 years) 50 per cent remains; after two (11,460 years) 25 per cent remains. So the uncalibrated age is about 11,460 years BP.</p><p>A second example: a sample with 12.5 per cent left has passed three half-lives, about 17,190 years. With 6.25 per cent after four half-lives, we reach about 22,920 years. At 50,000 years less than 0.3 per cent is left, which is why the method stops there.</p><p>Now the traps. First, <b>BP means 'before 1950'</b>, not 'before today'. Second, an uncalibrated radiocarbon age is not a calendar age, and the gap grows with age: a 10,000 BP radiocarbon date is nearer 11,500 calendar years before 1950. Third, potassium-argon cannot date a charcoal sample, and radiocarbon cannot date a volcanic ash. The choice of method is part of the answer: always say which material each can date. Fourth, the date of a sample is not the date of the human event unless the link between them is secure. A seed in a hearth fits; a seed in a mixed pit fill does not.</p>"
+  },
+  {
+   "tag": "Recap",
+   "h": "Recap",
+   "b": "<ul><li>Relative: stratigraphy, fluorine (Piltdown 1953), pollen (von Post, 1916), varves (De Geer, 1912).</li><li>Radiocarbon: Libby (1949); half-life about 5,730 years; range about 50,000 years; calibrate.</li><li>Dendrochronology: Douglass. K-Ar: for volcanic rock older than about 100,000 years.</li><li>TL, OSL, ESR, U-series, fission track.</li><li>India: Attirampakkam about 385,000 years; Keeladi; TIFR, BSIP, PRL.</li></ul>"
+  },
+  {
+   "tag": "Exam lens",
+   "h": "How UPSC asks it",
+   "b": "<p><b>PYQ-style questions</b></p><ul><li>Distinguish relative and absolute dating. Explain radiocarbon dating and its limits.</li><li>Describe potassium-argon and thermoluminescence methods.</li><li>How was the Piltdown forgery exposed?</li></ul><p><b>Answer plan:</b> the two families; each method with principle, range and material; pitfalls; Indian cases; end with the need for multiple methods.</p>",
+   "cls": "exam"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Consider the following statements:\n1. Libby developed radiocarbon dating in 1949 and won the Nobel Prize in 1960.\n2. Radiocarbon dating is generally used for volcanic rock older than 100,000 years.\nWhich of the statements given above is/are correct?",
+   "o": [
+    "2 only",
+    "1 and 2 only",
+    "1 only",
+    "Neither 1 nor 2"
+   ],
+   "a": 2,
+   "w": "1 true. 2 false: radiocarbon dates organic material up to about 50,000 years; K-Ar dates old volcanic rock."
+  },
+  {
+   "q": "Consider the following statements:\n1. BP means before 1950.\n2. Radiocarbon dates must be calibrated against tree-ring records.\n3. Dendrochronology gives dates for any region of the world.\nWhich of the statements given above is/are correct?",
+   "o": [
+    "1 and 2 only",
+    "2 and 3 only",
+    "1 and 3 only",
+    "1, 2 and 3"
+   ],
+   "a": 0,
+   "w": "1 and 2 true. 3 false: it needs suitable trees and is regional."
+  },
+  {
+   "q": "Consider the following pairs:\n1. Fluorine test: Piltdown forgery\n2. Pollen analysis: Lennart von Post, 1916\n3. Varve counting: Willard Libby\nHow many pairs are correctly matched?",
+   "o": [
+    "Only one",
+    "All three",
+    "None",
+    "Only two"
+   ],
+   "a": 3,
+   "w": "1 and 2 are correct. 3 is wrong: varve counting is De Geer's (1912); Libby developed radiocarbon."
+  },
+  {
+   "q": "Consider the following statements:\nStatement-I: Radiocarbon cannot date a sample older than about 50,000 years.\nStatement-II: Carbon-14 has decayed to a very small amount beyond that age.\nWhich one of the following is correct in respect of the above statements?",
+   "o": [
+    "Both Statement-I and Statement-II are individually true and Statement-II is the correct explanation of Statement-I",
+    "Both Statement-I and Statement-II are individually true but Statement-II is not the correct explanation of Statement-I",
+    "Statement-I is true but Statement-II is false",
+    "Statement-I is false but Statement-II is true"
+   ],
+   "a": 0,
+   "w": "Both true; the tiny amount left explains the limit."
+  },
+  {
+   "q": "Which one of the following is NOT an absolute dating method?",
+   "o": [
+    "Thermoluminescence",
+    "Fluorine test",
+    "Potassium-argon",
+    "Dendrochronology"
+   ],
+   "a": 1,
+   "w": "Fluorine is a relative method."
+  },
+  {
+   "q": "About what age did Pappu et al. (2018) give for Attirampakkam's tool shift?",
+   "o": [
+    "385,000 years",
+    "38,500 years",
+    "3,850 years",
+    "3.85 million years"
+   ],
+   "a": 0,
+   "w": "About 385,000 years."
+  },
+  {
+   "q": "What is the half-life of carbon-14, roughly?",
+   "o": [
+    "573 years",
+    "57,300 years",
+    "5,730 years",
+    "1.25 billion years"
+   ],
+   "a": 2,
+   "w": "About 5,730 years."
+  },
+  {
+   "q": "A sample has 12.5 per cent of its C-14 left. About how old is it?",
+   "o": [
+    "5,730 years",
+    "11,460 years",
+    "22,920 years",
+    "17,190 years"
+   ],
+   "a": 3,
+   "w": "Three half-lives."
+  },
+  {
+   "q": "Which method dates sediment by the last exposure to light?",
+   "o": [
+    "Thermoluminescence",
+    "Optically stimulated luminescence",
+    "Fission track",
+    "Obsidian hydration"
+   ],
+   "a": 1,
+   "w": "OSL."
+  },
+  {
+   "q": "Who matched tree-ring patterns in Arizona from 1929?",
+   "o": [
+    "Willard Libby",
+    "Garniss Curtis",
+    "A. E. Douglass",
+    "Kenneth Oakley"
+   ],
+   "a": 2,
+   "w": "Douglass."
+  }
+ ],
+ "sources": [
+  "Colin Renfrew and Paul Bahn, Archaeology: Theories, Methods and Practice",
+  "Stanford, Austin and Maxim, Biological Anthropology",
+  "Pappu et al., Early Pleistocene presence of Acheulian hominins in South India, Science (2011); Akhilesh et al., Nature (2018)",
+  "Petraglia et al., Middle Paleolithic Assemblages from the Indian Subcontinent before and after the Toba Super-eruption, Science (2007)",
+  "H. D. Sankalia, Prehistory and Protohistory of India and Pakistan (1974)"
+ ],
+ "verified": "2026-12-11"
+}

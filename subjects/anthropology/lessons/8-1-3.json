@@ -1,0 +1,183 @@
+{
+ "id": "8-1-3",
+ "title": "Human Genetics in Anthropology: DNA Fingerprinting",
+ "emoji": "🧬",
+ "cards": [
+  {
+   "tag": "Why this matters",
+   "h": "DNA is the new anthropological record",
+   "b": "<p>DNA links the laboratory and the field. It is used to identify people in crime and disaster, to trace ancestry and migration, to test kinship and to diagnose inherited disease. Paper II asks about its uses, its limits and the ethics, with Indian examples.</p>"
+  },
+  {
+   "tag": "Core idea",
+   "h": "What DNA fingerprinting is",
+   "b": "<p>DNA fingerprinting (DNA profiling) compares regions of DNA that vary greatly between people. Each person (except identical twins) has a unique pattern. The key regions are <b>repeats</b>: short sequences repeated in tandem, and the number of repeats differs between individuals. Samples can come from blood, hair roots, saliva, semen, bone or tooth.</p>"
+  },
+  {
+   "tag": "Key idea",
+   "h": "Alec Jeffreys and the first method",
+   "b": "<p>Alec Jeffreys at the University of Leicester discovered DNA fingerprinting in 1984 and published it in 1985. His method used <b>minisatellites</b> (also called VNTRs, variable number tandem repeats) cut by enzymes and probed to give a band pattern. It was used first in an immigration dispute (1985) and then in a murder case in Leicestershire, where the suspect was cleared and Colin Pitchfork was later convicted (1988).</p>"
+  },
+  {
+   "tag": "Key idea",
+   "h": "PCR and STR typing",
+   "b": "<p>Kary Mullis developed the <b>polymerase chain reaction (PCR)</b> in the mid-1980s, which copies tiny amounts of DNA. Modern profiling uses <b>short tandem repeats (STRs)</b>, repeats of 2 to 6 base pairs at many loci, copied by PCR and sized. The FBI's CODIS system uses a core set of STR loci. Mitochondrial DNA (mtDNA, mother to child) and Y-chromosome markers (father to son) are used for old or damaged samples and for ancestry.</p>"
+  },
+  {
+   "tag": "Key idea",
+   "h": "India: Lalji Singh and CCMB",
+   "b": "<p>Lalji Singh at the Centre for Cellular and Molecular Biology (CCMB), Hyderabad, developed DNA fingerprinting in India in the late 1980s, using the Bkm probe (a repeat sequence from the banded krait). He is called the father of DNA fingerprinting in India. The Centre for DNA Fingerprinting and Diagnostics (CDFD) was set up in Hyderabad in 1995.</p><p>Indian forensic laboratories now apply STR profiling to crime, paternity and disaster-victim identification.</p>"
+  },
+  {
+   "tag": "Key idea",
+   "h": "Population genetics and the Indian past",
+   "b": "<p>Human genetics supports anthropology in tracing origins. David Reich, Kumarasamy Thangaraj, Lalji Singh and others (2009, <i>Nature</i>) reconstructed Indian population history and proposed that the Indian population is a mix of two ancestral groups: <b>Ancestral North Indians (ANI)</b> and <b>Ancestral South Indians (ASI)</b>. Ancient DNA from Rakhigarhi (Haryana), reported in 2019, has been used in debates on Harappan ancestry. The Genome India project (from 2020) has sequenced thousands of Indian genomes.</p>"
+  },
+  {
+   "tag": "Debate",
+   "h": "Privacy, consent and misuse",
+   "b": "<p>DNA reveals family, health and ancestry, so misuse is risky. Concerns: databases kept without limits, errors from contaminated samples, and the 'prosecutor's fallacy' of reading a match as proof of guilt. India recognised a fundamental right to privacy in <i>K.S. Puttaswamy v. Union of India</i> (2017). A DNA Technology (Use and Application) Regulation Bill was introduced in 2019 and later withdrawn. Courts also say that DNA tests in paternity disputes should not be ordered as a routine, since a child's legitimacy and a person's dignity are involved.</p>"
+  },
+  {
+   "tag": "Indian angle",
+   "h": "Uses in India",
+   "b": "<ul><li><b>Crime:</b> rape and murder cases, identification of burnt or decomposed bodies.</li><li><b>Disasters:</b> victims of air crashes and the 2004 tsunami.</li><li><b>Tribal and population studies:</b> origins of Andaman tribes, the Toda and others, with consent being a major issue.</li><li><b>Health:</b> screening for sickle cell disease and thalassaemia.</li><li><b>Genetic counselling</b> in families at risk.</li></ul>"
+  },
+  {
+   "tag": "Go deeper",
+   "h": "How to read a DNA match: a worked example",
+   "b": "<p>A match is a statement of probability, not a statement of guilt.</p><div class=\"box\"><h4>Product rule</h4><p>Suppose five STR loci are tested. At each locus, a particular genotype occurs in about 1 in 10 people in the population. The loci are inherited independently, so the probabilities multiply: 1/10 x 1/10 x 1/10 x 1/10 x 1/10 = 1 in 100,000. Using 13 or 20 loci, the figure reaches one in billions.</p></div><p><b>Prosecutor's fallacy.</b> 'The chance of a random match is 1 in 100,000' is not the same as 'the chance he is innocent is 1 in 100,000.' In a city of 10 lakh people, about ten people would share that profile, so a match alone cannot identify the offender; other evidence is needed.</p><p><b>Sharp distinctions:</b> (1) mtDNA follows the maternal line and does not identify an individual, while nuclear STRs do. (2) Identical twins share one profile. (3) Population allele frequencies must come from the right reference group, or the estimate can mislead. This is where anthropological knowledge of population structure is vital, and why a reference database built mainly on one group should not be used to judge another without correction.</p>"
+  },
+  {
+   "tag": "Recap",
+   "h": "Remember this",
+   "b": "<ul><li>Jeffreys 1984-85: minisatellites, Leicester. Pitchfork 1988.</li><li>PCR (Mullis); STRs; mtDNA and Y markers.</li><li>India: Lalji Singh, CCMB, Bkm probe; CDFD 1995.</li><li>Reich et al. 2009: ANI and ASI; Rakhigarhi ancient DNA 2019.</li><li>Puttaswamy 2017; DNA Bill 2019 withdrawn.</li><li>Match is probability, not proof.</li></ul>"
+  },
+  {
+   "tag": "Exam lens",
+   "h": "How to answer",
+   "b": "<p><b>Likely questions:</b> What is DNA fingerprinting and how is it useful in anthropology? Discuss the ethical issues in human genetic research. How has genetics changed our view of Indian population history?</p><p><b>Structure:</b> principle and method (VNTR, PCR, STR), uses (forensic, kinship, population history, disease), Indian cases, ethical and legal issues, and a conclusion on consent and community benefit.</p>",
+   "cls": "exam"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Consider the following statements:\n1. Alec Jeffreys discovered DNA fingerprinting at the University of Leicester.\n2. His first method used short tandem repeats copied by PCR.\nWhich of the statements given above is/are correct?",
+   "o": [
+    "2 only",
+    "1 and 2 only",
+    "Neither 1 nor 2",
+    "1 only"
+   ],
+   "a": 3,
+   "w": "1 is true. 2 is false: his first method used minisatellites (VNTRs); STRs with PCR came later."
+  },
+  {
+   "q": "Consider the following statements:\n1. Mitochondrial DNA follows the maternal line.\n2. Y-chromosome markers follow the father-to-son line.\nWhich of the statements given above is/are correct?",
+   "o": [
+    "1 only",
+    "2 only",
+    "1 and 2 only",
+    "Neither 1 nor 2"
+   ],
+   "a": 2,
+   "w": "Both are true."
+  },
+  {
+   "q": "Consider the following pairs:\n1. Lalji Singh: Bkm probe\n2. Kary Mullis: PCR\n3. Colin Pitchfork: Bkm probe\nHow many pairs are correctly matched?",
+   "o": [
+    "Only one",
+    "Only two",
+    "All three",
+    "None"
+   ],
+   "a": 1,
+   "w": "1 and 2 are correct. 3 is wrong: Pitchfork was convicted in the Leicestershire case, not linked to Bkm. Two are correct."
+  },
+  {
+   "q": "Consider the following statements:\nStatement-I: A DNA match alone cannot prove guilt.\nStatement-II: In a large city, several people may share a profile that occurs in 1 in 100,000 people.\nWhich one of the following is correct in respect of the above statements?",
+   "o": [
+    "Both Statement-I and Statement-II are individually true and Statement-II is the correct explanation of Statement-I",
+    "Both Statement-I and Statement-II are individually true but Statement-II is not the correct explanation of Statement-I",
+    "Statement-I is true but Statement-II is false",
+    "Statement-I is false but Statement-II is true"
+   ],
+   "a": 0,
+   "w": "Both are true; the second explains the first."
+  },
+  {
+   "q": "Which one of the following is NOT a source of DNA named for profiling?",
+   "o": [
+    "Blood",
+    "Saliva",
+    "Tooth",
+    "Fingernail polish"
+   ],
+   "a": 3,
+   "w": "Nail polish is not listed; blood, saliva and tooth are."
+  },
+  {
+   "q": "Where is the Centre for DNA Fingerprinting and Diagnostics located?",
+   "o": [
+    "Pune",
+    "Delhi",
+    "Hyderabad",
+    "Kolkata"
+   ],
+   "a": 2,
+   "w": "CDFD, set up in 1995 at Hyderabad."
+  },
+  {
+   "q": "The ANI and ASI model of Indian ancestry was published in which year?",
+   "o": [
+    "1985",
+    "2009",
+    "1995",
+    "2019"
+   ],
+   "a": 1,
+   "w": "Reich, Thangaraj, Singh and others, 2009."
+  },
+  {
+   "q": "Which 2017 case recognised the right to privacy?",
+   "o": [
+    "Samata v. Andhra Pradesh",
+    "Indra Sawhney v. Union",
+    "K.S. Puttaswamy v. Union of India",
+    "Orissa Mining Corporation case"
+   ],
+   "a": 2,
+   "w": "Puttaswamy (2017)."
+  },
+  {
+   "q": "Which bill of 2019 on DNA was later withdrawn?",
+   "o": [
+    "DNA Technology (Use and Application) Regulation Bill",
+    "Aadhaar Bill",
+    "Biological Diversity Bill",
+    "Forest Rights Bill"
+   ],
+   "a": 0,
+   "w": "It was withdrawn later."
+  },
+  {
+   "q": "From which animal was the Bkm probe sequence taken?",
+   "o": [
+    "Cobra",
+    "Python",
+    "Monitor lizard",
+    "Banded krait"
+   ],
+   "a": 3,
+   "w": "Bkm stands for banded krait minor satellite."
+  }
+ ],
+ "sources": [
+  "Jeffreys, Wilson and Thein, Hypervariable minisatellite regions in human DNA (Nature, 1985)",
+  "Reich et al., Reconstructing Indian population history (Nature, 2009)",
+  "Stanford, Bagley and others, Biological Anthropology",
+  "Ember and Ember, Anthropology",
+  "K.S. Puttaswamy v. Union of India (2017)"
+ ],
+ "verified": "2026-12-11"
+}

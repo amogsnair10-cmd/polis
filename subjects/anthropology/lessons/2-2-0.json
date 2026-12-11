@@ -1,0 +1,188 @@
+{
+ "id": "2-2-0",
+ "title": "Concepts of Demography and Fertility",
+ "emoji": "👶",
+ "cards": [
+  {
+   "tag": "Why this matters",
+   "h": "Counting people",
+   "b": "<p>Demography studies the size, structure and change of populations through births, deaths and migration. For anthropologists, it adds a human question: how do culture, marriage, food and belief shape these numbers?</p><p>UPSC asks for the basic measures (rates and their formulas), what controls fertility, and Indian data from the Census and NFHS. Learn the definitions precisely; marks are lost on the denominators.</p>"
+  },
+  {
+   "tag": "Core idea",
+   "h": "Three engines of population change",
+   "b": "<p>Population change comes from only three things: <b>fertility</b> (births), <b>mortality</b> (deaths) and <b>migration</b>. A basic equation says: population at the end = population at the start + births - deaths + in-migrants - out-migrants.</p><p>Demographers also study <b>structure</b>: age and sex composition, shown in a population pyramid. A young, broad-based pyramid shows high fertility; a narrow base shows low fertility and an ageing society.</p>"
+  },
+  {
+   "tag": "Measures",
+   "h": "Rates and formulas",
+   "b": "<ul><li><b>Crude birth rate (CBR):</b> births per 1,000 mid-year population.</li><li><b>Crude death rate (CDR):</b> deaths per 1,000 mid-year population.</li><li><b>Infant mortality rate (IMR):</b> deaths under one year per 1,000 live births.</li><li><b>General fertility rate (GFR):</b> births per 1,000 women aged 15 to 49.</li><li><b>Age-specific fertility rate (ASFR):</b> births to women of one age group per 1,000 women of that age.</li><li><b>Total fertility rate (TFR):</b> the sum of ASFRs times the width of age bands; the average number of children a woman would bear in her life.</li></ul>A population with 25,000 births in a year and a mid-year population of one million has a CBR of 25."
+  },
+  {
+   "tag": "Key idea",
+   "h": "Fecundity, fertility and replacement",
+   "b": "<b>Fecundity</b> is the biological capacity to reproduce; <b>fertility</b> is actual reproduction. Fecundity is a potential, and fertility is performance.\n\nThe <b>replacement level</b> is about 2.1 children per woman in low-mortality countries. The <b>gross reproduction rate (GRR)</b> counts only daughters; the <b>net reproduction rate (NRR)</b> adjusts for daughters' survival to reproductive age. NRR of 1 means exact replacement.\n\nLouis Henry (1961) defined <b>natural fertility</b> as fertility in a population that does not deliberately limit births within marriage."
+  },
+  {
+   "tag": "Key idea",
+   "h": "Why fertility varies: proximate determinants",
+   "b": "<p>Kingsley Davis and Judith Blake (1956) listed 'intermediate variables' that stand between culture and births: marriage and sexual union, exposure to intercourse, and conception and gestation factors. John Bongaarts (1978) simplified them into four main proximate determinants:</p><p><ol><li>Proportion married.</li><li>Contraception use and effectiveness.</li><li>Induced abortion.</li><li>Postpartum infecundability (breastfeeding and abstinence).</li></ol>Culture works through these variables, such as age at marriage, widow remarriage taboos and lactation customs.</p>"
+  },
+  {
+   "tag": "Anthropology",
+   "h": "Fertility among foragers and farmers",
+   "b": "<p>Hutterites in North America, a religious group that does not use contraception, averaged about 9 to 10 children per woman in studies by Eaton and Mayer (1953), an example of natural fertility at its highest.</p><p>Among the !Kung San, Nancy Howell (Demography of the Dobe !Kung, 1979) found about 4.7 births per woman, a low figure. She and others linked it to frequent nursing and heavy exercise. Konner and Worthman (1980) showed how frequent suckling delays ovulation. Spacing of births matters more than the number of years of reproduction.</p>"
+  },
+  {
+   "tag": "Indian data",
+   "h": "Census and surveys",
+   "b": "<p>The first modern census attempts were in 1872, and the first synchronous census was in 1881. The 2011 Census counted about 121 crore people (1,210,854,977), with a sex ratio of 943 females per 1,000 males and literacy of 74.04 per cent.</p><p>The Sample Registration System gives yearly rates. The National Family Health Survey, NFHS-5 (2019-21), reported a TFR of 2.0 for India, just under replacement. The Census due in 2021 was postponed; the government has announced a next Census with a 2027 reference date (as of 2025).</p>"
+  },
+  {
+   "tag": "Indian angle",
+   "h": "Regional and tribal patterns",
+   "b": "<p>TFR varies sharply by state. Kerala, Tamil Nadu and several southern states are below replacement, while Bihar, Uttar Pradesh and Meghalaya are higher. Education of women, age at marriage and access to contraception explain much of this.</p><p>In tribal India, patterns differ. Some small groups have grown slowly or declined because of disease and low fertility; the Onge of the Andamans are around a hundred people. Others, like the Santhals or Gonds, show higher growth. Anthropologists link low fertility among some groups to sexually transmitted infection, malnutrition and social change.</p>"
+  },
+  {
+   "tag": "Policy",
+   "h": "Population policy in India",
+   "b": "<p>India launched the first national family planning programme in 1952. The National Population Policy of 2000 aimed to bring TFR to replacement level by 2010. The 'two-child norm' for local body candidates exists in some states. NFHS data show that the decline has been faster than expected.</p>"
+  },
+  {
+   "tag": "Go deeper",
+   "h": "Exam trap: TFR, replacement and momentum",
+   "b": "<p>Three ideas are often confused in answers.</p><p><b>First, denominators.</b> CBR divides by the whole population; GFR divides only by women of reproductive age; TFR is a sum across age groups. The same country can have a falling TFR but a rising CBR if many young women enter the reproductive ages. State the denominator every time.</p><p><b>Second, state differences.</b> According to NFHS-5, Bihar has a TFR of about 3.0 and Kerala about 1.8. India is therefore an average of two demographic worlds. A single national figure hides them.</p><p><b>Third, population momentum.</b> Even if TFR falls to replacement today, India's population will keep growing for decades, because a large cohort of young people is entering parenthood. TFR is a measure of the present; the number of people is a consequence of the past.</p><p>A worked example: 25,000 births among 1,000,000 people gives a CBR of 25. If 200,000 of them are women aged 15 to 49, GFR is 125.</p><p>To gain marks, never leave a number without its meaning: link each number to a cultural cause: age at marriage, lactation, female education and son preference.</p>"
+  },
+  {
+   "tag": "Recap",
+   "h": "Recap",
+   "b": "<ul><li>Change comes from fertility, mortality and migration.</li><li>CBR, CDR, IMR, GFR, ASFR, TFR; know the denominators.</li><li>Replacement is about 2.1; NRR of 1 is exact replacement.</li><li>Davis and Blake (1956); Bongaarts (1978): proximate determinants.</li><li>Hutterites about 9 to 10 births; !Kung about 4.7 (Howell, 1979).</li><li>India: Census 2011 about 121 crore; NFHS-5 TFR 2.0.</li></ul>"
+  },
+  {
+   "tag": "Exam lens",
+   "h": "How UPSC asks it",
+   "b": "<p><b>PYQ-style questions</b></p><ul><li>Define fertility and fecundity. Discuss the factors affecting fertility.</li><li>Explain the measures of fertility and mortality used in demography.</li><li>Discuss the contribution of anthropology to the study of population.</li></ul><p><b>Answer plan:</b> define; give measures with formulas; the proximate determinants model; Hutterites and !Kung; Indian data from Census 2011 and NFHS-5; end with state and tribal variation.</p>",
+   "cls": "exam"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Consider the following statements:\n1. Fecundity is the biological capacity to reproduce, while fertility is actual reproduction.\n2. The replacement level of fertility is about 3.1 children per woman.\nWhich of the statements given above is/are correct?",
+   "o": [
+    "2 only",
+    "1 only",
+    "1 and 2 only",
+    "Neither 1 nor 2"
+   ],
+   "a": 1,
+   "w": "1 true. 2 false: replacement is about 2.1."
+  },
+  {
+   "q": "Consider the following statements:\n1. Bongaarts (1978) listed four main proximate determinants of fertility.\n2. Davis and Blake (1956) wrote Demography of the Dobe !Kung.\n3. The general fertility rate divides births by women aged 15 to 49.\nWhich of the statements given above is/are correct?",
+   "o": [
+    "1 and 2 only",
+    "2 and 3 only",
+    "1 and 3 only",
+    "1, 2 and 3"
+   ],
+   "a": 2,
+   "w": "1 true. 2 false: the !Kung book is by Howell (1979). 3 true."
+  },
+  {
+   "q": "Consider the following pairs:\n1. CBR: births per 1,000 mid-year population\n2. IMR: deaths under one year per 1,000 live births\n3. TFR: births per 1,000 women aged 15 to 49\nHow many pairs are correctly matched?",
+   "o": [
+    "Only one",
+    "All three",
+    "None",
+    "Only two"
+   ],
+   "a": 3,
+   "w": "1 and 2 are correct. 3 describes the GFR; TFR is the average number of children per woman."
+  },
+  {
+   "q": "Consider the following statements:\nStatement-I: India's TFR can fall to replacement level while its population keeps growing.\nStatement-II: A large cohort of young people is entering parenthood, which creates population momentum.\nWhich one of the following is correct in respect of the above statements?",
+   "o": [
+    "Both Statement-I and Statement-II are individually true and Statement-II is the correct explanation of Statement-I",
+    "Both Statement-I and Statement-II are individually true but Statement-II is not the correct explanation of Statement-I",
+    "Statement-I is true but Statement-II is false",
+    "Statement-I is false but Statement-II is true"
+   ],
+   "a": 0,
+   "w": "Both true; momentum explains the continued growth."
+  },
+  {
+   "q": "Which one of the following is NOT a proximate determinant listed by Bongaarts?",
+   "o": [
+    "Proportion married",
+    "Per capita income",
+    "Contraception",
+    "Postpartum infecundability"
+   ],
+   "a": 1,
+   "w": "Income is a distal factor."
+  },
+  {
+   "q": "What TFR did NFHS-5 (2019-21) report for India?",
+   "o": [
+    "2.0",
+    "1.2",
+    "3.0",
+    "2.8"
+   ],
+   "a": 0,
+   "w": "NFHS-5: 2.0."
+  },
+  {
+   "q": "Which religious group in North America averaged about 9 to 10 children, per Eaton and Mayer (1953)?",
+   "o": [
+    "Amish",
+    "Quakers",
+    "Hutterites",
+    "Mennonites"
+   ],
+   "a": 2,
+   "w": "Hutterites."
+  },
+  {
+   "q": "In which year was the first synchronous census of India held?",
+   "o": [
+    "1872",
+    "1901",
+    "1951",
+    "1881"
+   ],
+   "a": 3,
+   "w": "1881."
+  },
+  {
+   "q": "India's Census 2011 counted what sex ratio?",
+   "o": [
+    "943",
+    "933",
+    "1,010",
+    "985"
+   ],
+   "a": 0,
+   "w": "943 females per 1,000 males."
+  },
+  {
+   "q": "What did Konner and Worthman (1980) link frequent suckling to?",
+   "o": [
+    "Higher infant mortality",
+    "Delayed ovulation",
+    "Earlier marriage",
+    "Rise in twin births"
+   ],
+   "a": 1,
+   "w": "Frequent suckling delays ovulation."
+  }
+ ],
+ "sources": [
+  "Nancy Howell, Demography of the Dobe !Kung (1979)",
+  "Davis and Blake, Social Structure and Fertility (1956)",
+  "Registrar General of India, Census of India 2011",
+  "IIPS, NFHS-5 India report (2019-21)",
+  "Ember and Ember, Anthropology; Haviland et al., Anthropology: The Human Challenge"
+ ],
+ "verified": "2026-12-11"
+}

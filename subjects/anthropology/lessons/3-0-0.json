@@ -1,0 +1,188 @@
+{
+ "id": "3-0-0",
+ "title": "Archaeological Methods and Excavation",
+ "emoji": "⛏️",
+ "cards": [
+  {
+   "tag": "Why this matters",
+   "h": "How archaeologists know",
+   "b": "<p>Archaeology reads the past from objects, buildings and soil. What it learns depends on how the evidence is found and recorded. A site dug badly is a site lost, because excavation destroys what it studies.</p><p>UPSC asks for survey and excavation methods, stratigraphy, the Wheeler method, and Indian institutions and sites. Know the method names and the people behind them.</p>"
+  },
+  {
+   "tag": "Core idea",
+   "h": "The archaeological process",
+   "b": "<p>Fieldwork follows a chain: <b>survey</b> to locate sites, <b>excavation</b> to uncover them, <b>recording</b> to preserve context, then <b>analysis</b> in the lab and <b>publication</b>.</p><p>Three terms matter. <b>Artefact:</b> a portable object made or used by people. <b>Feature:</b> a non-portable trace such as a hearth, wall or pit. <b>Context:</b> the position of a find in the soil and its association with other finds. A pot is worth less out of context than a rough sherd in a well-recorded layer.</p>"
+  },
+  {
+   "tag": "Survey",
+   "h": "Finding the site",
+   "b": "<ul><li><b>Reconnaissance and surface survey:</b> walking the land and plotting scatters of tools or sherds.</li><li><b>Test pits and augering:</b> small probes to check depth.</li><li><b>Aerial photography and satellite imagery:</b> crop marks and soil marks reveal buried walls.</li><li><b>Remote sensing:</b> ground-penetrating radar, magnetometers, resistivity and LiDAR (which maps ground under forest).</li></ul>In India, surveys on river valleys, such as those of Sankalia and Bruce Foote's, have located many prehistoric sites."
+  },
+  {
+   "tag": "Excavation",
+   "h": "Horizontal and vertical",
+   "b": "<b>Vertical excavation</b> digs a narrow trench or pit to learn the sequence of layers from top to bottom. It is quick and gives chronology, but sees little of the plan.\n\n<b>Horizontal (open-area) excavation</b> exposes a wide area at one level to see houses, streets or a camp site. It reveals layout but is costly.\n\nMortimer Wheeler (Archaeology from the Earth, 1954) combined the two in a <b>box-grid system</b>: a site is divided into squares separated by unexcavated walls (baulks), whose faces display the stratigraphy while the squares are dug."
+  },
+  {
+   "tag": "Key idea",
+   "h": "Stratigraphy",
+   "b": "<p>Stratigraphy is the study of layers. The <b>law of superposition</b>, borrowed from geology (Nicolaus Steno, 1669), says that in undisturbed deposits the lowest layer is the oldest.</p><p>Layers (strata) are recorded in section drawings and photographs. Edward Harris (1973) devised the <b>Harris matrix</b>, a diagram that shows the order of all deposits, cuts and walls on a site, even when no single section shows the relation.</p><p>Stratigraphy gives <b>relative</b> dating. Absolute dating needs other methods (the next lesson).</p>"
+  },
+  {
+   "tag": "Key idea",
+   "h": "Typology, seriation, context",
+   "b": "<p>Flinders Petrie (1899) used <b>sequence dating</b> on Egyptian graves, ordering them by the changing style of pots. This is <b>seriation</b>: arranging assemblages so that styles rise and fall in popularity like a battleship curve.</p><p>Michael Schiffer (1972, 1987) pointed out that deposits are not simple snapshots: <b>site formation processes</b>, both cultural (reuse, discard) and natural (erosion, burrowing), shape what archaeologists find. Lewis Binford's <b>ethnoarchaeology</b> among the Nunamiut and experimental archaeology help to interpret remains.</p>"
+  },
+  {
+   "tag": "Recording",
+   "h": "Recording and conservation",
+   "b": "<p>Every find is given three-dimensional coordinates, bagged, labelled and logged. Photographs, drawings, and now total stations and drones record the site. Soil is sieved or floated to recover seeds and bones.</p><p>After excavation, finds are cleaned, conserved, catalogued and published. Salvage or rescue excavation is done when a dam, road or mine will destroy a site, as with the sites flooded by the Narmada and Nagarjunasagar dams.</p>"
+  },
+  {
+   "tag": "Indian angle",
+   "h": "Indian archaeology",
+   "b": "<p>The Archaeological Survey of India was established in 1861, with Alexander Cunningham as its first Director-General. John Marshall became Director-General in 1902 and led the Indus excavations. The Ancient Monuments Preservation Act of 1904 gave protection; the present law is the Ancient Monuments and Archaeological Sites and Remains Act (AMASR) of 1958, amended in 2010.</p><p>Robert Bruce Foote found a Palaeolithic hand axe at Pallavaram near Madras in 1863, beginning Indian prehistory. Mortimer Wheeler (Director-General 1944-48) excavated Arikamedu, Taxila, Harappa and Brahmagiri, and trained a generation. H. D. Sankalia at Deccan College, Pune, built the Indian prehistory school. B. B. Lal worked at Hastinapura and Kalibangan; R. S. Bisht excavated Dholavira, which became a UNESCO World Heritage Site in 2021.</p>"
+  },
+  {
+   "tag": "Critique",
+   "h": "Debates in method",
+   "b": "<ul><li><b>Processual archaeology (the New Archaeology, from the 1960s, Binford):</b> insists on scientific testing, hypotheses and ecology.</li><li><b>Post-processual (Ian Hodder, 1980s):</b> stresses meaning, symbols and the present-day setting of the interpreter.</li><li><b>Ethics:</b> repatriation, local community rights and looting.</li></ul>In India, there is added concern about heritage law enforcement and about how archaeology is used in political arguments."
+  },
+  {
+   "tag": "Go deeper",
+   "h": "Reading a section: an exam exercise",
+   "b": "<p>A frequent exam setting asks you to read a trench section. Learn to do it step by step.</p><p>Imagine a vertical wall of a trench with four layers: topsoil, a thick layer with iron objects, below it a layer with painted pottery, and at the base a thin layer with microliths. A pit starts in the iron layer and cuts down into the pottery layer.</p><p>By the <b>law of superposition</b>, the microlith layer is oldest, then painted pottery, then iron, then topsoil. But the pit is a <b>cut</b>. It is later than everything it cuts through, even though its fill sits low. Objects in the pit fill belong to the iron-age phase, not to the pottery phase. Mixing them would give a false date. This is why archaeologists record the cut and the fill separately, and why the Harris matrix treats them as different units.</p><p>The sharp distinction is that <b>superposition is a rule for undisturbed layers</b>, not for pits, burrows or later foundations. If an answer ignores this, it loses marks. Close the answer by saying that stratigraphy gives only relative order, and a scientific date, such as radiocarbon, is needed for years.</p>"
+  },
+  {
+   "tag": "Recap",
+   "h": "Recap",
+   "b": "<ul><li>Chain: survey, excavation, recording, analysis, publication.</li><li>Vertical shows sequence; horizontal shows layout; Wheeler's box-grid combines both.</li><li>Superposition (Steno); Harris matrix (1973); Petrie's sequence dating (1899).</li><li>Schiffer: site formation processes. Binford: ethnoarchaeology and the New Archaeology.</li><li>ASI (1861, Cunningham); Bruce Foote (1863); AMASR Act 1958 (amended 2010).</li></ul>"
+  },
+  {
+   "tag": "Exam lens",
+   "h": "How UPSC asks it",
+   "b": "<p><b>PYQ-style questions</b></p><ul><li>Describe the methods of archaeological excavation. What is the importance of stratigraphy?</li><li>Distinguish vertical from horizontal excavation.</li><li>Discuss the contribution of Mortimer Wheeler and H. D. Sankalia to Indian archaeology.</li></ul><p><b>Answer plan:</b> survey tools; excavation types and the box-grid; stratigraphy with its limits; recording; Indian institutions, laws and persons; close with ethics and conservation.</p>",
+   "cls": "exam"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Consider the following statements:\n1. Vertical excavation is generally quick and gives the sequence of layers.\n2. Horizontal excavation digs a narrow trench to learn chronology.\nWhich of the statements given above is/are correct?",
+   "o": [
+    "2 only",
+    "1 only",
+    "1 and 2 only",
+    "Neither 1 nor 2"
+   ],
+   "a": 1,
+   "w": "1 true. 2 false: horizontal excavation exposes a wide area to see layout; the narrow trench is vertical."
+  },
+  {
+   "q": "Consider the following statements:\n1. The Archaeological Survey of India was established in 1861.\n2. Edward Harris devised the Harris matrix in 1973.\n3. The law of superposition holds even for pits cut into earlier layers.\nWhich of the statements given above is/are correct?",
+   "o": [
+    "2 and 3 only",
+    "1 and 3 only",
+    "1, 2 and 3",
+    "1 and 2 only"
+   ],
+   "a": 3,
+   "w": "1 and 2 true. 3 false: pits and other cuts break the rule; they are later than the layers they cut."
+  },
+  {
+   "q": "Consider the following pairs:\n1. Robert Bruce Foote: Pallavaram hand axe, 1863\n2. Flinders Petrie: sequence dating, 1899\n3. Mortimer Wheeler: Harris matrix\nHow many pairs are correctly matched?",
+   "o": [
+    "Only two",
+    "Only one",
+    "All three",
+    "None"
+   ],
+   "a": 0,
+   "w": "1 and 2 are correct. 3 is wrong: Harris devised the matrix; Wheeler used the box-grid."
+  },
+  {
+   "q": "Consider the following statements:\nStatement-I: Stratigraphy gives only relative dating.\nStatement-II: Absolute dates need methods such as radiocarbon.\nWhich one of the following is correct in respect of the above statements?",
+   "o": [
+    "Both Statement-I and Statement-II are individually true and Statement-II is the correct explanation of Statement-I",
+    "Both Statement-I and Statement-II are individually true but Statement-II is not the correct explanation of Statement-I",
+    "Statement-I is true but Statement-II is false",
+    "Statement-I is false but Statement-II is true"
+   ],
+   "a": 0,
+   "w": "Both true; the second explains why stratigraphy alone cannot give years."
+  },
+  {
+   "q": "Which one of the following is NOT a remote sensing tool?",
+   "o": [
+    "Ground-penetrating radar",
+    "Magnetometer",
+    "Box-grid trench",
+    "LiDAR"
+   ],
+   "a": 2,
+   "w": "The box-grid is an excavation method."
+  },
+  {
+   "q": "Who excavated Dholavira, which became a World Heritage Site in 2021?",
+   "o": [
+    "B. B. Lal",
+    "R. S. Bisht",
+    "H. D. Sankalia",
+    "Alexander Cunningham"
+   ],
+   "a": 1,
+   "w": "Bisht."
+  },
+  {
+   "q": "Which Act of 1958, amended in 2010, protects monuments and sites in India?",
+   "o": [
+    "AMASR Act",
+    "Ancient Monuments Preservation Act 1904",
+    "Antiquities Export Act 1947",
+    "Treasure Trove Act 1878"
+   ],
+   "a": 0,
+   "w": "AMASR Act 1958."
+  },
+  {
+   "q": "Who is called the first Director-General of the ASI?",
+   "o": [
+    "John Marshall",
+    "Alexander Cunningham",
+    "Mortimer Wheeler",
+    "Bruce Foote"
+   ],
+   "a": 1,
+   "w": "Cunningham."
+  },
+  {
+   "q": "What do 'site formation processes' refer to?",
+   "o": [
+    "Digging a trench in a box-grid",
+    "Dating pottery by style",
+    "Mapping with aerial photographs",
+    "Cultural and natural changes that shape the deposit"
+   ],
+   "a": 3,
+   "w": "Schiffer's concept."
+  },
+  {
+   "q": "Who founded the ethnoarchaeology study among the Nunamiut?",
+   "o": [
+    "Ian Hodder",
+    "Michael Schiffer",
+    "Lewis Binford",
+    "Edward Harris"
+   ],
+   "a": 2,
+   "w": "Binford."
+  }
+ ],
+ "sources": [
+  "Mortimer Wheeler, Archaeology from the Earth (1954)",
+  "Colin Renfrew and Paul Bahn, Archaeology: Theories, Methods and Practice",
+  "H. D. Sankalia, Prehistory and Protohistory of India and Pakistan (1974)",
+  "Dilip K. Chakrabarti, A History of Indian Archaeology (1988)",
+  "Archaeological Survey of India: AMASR Act 1958 (amended 2010)"
+ ],
+ "verified": "2026-12-11"
+}

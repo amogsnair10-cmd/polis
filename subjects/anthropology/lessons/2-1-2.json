@@ -1,0 +1,188 @@
+{
+ "id": "2-1-2",
+ "title": "Population Genetics and Hardy-Weinberg",
+ "emoji": "📊",
+ "cards": [
+  {
+   "tag": "Why this matters",
+   "h": "Genes in populations",
+   "b": "<p>Individual genetics follows Mendel. Population genetics asks a bigger question: why do gene frequencies differ between groups, and how do they change over time? This is the engine of human evolution and variation.</p><p>UPSC asks for the Hardy-Weinberg law with a calculation, the evolutionary forces, and examples such as founder effect in isolated groups. Indian questions use caste endogamy, tribal isolates and Parsi populations.</p>"
+  },
+  {
+   "tag": "Core idea",
+   "h": "Gene pool and allele frequency",
+   "b": "<p>A <b>population</b> here means a breeding group. Its <b>gene pool</b> is the sum of all alleles. The <b>allele frequency</b> is the proportion of one allele among all copies of that gene, and the <b>genotype frequency</b> is the proportion of people with a given genotype.</p><p>Evolution, in this view, is a change in allele frequency over generations. Key founders of the field were R. A. Fisher, J. B. S. Haldane and Sewall Wright in the 1920s and 30s. Motoo Kimura later proposed the neutral theory (1968): most molecular changes are neutral and drift.</p>"
+  },
+  {
+   "tag": "Key idea",
+   "h": "The Hardy-Weinberg law (1908)",
+   "b": "<p>G. H. Hardy, an English mathematician, and Wilhelm Weinberg, a German physician, independently showed in 1908 that in a large, randomly mating population with no disturbing forces, allele and genotype frequencies stay constant from generation to generation.</p><p><div class='box'><h4>The formula</h4><p>For two alleles A and a with frequencies p and q: p + q = 1.<br>Genotypes: p squared (AA) + 2pq (Aa) + q squared (aa) = 1.</p></div></p><p>After one generation of random mating, genotype ratios settle at these values and remain.</p>"
+  },
+  {
+   "tag": "Conditions",
+   "h": "Five assumptions",
+   "b": "<p>The law holds only if all of these hold:</p><p><ol><li>Random mating.</li><li>Very large population (no drift).</li><li>No mutation.</li><li>No migration (no gene flow).</li><li>No natural selection.</li></ol></p><p>Real human populations break each condition. That is exactly why the law is useful: it is a baseline. If observed genotypes differ from the expected ones, some force is at work.</p>"
+  },
+  {
+   "tag": "Forces",
+   "h": "Forces that change gene frequency",
+   "b": "<ul><li><b>Mutation:</b> the source of new alleles, but slow in changing frequencies.</li><li><b>Natural selection:</b> differential survival and reproduction, as in sickle cell and malaria.</li><li><b>Genetic drift:</b> random change, strongest in small populations.</li><li><b>Gene flow:</b> migration and admixture between populations.</li><li><b>Non-random mating:</b> inbreeding and assortative mating change genotype frequencies but not allele frequencies by themselves.</li></ul>"
+  },
+  {
+   "tag": "Drift",
+   "h": "Founder effect and bottleneck",
+   "b": "<p>In a <b>founder effect</b>, a small group leaves and starts a new population; the new gene pool is a sample of the old one. In a <b>bottleneck</b>, a population shrinks sharply, and the survivors carry only some alleles.</p><p>Standard cases: the Old Order Amish of Pennsylvania, where Ellis-van Creveld syndrome is common (studied by Victor McKusick, 1964); the island of Pingelap in Micronesia, where complete colour blindness is frequent after a typhoon cut the population; and Tristan da Cunha. Small tribal groups in India offer parallels.</p>"
+  },
+  {
+   "tag": "Inbreeding",
+   "h": "Inbreeding and the coefficient F",
+   "b": "<p>Inbreeding is mating between relatives. It increases homozygosity, so recessive disorders appear more often.</p><p>The <b>inbreeding coefficient (F)</b> gives the probability that the two alleles at a locus are identical by descent. For the child of first cousins, F = 1/16. For a child of siblings, F = 1/4. Sewall Wright developed the measure.</p><p>In India, cousin and uncle-niece marriage in some south Indian communities, and caste endogamy everywhere, raise F. Mean F values are higher in the south than in the north.</p>"
+  },
+  {
+   "tag": "Indian angle",
+   "h": "Caste, endogamy and founders",
+   "b": "<p>David Reich, Kumarasamy Thangaraj, Lalji Singh and colleagues (Nature, 2009) analysed Indian genomes and described two ancestral components, Ancestral North Indians (ANI) and Ancestral South Indians (ASI). They also argued that many Indian groups descend from small founder populations and have long been endogamous, which explains the large number of recessive disorders seen in particular communities.</p><p>J. B. S. Haldane moved to India in 1957 and worked at the Indian Statistical Institute and later in Bhubaneswar; he encouraged studies of Indian population genetics. The Parsis, a small endogamous group, are another case.</p>"
+  },
+  {
+   "tag": "Critique",
+   "h": "What Hardy-Weinberg cannot do",
+   "b": "<ul><li>It applies to one locus at a time.</li><li>Equilibrium shows no change in frequency, but it does not show the trait is neutral or desirable.</li><li>Populations in HW equilibrium can still be under mild selection if the sample is small.</li><li>It tells nothing about how much of a trait is genetic.</li></ul>A sharp exam point: the law says genotypes reach p squared, 2pq, q squared in one generation of random mating, but allele frequencies themselves are unchanged."
+  },
+  {
+   "tag": "Go deeper",
+   "h": "A worked calculation",
+   "b": "<p>Examiners reward a clean calculation. Suppose a recessive disorder like phenylketonuria affects 1 in 10,000 newborns in a population assumed to be in Hardy-Weinberg equilibrium.</p><p>Step 1: affected people are aa, so q squared = 1/10,000 = 0.0001.</p><p>Step 2: q = the square root of 0.0001 = 0.01. So the recessive allele frequency is 1 per cent.</p><p>Step 3: p = 1 - q = 0.99.</p><p>Step 4: carriers are 2pq = 2 x 0.99 x 0.01 = 0.0198, about 2 per cent, or about 1 in 50.</p><p>The insight is that carriers are far more common than patients: 200 carriers for every affected person, because most recessive alleles hide in heterozygotes. This is why selection cannot easily remove a harmful recessive gene, and why cousin marriage, which raises the chance of two carriers meeting, matters.</p><p>A trap: the formula fails for endogamous communities that do not mate at random, such as many Indian caste and tribal groups. Also check the denominator: the 1 in 10,000 figure is for births, not for the whole population, and the assumption of equilibrium should always be stated in the answer. A student who writes the four steps, the answer of about 1 in 50, and this caveat shows full command of the method.</p>"
+  },
+  {
+   "tag": "Recap",
+   "h": "Recap",
+   "b": "<ul><li>Hardy and Weinberg (1908): p + q = 1; p squared + 2pq + q squared = 1.</li><li>Five conditions: random mating, large size, no mutation, no migration, no selection.</li><li>Forces: mutation, selection, drift, gene flow, non-random mating.</li><li>Founder effect (Amish, Pingelap) and bottleneck.</li><li>F for first cousins is 1/16. Reich et al. (2009): ANI and ASI.</li><li>Carriers 2pq: about 1 in 50 when disease is 1 in 10,000.</li></ul>"
+  },
+  {
+   "tag": "Exam lens",
+   "h": "How UPSC asks it",
+   "b": "<p><b>PYQ-style questions</b></p><ul><li>State the Hardy-Weinberg law. Under what conditions does it hold? Give its significance.</li><li>Explain genetic drift, founder effect and gene flow with examples.</li><li>How does endogamy in India shape gene frequencies?</li></ul><p><b>Answer plan:</b> state the law and formula; five conditions; the forces; a short calculation; Indian examples from Reich et al. and endogamy.</p>",
+   "cls": "exam"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Consider the following statements:\n1. Hardy and Weinberg published their law independently in 1908.\n2. The law holds even when natural selection is acting.\nWhich of the statements given above is/are correct?",
+   "o": [
+    "2 only",
+    "1 and 2 only",
+    "1 only",
+    "Neither 1 nor 2"
+   ],
+   "a": 2,
+   "w": "1 true. 2 false: absence of selection is one of the five conditions."
+  },
+  {
+   "q": "Consider the following statements:\n1. The inbreeding coefficient for a child of first cousins is 1/16.\n2. Non-random mating on its own changes allele frequencies strongly.\n3. Sewall Wright developed the inbreeding coefficient.\nWhich of the statements given above is/are correct?",
+   "o": [
+    "1 and 2 only",
+    "1 and 3 only",
+    "2 and 3 only",
+    "1, 2 and 3"
+   ],
+   "a": 1,
+   "w": "1 true. 2 false: non-random mating changes genotype frequencies but not allele frequencies by itself. 3 true."
+  },
+  {
+   "q": "Consider the following pairs:\n1. Amish of Pennsylvania: Ellis-van Creveld syndrome\n2. Pingelap: complete colour blindness\n3. Reich et al. (2009): Ancestral North and South Indians\nHow many pairs are correctly matched?",
+   "o": [
+    "Only one",
+    "Only two",
+    "None",
+    "All three"
+   ],
+   "a": 3,
+   "w": "All three pairs are correct."
+  },
+  {
+   "q": "Consider the following statements:\nStatement-I: In a population in Hardy-Weinberg equilibrium, carriers of a rare recessive disorder are much more common than patients.\nStatement-II: Most recessive alleles are hidden in heterozygotes.\nWhich one of the following is correct in respect of the above statements?",
+   "o": [
+    "Both Statement-I and Statement-II are individually true and Statement-II is the correct explanation of Statement-I",
+    "Both Statement-I and Statement-II are individually true but Statement-II is not the correct explanation of Statement-I",
+    "Statement-I is true but Statement-II is false",
+    "Statement-I is false but Statement-II is true"
+   ],
+   "a": 0,
+   "w": "Both true; the hidden alleles explain the high carrier count."
+  },
+  {
+   "q": "Which one of the following is NOT a condition of the Hardy-Weinberg law?",
+   "o": [
+    "Random mating",
+    "Strong selection",
+    "Large population",
+    "No migration"
+   ],
+   "a": 1,
+   "w": "No selection is the condition; strong selection breaks it."
+  },
+  {
+   "q": "If q squared is 0.0001, what is the carrier frequency (2pq), roughly?",
+   "o": [
+    "About 2 per cent",
+    "About 0.01 per cent",
+    "About 10 per cent",
+    "About 25 per cent"
+   ],
+   "a": 0,
+   "w": "2 x 0.99 x 0.01 = 0.0198."
+  },
+  {
+   "q": "Who proposed the neutral theory in 1968?",
+   "o": [
+    "Sewall Wright",
+    "J. B. S. Haldane",
+    "Motoo Kimura",
+    "R. A. Fisher"
+   ],
+   "a": 2,
+   "w": "Kimura, 1968."
+  },
+  {
+   "q": "A sharp fall in population size followed by recovery with fewer alleles is called what?",
+   "o": [
+    "Founder effect",
+    "Gene flow",
+    "Assortative mating",
+    "Bottleneck"
+   ],
+   "a": 3,
+   "w": "A bottleneck."
+  },
+  {
+   "q": "Who moved to India in 1957 and worked at the Indian Statistical Institute?",
+   "o": [
+    "Sewall Wright",
+    "J. B. S. Haldane",
+    "G. H. Hardy",
+    "Victor McKusick"
+   ],
+   "a": 1,
+   "w": "Haldane moved in 1957."
+  },
+  {
+   "q": "What is the allele frequency of p if q is 0.2?",
+   "o": [
+    "0.2",
+    "0.4",
+    "0.8",
+    "0.64"
+   ],
+   "a": 2,
+   "w": "p + q = 1."
+  }
+ ],
+ "sources": [
+  "Stanford, Austin and Maxim, Biological Anthropology",
+  "B. M. Das, Outlines of Physical Anthropology",
+  "Reich, Thangaraj, Patterson, Price and Singh, Reconstructing Indian Population History, Nature (2009)",
+  "Haviland et al., Anthropology: The Human Challenge",
+  "Strachan and Read, Human Molecular Genetics"
+ ],
+ "verified": "2026-12-11"
+}

@@ -1,0 +1,188 @@
+{
+ "id": "2-0-2",
+ "title": "Human Growth and Development",
+ "emoji": "🌱",
+ "cards": [
+  {
+   "tag": "Why this matters",
+   "h": "Why growth studies matter",
+   "b": "<p>Human growth is where biology and society meet. A child's height tells you about genes, but also about food, disease and income. That is why auxology, the study of growth, sits at the heart of Paper I.</p><p>UPSC asks about it in three ways: definitions and stages, factors that shape growth, and methods of studying it. Indian questions often link growth to malnutrition, tribal health and secular trends.</p><p>This lesson gives you the vocabulary, the main researchers and the Indian data you need to write a full answer.</p>"
+  },
+  {
+   "tag": "Core idea",
+   "h": "Growth versus development",
+   "b": "<p><b>Growth</b> is an increase in size: height, weight, head circumference. It can be measured. <b>Development</b> is a change in function and maturity: motor skills, speech, sexual maturation. It is harder to measure and cannot be reduced to size.</p><p><b>Maturation</b> is the timing of progress towards the adult state. Two children can be the same age but at different maturity.</p><div class='box'><h4>Three ages</h4><p>Chronological age (years since birth), skeletal age (bone maturity) and dental age (teeth eruption). Anthropologists compare them to judge whether a child is early or late.</p></div>"
+  },
+  {
+   "tag": "Stages",
+   "h": "The life-cycle stages",
+   "b": "<p>Anthropologists split the life span into stages. Common ones are prenatal, infancy, childhood, juvenile, adolescence, adulthood and senescence.</p><p>The prenatal stage covers about 38 weeks from conception to birth. Infancy is the first year or two, with the fastest postnatal growth. Childhood and the juvenile period show slow, steady gain. Adolescence brings the spurt and puberty. Adulthood is the stable stage, and senescence is ageing, with loss of bone and muscle.</p><p>Barry Bogin (Patterns of Human Growth, 1988) argued that humans are unusual among primates: we add a distinct childhood and a distinct adolescent spurt, which most apes lack.</p>"
+  },
+  {
+   "tag": "Key idea",
+   "h": "Growth curves: Scammon (1930)",
+   "b": "<p>Richard Scammon (1930) showed that body systems do not grow at the same rate. He drew four curves.</p><p><ul><li><b>Neural:</b> brain and head grow early and are nearly adult-sized by about 6 to 7 years.</li><li><b>General:</b> height, weight and most organs follow an S shape with a spurt in infancy and a second one at puberty.</li><li><b>Genital:</b> stays low in childhood, then rises sharply at puberty.</li><li><b>Lymphoid:</b> thymus and lymph tissue peak in late childhood, then shrink.</li></ul></p><p>The idea matters because it explains why a child can look small yet be neurologically advanced.</p>"
+  },
+  {
+   "tag": "Key idea",
+   "h": "Adolescent spurt and Tanner stages",
+   "b": "<p>J. M. Tanner (Growth at Adolescence, 1962) studied puberty closely. He described five stages of sexual maturation (Tanner stages 1 to 5) using breast and pubic hair development in girls and genital and pubic hair development in boys.</p><p>The adolescent spurt comes earlier in girls than in boys: girls reach peak height velocity at about 12 years, boys about two years later. Because boys grow for longer before the spurt, they end up taller, and this is one source of sexual dimorphism in stature.</p><p>Menarche, the first period, is a convenient marker of female maturity.</p>"
+  },
+  {
+   "tag": "Factors",
+   "h": "What shapes growth",
+   "b": "<p>Growth is the result of genes plus environment.</p><p><ul><li><b>Genetic:</b> parents' height, sex, population type. Heritability of adult height is high.</li><li><b>Nutrition:</b> protein and calories; the strongest environmental factor.</li><li><b>Disease:</b> repeated infection steals nutrients.</li><li><b>Socio-economic status:</b> richer children are generally taller and mature earlier.</li><li><b>Climate and altitude:</b> high altitude slows growth.</li><li><b>Hormones:</b> growth hormone, thyroxine and sex steroids.</li></ul></p><p>Franz Boas (1912) studied the children of immigrants to the United States and found that bodily form, even head shape, changed with the new environment. It was a landmark proof of plasticity.</p>"
+  },
+  {
+   "tag": "Methods",
+   "h": "Cross-sectional, longitudinal, mixed",
+   "b": "<p>There are three study designs.</p><ul><li><b>Cross-sectional:</b> many children of different ages measured once. Quick and cheap, but it cannot show individual growth spurts.</li><li><b>Longitudinal:</b> the same children followed over years. It gives true velocity but takes long and loses participants.</li><li><b>Mixed longitudinal:</b> several age groups, each followed for a few years. A compromise.</li></ul><p>Skeletal age is read from hand and wrist X-rays using the Greulich-Pyle atlas or the Tanner-Whitehouse method.</p>"
+  },
+  {
+   "tag": "Secular trend",
+   "h": "Secular trends",
+   "b": "<p>A <b>secular trend</b> is a change across generations. In industrial countries, children over the last century grew taller and reached menarche earlier, by several months per decade in Europe until the trend levelled off.</p><p>Causes are better nutrition, lower infection and better health care. When conditions stop improving, the trend stops, so it is also used as a mirror of social welfare.</p><p>Critics note that a sustained trend cannot be genetic, which supports the environmental explanation for height differences between generations.</p>"
+  },
+  {
+   "tag": "Indian angle",
+   "h": "Growth in India",
+   "b": "<p>India's growth story is mostly one of undernutrition. NFHS-5 (2019-21) reported about 35.5 per cent of children under five as stunted. Rural, poorer and tribal children are generally shorter than urban, better-off children.</p><p>The WHO Multicentre Growth Reference Study (2006 standards) included a site in India and showed that well-fed children from different regions grow along similar curves. This supports the view that most gaps are environmental, not racial.</p><p>Policy responses include ICDS (1975) and POSHAN Abhiyaan (2018). Anthropologists use anthropometry to evaluate them.</p>"
+  },
+  {
+   "tag": "Go deeper",
+   "h": "Exam trap: spurt, size and sex",
+   "b": "<p>Candidates often mix up three separate ideas, and examiners know it.</p><p>The first is <b>timing versus size</b>. Girls start the spurt earlier, so for a year or two girls aged 11 to 13 are taller than boys. But boys catch up and pass them. The ultimate difference in adult height is about 12 to 13 cm, and it comes from two sources: boys get two more years of pre-spurt growth, and their spurt is larger.</p><p>The second is <b>velocity versus distance</b>. A growth curve plotted as height against age is a distance curve. The peak of the velocity curve, peak height velocity, is the true marker of the spurt. A cross-sectional study can draw only a blurred average of these peaks.</p><p>The third is <b>tempo versus final size</b>. Early maturers often stop growing sooner, so an early developer is not necessarily a tall adult. This is why maturity must be assessed separately from age.</p><p>A good answer also shows that growth is both a biological process and a social one. Use Boas for plasticity, Scammon for different timings, and NFHS for the Indian reality.</p>"
+  },
+  {
+   "tag": "Recap",
+   "h": "Recap",
+   "b": "<ul><li>Growth is size; development is function; maturation is timing.</li><li>Scammon (1930): neural, general, genital and lymphoid curves.</li><li>Tanner: five stages of puberty; girls spurt about two years earlier than boys.</li><li>Boas (1912): immigrants' children changed bodily form, showing plasticity.</li><li>Cross-sectional is fast; longitudinal is accurate; mixed combines them.</li><li>Secular trend: change across generations. NFHS-5: about 35.5 per cent of under-fives stunted.</li></ul>"
+  },
+  {
+   "tag": "Exam lens",
+   "h": "How UPSC asks it",
+   "b": "<p><b>PYQ-style questions</b></p><ul><li>Distinguish between growth and development. Discuss the factors affecting human growth.</li><li>What is a secular trend in growth? How does it reflect social conditions?</li><li>Compare cross-sectional and longitudinal methods in growth studies.</li></ul><p><b>Answer plan:</b> define; give stages or curves (Scammon, Tanner); list genetic and environmental factors; add Boas; give Indian data (NFHS-5, ICDS); finish with the point that environment explains most population differences.</p>",
+   "cls": "exam"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Consider the following statements:\n1. Scammon (1930) described four growth curves: neural, general, genital and lymphoid.\n2. The neural curve peaks late, after puberty, when the genital curve begins.\nWhich of the statements given above is/are correct?",
+   "o": [
+    "2 only",
+    "1 only",
+    "1 and 2 only",
+    "Neither 1 nor 2"
+   ],
+   "a": 1,
+   "w": "1 is true: those were the four curves. 2 is false: the neural curve is nearly complete by about 6 to 7 years, early in childhood."
+  },
+  {
+   "q": "Consider the following statements:\n1. Girls reach peak height velocity about two years before boys.\n2. Boys end up taller solely because their spurt is larger, and extra pre-spurt years play no part.\n3. Tanner described five stages of puberty.\nWhich of the statements given above is/are correct?",
+   "o": [
+    "1 and 2 only",
+    "2 and 3 only",
+    "1 and 3 only",
+    "1, 2 and 3"
+   ],
+   "a": 2,
+   "w": "1 is true: about 12 years for girls and two years later for boys. 2 is false: the extra pre-spurt years contribute too. 3 is true: Tanner stages 1 to 5."
+  },
+  {
+   "q": "Consider the following statements:\n1. Longitudinal studies follow the same children over time.\n2. Cross-sectional studies measure each child once.\n3. Mixed longitudinal studies combine age groups that are each followed for a few years.\nHow many of the statements given above are correct?",
+   "o": [
+    "Only one",
+    "Only two",
+    "None",
+    "All three"
+   ],
+   "a": 3,
+   "w": "All three describe the designs correctly."
+  },
+  {
+   "q": "Consider the following statements:\nStatement-I: Humans are unusual among primates in having a distinct adolescent growth spurt.\nStatement-II: Barry Bogin argued in Patterns of Human Growth (1988) that humans add distinct childhood and adolescent stages.\nWhich one of the following is correct in respect of the above statements?",
+   "o": [
+    "Both Statement-I and Statement-II are individually true and Statement-II is the correct explanation of Statement-I",
+    "Both Statement-I and Statement-II are individually true but Statement-II is not the correct explanation of Statement-I",
+    "Statement-I is true but Statement-II is false",
+    "Statement-I is false but Statement-II is true"
+   ],
+   "a": 0,
+   "w": "Both are true; Statement-II is Bogin's argument and explains why the spurt is called unusual."
+  },
+  {
+   "q": "Which one of the following is NOT a measure of age used to judge maturity?",
+   "o": [
+    "Chronological age",
+    "Skeletal age",
+    "Cranial age",
+    "Dental age"
+   ],
+   "a": 2,
+   "w": "The three ages are chronological, skeletal and dental."
+  },
+  {
+   "q": "Who studied the changed body form of immigrants' children in 1912?",
+   "o": [
+    "Franz Boas",
+    "Richard Scammon",
+    "J. M. Tanner",
+    "Barry Bogin"
+   ],
+   "a": 0,
+   "w": "Boas (1912) found that bodily form changed in the new environment."
+  },
+  {
+   "q": "What is a secular trend in growth?",
+   "o": [
+    "A rise in height during adolescence",
+    "A change in size or maturity across generations",
+    "A religious rule on diet",
+    "A difference between boys and girls"
+   ],
+   "a": 1,
+   "w": "Secular trend means change across generations."
+  },
+  {
+   "q": "About what share of Indian under-fives was stunted in NFHS-5 (2019-21)?",
+   "o": [
+    "About 10 per cent",
+    "About 15 per cent",
+    "About 60 per cent",
+    "About 35.5 per cent"
+   ],
+   "a": 3,
+   "w": "NFHS-5 reported about 35.5 per cent."
+  },
+  {
+   "q": "Skeletal age is read from X-rays of which part of the body?",
+   "o": [
+    "Hand and wrist",
+    "Skull",
+    "Knee",
+    "Spine"
+   ],
+   "a": 0,
+   "w": "The Greulich-Pyle atlas and Tanner-Whitehouse method use hand and wrist X-rays."
+  },
+  {
+   "q": "Which curve in Scammon's scheme rises sharply only at puberty?",
+   "o": [
+    "Neural",
+    "Lymphoid",
+    "Genital",
+    "General"
+   ],
+   "a": 2,
+   "w": "The genital curve stays low in childhood then rises at puberty."
+  }
+ ],
+ "sources": [
+  "Barry Bogin, Patterns of Human Growth (1988)",
+  "J. M. Tanner, Growth at Adolescence (1962)",
+  "Stanford, Austin and Maxim, Biological Anthropology",
+  "B. M. Das, Outlines of Physical Anthropology",
+  "IIPS, NFHS-5 India report (2019-21)"
+ ],
+ "verified": "2026-12-11"
+}

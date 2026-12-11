@@ -120,5 +120,15 @@
   "theme": "quantum",
   "foot": "",
   "hero": "art/quantum.webp"
+ },
+ {
+  "id": "anthropology",
+  "name": "Anthropology",
+  "full": "UPSC optional: humans, culture and evolution (Paper I & II)",
+  "title": "Ethnos",
+  "motto": "One lesson a day.<br>The whole anthropology optional, step by step.",
+  "dir": "subjects/anthropology",
+  "theme": "ember",
+  "foot": ""
  }
 ]

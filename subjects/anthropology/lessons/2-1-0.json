@@ -1,0 +1,188 @@
+{
+ "id": "2-1-0",
+ "title": "Mendelian Genetics in Man",
+ "emoji": "🧬",
+ "cards": [
+  {
+   "tag": "Why this matters",
+   "h": "Mendel meets human biology",
+   "b": "<p>Gregor Mendel's pea experiments explain how traits pass from parents to children. In humans, we cannot do crosses, so we use family trees (pedigrees). This topic is the base for genetic disorders, blood groups and counselling later in the syllabus.</p><p>UPSC asks for Mendel's laws, human examples of dominant, recessive and sex-linked traits, and the limits of simple Mendelism. Indian questions touch sickle cell, consanguinity and tribal health.</p>"
+  },
+  {
+   "tag": "Core idea",
+   "h": "Mendel's laws",
+   "b": "<p>Mendel published in 1866 after crossing garden peas. His work was ignored until 1900, when Hugo de Vries, Carl Correns and Erich von Tschermak rediscovered it.</p><p><ul><li><b>Law of dominance:</b> in a hybrid, the dominant allele hides the recessive one.</li><li><b>Law of segregation:</b> the two alleles of a gene separate when gametes form, so each gamete gets one.</li><li><b>Law of independent assortment:</b> genes on different chromosomes are inherited independently.</li></ul>Later work added a correction: genes on the same chromosome are linked and do not assort independently.</p>"
+  },
+  {
+   "tag": "Key idea",
+   "h": "Human traits and Garrod",
+   "b": "<p>The first human trait shown to follow Mendel's rules was brachydactyly (short fingers), described by William Farabee in 1903 as a dominant trait.</p><p>Archibald Garrod (1902) studied alkaptonuria, a rare condition in which urine turns dark. He saw that it ran in families, especially in cousin marriages, and called such disorders 'inborn errors of metabolism'. This was the first link between a gene and an enzyme defect.</p><p>PTC tasting (Arthur Fox, 1931) is another classic: tasters carry a dominant allele and non-tasters are recessive. The trait is often used in student practicals.</p>"
+  },
+  {
+   "tag": "Dominant",
+   "h": "Autosomal dominant traits",
+   "b": "<p>A dominant trait appears in every generation, and an affected parent has a 50 per cent chance of passing it to each child (if heterozygous).</p><ul><li><b>Huntington disease:</b> late-onset nerve degeneration.</li><li><b>Achondroplasia:</b> a common form of short-limbed dwarfism.</li><li><b>Polydactyly and brachydactyly.</b></li><li><b>Marfan syndrome.</b></li></ul><p>Unaffected children of an affected parent do not carry the gene, so they cannot pass it on.</p>"
+  },
+  {
+   "tag": "Recessive",
+   "h": "Autosomal recessive traits",
+   "b": "<p>Recessive conditions can skip generations. Both parents are usually unaffected carriers, and each child has a one-in-four chance of being affected, one-in-two of being a carrier.</p><p>Examples: albinism, phenylketonuria (PKU), cystic fibrosis, sickle cell disease, thalassaemia and Tay-Sachs disease.</p><p>Because related parents share genes, <b>consanguineous marriage</b> raises the risk. In parts of south India, marriage with a maternal uncle's or cousin's child has long been customary, and studies there report higher rates of recessive disorders.</p>"
+  },
+  {
+   "tag": "Sex-linked",
+   "h": "X-linked traits",
+   "b": "<p>Genes on the X chromosome show a special pattern. Males have one X, so a single recessive allele shows. Females need two.</p><p><ul><li><b>Examples:</b> haemophilia, red-green colour blindness, Duchenne muscular dystrophy and G6PD deficiency.</li><li><b>Pattern:</b> more males than females are affected; no father-to-son transmission; a carrier mother passes the allele to half her sons (affected) and half her daughters (carriers).</li></ul>Queen Victoria was a carrier of haemophilia and spread it through European royal houses.</p>"
+  },
+  {
+   "tag": "Beyond Mendel",
+   "h": "Complications",
+   "b": "<p>Real human traits are rarely simple.</p><p><ul><li><b>Incomplete dominance and codominance:</b> in the ABO system, A and B are codominant.</li><li><b>Penetrance:</b> the share of people with a genotype who show the trait. <b>Expressivity:</b> how strongly it shows.</li><li><b>Polygenic traits:</b> skin colour, stature and intelligence are shaped by many genes and the environment.</li><li><b>Pleiotropy:</b> one gene affects many traits.</li></ul>This is why human variation looks continuous, not in neat classes.</p>"
+  },
+  {
+   "tag": "Method",
+   "h": "Pedigree analysis",
+   "b": "<p>A pedigree is a family chart. Squares are males, circles females, shaded symbols affected people, and a horizontal line shows a mating. Reading it, anthropologists decide whether a trait is dominant, recessive or sex-linked.</p><p>Clues: appears in every generation (dominant); skips generations with unaffected parents (recessive); affects mostly males and passes through carrier females (X-linked recessive). Pedigrees are essential for tribal and village studies where data are limited.</p>"
+  },
+  {
+   "tag": "Indian angle",
+   "h": "Indian examples",
+   "b": "<p>The sickle cell gene is frequent in many tribal groups of Odisha, Chhattisgarh, Madhya Pradesh, Maharashtra and the Nilgiris. The National Sickle Cell Anaemia Elimination Mission was launched in July 2023.</p><p>Beta thalassaemia is common among some Punjabi, Sindhi and Gujarati communities, and G6PD deficiency is found in many Indian populations. Studies of consanguinity in south India link cousin marriage to higher recessive disease risk.</p><p>Hindu marriage law (Hindu Marriage Act 1955) bars marriage within sapinda relationships, which has an indirect genetic effect.</p>"
+  },
+  {
+   "tag": "Go deeper",
+   "h": "Worked examples to practise",
+   "b": "<p>Examiners like numbers. Learn three standard cases.</p><p><b>Case 1: two carriers of a recessive trait (Aa x Aa).</b> The children are 25 per cent AA, 50 per cent Aa and 25 per cent aa. So one in four is affected. Among the unaffected children, two out of three are carriers, not one half. This is a classic trap.</p><p><b>Case 2: carrier mother, normal father (X-linked recessive).</b> Half of the sons are affected and half of the daughters are carriers. No daughter is affected.</p><p><b>Case 3: an affected father, normal mother (X-linked recessive).</b> No son is affected, because sons get the father's Y. All daughters are carriers.</p><p>Now the sharp distinction. In a dominant disorder like Huntington, the affected parent's unaffected child is free of risk. In a recessive one, an unaffected sibling of a patient may still be a carrier. Counsellors depend on this difference. State the case, write the cross in two lines, give the ratio, and end with the Indian example of sickle cell trait, where two carriers have a one in four chance of a child with sickle cell disease.</p>"
+  },
+  {
+   "tag": "Recap",
+   "h": "Recap",
+   "b": "<ul><li>Mendel (1866); rediscovered in 1900 by de Vries, Correns and Tschermak.</li><li>Laws: dominance, segregation, independent assortment.</li><li>Farabee (1903): brachydactyly. Garrod (1902): alkaptonuria, inborn errors of metabolism.</li><li>Carrier x carrier gives one in four affected. Carrier mother (X-linked) gives half her sons affected.</li><li>Polygenic traits, penetrance and codominance complicate Mendel.</li><li>India: sickle cell, thalassaemia, consanguinity.</li></ul>"
+  },
+  {
+   "tag": "Exam lens",
+   "h": "How UPSC asks it",
+   "b": "<p><b>PYQ-style questions</b></p><ul><li>State Mendel's laws and discuss their application to human heredity.</li><li>Differentiate autosomal dominant, recessive and X-linked traits with examples.</li><li>What is pedigree analysis? Discuss its value in anthropological genetics.</li></ul><p><b>Answer plan:</b> laws first; then human examples in three groups; pedigree clues; limits (polygenic, penetrance); Indian cases (sickle cell mission, consanguinity).</p>",
+   "cls": "exam"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Consider the following statements:\n1. Mendel's work was rediscovered in 1900 by de Vries, Correns and Tschermak.\n2. Mendel published his pea results in 1903.\nWhich of the statements given above is/are correct?",
+   "o": [
+    "2 only",
+    "1 only",
+    "1 and 2 only",
+    "Neither 1 nor 2"
+   ],
+   "a": 1,
+   "w": "1 is true. 2 is false: Mendel published in 1866; Farabee's brachydactyly study was 1903."
+  },
+  {
+   "q": "Consider the following statements:\n1. Garrod (1902) studied alkaptonuria and called such conditions inborn errors of metabolism.\n2. Tasting PTC is a recessive trait.\n3. A carrier mother passes an X-linked recessive allele to half her sons, who are then affected.\nWhich of the statements given above is/are correct?",
+   "o": [
+    "1 and 2 only",
+    "2 and 3 only",
+    "1 and 3 only",
+    "1, 2 and 3"
+   ],
+   "a": 2,
+   "w": "1 true. 2 false: tasters carry a dominant allele. 3 true: half the sons are affected."
+  },
+  {
+   "q": "Consider the following pairs:\n1. Huntington disease: autosomal dominant\n2. Haemophilia: X-linked recessive\n3. Cystic fibrosis: autosomal dominant\nHow many pairs are correctly matched?",
+   "o": [
+    "Only one",
+    "All three",
+    "None",
+    "Only two"
+   ],
+   "a": 3,
+   "w": "Huntington is dominant and haemophilia is X-linked recessive. Cystic fibrosis is autosomal recessive."
+  },
+  {
+   "q": "Consider the following statements:\nStatement-I: In a cross between two carriers of a recessive trait, one in four children is affected.\nStatement-II: Each carrier parent passes the recessive allele to a child with a chance of one half.\nWhich one of the following is correct in respect of the above statements?",
+   "o": [
+    "Both Statement-I and Statement-II are individually true and Statement-II is the correct explanation of Statement-I",
+    "Both Statement-I and Statement-II are individually true but Statement-II is not the correct explanation of Statement-I",
+    "Statement-I is true but Statement-II is false",
+    "Statement-I is false but Statement-II is true"
+   ],
+   "a": 0,
+   "w": "Both true. Half times half gives one in four, so II explains I."
+  },
+  {
+   "q": "Which one of the following is NOT an X-linked trait?",
+   "o": [
+    "Haemophilia",
+    "Phenylketonuria",
+    "Red-green colour blindness",
+    "Duchenne muscular dystrophy"
+   ],
+   "a": 1,
+   "w": "PKU is autosomal recessive; the others are X-linked."
+  },
+  {
+   "q": "Among unaffected children of two carriers, what share are carriers?",
+   "o": [
+    "One half",
+    "One in four",
+    "Two out of three",
+    "All of them"
+   ],
+   "a": 2,
+   "w": "The unaffected are AA, Aa, Aa, so two of three are carriers."
+  },
+  {
+   "q": "Who described brachydactyly as the first human Mendelian trait in 1903?",
+   "o": [
+    "William Farabee",
+    "Archibald Garrod",
+    "Arthur Fox",
+    "Hugo de Vries"
+   ],
+   "a": 0,
+   "w": "Farabee, 1903."
+  },
+  {
+   "q": "The ability to produce many traits from one gene is called what?",
+   "o": [
+    "Penetrance",
+    "Segregation",
+    "Linkage",
+    "Pleiotropy"
+   ],
+   "a": 3,
+   "w": "Pleiotropy means one gene affects many traits."
+  },
+  {
+   "q": "Which Indian law bars marriage within sapinda relationships?",
+   "o": [
+    "Special Marriage Act 1872",
+    "Hindu Marriage Act 1955",
+    "Child Marriage Restraint Act 1929",
+    "Hindu Succession Act 1956"
+   ],
+   "a": 1,
+   "w": "The Hindu Marriage Act 1955 bars sapinda marriage."
+  },
+  {
+   "q": "What does the term penetrance refer to?",
+   "o": [
+    "The share of carriers of a genotype who show the trait",
+    "How strongly a trait shows",
+    "The number of genes controlling a trait",
+    "The skipping of a generation"
+   ],
+   "a": 0,
+   "w": "Penetrance is about whether the trait shows; expressivity is about how strongly."
+  }
+ ],
+ "sources": [
+  "Strachan and Read, Human Molecular Genetics",
+  "Stanford, Austin and Maxim, Biological Anthropology",
+  "B. M. Das, Outlines of Physical Anthropology",
+  "Haviland et al., Anthropology: The Human Challenge",
+  "Government of India, Ministry of Health, National Sickle Cell Anaemia Elimination Mission (2023)"
+ ],
+ "verified": "2026-12-11"
+}
