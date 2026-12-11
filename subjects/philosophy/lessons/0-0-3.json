@@ -31,7 +31,7 @@
   {
    "tag": "Key idea",
    "h": "Abduction: inference to the best explanation",
-   "b": "<p>Abduction starts with a surprising fact and asks what would best explain it. A doctor uses it when choosing a diagnosis from symptoms. A police officer may use it when a broken window suggests a particular cause. The American philosopher Charles Sanders Peirce gave this kind of reasoning the name abduction.</p><p>The conclusion of abduction is a plausible guess. It must then be tested. A guess that survives tests becomes stronger, but it is never guaranteed.</p>"
+   "b": "<p>Abduction starts with a surprising fact and asks what would best explain it. A doctor uses it when choosing a diagnosis from symptoms. A police officer may use it when a broken window suggests a particular cause. The American philosopher Charles Sanders Peirce studied this kind of reasoning and later called it abduction.</p><p>The conclusion of abduction is a plausible guess. It must then be tested. A guess that survives tests becomes stronger, but it is never guaranteed.</p>"
   },
   {
    "tag": "Debate",
@@ -56,7 +56,7 @@
   {
    "tag": "Recap",
    "h": "Recap: the main points",
-   "b": "<ul><li>Deduction: if the premises are true and the argument is valid, the conclusion must be true.</li><li>Induction: from observed cases to a probable general rule. One contrary case can overturn it.</li><li>Hume (1748) asked what justifies expecting the future to resemble the past.</li><li>Abduction: from a fact to the best explanation, which must then be tested. Peirce named it.</li><li>Nyaya classed inference into three kinds: from cause to effect, from effect to cause, and from a common pattern.</li></ul><p>Certainty and probability are different. Know which one a claim is aiming for.</p>"
+   "b": "<ul><li>Deduction: if the premises are true and the argument is valid, the conclusion must be true.</li><li>Induction: from observed cases to a probable general rule. One contrary case can overturn it.</li><li>Hume (1748) asked what justifies expecting the future to resemble the past.</li><li>Abduction: from a fact to the best explanation, which must then be tested. Peirce called it abduction.</li><li>Nyaya classed inference into three kinds: from cause to effect, from effect to cause, and from a common pattern.</li></ul><p>Certainty and probability are different. Know which one a claim is aiming for.</p>"
   },
   {
    "tag": "Exam lens",
@@ -89,7 +89,7 @@
    "w": "David Hume asked what justifies this expectation, and found no proof in past experience."
   },
   {
-   "q": "Consider the following statements:\n1. Hume asked what justifies the belief that the future will resemble the past.\n2. Abduction moves from a general rule to a certain conclusion.\n3. Charles Sanders Peirce gave reasoning from a fact to its best explanation the name abduction.\nWhich of the statements given above is/are correct?",
+   "q": "Consider the following statements:\n1. Hume asked what justifies the belief that the future will resemble the past.\n2. Abduction moves from a general rule to a certain conclusion.\n3. Charles Sanders Peirce called reasoning from a fact to its best explanation abduction.\nWhich of the statements given above is/are correct?",
    "o": [
     "1 and 3 only",
     "1 and 2 only",
@@ -179,7 +179,7 @@
  ],
  "sources": [
   "Hume, D. (1748). An Enquiry Concerning Human Understanding.",
-  "Peirce, C. S. (1878). Deduction, Induction, and Hypothesis. Popular Science Monthly.",
+  "Peirce, C. S. (1878). Deduction, Induction, and Hypothesis. Popular Science Monthly, vol. 13.",
   "Popper, K. (1959). The Logic of Scientific Discovery. Hutchinson. (English edition of the 1934 German work.)",
   "Gautama. Nyaya Sutras (dates debated); Vatsyayana, Nyaya Bhasya (commentary on the Sutras)."
  ],

@@ -46,7 +46,7 @@
   {
    "tag": "Go deeper",
    "h": "Go deeper: the 1919 eclipse and a bold prediction",
-   "b": "<p>In 1915 Albert Einstein completed his general theory of relativity. One of its consequences was that gravity bends light. Light from a distant star that passes close to the Sun should appear slightly shifted. Newton's theory of gravity predicted a bending only about half as large. The two theories gave different answers, so the difference could be tested.</p><p>The test needed a total solar eclipse, when the sky near the Sun dims enough to see stars nearby. In May 1919 the British astronomer Arthur Eddington led teams to two places: Sobral in Brazil and the island of Príncipe, off the west coast of Africa. They photographed the star field during the eclipse and compared it with photographs taken at night.</p><p>The results, announced in November 1919, were broadly in line with Einstein's prediction. The episode was widely reported and made Einstein famous. For Popper it showed the value of a theory that risked failure. Einstein had said, in effect, that the stars would appear in shifted places, and this could be checked.</p><p>Later historians have debated how carefully the data were handled. Still, the case is a clear example of a risky prediction that could have failed.</p>"
+   "b": "<p>In 1915 Albert Einstein completed his general theory of relativity. One of its consequences was that gravity bends light. Light from a distant star that passes close to the Sun should appear slightly shifted. Newton's theory of gravity predicted a bending only about half as large. The two theories gave different answers, so the difference could be tested.</p><p>The test needed a total solar eclipse, when the sky near the Sun dims enough to see stars nearby. In May 1919 British astronomers observed the eclipse from two places. Arthur Eddington led one team to the island of Príncipe, off the west coast of Africa, and Andrew Crommelin and Charles Davidson led another to Sobral in Brazil. They photographed the star field during the eclipse and compared it with photographs taken at night.</p><p>The results, announced in November 1919, were broadly in line with Einstein's prediction. The episode was widely reported and made Einstein famous. For Popper it showed the value of a theory that risked failure. Einstein had said, in effect, that the stars would appear in shifted places, and this could be checked.</p><p>Later historians have debated how carefully the data were handled. Still, the case is a clear example of a risky prediction that could have failed.</p>"
   },
   {
    "tag": "Recap",
@@ -84,7 +84,7 @@
    "w": "1 is true: these theories fitted every outcome. 2 is true: Einstein's theory risked a clear test. 3 is false: a theory that survives tests is corroborated, not proven."
   },
   {
-   "q": "Consider the following pairs:\n1. Karl Popper: The Logic of Scientific Discovery (English edition, 1959)\n2. Arthur Eddington: tested Newton's theory of gravity with the 1919 eclipse\n3. Imre Lakatos: research programmes with a hard core and a protective belt\nHow many pairs are correctly matched?",
+   "q": "Consider the following pairs:\n1. Karl Popper: The Logic of Scientific Discovery (English edition, 1959)\n2. Arthur Eddington: showed that Newton's theory predicted a larger bending of starlight than Einstein's\n3. Imre Lakatos: research programmes with a hard core and a protective belt\nHow many pairs are correctly matched?",
    "o": [
     "All three",
     "Only two",
@@ -92,7 +92,7 @@
     "Only one"
    ],
    "a": 1,
-   "w": "1 is correct: the English edition appeared in 1959. 2 is wrong: Eddington tested Einstein's theory, which predicted more bending than Newton's. 3 is correct. Two are correct."
+   "w": "1 is correct: the English edition appeared in 1959. 2 is wrong: Newton's theory predicted about half the bending of Einstein's, and the 1919 results favoured Einstein. 3 is correct. Two are correct."
   },
   {
    "q": "Consider the following statements:\nStatement-I: Popper said a claim that forbids nothing cannot be refuted, so it is not scientific.\nStatement-II: Popper held that scientific theories can be proven true by enough confirming observations.\nWhich one of the following is correct in respect of the above statements?",
