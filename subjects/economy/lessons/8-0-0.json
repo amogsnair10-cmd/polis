@@ -1,0 +1,177 @@
+{
+ "id": "8-0-0",
+ "title": "Prelims PYQs: Growth, Agriculture and Banking",
+ "emoji": "📝",
+ "cards": [
+  {
+   "tag": "Why this matters",
+   "h": "Prelims rewards the basics",
+   "b": "<p>The Prelims paper asks short, sharp questions. Most of them test a definition, a body, a rate or a year. Growth, agriculture and banking appear often, and the same few concepts come back every year.</p>\n<p>This lesson gives the basics you need for these questions. It is not a full course. Each card names one idea and the trap that examiners set around it.</p>\n<p>Read each definition until you can state it in one sentence without looking. Many wrong options differ from the right one by a single word.</p>\n<p>Many wrong options in Prelims differ from the correct one by a single word, such as 'domestic' against 'national', so precision is the skill being tested. Build that precision from the definitions, not from memory of a headline.</p>"
+  },
+  {
+   "tag": "Core idea",
+   "h": "GDP and GNP",
+   "b": "<p><b>Gross Domestic Product (GDP)</b> measures the value of goods and services produced within a country's borders in a given period.</p>\n<p><b>Gross National Product (GNP)</b> adds the net income that residents earn from abroad, and removes the net income that non-residents earn in the country. In short, GNP equals GDP plus net factor income from abroad.</p>\n<p>Trap: the word \"domestic\" is about place, not nationality. A foreign company's output inside India counts in India's GDP. Profits sent home are a separate flow, and they enter GNP, not GDP.</p>\n<p>Exam questions test the concept of the difference, not the size of the gap, so learn the direction of the adjustment. Ask yourself whether a flow is produced inside the border or merely earned by a resident.</p>"
+  },
+  {
+   "tag": "Core idea",
+   "h": "Market prices and factor cost",
+   "b": "<p>GDP can be measured at <b>market prices</b> or at <b>factor cost</b>. The difference is net indirect taxes, which means indirect taxes minus subsidies.</p>\n<p>GDP at market price equals GDP at factor cost plus net indirect taxes.</p>\n<p>Taxes on goods, such as GST, raise the price buyers pay, so the market price is higher than the cost of the factors used to make the good. Subsidies work the other way. The factor cost view strips out the taxes to show what producers actually earn.</p>\n<p>Trap: a question may ask which measure includes taxes. The market price measure includes them, and the factor cost measure does not.</p>\n<p>This is why a question on GDP often turns on one word. Market prices include taxes, and factor cost does not. Check the word before you decide whether the statement is true.</p>"
+  },
+  {
+   "tag": "Core idea",
+   "h": "Gross Value Added",
+   "b": "<p><b>Gross Value Added (GVA)</b> measures the value that each sector adds to the inputs it uses. It is output minus the value of the intermediate goods used up in production.</p>\n<p>GVA excludes product taxes and subsidies. GDP at market price is GVA plus product taxes minus product subsidies.</p>\n<p>Why it matters: GVA by sector shows which part of the economy is growing. Sector growth figures in the official accounts are usually given as GVA.</p>\n<p>Trap: GVA and GDP are not the same figure. The gap is the taxes and subsidies on products.</p>\n<p>GVA is useful because it avoids counting the same output twice, since intermediate goods are subtracted at each stage. A farmer's wheat sold to a miller adds value at the farm and again at the mill, so only the added value at each stage is counted.</p>"
+  },
+  {
+   "tag": "Key idea",
+   "h": "Minimum support price",
+   "b": "<p>The <b>Minimum Support Price (MSP)</b> is a price the government announces for crops, to give farmers a floor price. MSP is announced for kharif and rabi crops.</p>\n<p>The <b>Commission for Agricultural Costs and Prices (CACP)</b> recommends MSP, and the Union Cabinet takes the decision. The CACP is an advisory body, so its advice is not binding.</p>\n<p>MSP is a support price, not a guarantee that every farmer's crop will be bought. Procurement is done mainly for some crops, chiefly wheat and rice, through agencies such as the Food Corporation of India.</p>\n<p>Trap: \"the CACP recommends, the Cabinet decides\". Options that say the CACP fixes MSP are wrong.</p>\n<p>Because the MSP is a floor, the market price can be above it in a good season. A statement that calls the MSP a ceiling or a fixed market price is wrong. It is worth noting this in one line in any answer on farm prices.</p>"
+  },
+  {
+   "tag": "Key idea",
+   "h": "Public distribution and the food law",
+   "b": "<p>The <b>Public Distribution System (PDS)</b> sells subsidised food grains through fair price shops. The grain is procured and stored largely by the <b>Food Corporation of India (FCI)</b>.</p>\n<p>The <b>National Food Security Act, 2013 (NFSA)</b> gives legal coverage to priority households for subsidised grain. The Act covers up to 75 per cent of the rural population and up to 50 per cent of the urban population as priority households.</p>\n<p>Trap: the NFSA is a law, the PDS is the delivery system, and the FCI is the agency that procures and stores grain. Keep the three roles apart.</p>\n<p>The PDS is one of the largest food distribution systems of its kind, and beneficiaries are identified through state lists. Leakage and identification errors are common points in debates, so note them in a Mains answer.</p>"
+  },
+  {
+   "tag": "Core idea",
+   "h": "CRR and SLR",
+   "b": "<p><b>Cash Reserve Ratio (CRR)</b> is the share of a bank's deposits that it must keep as cash with the RBI.</p>\n<p><b>Statutory Liquidity Ratio (SLR)</b> is the share of deposits that a bank must keep in liquid assets, such as government securities, held by the bank itself.</p>\n<p>Trap: the CRR is held as cash with the RBI. The SLR is held by the bank in liquid assets, not with the RBI. A statement that puts the SLR with the RBI as cash is false.</p>\n<p>Both ratios limit how much a bank can lend, which is why they are used as tools of monetary control. Changing either ratio changes the money banks can lend, even if deposits stay the same. Keep the holder clear in your head: the RBI holds the CRR, and the bank holds the SLR.</p>"
+  },
+  {
+   "tag": "Core idea",
+   "h": "Repo and reverse repo",
+   "b": "<p>The <b>repo rate</b> is the rate at which the RBI lends money to commercial banks, against government securities as collateral, for a short period.</p>\n<p>The <b>reverse repo rate</b> is the rate at which the RBI borrows from banks. It is a way to absorb extra money from the system.</p>\n<p>A cut in the repo rate usually makes borrowing cheaper for banks, and so for borrowers. The reverse repo rate is normally set below the repo rate.</p>\n<p>Trap: \"repo\" means the RBI lends to banks, and \"reverse repo\" means the RBI borrows. Many options swap these two.</p>\n<p>Repo operations are short-term, and the government securities used as collateral keep the lending secure. The interest rate is the price of this short-term money for the banking system.</p>"
+  },
+  {
+   "tag": "Go deeper",
+   "h": "Worked numbers: CRR and repo",
+   "b": "<p>These are illustrative numbers, not current rates.</p>\n<p><b>CRR example.</b> Suppose a bank has deposits of Rs 10,000 crore and the CRR is 4 per cent. It must keep 4 per cent of Rs 10,000 crore with the RBI. That is 0.04 × 10,000 = Rs 400 crore. The rest, Rs 9,600 crore, is available to lend.</p>\n<p><b>Why it matters.</b> If the CRR rises to 5 per cent, the bank must keep 0.05 × 10,000 = Rs 500 crore. Its lendable amount falls to Rs 9,500 crore. A higher CRR tightens the money available for loans, even though deposits have not changed.</p>\n<p><b>Repo example.</b> Suppose a bank borrows Rs 100 crore for a year, at an illustrative 6 per cent. The interest is 100 × 0.06 = Rs 6 crore. If the rate falls to 5.5 per cent, the interest is 100 × 0.055 = Rs 5.5 crore. The saving is Rs 0.5 crore.</p>\n<p><b>Exam tip.</b> Read the base. A percentage of deposits is a CRR question, and a rate charged on borrowing is a repo question. Use the arithmetic to check options quickly.</p>\n<p>The rates change over time. What stays fixed is the method: rate times amount.</p>"
+  },
+  {
+   "tag": "Recap",
+   "h": "Key definitions in one place",
+   "b": "<ul><li><b>GDP:</b> produced within the country's borders.</li><li><b>GNP:</b> GDP plus net factor income from abroad.</li><li><b>Market price:</b> factor cost plus net indirect taxes.</li><li><b>GVA:</b> output minus intermediate goods; excludes product taxes and subsidies.</li><li><b>MSP:</b> announced by the government on CACP advice.</li><li><b>PDS, FCI, NFSA 2013:</b> delivery system, procuring agency and law.</li><li><b>CRR:</b> cash kept with the RBI. <b>SLR:</b> liquid assets kept by the bank.</li><li><b>Repo:</b> the RBI lends. <b>Reverse repo:</b> the RBI borrows.</li></ul>\n<p>Most Prelims questions in this area are a swap of one of these pairs. Check the direction before you check the number.</p>\n<p>Revise these before any mock test, and check each option against one of them. A statement that swaps a term for its opposite is the most common trap. Read the question stem for words like 'not' and 'only' before you answer.</p>"
+  },
+  {
+   "tag": "Exam lens",
+   "h": "How this is tested",
+   "b": "<p><b>Prelims style:</b> \"Consider the following statements... Which are correct?\" Expect a trap such as a reversed repo, a swapped body (the CACP in place of the Cabinet) or a missing tax adjustment.</p>\n<p><b>Method:</b> read the statement, say the definition in your head, then mark it right or wrong. Eliminate options that contain a wrong statement, and choose from what is left.</p>\n<p><b>Mains link:</b> a question on food security will mix the PDS, the NFSA and the FCI. Name all three roles in one line each.</p>\n<p><b>Status note:</b> rates and base years change over time. As of 2025, check the latest RBI or official figure before you quote a number in an answer.</p>\n<p>Keep one line of method for each statement, so that you can finish all the questions in time.</p>",
+   "cls": "exam"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Consider the following statements about GDP:\n1. GDP at market prices includes net indirect taxes.\n2. Gross Value Added is the same as GDP at market prices, with no tax adjustment.\nWhich of the statements given above is/are correct?",
+   "o": [
+    "2 only",
+    "1 and 2 only",
+    "1 only",
+    "Neither 1 nor 2"
+   ],
+   "a": 2,
+   "w": "1 is correct: market price equals factor cost plus net indirect taxes. 2 is wrong: GVA excludes product taxes and subsidies, so it differs from GDP at market prices."
+  },
+  {
+   "q": "Consider the following statements about banking and the RBI:\n1. The repo rate is the rate at which the RBI borrows from commercial banks.\n2. The CRR is kept as cash with the RBI.\n3. The SLR is kept by the bank in liquid assets such as government securities.\nWhich of the statements given above is/are correct?",
+   "o": [
+    "1 and 2 only",
+    "1 and 3 only",
+    "2 and 3 only",
+    "1, 2 and 3"
+   ],
+   "a": 2,
+   "w": "1 is wrong: the repo rate is the rate at which the RBI lends. 2 is correct: the CRR is cash kept with the RBI. 3 is correct: the SLR is held by the bank in liquid assets."
+  },
+  {
+   "q": "Consider the following pairs:\n1. Commission for Agricultural Costs and Prices: recommends MSP\n2. Food Corporation of India: enacted the National Food Security Act\n3. Reverse repo rate: rate at which the RBI lends to banks\nHow many pairs are correctly matched?",
+   "o": [
+    "Only two",
+    "Only one",
+    "All three",
+    "None"
+   ],
+   "a": 1,
+   "w": "1 is correct: the CACP recommends MSP. 2 is wrong: the NFSA is a law passed by Parliament, and the FCI procures and stores grain. 3 is wrong: the reverse repo is the rate at which the RBI borrows. Only one pair is correct."
+  },
+  {
+   "q": "Consider the following statements:\nStatement-I: The RBI can make bank borrowing cheaper by cutting the repo rate.\nStatement-II: The repo rate is the rate at which the RBI lends money to commercial banks, so a lower repo lowers their cost of borrowing from the RBI.\nWhich one of the following is correct in respect of the above statements?",
+   "o": [
+    "Statement-I is true but Statement-II is false",
+    "Both Statement-I and Statement-II are individually true but Statement-II is not the correct explanation of Statement-I",
+    "Statement-I is false but Statement-II is true",
+    "Both Statement-I and Statement-II are individually true and Statement-II is the correct explanation of Statement-I"
+   ],
+   "a": 3,
+   "w": "Both are true. The repo rate is the lending rate for banks, so a cut lowers their cost of borrowing from the RBI. Statement-II explains Statement-I."
+  },
+  {
+   "q": "Which one of the following is NOT a tool of the RBI for controlling money supply?",
+   "o": [
+    "Repo rate",
+    "Reverse repo rate",
+    "Minimum support price",
+    "Cash reserve ratio"
+   ],
+   "a": 2,
+   "w": "The repo rate, the reverse repo rate and the cash reserve ratio are RBI tools. The minimum support price is announced by the government for crops, not an RBI tool."
+  },
+  {
+   "q": "What is the repo rate?",
+   "o": [
+    "The rate at which the RBI lends to commercial banks",
+    "The rate at which the RBI borrows from banks",
+    "The share of deposits kept as cash with the RBI",
+    "The share of deposits kept in liquid assets by banks"
+   ],
+   "a": 0,
+   "w": "The repo rate is the rate at which the RBI lends to commercial banks. The reverse repo is the opposite flow."
+  },
+  {
+   "q": "Which body recommends the minimum support price to the government?",
+   "o": [
+    "Commission for Agricultural Costs and Prices",
+    "Food Corporation of India",
+    "NITI Aayog",
+    "Reserve Bank of India"
+   ],
+   "a": 0,
+   "w": "The Commission for Agricultural Costs and Prices recommends MSP, and the government takes the decision."
+  },
+  {
+   "q": "Which Act gives legal coverage to priority households for subsidised food grains?",
+   "o": [
+    "Right to Information Act, 2005",
+    "National Food Security Act, 2013",
+    "Companies Act, 2013",
+    "Minimum Wages Act, 1948"
+   ],
+   "a": 1,
+   "w": "The National Food Security Act, 2013 gives legal coverage for subsidised grain to priority households."
+  },
+  {
+   "q": "Which agency mainly procures and stores food grains for the PDS?",
+   "o": [
+    "Securities and Exchange Board of India",
+    "Export Credit Guarantee Corporation",
+    "Life Insurance Corporation",
+    "Food Corporation of India"
+   ],
+   "a": 3,
+   "w": "The Food Corporation of India procures and stores the grain used by the PDS."
+  },
+  {
+   "q": "What is the share of deposits that a bank must keep as cash with the RBI?",
+   "o": [
+    "Repo rate",
+    "Reverse repo rate",
+    "Statutory Liquidity Ratio",
+    "Cash Reserve Ratio"
+   ],
+   "a": 3,
+   "w": "The Cash Reserve Ratio is the share of deposits kept as cash with the RBI."
+  }
+ ],
+ "sources": [],
+ "verified": "2026-12-11"
+}

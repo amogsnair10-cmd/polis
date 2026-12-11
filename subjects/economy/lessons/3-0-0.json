@@ -1,0 +1,192 @@
+{
+ "id": "3-0-0",
+ "title": "Financial System: Banks, NBFCs and Markets",
+ "emoji": "🏦",
+ "cards": [
+  {
+   "tag": "Why this matters",
+   "h": "Why the financial system matters",
+   "b": "<p>The financial system moves money from people who save to people and firms who need to borrow or invest. When it works well, a farmer can get a loan, a small firm can buy machines and a family can save for a child's education. When it fails, growth slows and jobs are lost.</p><p>For GS-III, this topic links banking, markets, insurance, pensions and the regulators that watch over them. Examiners often ask about bank health, the role of non-bank lenders, financial inclusion and the reforms that followed the bank crises of the last decade.</p><p>Keep one picture in mind: savers at one end, borrowers at the other, and intermediaries and markets in between, all watched by regulators. A useful test is to ask who saves, who borrows and who checks the system at each step.</p>"
+  },
+  {
+   "tag": "Core idea",
+   "h": "Intermediaries, markets and regulators",
+   "b": "<p>A financial system has three parts. <b>Intermediaries</b> take in savings and lend them out. Banks are the main example, and non-banking financial companies (NBFCs) are another. <b>Markets</b> let money move directly from investors to firms, through shares and bonds. <b>Regulators</b> set the rules and check that the system is safe.</p><p>Each regulator covers a different area. The Reserve Bank of India (RBI) regulates banks and most NBFCs. The Securities and Exchange Board of India (SEBI) regulates the capital market. The Insurance Regulatory and Development Authority of India (IRDAI) covers insurance. The Pension Fund Regulatory and Development Authority (PFRDA) covers the National Pension System.</p><p>The split matters for exams. A question about a bank's deposits is usually an RBI question. A question about a share listing is usually a SEBI question.</p>"
+  },
+  {
+   "tag": "Key idea",
+   "h": "Banks: public, private, foreign and small",
+   "b": "<p>India's banks come in several types. <b>Public sector banks</b> are owned mainly by the government and hold the largest share of bank assets. <b>Private sector banks</b> are owned by private shareholders. <b>Foreign banks</b> operate in India under RBI rules. <b>Regional Rural Banks</b> (RRBs), set up in 1975, serve rural areas.</p><p>Other types serve narrower needs. <b>Cooperative banks</b> are owned by their members and serve local communities. <b>Small finance banks</b> lend to small borrowers and micro enterprises. <b>Payments banks</b> take small deposits and handle payments, but they cannot give loans.</p><p>Major public sector banks were nationalised in 1969, when 14 large banks were brought under government control, and again in 1980, when six more were added. Nationalisation aimed to spread credit to farmers and small borrowers.</p>"
+  },
+  {
+   "tag": "Key idea",
+   "h": "NBFCs: the non-bank lenders",
+   "b": "<p><b>Non-banking financial companies</b> (NBFCs) lend money and invest, but they are not banks. They cannot accept demand deposits, such as current account money that is repaid on request, and they cannot issue cheques drawn on themselves. They raise money through borrowing, bonds and some public deposits.</p><p>NBFCs lend to areas that banks often serve less, such as vehicle finance, small business loans and housing finance. They are regulated by the RBI under Chapter III-B of the RBI Act, 1934, and the rules differ for deposit-taking and non-deposit-taking companies.</p><p>NBFCs add choice and competition, but they also carry risk. They borrow short and lend long in some cases, and a failure in one large NBFC can spread stress to banks and to markets. The 2018 crisis at IL&FS showed this clearly.</p>"
+  },
+  {
+   "tag": "Key idea",
+   "h": "Money markets and capital markets",
+   "b": "<p>Markets are split by time. The <b>money market</b> deals in short-term funds, usually for periods of one year or less. Treasury bills, certificates of deposit and short-term loans between banks are examples. Its purpose is to manage day-to-day liquidity.</p><p>The <b>capital market</b> deals in longer-term funds, such as shares and bonds. Companies raise money there for projects, and investors buy shares for ownership and returns. Stock exchanges and mutual funds are part of this market.</p><p>SEBI regulates the capital market under the SEBI Act, 1992. It protects investors, sets disclosure rules for listed companies and supervises stock exchanges. Money market rules fall largely under the RBI, which is why the two markets have different regulators. A simple test is the time horizon: under a year points to the money market, longer points to the capital market.</p>"
+  },
+  {
+   "tag": "Key idea",
+   "h": "Insurance and pensions",
+   "b": "<p>Insurance and pensions help households manage risk over time. Insurance pays out when a person dies, falls ill or suffers loss. Pensions provide income after retirement. Both depend on long-term trust, so the rules that protect policyholders and savers are strict.</p><p>The <b>IRDAI</b> regulates insurance companies in India. Its powers come from the IRDA Act, 1999. It sets rules on solvency, claim settlement and the sale of policies, and it watches for mis-selling.</p><p>The <b>National Pension System</b> (NPS) is regulated by the <b>PFRDA</b>, which was given a statutory base by the PFRDA Act, 2013. NPS is a long-term, market-linked pension scheme, and the choice of investments and the fund managers are both regulated. Both sectors depend on long-term promises, so solvency and disclosure rules carry weight.</p>"
+  },
+  {
+   "tag": "Key idea",
+   "h": "Financial inclusion and Jan Dhan",
+   "b": "<p><b>Financial inclusion</b> means giving everyone access to basic financial services, such as a bank account, a payment method, credit and insurance. Many households in India were outside the banking system for years, and that left them to rely on informal moneylenders.</p><p>The <b>Pradhan Mantri Jan Dhan Yojana</b> (PMJDY) was launched on 28 August 2014. It opened basic bank accounts, often with zero balance, for people who had none. The accounts were linked to Aadhaar and mobile numbers, a combination often called JAM. This made it easier to send subsidies and benefits directly to bank accounts.</p><p>Access is only the first step. A new account helps only if people use it for savings, credit and payments, and if banks can serve them at a reasonable cost.</p>"
+  },
+  {
+   "tag": "Key idea",
+   "h": "Bad loans and the bank clean-up",
+   "b": "<p>A <b>non-performing asset</b> (NPA) is a loan on which interest or principal has been overdue for a long time. High NPAs weaken banks, because they must set aside money for losses and cannot lend as much. For years, public sector banks carried heavy bad loans, which slowed credit to the economy.</p><p>The <b>Insolvency and Bankruptcy Code, 2016</b> (IBC) created a time-bound process to resolve defaulted companies, which helped recoveries. Banks also went through a clean-up of their balance sheets, and the government pushed mergers among public sector banks.</p><p>In April 2020, ten public sector banks were merged into four. The aim was stronger banks with larger balance sheets and better risk management. Critics warned that mergers do not fix bad lending practices on their own.</p>"
+  },
+  {
+   "tag": "Debate",
+   "h": "State ownership or private banks",
+   "b": "<p>Public sector banks reach many areas that private banks may not serve, and they have a long record of lending to priority sectors. Supporters say state ownership keeps credit flowing in bad times and supports national goals.</p><p>Critics argue that state banks are slower to change, more exposed to political pressure and more prone to bad loans. They say private banks, with clear incentives and tighter governance, can run more efficiently. Recent reforms have focused on governance, consolidation and the entry of new players.</p><p>The middle position is that the goal is healthy banks and fair access, not a particular type of owner. Rules on capital, lending and governance matter more to outcomes than the name on the share register.</p>"
+  },
+  {
+   "tag": "Indian angle",
+   "h": "Priority sector lending",
+   "b": "<p><b>Priority sector lending</b> (PSL) is a rule that requires banks to lend a set share of their credit to sectors such as agriculture, small enterprises, housing for the poor, education and some weaker groups. For domestic banks, the target is 40 per cent of adjusted net bank credit.</p><p>The rule exists because these sectors may not get enough credit from market forces alone. Banks can meet the target by lending directly, or by buying certain eligible loans or bonds from other institutions.</p><p>The debate is about cost and risk. Priority lending can help small borrowers, but loans to weaker borrowers carry higher default risk. Good exam answers name the benefit, the risk and the control, such as a clear target and proper credit assessment.</p>"
+  },
+  {
+   "tag": "Go deeper",
+   "h": "Go deeper: a bank's capital ratio and lending room",
+   "b": "<p>This is an illustrative example with assumed numbers. A bank has ₹9 crore of capital. Its loans and other assets, after giving each a risk weight, add up to ₹100 crore of risk-weighted assets.</p><p><b>Step 1: the capital ratio.</b> The capital to risk-weighted assets ratio, often called CRAR, is capital divided by risk-weighted assets. Here it is ₹9 crore divided by ₹100 crore, which is 9 per cent.</p><p><b>Step 2: what a higher risk weight does.</b> Suppose the bank lends more to riskier borrowers, and its risk-weighted assets rise to ₹120 crore with the same ₹9 crore of capital. The ratio falls to 7.5 per cent. The bank is now riskier, even though its capital has not changed.</p><p><b>Step 3: the deposit side.</b> Take a bank with ₹1,000 crore of deposits and a credit to deposit ratio of 80 per cent. It can lend about ₹800 crore. If it lends ₹900 crore instead, its ratio is 90 per cent, and it depends more on markets and other funding to meet withdrawals.</p><p>Plain lesson: a bank's safety depends on its capital relative to the risks it takes, not on its size alone.</p>"
+  },
+  {
+   "tag": "Recap",
+   "h": "Recap: the financial chain",
+   "b": "<p>The financial system links savers and borrowers through banks, NBFCs and markets, under several regulators.</p><ul><li><b>Banks:</b> public, private, foreign, regional rural, cooperative, small finance and payments banks, regulated by the RBI.</li><li><b>NBFCs:</b> lend without taking demand deposits, and the RBI regulates them under the RBI Act, 1934.</li><li><b>Markets:</b> money markets for short-term funds, capital markets for shares and bonds, with SEBI in charge of the capital market.</li><li><b>Insurance and pensions:</b> IRDAI and PFRDA.</li><li><b>Health and access:</b> Jan Dhan (2014), NPA resolution under the IBC, 2016, and priority sector lending at 40 per cent.</li></ul><p>In an answer, name the institution, its regulator and the risk it carries. Each regulator and each market has a clear job, and exam answers do well to name both.</p>"
+  },
+  {
+   "tag": "Exam lens",
+   "cls": "exam",
+   "h": "Exam lens: how to answer",
+   "b": "<p>UPSC asks about the financial system through reforms, risks and inclusion. A strong answer names the institution, its regulator, the benefit and the main risk.</p><p><b>Sample question (GS-III style):</b> Why have non-banking financial companies become important in India, and what risks do they pose? Points to cover: NBFCs fill gaps in vehicle, small business and housing finance. They do not take demand deposits and are regulated by the RBI. But they borrow from markets and banks, so a failure can spread stress. The IL&FS crisis of 2018 showed this link.</p><p><b>Answer structure:</b> (1) define an NBFC briefly, (2) state the gap it fills, (3) state the main risk and the link to banks, (4) end with regulation and disclosure as the response.</p><p>Watch for traps: NBFCs cannot take demand deposits. Payments banks cannot give loans. The IRDAI regulates insurance, not pensions.</p>"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Consider the following statements:\n1. Regional Rural Banks were set up in 1975 to serve rural areas.\n2. NBFCs can accept demand deposits from the public in the same way as commercial banks.\nWhich of the statements given above is/are correct?",
+   "o": [
+    "1 only",
+    "2 only",
+    "1 and 2 only",
+    "Neither 1 nor 2"
+   ],
+   "a": 0,
+   "w": "1 is true: Regional Rural Banks were set up in 1975. 2 is false: NBFCs cannot accept demand deposits."
+  },
+  {
+   "q": "In which year was the Pradhan Mantri Jan Dhan Yojana launched?",
+   "o": [
+    "2010",
+    "2016",
+    "2014",
+    "2019"
+   ],
+   "a": 2,
+   "w": "The Pradhan Mantri Jan Dhan Yojana was launched on 28 August 2014."
+  },
+  {
+   "q": "Consider the following statements:\n1. Payments banks can give loans to the public in the same way as commercial banks.\n2. SEBI regulates the capital market.\nWhich of the statements given above is/are correct?",
+   "o": [
+    "1 only",
+    "2 only",
+    "1 and 2 only",
+    "Neither 1 nor 2"
+   ],
+   "a": 1,
+   "w": "1 is false: payments banks take small deposits but cannot give loans. 2 is true: SEBI regulates the capital market."
+  },
+  {
+   "q": "Consider the following statements:\n1. Money market instruments are generally short-term.\n2. The IRDAI regulates pension funds under the National Pension System.\n3. Banks must lend 40 per cent of adjusted net bank credit to priority sectors.\nHow many of the statements given above are correct?",
+   "o": [
+    "Only one",
+    "All three",
+    "Only two",
+    "None"
+   ],
+   "a": 2,
+   "w": "1 is true: money market funds are short-term. 2 is false: the PFRDA regulates the National Pension System. 3 is true: the priority sector target for domestic banks is 40 per cent. Two are correct."
+  },
+  {
+   "q": "Which one of the following is NOT a type of bank in India?",
+   "o": [
+    "Investment banks",
+    "Cooperative banks",
+    "Small finance banks",
+    "Payments banks"
+   ],
+   "a": 0,
+   "w": "Cooperative, small finance and payments banks are all types of bank in India. Investment banks are a separate category of financial firm."
+  },
+  {
+   "q": "Statement-I: Public sector banks dominate India's banking business by asset size.\nStatement-II: The government holds majority ownership in most public sector banks.\nWhich one of the following is correct in respect of the above statements?",
+   "o": [
+    "Both Statement-I and Statement-II are individually true and Statement-II is the correct explanation of Statement-I",
+    "Both Statement-I and Statement-II are individually true but Statement-II is not the correct explanation of Statement-I",
+    "Statement-I is true but Statement-II is false",
+    "Statement-I is false but Statement-II is true"
+   ],
+   "a": 1,
+   "w": "Both are true. Government ownership does not by itself explain why these banks hold the largest share of assets."
+  },
+  {
+   "q": "What is a non-performing asset?",
+   "o": [
+    "A government bond held by a bank",
+    "A deposit that earns no interest",
+    "A bank's share capital",
+    "A loan on which interest or principal is overdue for a long time"
+   ],
+   "a": 3,
+   "w": "An NPA is a loan whose interest or principal has been overdue for a long time."
+  },
+  {
+   "q": "Which regulator oversees insurance companies in India?",
+   "o": [
+    "IRDAI",
+    "SEBI",
+    "PFRDA",
+    "NABARD"
+   ],
+   "a": 0,
+   "w": "The IRDAI regulates insurance companies under the IRDA Act, 1999."
+  },
+  {
+   "q": "In 2020, ten public sector banks were merged into how many banks?",
+   "o": [
+    "Two",
+    "Four",
+    "Six",
+    "Eight"
+   ],
+   "a": 1,
+   "w": "Ten public sector banks were merged into four in April 2020."
+  },
+  {
+   "q": "In which year was the Insolvency and Bankruptcy Code introduced?",
+   "o": [
+    "2013",
+    "2018",
+    "2016",
+    "2020"
+   ],
+   "a": 2,
+   "w": "The Insolvency and Bankruptcy Code was enacted in 2016."
+  }
+ ],
+ "sources": [
+  "Banking Regulation Act, 1949",
+  "Reserve Bank of India Act, 1934 (Chapter III-B on non-banking finance companies)",
+  "Securities and Exchange Board of India Act, 1992",
+  "PFRDA Act, 2013 and IRDA Act, 1999"
+ ],
+ "verified": "2026-12-11"
+}

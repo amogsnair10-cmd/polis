@@ -1,0 +1,177 @@
+{
+ "id": "8-0-2",
+ "title": "Prelims Mock Test and Error Analysis",
+ "emoji": "📋",
+ "cards": [
+  {
+   "tag": "Why this matters",
+   "h": "A mock is a tool, not a score",
+   "b": "<p>A mock test shows where you stand, but the score alone teaches little. The learning comes from the errors. Two students with the same score can have different problems: one guesses too much, while the other knows the material but misreads the questions.</p>\n<p>For Prelims, GS Paper I has 100 questions for 200 marks. Each right answer adds 2 marks. Wrong answers carry a penalty, so accuracy matters as much as speed.</p>\n<p>This lesson gives a simple method for reviewing a mock test. Use the same method for every mock, so that you can compare results over time.</p>\n<p>Build the habit early, because the same review method works for every mock you take in the year. It also shows the stage at which your preparation needs most work.</p>"
+  },
+  {
+   "tag": "Core idea",
+   "h": "Negative marking",
+   "b": "<p>In GS Paper I, one-third of the marks for a question are deducted for each wrong answer. For a 2-mark question, a wrong answer costs two-thirds of a mark, which is about 0.67 marks.</p>\n<p>A question left blank costs nothing. A blank is therefore safer than a wrong answer, but a blank also earns no marks.</p>\n<p>Trap: a blank does not reduce your score, and a wrong answer does. Whether a guess is worth making depends on how many options you can rule out, as the next cards show.</p>\n<p>The penalty is there to discourage random answers. A student who reads the stem carefully and eliminates options gains more than one who guesses. Keep this in mind when you decide whether a question is worth attempting.</p>"
+  },
+  {
+   "tag": "Core idea",
+   "h": "The three kinds of error",
+   "b": "<p>When you review a mock, sort each wrong answer into one of these groups.</p>\n<div class=\"box\"><h4>Silly error</h4><p>You knew the concept but made a careless slip, such as marking the wrong letter.</p></div>\n<div class=\"box\"><h4>Knowledge gap</h4><p>You did not know the fact. Fix it by reading the concept, not by reattempting the same question.</p></div>\n<div class=\"box\"><h4>Misreading</h4><p>You misread a word such as \"not\", \"only\" or \"except\". Fix it by slowing down on the question stem.</p></div>\n<p>A fourth category, the educated guess, is not an error type. It is a decision, and you should track it separately.</p>\n<p>Keep the groups few, so that the log stays quick to fill and easy to read later. A single error can fit more than one group, so pick the main cause. Pick the group you would fix first, and write it down.</p>"
+  },
+  {
+   "tag": "Core idea",
+   "h": "Guessing and elimination",
+   "b": "<p>If you have no idea and pick at random from four options, your chance of being right is 1 in 4. The expected score is zero. A 1 in 4 chance of gaining 2 marks balances a 3 in 4 chance of losing two-thirds of a mark.</p>\n<p>If you can rule out one option, you pick from three. Now the chance of being right is 1 in 3, and the expected score becomes positive.</p>\n<p>Trap: random guessing among four options does not help on average. Guessing after elimination can.</p>\n<p>The same arithmetic also shows why careless guessing hurts: every wrong guess costs two-thirds of a mark. Guessing is a skill that improves with elimination, so practise it deliberately in mocks. Track each guess in your log, as the next card explains.</p>"
+  },
+  {
+   "tag": "Key idea",
+   "h": "The error log",
+   "b": "<p>Keep a simple log with four columns: question number, topic, error type and the correct concept. Each row should take about two minutes to fill.</p>\n<p>After a few mocks, count the rows by error type. If silly errors dominate, slow down and check your answers. If knowledge gaps dominate, go back to the source and make notes. If guesses dominate, practise elimination.</p>\n<p>A good log is short. The point is to see patterns, not to keep a diary.</p>\n<p>A log helps you see your own habits. Some students always rush the last ten questions, and a log makes that visible. Review the log at the same point each week, so you build a routine. Use the same columns every time, so that you can compare one mock with the next.</p>"
+  },
+  {
+   "tag": "Core idea",
+   "h": "Revisit the right answers too",
+   "b": "<p>After the review, redo the wrong questions a few days later, without looking at the answers. If you now get them right, the fix worked. If not, the gap is still open.</p>\n<p>Also review the right answers you guessed. A lucky right answer marks a weak point, and it can turn into a wrong answer in the real exam.</p>\n<p>Trap: reviewing only the wrong answers hides the guessed correct ones.</p>\n<p>A question you guessed correctly and never revisited is a risk in the real exam, because the same question might come up in another form. Spend time on these as carefully as on the wrong ones, and note the concept behind each. A short re-test a week later shows whether the concept has stuck, and that is the real measure of progress.</p>"
+  },
+  {
+   "tag": "Debate",
+   "h": "Attempt everything, or skip the doubtful?",
+   "b": "<p>Some students attempt every question to keep up the pace. Others skip any question they doubt, to protect the score. Both approaches can work, but only with clear rules.</p>\n<p>A sensible rule is to attempt when you can rule out at least one option, or when you know a related fact. Skip when you have no basis at all. Track your accuracy over several mocks, because it tells you which rule suits you.</p>\n<p>A balanced view: the best approach depends on your accuracy. A student with high accuracy can attempt more, and a student with low accuracy should attempt fewer.</p>\n<p>Advice from others is a starting point, but your own mock data is a better guide than any general rule.</p>"
+  },
+  {
+   "tag": "Indian angle",
+   "h": "Two papers, one qualifying",
+   "b": "<p>Prelims has two papers. GS Paper I is the one that counts for merit. Paper II, the Civil Services Aptitude Test (CSAT), is qualifying: a candidate must score at least 33 per cent in it for the GS Paper I score to count.</p>\n<p>The CSAT rule is a cut-off, not a rank factor. As of 2025, check the current notification, because exam rules can change.</p>\n<p>For mocks, track both papers. A strong GS score can be lost if the CSAT score falls below the qualifying mark.</p>\n<p>Make a note of both scores for every mock, and see how often the CSAT score would have failed the cut-off. This check takes a minute and can prevent a costly surprise in the real exam. Treat it as part of your mock review, not a separate task.</p>"
+  },
+  {
+   "tag": "Go deeper",
+   "h": "Worked numbers: scoring with negative marking",
+   "b": "<p>These are illustrative numbers. Assume GS Paper I has 100 questions, 2 marks each, with one-third negative marking.</p>\n<p><b>Case A.</b> You attempt 60 questions. 45 are right and 15 are wrong. Marks from right answers: 45 × 2 = 90. Penalty: 15 × 2/3 = 10. Score: 90 − 10 = 80.</p>\n<p><b>Case B.</b> You attempt 80 questions. 60 are right and 20 are wrong. Marks from right answers: 60 × 2 = 120. Penalty: 20 × 2/3 = 13.33. Score: 120 − 13.33 = 106.67.</p>\n<p><b>Reading the cases.</b> Case B has more wrong answers, but it also has more right answers and a higher score. The accuracy is the same in both cases: 45 out of 60 is 75 per cent, and 60 out of 80 is also 75 per cent. Extra attempts at the same accuracy raised the score.</p>\n<p><b>Guess rule.</b> A random guess among four options has an expected gain of zero. A guess after one elimination, so three options remain, gives an expected gain of about 0.22 marks per question.</p>\n<p>The method is the same each time: count the right answers, count the wrong ones, apply the penalty and find the net score. Use it on your own mocks to see whether your guessing helped.</p>"
+  },
+  {
+   "tag": "Recap",
+   "h": "Key facts in one place",
+   "b": "<ul><li><b>GS Paper I:</b> 100 questions, 200 marks; a wrong answer costs one-third of the marks.</li><li><b>A blank</b> costs nothing and earns nothing.</li><li><b>Error types:</b> silly error, knowledge gap, misreading. An educated guess is tracked separately.</li><li><b>Random guess among four:</b> zero expected gain. <b>Guess after one elimination:</b> positive expected gain.</li><li><b>Error log:</b> question, topic, error type and concept.</li><li><b>Revisit:</b> redo the wrong answers and the lucky right ones after a few days.</li><li><b>CSAT:</b> qualifying at 33 per cent, as of 2025.</li></ul>\n<p>Use the same method for every mock, so that the results can be compared over time.</p>\n<p>Use the list as a checklist before each mock, not only after it. Read each point aloud and check that you can explain it without notes. Keep it on one page so that it is easy to revise.</p>"
+  },
+  {
+   "tag": "Exam lens",
+   "h": "How this is tested",
+   "b": "<p><b>Prelims style:</b> a statement on negative marking, guessing or error types is common. Watch absolute words such as \"always\" and \"never\", which often make a statement false.</p>\n<p><b>Mains link:</b> the same habit helps in writing. Keep a short log of your weak points in answer writing, and review them with the same method.</p>\n<p><b>Status note:</b> the exam pattern, the marks and the qualifying cut-offs are set in the official notification. As of 2025, check the latest notification before you plan your revision.</p>\n<p>For Mains, the same analysis skill helps: note the error type of each weak answer, and then correct the habit, not only the content. Keep a short weekly review of the log, and bring the most frequent error to each practice session. This turns a mock test into a training plan.</p>",
+   "cls": "exam"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Consider the following statements about the GS Paper I of Prelims:\n1. A wrong answer costs one-third of the marks allotted to that question.\n2. Random guessing among four options gives a positive expected score.\nWhich of the statements given above is/are correct?",
+   "o": [
+    "2 only",
+    "1 and 2 only",
+    "Neither 1 nor 2",
+    "1 only"
+   ],
+   "a": 3,
+   "w": "1 is correct: one-third of the marks are deducted for a wrong answer. 2 is wrong: random guessing among four options gives an expected score of zero."
+  },
+  {
+   "q": "Consider the following statements about mock test review:\n1. A silly error means you did not know the fact.\n2. A knowledge gap should be fixed by reading the concept.\n3. A misread word such as 'except' or 'only' is a misreading error.\nWhich of the statements given above is/are correct?",
+   "o": [
+    "1 and 2 only",
+    "2 and 3 only",
+    "1 and 3 only",
+    "1, 2 and 3"
+   ],
+   "a": 1,
+   "w": "1 is wrong: a silly error is a careless slip on a concept you already know. 2 is correct: a knowledge gap is fixed by reading the concept. 3 is correct: misreading covers words such as 'only' or 'except'. So 2 and 3 are correct."
+  },
+  {
+   "q": "Consider the following pairs:\n1. Silly error: a careless slip on a known concept\n2. Knowledge gap: fixed by reattempting the same question at once\n3. Educated guess: an answer chosen after ruling out at least one option\nHow many pairs are correctly matched?",
+   "o": [
+    "None",
+    "Only two",
+    "All three",
+    "Only one"
+   ],
+   "a": 1,
+   "w": "1 is correct. 2 is wrong: a knowledge gap is fixed by reading the concept, not by reattempting the question. 3 is correct: an educated guess follows elimination. Two pairs are correct."
+  },
+  {
+   "q": "Consider the following statements:\nStatement-I: A mock test score alone teaches little, so the errors need to be analysed.\nStatement-II: Wrong answers come from different causes, such as silly errors, knowledge gaps and misreading, and each needs a different fix.\nWhich one of the following is correct in respect of the above statements?",
+   "o": [
+    "Statement-I is false but Statement-II is true",
+    "Both Statement-I and Statement-II are individually true but Statement-II is not the correct explanation of Statement-I",
+    "Statement-I is true but Statement-II is false",
+    "Both Statement-I and Statement-II are individually true and Statement-II is the correct explanation of Statement-I"
+   ],
+   "a": 3,
+   "w": "Both are true. Errors have different causes and different fixes, which is why analysis matters. So Statement-II explains Statement-I."
+  },
+  {
+   "q": "Which one of the following is NOT an error type named in this topic?",
+   "o": [
+    "Silly error",
+    "Knowledge gap",
+    "Misreading",
+    "Negative marking"
+   ],
+   "a": 3,
+   "w": "Silly error, knowledge gap and misreading are error types. Negative marking is a rule of the exam, not an error type."
+  },
+  {
+   "q": "What fraction of marks is deducted for a wrong answer in GS Paper I?",
+   "o": [
+    "One-third",
+    "One-quarter",
+    "One-half",
+    "Full marks"
+   ],
+   "a": 0,
+   "w": "One-third of the marks for the question are deducted for a wrong answer."
+  },
+  {
+   "q": "How many questions are there in GS Paper I of Prelims?",
+   "o": [
+    "80",
+    "120",
+    "100",
+    "150"
+   ],
+   "a": 2,
+   "w": "GS Paper I has 100 questions for 200 marks."
+  },
+  {
+   "q": "What is the qualifying cut-off in CSAT?",
+   "o": [
+    "33 per cent",
+    "25 per cent",
+    "40 per cent",
+    "50 per cent"
+   ],
+   "a": 0,
+   "w": "The CSAT qualifying mark is 33 per cent, as of 2025."
+  },
+  {
+   "q": "In the worked example, what penalty do 15 wrong answers take away?",
+   "o": [
+    "5",
+    "15",
+    "10",
+    "20"
+   ],
+   "a": 2,
+   "w": "Each wrong answer costs 2/3 of a mark, so 15 wrong answers cost 15 × 2/3 = 10 marks."
+  },
+  {
+   "q": "Which kind of error is a careless mistake on a concept you already know?",
+   "o": [
+    "Knowledge gap",
+    "Silly error",
+    "Misreading",
+    "Educated guess"
+   ],
+   "a": 1,
+   "w": "A silly error is a careless slip on a concept you already know."
+  }
+ ],
+ "sources": [],
+ "verified": "2026-12-11"
+}

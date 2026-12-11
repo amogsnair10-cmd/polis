@@ -1,0 +1,182 @@
+{
+ "id": "5-1-2",
+ "title": "Tax Reforms and Tax Buoyancy",
+ "emoji": "📈",
+ "cards": [
+  {
+   "tag": "Why this matters",
+   "h": "How well the tax system grows",
+   "b": "<p>Tax is the main source of money for the government, so the way tax revenue grows matters as much as the rates themselves. A tax system that grows faster than the economy can fund new spending without raising rates or borrowing more. A system that lags behind the economy forces hard choices every year.</p><p>Two ideas capture this. The tax-GDP ratio shows how big tax revenue is compared with the economy. Tax buoyancy shows how quickly tax revenue responds to growth in GDP. Both are common in exam questions, and both are often mixed up, so it helps to learn the definitions before the examples.</p><p>Tax reforms are the changes that aim to make the system fairer, simpler and more productive. Over the past decades, India has moved from a web of high rates to lower rates with a broader base. The rest of this lesson explains how that process has worked and why it is still debated.</p>"
+  },
+  {
+   "tag": "Core idea",
+   "h": "The tax-GDP ratio",
+   "b": "<p>The tax-GDP ratio is tax revenue divided by GDP, shown as a percentage. It measures how much of the economy's output is collected in tax. It can be computed for the Union alone, or for the Union and states together, which gives the general government figure.</p><p>India's tax-GDP ratio has been in the high teens for the general government in recent years, but it is well below the average for the OECD group of advanced economies. That gap is often used to argue for a wider tax base and better compliance, rather than for higher rates alone.</p><p>A high ratio does not automatically mean that the system is fair. A ratio can be high because of heavy indirect taxes that fall on everyone, or because of high direct taxes on a narrow group. The ratio tells you the size of the tax take, and the design tells you who pays.</p>"
+  },
+  {
+   "tag": "Key idea",
+   "h": "Elasticity and buoyancy",
+   "b": "<p>Tax elasticity measures how tax revenue responds to changes in GDP, leaving out changes in tax rates and in the tax base made by government decisions. It shows the automatic response of the system to growth. Buoyancy is the wider measure. It includes all changes in tax revenue, including those from rate changes, new taxes and better collection.</p><p>Buoyancy is computed as the percentage change in tax revenue divided by the percentage change in GDP. A buoyancy above one means that tax revenue grows faster than GDP. A buoyancy below one means tax lags behind the economy. A buoyancy of exactly one means tax moves in step with GDP.</p><p>Because buoyancy includes discretionary changes, it can be high for reasons that have nothing to do with the basic growth of the economy. Good analysts look at both measures to see what is driving the result.</p>"
+  },
+  {
+   "tag": "Key idea",
+   "h": "Why buoyancy can rise without rate changes",
+   "b": "<p>Tax revenue can grow faster than GDP even when no rate changes. Better compliance is one reason. When more firms file returns, and more transactions are recorded, the same economy yields more tax. Digital systems that match invoices and bank records have helped with this.</p><p>A wider tax base is another reason. When more people and firms enter the formal economy, the base on which tax is charged grows. Each new taxpayer adds revenue, and many of them keep paying as their incomes rise. This is a structural gain, not a one-off windfall.</p><p>Higher incomes also play a part. Under a progressive system, as incomes rise, some people move into higher slabs, so revenue can rise by more than the economy grows. Both effects should be separated from the effect of higher rates in any analysis.</p>"
+  },
+  {
+   "tag": "Key idea",
+   "h": "The 1991 reform and the Direct Tax Code",
+   "b": "<p>The Tax Reforms Committee, chaired by Raja Chelliah and set up in 1991, recommended a major change in direction. Its main ideas were lower tax rates, a broader tax base and fewer exemptions. The aim was to reduce the distortions caused by high rates and many exemptions, which encouraged avoidance.</p><p>Over the following years, the top rates for individuals and companies were cut, and many exemptions were removed. The reform spirit later carried into indirect taxes, which culminated in GST in 2017.</p><p>A later attempt to bring all direct tax rules into one code was the Direct Taxes Code. A draft was released in 2009, but it was never enacted. Its ideas fed into later reforms, and as of 2025 a new Income-tax Act was passed to replace the 1961 law, with its own timetable.</p>"
+  },
+  {
+   "tag": "Mechanics",
+   "h": "Tax expenditure, faceless assessment and who runs the system",
+   "b": "<p>Tax expenditure is the revenue the government gives up through exemptions, deductions and concessional rates. It is not a cash payment, but it works like a subsidy delivered through the tax system. The budget presents an estimate of this revenue foregone each year, so that Parliament can see the cost of the concessions.</p><p>Faceless assessment is a system in which tax officers and taxpayers do not meet in person. Returns are picked for scrutiny by computer, and the case is allocated to an officer who works through the electronic system. The aim is to reduce discretion and corruption, and to speed up decisions. It was introduced from 2019 onwards.</p><p>The Central Board of Direct Taxes administers direct taxes in India, including income tax and corporate tax. The Central Board of Indirect Taxes and Customs administers indirect taxes such as customs and GST. Knowing which board handles which tax is a common quick-recall question.</p>"
+  },
+  {
+   "tag": "Debate",
+   "h": "Stable rules or moving targets?",
+   "b": "<p>A stable tax system helps businesses plan. Investors want to know that the rules will not change after they commit money. The most damaging example in recent memory was retrospective taxation. In 2012, Parliament amended the law with retrospective effect to bring a past transaction into tax, which was linked to the Vodafone case. The move hurt investor confidence, and it drew wide criticism.</p><p>In 2021, Parliament passed a law to scrap the retrospective tax demands. The change was seen as a step toward tax certainty, although the debate on the balance between revenue and certainty continues.</p><p>The wider debate asks how far reforms should go. Some argue for a simple, low-rate system with few exemptions. Others warn that cutting too many reliefs can hurt specific groups who depend on them, and that a stable tax code matters more than a sharp change in headline rates.</p>"
+  },
+  {
+   "tag": "Indian angle",
+   "h": "A low ratio and a narrow base",
+   "b": "<p>India's tax system depends heavily on indirect taxes, which fall on consumers at many levels of income. Direct taxes reach a small group of salaried people, professionals and firms. This is a key reason why the overall tax-GDP ratio remains low compared with advanced economies.</p><p>A large informal economy makes the base hard to measure. Many small firms and farmers fall outside formal records, and cash transactions are hard to trace. Digital tools, such as PAN, digital payments and data matching, have started to bring more activity into the formal system.</p><p>Widening the base is the central challenge. The gains come from making compliance easier, reducing disputes and rewarding those who file on time. A tax system that is simple to follow tends to produce more revenue than one that is strict but confusing.</p>"
+  },
+  {
+   "tag": "Common confusions",
+   "h": "Terms that get swapped",
+   "b": "<p>Several ideas in this lesson look alike, and exam questions often mix them.</p><ul><li><b>Tax-GDP ratio and tax share.</b> The tax-GDP ratio compares tax with the size of the economy. The tax share compares one tax with total tax revenue.</li><li><b>Elasticity and buoyancy.</b> Elasticity leaves out discretionary changes. Buoyancy includes them.</li><li><b>Tax expenditure and subsidy.</b> Tax expenditure is revenue given up through concessions. A subsidy is a cash payment or direct benefit.</li><li><b>Direct tax and indirect tax.</b> Direct taxes fall on the person charged. Indirect taxes, such as GST, are passed on through prices.</li></ul><p>Read the question for the exact measure before you choose an answer, because most wrong answers come from mixing these pairs. When a question gives a percentage, ask first whether it describes a level (a ratio), a response (elasticity or buoyancy) or a type of tax.</p><p>Keep the two measures of responsiveness separate, and never assume a high buoyancy proves that the economy has grown faster than before.</p>"
+  },
+  {
+   "tag": "Go deeper",
+   "h": "A worked example: separating growth from rate changes",
+   "b": "<p>Take an illustrative economy in Rs crore. These are made-up numbers, used only to show the arithmetic. Suppose tax revenue last year was 100 and GDP was 1,000, so the tax-GDP ratio was 10 percent. This year, GDP rises to 1,100, which is 10 percent growth. Tax revenue rises to 115, which is 15 percent growth.</p><p>The buoyancy is 15 divided by 10, which is 1.5. Tax grew one and a half times as fast as GDP. The tax-GDP ratio is now 115 divided by 1,100, which is about 10.45 percent, so the tax take has risen slightly as a share of the economy.</p><p>Now suppose the government also raised a tax rate, and that change alone added 3 percentage points to tax growth. The underlying growth in tax is then 12 percent, not 15 percent. The elasticity is 12 divided by 10, which is 1.2. The buoyancy stays at 1.5, but the elasticity shows the part that came from growth alone.</p><p>This is the point of the two measures. A buoyancy above one can look strong while much of it came from a rate change. The elasticity shows what the system delivers by itself as the economy grows. Check each number before you judge the reform.</p>"
+  },
+  {
+   "tag": "Recap",
+   "h": "Recap",
+   "b": "<ul><li>The tax-GDP ratio is tax revenue divided by GDP.</li><li>Buoyancy is the percentage change in tax divided by the percentage change in GDP, and includes discretionary changes.</li><li>Elasticity leaves out discretionary changes and shows the automatic response.</li><li>The Tax Reforms Committee of 1991 recommended lower rates, a broader base and fewer exemptions.</li><li>The Direct Taxes Code draft of 2009 was never enacted.</li><li>Tax expenditure is revenue foregone through concessions, and the budget shows an estimate of it.</li></ul><p>Keep both measures in view when you judge whether a tax system is growing for the right reasons. Ask what share of the growth came from the economy and what share came from decisions by the government, because the answer changes the meaning of the result.</p><p>Finally, remember that tax reform is a long process, and a single budget rarely settles it.</p>"
+  },
+  {
+   "tag": "Exam lens",
+   "h": "How UPSC asks it",
+   "cls": "exam",
+   "b": "<p><b>Likely questions.</b> 'Distinguish between tax buoyancy and tax elasticity.' 'Why is India's tax-GDP ratio low, and what can be done about it?' 'Discuss the role of tax reforms in improving the tax system.'</p><p><b>Answer structure.</b></p><ol><li>Define the tax-GDP ratio, and state India's position in brief terms.</li><li>Define elasticity and buoyancy, with the formula for buoyancy.</li><li>Explain why buoyancy can rise without rate changes.</li><li>Describe the 1991 reform and the later push for simpler rules.</li><li>Discuss the narrow base and the informal economy.</li><li>Close with the need for stable, simple and fair tax rules.</li></ol><p>A quick buoyancy calculation shows examiners you can apply the formula. Use the buoyancy and elasticity figures with their correct labels, and say which one you are using.</p><p>Close with a view that links both points. For example, a stable and simple system is more likely to deliver buoyant revenue than a system that changes rates often.</p>"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Consider the following statements about the tax-GDP ratio:\n1. It is the share of tax revenue in GDP.\n2. A high tax-GDP ratio always means that the poor pay more tax.\nWhich of the statements given above is/are correct?",
+   "o": [
+    "1 only",
+    "2 only",
+    "1 and 2 only",
+    "Neither 1 nor 2"
+   ],
+   "a": 0,
+   "w": "1 is true: the ratio compares tax revenue with GDP. 2 is false: a high ratio says nothing on its own about who pays, because the design of the taxes decides that."
+  },
+  {
+   "q": "Consider the following pairs:\n1. Tax Reforms Committee: Raja Chelliah, 1991\n2. Direct Taxes Code: enacted in 2009\n3. Retrospective tax amendment: scrapped in 2021\nHow many pairs are correctly matched?",
+   "o": [
+    "Only one",
+    "Only two",
+    "All three",
+    "None"
+   ],
+   "a": 1,
+   "w": "1 is correct. 2 is wrong: the Direct Taxes Code was a draft in 2009 and was never enacted. 3 is correct. Two pairs are matched correctly."
+  },
+  {
+   "q": "Consider the following statements:\nStatement-I: Tax revenue can grow faster than GDP even when tax rates are unchanged.\nStatement-II: Better compliance and a wider tax base can raise collections without any change in tax rates.\nWhich one of the following is correct in respect of the above statements?",
+   "o": [
+    "Statement-I is true but Statement-II is false",
+    "Statement-I is false but Statement-II is true",
+    "Both Statement-I and Statement-II are individually true but Statement-II is not the correct explanation of Statement-I",
+    "Both Statement-I and Statement-II are individually true and Statement-II is the correct explanation of Statement-I"
+   ],
+   "a": 3,
+   "w": "Statement-II is true: compliance and a wider base add revenue without rate changes. Statement-I is true: that is why buoyancy can exceed one. Statement-II explains Statement-I."
+  },
+  {
+   "q": "Which one of the following is NOT a recommendation of the Tax Reforms Committee of 1991?",
+   "o": [
+    "Lower tax rates",
+    "Broader tax base",
+    "Fewer exemptions",
+    "Higher tax rates on all incomes"
+   ],
+   "a": 3,
+   "w": "The committee recommended lower rates, a broader base and fewer exemptions. Higher rates on all incomes went against its approach."
+  },
+  {
+   "q": "Consider the following statements about tax expenditure:\n1. It is revenue foregone because of exemptions and deductions.\n2. It is cash paid out to taxpayers as subsidies.\n3. The budget presents an estimate of it.\nWhich of the statements given above is/are correct?",
+   "o": [
+    "1 and 2 only",
+    "2 and 3 only",
+    "1 and 3 only",
+    "1, 2 and 3"
+   ],
+   "a": 2,
+   "w": "1 is true: tax expenditure is revenue given up. 2 is false: it is not a cash payment. 3 is true: the budget shows an estimate of it. So 1 and 3 are correct."
+  },
+  {
+   "q": "What does tax buoyancy divide the percentage change in tax by?",
+   "o": [
+    "Percentage change in tax rates",
+    "Percentage change in GDP",
+    "Percentage change in population",
+    "Percentage change in exports"
+   ],
+   "a": 1,
+   "w": "Buoyancy is the percentage change in tax revenue divided by the percentage change in GDP."
+  },
+  {
+   "q": "What is faceless assessment in income tax?",
+   "o": [
+    "Assessment done without face-to-face contact with officers",
+    "Tax paid by anonymous donors",
+    "Tax with no return filing",
+    "Tax on unidentified income"
+   ],
+   "a": 0,
+   "w": "Faceless assessment is done electronically, without face-to-face contact between taxpayers and officers."
+  },
+  {
+   "q": "What is a tax base?",
+   "o": [
+    "The rate of tax applied",
+    "The total tax collected in a year",
+    "The total income or activity on which tax is charged",
+    "The number of tax officers"
+   ],
+   "a": 2,
+   "w": "The tax base is the total income or activity on which a tax is charged. The rate is applied to the base."
+  },
+  {
+   "q": "Compared with which group is India's tax-GDP ratio described as lower?",
+   "o": [
+    "BRICS members",
+    "ASEAN members",
+    "OECD members",
+    "G7 members only"
+   ],
+   "a": 2,
+   "w": "India's tax-GDP ratio is well below the average for OECD members, which is the group of advanced economies used for comparison."
+  },
+  {
+   "q": "Which body administers direct taxes in India?",
+   "o": [
+    "CBIC",
+    "CBDT",
+    "Reserve Bank of India",
+    "SEBI"
+   ],
+   "a": 1,
+   "w": "The Central Board of Direct Taxes, CBDT, administers direct taxes. CBIC handles indirect taxes such as customs and GST."
+  }
+ ],
+ "sources": [],
+ "verified": "2026-12-11"
+}

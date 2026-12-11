@@ -1,0 +1,177 @@
+{
+ "id": "5-1-1",
+ "title": "GST: Design, Councils and Compensation Cess",
+ "emoji": "🛒",
+ "cards": [
+  {
+   "tag": "Why this matters",
+   "h": "One tax replaced many",
+   "b": "<p>Before 2017, a product could be taxed many times on its way to the buyer. Central excise, service tax, state value added tax, octroi and entry tax all applied in different places and at different stages. Businesses had to track many systems, and taxes often stacked on top of one another.</p><p>The Goods and Services Tax came into force on 1 July 2017. It replaced most of these indirect taxes with one tax on the supply of goods and services. The aim was a single national market, a simpler system and a tax that businesses could claim back at each stage.</p><p>GST is an indirect tax. The seller charges it, the buyer pays it through the price, and the seller passes the collected tax to the government after adjusting for tax paid on inputs. Exam questions on GST often test the structure, the Council and the compensation cess, so these are the core points to learn.</p>"
+  },
+  {
+   "tag": "Core idea",
+   "h": "Dual GST: Centre and states together",
+   "b": "<p>GST is a dual system. The Centre levies the Central GST, or CGST. The states levy the State GST, or SGST. For a sale within one state, the tax is split into equal CGST and SGST parts. For a sale from one state to another, the Integrated GST, or IGST, applies. Its revenue is shared between the Centre and the state where the goods end up.</p><p>Union territories without a legislature use a UTGST, which is the union territory version of the state tax. Article 246A gives Parliament and the state legislatures the power to make GST laws, so both levels of government share the field.</p><p>Article 269A covers supplies between states. The result is a system that looks like one tax to the buyer, but has two layers of administration behind it. Keep this structure clear, because most GST questions start from it.</p>"
+  },
+  {
+   "tag": "Key idea",
+   "h": "The GST Council",
+   "b": "<p>Article 279A, added by the 101st Constitutional Amendment in 2016, set up the GST Council. The Union Finance Minister chairs it. The state finance ministers are the other members, along with the Union minister of state in charge of revenue.</p><p>Decisions need a three-fourths majority of the weighted votes. The Centre has one-third of the weight, and the states together have two-thirds. A quorum needs three-fourths of the members present and voting. So no single side can decide alone, and the states together have a strong voice.</p><p>The Council sets GST rates, exemptions and procedures. It acts as a forum for the Centre and the states to agree on a common tax, which is the core idea behind cooperative federalism in this tax. It does not share out the divisible pool, which is a Finance Commission task.</p>"
+  },
+  {
+   "tag": "Key idea",
+   "h": "Input tax credit and the end of cascading",
+   "b": "<p>Input tax credit, or ITC, lets a business set off the tax it paid on its purchases against the tax it must charge on its sales. Only the value added at each stage is taxed in effect. The buyer pays for the inputs with tax included, and then claims that tax back when the output is sold.</p><p>This removes cascading, which is the old problem of tax on tax. Under the earlier system, tax paid on inputs was often lost, so the final price carried tax on tax at each stage. Under GST, the credit chain keeps the tax neutral for businesses in the middle of the chain.</p><p>ITC works only when the paper trail is complete. A supplier must file its returns, and the buyer's claim must match the supplier's record. This is why GST depends so much on invoice matching and timely filing.</p>"
+  },
+  {
+   "tag": "Key idea",
+   "h": "The rate slabs and the 2025 changes",
+   "b": "<p>At the start, GST had rate slabs of 0, 5, 12, 18 and 28 percent. Gold and other precious goods were taxed at 3 percent. Essential goods were kept at low rates, and luxury and sin goods, such as some tobacco products and luxury cars, were placed at the highest slab.</p><p>As of 2025, the GST Council rationalised the structure. Most goods moved into a 5 percent or 18 percent slab, and a higher rate of 40 percent was applied to some luxury and sin goods. Because rates change with each Council meeting, check the latest schedule before quoting any specific rate.</p><p>The aim of the changes was to simplify the system and reduce disputes over which slab applied. The debate over the right number of slabs continues, with some calling for fewer rates and others arguing for targeted reliefs.</p>"
+  },
+  {
+   "tag": "Key idea",
+   "h": "Compensation cess and the promise to states",
+   "b": "<p>When GST began, states were worried about losing revenue from taxes they had given up. The Centre promised to compensate states for any shortfall for five years, based on a benchmark growth rate. To fund this, the Compensation to States Act, 2017 introduced a compensation cess on certain goods, mainly luxury cars, tobacco and some other items.</p><p>The cess was meant to be temporary. It was designed to end after the loans taken to pay compensation were repaid. The compensation period itself was linked to the first five years, and it was later extended to help repay the borrowing.</p><p>The cess is different from the GST rate. It is a separate levy on certain goods, collected for a stated purpose. Check the current position of the cess before quoting it, because the government has changed the timing and coverage of the levy.</p>"
+  },
+  {
+   "tag": "Debate",
+   "h": "Simplicity, revenue and fairness",
+   "b": "<p>Supporters of GST say it has reduced tax on tax, widened the formal economy and made interstate trade easier. Businesses that register and file returns can claim credit, which encourages them to bring more of their activity into the formal system. Revenue has grown with the economy, and compliance has improved over time.</p><p>Critics point to the complexity of the system. Several rate slabs, frequent changes, and the burden of monthly and annual returns have made life hard for small firms. Some argue that a single rate for most goods would be simpler and fairer, while others say targeted lower rates are needed for basic goods.</p><p>A further debate is about federal balance. States gained a voice through the Council, but they gave up their own power to set sales tax rates. The Centre's one-third weight means it can block decisions alone, which some states see as a limit on their say.</p>"
+  },
+  {
+   "tag": "Indian angle",
+   "h": "What GST leaves out, and where it lives",
+   "b": "<p>Some items remain outside GST. Petrol, diesel, natural gas, aviation turbine fuel and alcohol for human consumption have stayed out of GST, so states continue to tax them under their own laws. As of 2025 that remained the position, and it is a frequent exam point because it shows the limits of the reform.</p><p>GST runs on a common IT backbone. The Goods and Services Tax Network, or GSTN, is a not-for-profit company set up to provide the technology for registration, returns, invoice matching and payments. Its systems let the Centre and the states see the same records, which is central to the dual design.</p><p>GST has also brought a new layer of data. Filing returns creates a trail that tax officers can use to spot mismatches. This has improved compliance, but it also means that small errors in filing can cause large problems for a business.</p>"
+  },
+  {
+   "tag": "Go deeper",
+   "h": "A worked example: how the credit chain works",
+   "b": "<p>Take an illustrative chain in rupees, with a single rate of 18 percent for every stage. These are made-up numbers, used only to show the arithmetic. A manufacturer sells goods to a wholesaler for 1,000. The manufacturer charges tax of 180, which is 18 percent of 1,000, and pays that to the government. Its input credit is nil in this simple case.</p><p>The wholesaler buys for 1,000 plus 180 tax, and claims 180 as input credit. It then sells to a retailer for 1,500. The tax on that sale is 270, which is 18 percent of 1,500. After the credit of 180, the wholesaler pays 90 to the government.</p><p>The retailer buys for 1,500 plus 270 tax, and claims 270 as credit. It sells to the final buyer for 2,000. The tax on that sale is 360, which is 18 percent of 2,000. After the credit of 270, the retailer pays 90 to the government.</p><p>Add up the net payments: 180, then 90, then 90. The total is 360, which is 18 percent of the final price of 2,000. The buyer at the end paid 2,360, and the government received 360 of tax, with no tax on tax at any stage.</p><p>Now compare this with a cascading system, where the wholesaler and retailer could not claim credit. The tax would be charged on the full price at each stage, and the final tax would be far higher. The gap between the two outcomes is what the credit chain removes.</p>"
+  },
+  {
+   "tag": "Recap",
+   "h": "Recap",
+   "b": "<ul><li>GST came into force on 1 July 2017 and replaced most indirect taxes.</li><li>CGST goes to the Centre, SGST to states, and IGST applies to inter-state supplies.</li><li>The GST Council is set up under Article 279A. Decisions need a three-fourths majority, with the Centre holding one-third of the weight.</li><li>Input tax credit removes cascading by setting off the tax paid on inputs.</li><li>Compensation cess was meant to compensate states for a fixed period and repay the borrowing.</li><li>Petrol, diesel and alcohol for human consumption remain outside GST.</li></ul><p>Keep the structure, the Council and the credit chain in mind together, because they link in most questions. When you see a GST question, first ask whether it is about who levies the tax, who decides the rate, or how the tax is passed along the chain. That one step usually points to the right idea.</p><p>Remember too that the Finance Commission shares the divisible pool, while the GST Council sets GST rules. Do not mix the two bodies.</p>"
+  },
+  {
+   "tag": "Exam lens",
+   "h": "How UPSC asks it",
+   "cls": "exam",
+   "b": "<p><b>Likely questions.</b> 'Discuss the design of GST as a dual system.' 'What is the role of the GST Council in cooperative federalism?' 'How does input tax credit reduce the cascading effect of taxes?'</p><p><b>Answer structure.</b></p><ol><li>Define GST and the date it came into force.</li><li>Explain the dual structure with CGST, SGST and IGST.</li><li>Describe the GST Council under Article 279A, its voting, and its role.</li><li>Explain input tax credit with a short example.</li><li>Mention the compensation cess and the items outside GST.</li><li>Close with a balanced view on simplicity and federal balance.</li></ol><p>A small flow of tax across the chain, with the net payments at each step, makes a strong visual. Use one clear example, and keep the answer balanced: state the case for the reform, then the concerns about complexity and federal balance, and close with a short view.</p>"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Consider the following statements about the GST Council:\n1. It is chaired by the Union Finance Minister.\n2. Its decisions need a simple majority of the members present.\nWhich of the statements given above is/are correct?",
+   "o": [
+    "1 only",
+    "2 only",
+    "1 and 2 only",
+    "Neither 1 nor 2"
+   ],
+   "a": 0,
+   "w": "1 is true: the Union Finance Minister chairs the Council. 2 is false: decisions need a three-fourths majority of weighted votes."
+  },
+  {
+   "q": "Consider the following statements about GST:\n1. Intra-state supplies are taxed through CGST and SGST.\n2. Inter-state supplies are taxed through IGST.\n3. Petrol and diesel are fully covered under GST.\nWhich of the statements given above is/are correct?",
+   "o": [
+    "2 and 3 only",
+    "1, 2 and 3",
+    "1 and 2 only",
+    "1 and 3 only"
+   ],
+   "a": 2,
+   "w": "1 is true: a within-state sale splits into CGST and SGST. 2 is true: an inter-state sale attracts IGST. 3 is false: petrol and diesel remain outside GST."
+  },
+  {
+   "q": "Consider the following pairs:\n1. CGST: levied by the Union\n2. SGST: levied by the Union territories\n3. UTGST: levied in union territories without a legislature\nHow many pairs are correctly matched?",
+   "o": [
+    "Only one",
+    "Only two",
+    "All three",
+    "None"
+   ],
+   "a": 1,
+   "w": "1 is correct. 2 is wrong: SGST is levied by the states. 3 is correct. Two pairs are matched correctly."
+  },
+  {
+   "q": "Consider the following statements:\nStatement-I: Input tax credit reduces the tax burden at each stage of a supply chain.\nStatement-II: Tax paid on inputs can be set off against the tax payable on the output.\nWhich one of the following is correct in respect of the above statements?",
+   "o": [
+    "Statement-I is false but Statement-II is true",
+    "Statement-I is true but Statement-II is false",
+    "Both Statement-I and Statement-II are individually true but Statement-II is not the correct explanation of Statement-I",
+    "Both Statement-I and Statement-II are individually true and Statement-II is the correct explanation of Statement-I"
+   ],
+   "a": 3,
+   "w": "Statement-II is true: that set-off is how input tax credit works. Statement-I is true: removing tax on tax lowers the burden at each stage. Statement-II explains Statement-I."
+  },
+  {
+   "q": "Which one of the following is NOT a component of the GST structure?",
+   "o": [
+    "CGST",
+    "SGST",
+    "IGST",
+    "Octroi duty"
+   ],
+   "a": 3,
+   "w": "CGST, SGST and IGST are components of GST. Octroi duty was one of the taxes that GST replaced, so it is not part of the GST structure."
+  },
+  {
+   "q": "On what date did GST come into force across India?",
+   "o": [
+    "1 July 2017",
+    "1 April 2016",
+    "1 January 2019",
+    "26 January 2015"
+   ],
+   "a": 0,
+   "w": "GST came into force on 1 July 2017."
+  },
+  {
+   "q": "Under which Article is the GST Council set up?",
+   "o": [
+    "Article 265",
+    "Article 279A",
+    "Article 280",
+    "Article 243I"
+   ],
+   "a": 1,
+   "w": "Article 279A, added by the 101st Amendment, sets up the GST Council. Article 280 covers the Finance Commission."
+  },
+  {
+   "q": "Which company runs the GST's common IT network?",
+   "o": [
+    "NPCI",
+    "CBDT",
+    "GSTN",
+    "NSDL"
+   ],
+   "a": 2,
+   "w": "The Goods and Services Tax Network, GSTN, provides the common technology for GST registration, returns and payments."
+  },
+  {
+   "q": "Is GST a direct or indirect tax?",
+   "o": [
+    "Direct tax",
+    "Indirect tax",
+    "Wealth tax",
+    "Property tax"
+   ],
+   "a": 1,
+   "w": "GST is an indirect tax. The seller charges it through the price, and the buyer bears it."
+  },
+  {
+   "q": "What does input tax credit mainly prevent?",
+   "o": [
+    "Tax on tax at each stage",
+    "Price rise of imports",
+    "Tax evasion by the Centre",
+    "Double registration of firms"
+   ],
+   "a": 0,
+   "w": "Input tax credit removes cascading, which is tax on tax at each stage of the chain. It does not address import prices, central tax evasion or registration."
+  }
+ ],
+ "sources": [],
+ "verified": "2026-12-11"
+}

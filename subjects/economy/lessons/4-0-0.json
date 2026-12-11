@@ -1,0 +1,187 @@
+{
+ "id": "4-0-0",
+ "title": "Money Supply: M0 to M3 and Liquidity",
+ "emoji": "💰",
+ "cards": [
+  {
+   "tag": "Why this matters",
+   "h": "Why the money supply matters",
+   "b": "<p>Money supply is the total stock of money available in the economy at a given time. The Reserve Bank of India watches it closely. Too much money chasing too few goods pushes prices up. Too little money slows credit, investment and growth.</p>\n<p>Money supply measures (M0 to M3) and liquidity tools are core topics in economics and in monetary policy. Exam questions often test which items belong to which measure, and which tool the RBI uses to change liquidity in the banking system.</p>\n<p>The core idea is simple. Different measures count money in different ways, and the RBI manages liquidity through a set of tools. This lesson explains the measures, the tools and how the system works in practice.</p>\n<p>Keep one rule in mind: the more a measure includes, the less liquid its items are.</p>"
+  },
+  {
+   "tag": "Core idea",
+   "h": "What counts as money",
+   "b": "<p>Money is anything that is widely accepted as payment and can hold value over time. Economists measure money in layers, based on how easily each item can be used to pay. Items that can be spent at once sit in the narrow measures. Items that take longer to turn into cash sit in the broad measures.</p>\n<p>The RBI publishes four measures, labelled M0 to M3, and a fifth, M4, is rarely used. Each measure adds a new layer. M0 is the base that the central bank creates directly. The others add bank deposits and post office savings to the base.</p>\n<p>Before you learn the lists, learn the order. Each measure is a wider circle around the one before it. An item in M1 is also in M2, M3 and M4, but an item in M3 is not always in M1.</p>"
+  },
+  {
+   "tag": "Key idea",
+   "h": "M0: reserve money, the base",
+   "b": "<p>M0 is also called reserve money or high-powered money. It equals currency in circulation, plus bankers' deposits with the RBI, plus other deposits with the RBI.</p>\n<p>M0 is the money the central bank can create directly. When the RBI buys government securities from the market, it pays for them and so adds to reserve money. When it sells securities, it takes money out of circulation.</p>\n<p>Banks use reserve money as the base for creating credit. Each rupee of reserves can support several rupees of deposits, because banks lend out most of what they receive. That is why M0 is the base for the wider measures.</p>\n<p>Because M0 is created directly by the RBI, changes in it reflect the central bank's own operations, such as its purchases or sales of government securities.</p>"
+  },
+  {
+   "tag": "Key idea",
+   "h": "M1 and M2: narrow money",
+   "b": "<p>M1 is the narrow measure. It includes currency held by the public, demand deposits with banks and other deposits held with the RBI. Demand deposits are money that the holder can withdraw on demand, such as balances in current and savings accounts.</p>\n<p>M2 adds savings deposits with the post office savings banks to M1. These are the most liquid forms of money, because they can be spent at once or moved quickly.</p>\n<p>The gap between M1 and M2 is therefore a question of where savings are kept. A rupee in a post office savings account counts in M2, but not in M1. This is a common point of confusion in exam options.</p>\n<p>The distinction is about how quickly an item can be used to pay. Savings deposits can usually be withdrawn at short notice, which is why they sit in the narrow measures.</p>"
+  },
+  {
+   "tag": "Key idea",
+   "h": "M3 and M4: broad money",
+   "b": "<p>M3 is broad money. It equals M1 plus time deposits with banks, such as fixed deposits and recurring deposits. Time deposits cannot be withdrawn on demand without a penalty, so they are less liquid than demand deposits, but they are still a store of value that banks can lend against.</p>\n<p>M3 is the measure that the RBI most often uses to track money growth. It captures the bank deposits that fund most credit in the economy.</p>\n<p>M4 adds the total deposits with post office savings organisations to M3. It is rarely used in practice. In an exam, treat M4 as the widest measure and check which items it includes before you choose an answer.</p>\n<p>When you compare M3 with M1, the key difference is time deposits. Everything else in M1 is already included, so M3 is always at least as large as M1.</p>"
+  },
+  {
+   "tag": "How it works",
+   "h": "The money multiplier",
+   "b": "<p>Banks keep only a fraction of their deposits as reserves. They lend out the rest. The borrower spends the money, and it often comes back into the banking system as a new deposit somewhere else. Each round of lending creates new deposits from the same base.</p>\n<p>In a simple textbook model, the money multiplier equals 1 divided by the reserve requirement. If the reserve requirement is 10 per cent, the multiplier is 10. If it is 4 per cent, the multiplier is 25.</p>\n<p>In practice, the multiplier is smaller. Some money leaks into cash, which the public holds and does not deposit. Banks also keep some excess reserves beyond the legal requirement. The worked example in the next card shows how a cash leakage reduces the effect.</p>"
+  },
+  {
+   "tag": "How it works",
+   "h": "The RBI's liquidity tools",
+   "b": "<p><b>Cash Reserve Ratio (CRR):</b> the share of deposits that banks must keep as cash with the RBI. It is a legal requirement, and it does not earn interest.</p>\n<p><b>Statutory Liquidity Ratio (SLR):</b> the share of deposits that banks must hold in cash, gold or approved government securities. It works as a floor for safe assets.</p>\n<p><b>Repo:</b> the RBI lends short-term money to banks against government securities. <b>Reverse repo:</b> the RBI borrows short-term money from banks, offering them securities as collateral.</p>\n<p><b>Marginal Standing Facility (MSF):</b> banks borrow overnight from the RBI in an emergency, at a rate higher than the usual repo rate. <b>Standing Deposit Facility (SDF):</b> banks park surplus cash with the RBI overnight without giving collateral. The SDF was introduced in 2022.</p>"
+  },
+  {
+   "tag": "Debate",
+   "h": "Is money supply the right target?",
+   "b": "<p>Monetarists, following Milton Friedman, argue that money growth drives inflation over the long run. In their view, a central bank should keep money growth steady and let prices settle. Keynesians argue that money demand changes often, so money growth is an unstable guide. They focus more on interest rates, credit and spending.</p>\n<p>The practical question is which measure a central bank should watch. If money demand shifts suddenly, a fixed money target can fail. If interest rates are the only target, credit growth may get out of hand.</p>\n<p>In India, the RBI's monetary policy framework uses the policy repo rate and an inflation target, rather than a fixed money growth target. It still watches money and credit growth as part of its analysis.</p>"
+  },
+  {
+   "tag": "Compare",
+   "h": "Narrow and broad: a quick view",
+   "b": "<div class=\"box\"><h4>Which measure includes what?</h4><ul><li><b>M0:</b> reserve money, the base.</li><li><b>M1:</b> currency with the public plus demand deposits and other deposits with the RBI.</li><li><b>M2:</b> M1 plus savings deposits with post office savings banks.</li><li><b>M3:</b> M1 plus time deposits with banks.</li><li><b>M4:</b> M3 plus total post office deposits.</li></ul></div>\n<p>Read each measure as a set of additions. Each step adds one category. This makes it easier to check an exam option, because you can ask whether the item is already in the measure below it.</p>\n<p>A key point is that more items means less liquidity. Cash is the most liquid. A long-term deposit is the least liquid of the items counted.</p>\n<p>Use the table as a checklist. For any item in an option, find the narrowest measure that includes it, and then check whether the option names the right measure.</p>"
+  },
+  {
+   "tag": "Indian angle",
+   "h": "Liquidity in India in practice",
+   "b": "<p>The RBI manages liquidity every day. When banks have surplus cash, they park it with the RBI through the SDF. When they face a shortage, they borrow through repo or, in an emergency, through the MSF. These daily operations keep short-term interest rates close to the policy rate.</p>\n<p>The Monetary Policy Committee (MPC) sets the policy repo rate under the RBI Act, as amended in 2016. The MPC has six members, and it meets to decide the policy rate. Its decisions shape the cost of money across the economy.</p>\n<p>The RBI's operating settings change from time to time, such as the CRR and the liquidity framework. As of 2025, the latest settings should be checked in the most recent policy statement before they are quoted in an answer.</p>"
+  },
+  {
+   "tag": "Go deeper",
+   "h": "Go deeper: a worked multiplier example",
+   "b": "<p>Suppose the RBI adds ₹10,000 crore of new reserves to the banking system. This example is hypothetical, to show how the multiplier works. Assume the CRR is 4 per cent.</p>\n<p><b>Step 1, the simple multiplier:</b> 1 ÷ 0.04 = 25. The simple model says new deposits could rise to 10,000 × 25 = ₹2,50,000 crore.</p>\n<p><b>Step 2, add cash leakage:</b> now suppose the public keeps 20 per cent of the money it receives as cash, and deposits the rest. Let c = 0.20 (the currency ratio) and r = 0.04 (the reserve ratio).</p>\n<p><b>Step 3, the leakage multiplier:</b> the money multiplier becomes (1 + c) ÷ (c + r) = 1.20 ÷ 0.24 = 5. The total money supply rises by 10,000 × 5 = ₹50,000 crore.</p>\n<p><b>Step 4, compare:</b> the simple model gave ₹2,50,000 crore. With cash leakage, the rise is only ₹50,000 crore. The gap is large, and it is why the textbook multiplier is always an upper limit.</p>\n<p>The lesson is that the multiplier depends on how people hold money, not only on the reserve rule. A reader should always ask whether a question is using the simple or the full model.</p>"
+  },
+  {
+   "tag": "Recap",
+   "h": "Recap",
+   "b": "<ul><li>M0 = currency in circulation + bankers' deposits with the RBI + other deposits with the RBI. It is the base.</li><li>M1 = currency with the public + demand deposits + other deposits with the RBI.</li><li>M2 = M1 + savings deposits with post office savings banks.</li><li>M3 = M1 + time deposits with banks. M4 = M3 + post office deposits.</li><li>Tools: CRR and SLR (holdings), repo and reverse repo, MSF and SDF (daily liquidity).</li><li>Simple multiplier = 1 ÷ reserve ratio. Cash leakage makes the real effect smaller.</li></ul>\n<p>When in doubt, start from M0 and add one category at a time.</p>\n<p>The most useful way to revise is to draw the nested measures, from M0 outward, and to label each addition with its category.</p>"
+  },
+  {
+   "tag": "Exam lens",
+   "h": "Exam lens: answer structure",
+   "b": "<p>A common question asks you to explain the measures of money supply, or to explain how the RBI manages liquidity. Use a clear structure: define money supply, explain the measures from narrow to broad, describe the tools, and end with the policy use.</p>\n<ul><li><b>Define:</b> money supply is the stock of money held in the economy, measured as M0 to M3.</li><li><b>Measures:</b> M0 is the base. M1 and M2 are narrow. M3 is broad.</li><li><b>Tools:</b> CRR, SLR, repo, reverse repo, MSF and SDF.</li><li><b>Multiplier:</b> simple model = 1 ÷ reserve ratio. Real effect is smaller due to leakage.</li><li><b>Policy:</b> the MPC sets the repo rate under an inflation target.</li></ul>\n<p>In statement questions, check whether a deposit is demand, savings or time. Then check which measure includes that type. Most wrong options mix up M1 and M3.</p>",
+   "cls": "exam"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Consider the following statements:\n1. M1 includes currency with the public and demand deposits with banks.\n2. M3 is the narrowest measure of money supply.\nWhich of the statements given above is/are correct?",
+   "o": [
+    "1 only",
+    "2 only",
+    "1 and 2 only",
+    "Neither 1 nor 2"
+   ],
+   "a": 0,
+   "w": "1 is true: M1 includes currency and demand deposits. 2 is false: M3 is the broad measure, and M1 is the narrow one."
+  },
+  {
+   "q": "Consider the following statements:\n1. M0 is also called reserve money, and it is the base that the central bank can create directly.\n2. M2 adds savings deposits with post office savings banks to M1.\n3. The Standing Deposit Facility lets banks borrow from the RBI against government securities.\nWhich of the statements given above is/are correct?",
+   "o": [
+    "1 and 2 only",
+    "2 and 3 only",
+    "1 and 3 only",
+    "1, 2 and 3"
+   ],
+   "a": 0,
+   "w": "1 is true: M0 is reserve money. 2 is true: M2 is M1 plus post office savings deposits. 3 is false: the SDF is where banks park surplus cash, and the repo is the borrowing window."
+  },
+  {
+   "q": "Consider the following statements:\n1. Time deposits with banks are part of M3.\n2. The simple money multiplier is 1 divided by the reserve requirement.\n3. Cash leakage raises the money multiplier.\nHow many of the statements given above are correct?",
+   "o": [
+    "Only one",
+    "Only two",
+    "All three",
+    "None"
+   ],
+   "a": 1,
+   "w": "1 is true: M3 is M1 plus time deposits. 2 is true: the simple multiplier is 1 divided by the reserve ratio. 3 is false: cash leakage lowers the multiplier. Two statements are correct."
+  },
+  {
+   "q": "Consider the following statements:\nStatement-I: The money multiplier falls when the public holds more cash.\nStatement-II: Cash held by the public does not return to banks as deposits, so less credit can be created.\nWhich one of the following is correct in respect of the above statements?",
+   "o": [
+    "Both Statement-I and Statement-II are individually true and Statement-II is the correct explanation of Statement-I",
+    "Both Statement-I and Statement-II are individually true but Statement-II is not the correct explanation of Statement-I",
+    "Statement-I is true but Statement-II is false",
+    "Statement-I is false but Statement-II is true"
+   ],
+   "a": 0,
+   "w": "Both are true. Statement-II explains Statement-I: cash that stays outside banks cannot be lent again, so the multiplier falls."
+  },
+  {
+   "q": "Which one of the following is NOT a liquidity tool used by the RBI?",
+   "o": [
+    "Repo rate",
+    "Cash Reserve Ratio",
+    "Statutory Liquidity Ratio",
+    "Net Stable Funding Ratio"
+   ],
+   "a": 3,
+   "w": "The repo rate, CRR and SLR are named in the topic. The Net Stable Funding Ratio is a Basel III measure, not one of the tools covered here."
+  },
+  {
+   "q": "What is the Cash Reserve Ratio?",
+   "o": [
+    "Interest paid by banks to savers",
+    "Share of deposits banks must keep as cash with the RBI",
+    "Share of loans banks must give to farmers",
+    "A limit on how much cash a person can deposit"
+   ],
+   "a": 1,
+   "w": "The CRR is the share of deposits that banks must keep as cash with the RBI."
+  },
+  {
+   "q": "Which measure of money supply includes time deposits with banks?",
+   "o": [
+    "M0",
+    "M1",
+    "M2",
+    "M3"
+   ],
+   "a": 3,
+   "w": "M3 is M1 plus time deposits with banks."
+  },
+  {
+   "q": "With a reserve requirement of 4 per cent, the simple money multiplier is:",
+   "o": [
+    "4",
+    "25",
+    "40",
+    "100"
+   ],
+   "a": 1,
+   "w": "The simple multiplier is 1 divided by the reserve ratio: 1 ÷ 0.04 = 25."
+  },
+  {
+   "q": "Under the Standing Deposit Facility, what do banks do?",
+   "o": [
+    "Borrow from the RBI against government securities",
+    "Hold all deposits as cash",
+    "Park surplus funds with the RBI without giving collateral",
+    "Pay interest to the RBI on new loans"
+   ],
+   "a": 2,
+   "w": "The SDF lets banks park surplus cash with the RBI overnight without giving collateral."
+  },
+  {
+   "q": "Which of these best describes repo?",
+   "o": [
+    "A tax on bank deposits",
+    "A limit on cash withdrawals",
+    "A short-term loan from the RBI to banks against government securities",
+    "A loan from banks to the RBI"
+   ],
+   "a": 2,
+   "w": "In a repo, the RBI lends short-term to banks against government securities as collateral."
+  }
+ ],
+ "sources": [],
+ "verified": "2026-12-11"
+}

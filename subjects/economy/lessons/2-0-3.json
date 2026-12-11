@@ -1,0 +1,187 @@
+{
+ "id": "2-0-3",
+ "title": "Start-ups and the Digital Economy",
+ "emoji": "🚀",
+ "cards": [
+  {
+   "tag": "Why this matters",
+   "h": "Why start-ups are in the syllabus",
+   "b": "<p>Start-ups sit where <b>technology, capital and jobs</b> meet. They show whether India can turn a young workforce and a growing digital base into growth that is not limited to old industries.</p><p>For GS-III, this topic links four areas: industrial policy, digital public infrastructure, financial inclusion and labour rules. Examiners often ask about one scheme and then about its effect on jobs, data or competition.</p><p>So do not learn start-ups as a list of schemes. Learn them as one chain. A start-up needs a legal status, then money, then a way to reach customers, and then rules that keep the market fair and protect workers and users. Each step creates a need that the next one depends on, which is why examiners like to ask about the links.</p>"
+  },
+  {
+   "tag": "Core idea",
+   "h": "What counts as a start-up",
+   "b": "<p>The government uses a legal definition, not a size test. An entity is a <b>start-up</b> if it is registered in India as a private limited company, a partnership firm or a limited liability partnership (LLP).</p><p>It must be less than <b>10 years</b> old from incorporation. Its annual turnover must not have crossed <b>₹100 crore</b> in any financial year since incorporation. It must also work on innovation, development or improvement of products, processes or services, or have a scalable business model with high potential for employment or wealth creation.</p><p>Recognition is given by the Department for Promotion of Industry and Internal Trade (DPIIT). Recognition unlocks tax and compliance benefits, so the definition matters for money, not only for labels. A sole proprietorship, which is not one of these legal forms, does not qualify under this definition.</p>"
+  },
+  {
+   "tag": "Key idea",
+   "h": "Startup India and the policy toolkit",
+   "b": "<p><b>Startup India</b> was launched on 16 January 2016. It is a government-wide campaign. Its main idea is to reduce red tape, give start-ups a simple way to register and support them with funds and mentoring.</p><p>Key tools include a self-certification route for compliance with some labour and environment laws, simpler public procurement rules that let start-ups bid without past turnover or experience, and a fund of funds that invests in venture capital funds rather than directly in companies. The Fund of Funds for Startups was given ₹10,000 crore in its first phase.</p><p>The Startup India Seed Fund, launched in 2021, gives early grants and convertible loans to very young ventures. Each tool aims at a different stage: idea, prototype, early revenue and growth.</p>"
+  },
+  {
+   "tag": "Key idea",
+   "h": "Funding, unicorns and the angel tax",
+   "b": "<p>Start-ups usually pass through stages of funding: friends and family, <b>angel investors</b>, then <b>venture capital</b> (VC) funds, and later private equity or public markets. Each stage needs a different level of trust and proof.</p><p>A <b>unicorn</b> is a private start-up valued at <b>$1 billion</b> or more. India has produced more than 100 unicorns as of 2025, by most private trackers. Many were in e-commerce, fintech and software services.</p><p>The <b>angel tax</b> was a rule under <b>Section 56(2)(viib)</b> of the Income Tax Act. It taxed the premium a company received on shares above fair value, which hit young firms that raised money at high valuations. Recognised start-ups were given relief from 2019. The Union Budget 2024 removed the provision altogether, as of 2025.</p>"
+  },
+  {
+   "tag": "Key idea",
+   "h": "India Stack: the digital base",
+   "b": "<p>Much of India's start-up boom rests on <b>digital public infrastructure</b> (DPI). Public systems offer identity, payments and records that any firm can use. This lowers the cost of building a new service.</p><p>The best-known pieces are <b>Aadhaar</b>, a unique identity number issued by UIDAI; <b>UPI</b>, the real-time payment system run by the National Payments Corporation of India since 2016; and <b>DigiLocker</b>, a cloud space for official documents linked to a person's identity.</p><p>Together these are often called the <b>India Stack</b>. Digital India, started in 2015, gave the programme its wider frame. Private firms build apps and lending products on top, while the public layer keeps the basic rails common for everyone. Each public layer removes a cost that every new firm would otherwise pay on its own.</p>"
+  },
+  {
+   "tag": "Key idea",
+   "h": "Open networks: ONDC",
+   "b": "<p>Most e-commerce is controlled by a few large apps. The <b>Open Network for Digital Commerce</b> (ONDC) tries to change this. It is a government-backed, non-profit company. It sets common rules so that buyers and sellers on any app can find each other.</p><p>The idea is an open protocol, not one shop. A small seller on one app could be found by a buyer on another. ONDC began as a pilot in 2022 and expanded across cities and product categories in the years after, as of 2025.</p><p>Its promise is lower entry costs for small sellers and more choice for buyers. Its limit is that buyers still need to use apps that have joined. Network effects are strong, so a network with few users can struggle to grow.</p>"
+  },
+  {
+   "tag": "Key idea",
+   "h": "E-commerce rules: FDI and the marketplace model",
+   "b": "<p>India allows <b>100% foreign direct investment</b> (FDI) in e-commerce marketplaces under the automatic route. This means no prior government approval is needed. The rules bar foreign-invested firms from holding inventory and selling directly to consumers through their own platforms.</p><p>This is the <b>marketplace model</b>. The platform only connects buyers and sellers and earns a commission. The inventory model, where the firm owns the goods it sells, is not allowed for foreign-invested e-commerce entities.</p><p>The Consumer Protection (E-Commerce) Rules, 2020 add duties on platforms. They must show seller details and country of origin, name a grievance officer and avoid unfair practices such as misleading discounts. The aim is to balance foreign capital with the interests of small traders and buyers.</p>"
+  },
+  {
+   "tag": "Debate",
+   "h": "Gig and platform workers",
+   "b": "<p>Platforms such as ride-hailing, food delivery and freelance apps employ millions of people outside the usual employer-employee model. Workers are paid per task or per trip. They often lack fixed pay, paid leave or formal social security.</p><p>The <b>Code on Social Security, 2020</b> is one of the four labour codes. It defines <b>gig workers</b>, who work outside a traditional employer-employee relation, and <b>platform workers</b>, who access work through an online platform. It asks <b>aggregators</b>, the platform firms, to contribute to a social security fund based on a small share of their annual turnover from such workers.</p><p>Critics say the law still leaves many workers without clear employer duties, and that the contributions are small. Supporters say it is a first legal recognition of these workers. The real debate is about who pays and who is responsible when work is informal.</p>"
+  },
+  {
+   "tag": "Debate",
+   "h": "Data, privacy and the platform economy",
+   "b": "<p>The digital economy runs on data. Platforms collect records of payments, location, purchases and searches. This data can improve services, but it can also be used to lock users in, to charge different prices to different people or to misuse personal information.</p><p>India's <b>Digital Personal Data Protection Act, 2023</b> is the main law on this. It applies to personal data processed in India, and to processing outside India for offering goods or services to people in India. It requires notice and consent, sets duties for <b>data fiduciaries</b>, the firms that decide why and how data is processed, and gives people rights to access and correct their data. Children's data needs verifiable parental consent.</p><p>The Information Technology Act, 2000 still covers cybercrime and some security duties. How the two laws work together is a live point of debate.</p>"
+  },
+  {
+   "tag": "Go deeper",
+   "h": "Go deeper: testing start-up eligibility",
+   "b": "<p>Eligibility is a set of tests, and each one can fail. Take a company incorporated on 1 April 2019 that files its turnover every year. Check it against the three tests.</p><p><b>Age test.</b> Incorporation on 1 April 2019 means the company is less than 10 years old until 1 April 2029. In 2026 it passes.</p><p><b>Turnover test.</b> Suppose its turnover was ₹18 crore in FY 2021-22, ₹42 crore in FY 2022-23 and ₹95 crore in FY 2023-24. Each year is under ₹100 crore, so the test passes so far. Now suppose it reached ₹120 crore in FY 2024-25. The rule looks at every year since incorporation, so the company loses start-up status from that point, even if its later revenue falls.</p><p><b>Purpose test.</b> The firm must show work on innovation or a scalable model. A firm that only resells existing goods, with no new product or process, may fail this test even if it passes the other two.</p><p>The plain lesson: the turnover rule uses the highest year, not the average. One bad year can end the status, and one good year can end it too.</p>"
+  },
+  {
+   "tag": "Recap",
+   "h": "Recap: the chain",
+   "b": "<p>Start-ups need a legal status, then money, then customers, and then fair rules.</p><ul><li><b>Definition:</b> a company, partnership or LLP under 10 years old, with turnover within ₹100 crore in every year, and an innovation or scalable model.</li><li><b>Startup India</b> (2016): simpler rules, self-certification, easier procurement and a fund of funds.</li><li><b>Funding:</b> angel, then venture capital, then the public market. The angel tax provision was removed by the Union Budget 2024.</li><li><b>Digital base:</b> Aadhaar, UPI and DigiLocker form the India Stack. ONDC tries to open e-commerce to more sellers.</li><li><b>Rules:</b> 100% FDI in marketplaces, no inventory model for foreign-invested firms, and the DPDP Act, 2023 on personal data.</li></ul><p>When a question is about a scheme, it is often also about jobs, data or competition. Name the tool, the gap it fills and one risk.</p>"
+  },
+  {
+   "tag": "Exam lens",
+   "cls": "exam",
+   "h": "Exam lens: how to answer",
+   "b": "<p>UPSC asks about start-ups in two ways: as a <b>policy</b> question (what a scheme does and why) and as an <b>economy</b> question (effects on jobs, growth, competition or data). A good answer names the policy, the gap it fills and one risk.</p><p><b>Sample question (GS-III style):</b> Discuss how digital public infrastructure has supported start-ups in India. Points to cover: identity (Aadhaar), payments (UPI) and documents (DigiLocker) lower the cost of entry. Open networks such as ONDC try to widen competition. But dependence on a few platforms and the need for data rights still need care.</p><p><b>Answer structure:</b> (1) define the term briefly, (2) list two or three tools with what each does, (3) state one benefit and one limit, (4) end with a forward-looking line on regulation, such as the DPDP Act, 2023.</p><p>Watch for traps: the start-up age limit is 10 years, not 7. The turnover test is ₹100 crore in any year. ONDC is a network of rules, not a single app.</p>"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Consider the following statements:\n1. A registered partnership firm, a limited liability partnership or a private limited company can be recognised as a start-up in India.\n2. A start-up can stay recognised for up to 15 years from incorporation.\nWhich of the statements given above is/are correct?",
+   "o": [
+    "1 only",
+    "2 only",
+    "1 and 2 only",
+    "Neither 1 nor 2"
+   ],
+   "a": 0,
+   "w": "1 is true: those legal forms qualify. 2 is false: the age limit is 10 years from incorporation, not 15."
+  },
+  {
+   "q": "Which body gives recognition to a start-up in India?",
+   "o": [
+    "NITI Aayog",
+    "DPIIT",
+    "SEBI",
+    "RBI"
+   ],
+   "a": 1,
+   "w": "DPIIT, the Department for Promotion of Industry and Internal Trade, gives recognition."
+  },
+  {
+   "q": "Consider the following statements:\n1. The Fund of Funds for Startups invests directly in individual start-up companies.\n2. Under the Digital Personal Data Protection Act, 2023, a data fiduciary decides why and how personal data is processed.\nWhich of the statements given above is/are correct?",
+   "o": [
+    "1 only",
+    "1 and 2 only",
+    "2 only",
+    "Neither 1 nor 2"
+   ],
+   "a": 2,
+   "w": "1 is false: the fund invests in venture capital funds rather than directly in companies. 2 is true: the fiduciary is the firm that decides purpose and means."
+  },
+  {
+   "q": "In which year was Startup India launched?",
+   "o": [
+    "2014",
+    "2019",
+    "2016",
+    "2021"
+   ],
+   "a": 2,
+   "w": "Startup India was launched on 16 January 2016."
+  },
+  {
+   "q": "Consider the following statements:\n1. The Unified Payments Interface is run by the National Payments Corporation of India.\n2. Aadhaar is a 16-digit identity number issued by UIDAI.\n3. ONDC is a government-backed, non-profit network that sets common rules for buyers and sellers.\nHow many of the statements given above are correct?",
+   "o": [
+    "Only one",
+    "Only two",
+    "All three",
+    "None"
+   ],
+   "a": 1,
+   "w": "1 is true: NPCI runs UPI. 2 is false: Aadhaar is a 12-digit number. 3 is true: ONDC is non-profit and sets common rules. Two are correct."
+  },
+  {
+   "q": "What is a unicorn in start-up terms?",
+   "o": [
+    "A start-up with 1,000 employees",
+    "A start-up funded only by angel investors",
+    "A start-up listed on a stock exchange",
+    "A start-up valued at $1 billion or more"
+   ],
+   "a": 3,
+   "w": "A unicorn is a private start-up valued at $1 billion or more."
+  },
+  {
+   "q": "Consider the following statements:\nStatement-I: Foreign-invested e-commerce marketplaces may hold inventory and sell goods directly to consumers.\nStatement-II: The marketplace model lets a platform connect buyers and sellers and earn a commission.\nWhich one of the following is correct in respect of the above statements?",
+   "o": [
+    "Both Statement-I and Statement-II are individually true and Statement-II is the correct explanation of Statement-I",
+    "Both Statement-I and Statement-II are individually true but Statement-II is not the correct explanation of Statement-I",
+    "Statement-I is true but Statement-II is false",
+    "Statement-I is false but Statement-II is true"
+   ],
+   "a": 3,
+   "w": "Statement-I is false: foreign-invested marketplaces cannot use the inventory model. Statement-II is true: connecting buyers and sellers for a commission is the marketplace model."
+  },
+  {
+   "q": "Which law defines gig and platform workers in India?",
+   "o": [
+    "Code on Social Security, 2020",
+    "Digital Personal Data Protection Act, 2023",
+    "Information Technology Act, 2000",
+    "Consumer Protection (E-Commerce) Rules, 2020"
+   ],
+   "a": 0,
+   "w": "The Code on Social Security, 2020 defines both terms."
+  },
+  {
+   "q": "Which one of the following is NOT used in the definition of a start-up in India?",
+   "o": [
+    "Listed on a stock exchange",
+    "Incorporated as a private limited company, partnership or LLP",
+    "Less than 10 years old from incorporation",
+    "Work on innovation or a scalable business model"
+   ],
+   "a": 0,
+   "w": "Listing is not a criterion. The other three are the legal form, the age limit of 10 years, and innovation or a scalable model."
+  },
+  {
+   "q": "Which section of the Income Tax Act is linked to the angel tax?",
+   "o": [
+    "Section 80-IAC",
+    "Section 56(2)(viib)",
+    "Section 139",
+    "Section 194C"
+   ],
+   "a": 1,
+   "w": "The angel tax rule sat in Section 56(2)(viib)."
+  }
+ ],
+ "sources": [
+  "DPIIT, start-up recognition notification (2019, amended 2021)",
+  "Startup India portal, Startup India Action Plan (2016)",
+  "Digital Personal Data Protection Act, 2023",
+  "Consumer Protection (E-Commerce) Rules, 2020"
+ ],
+ "verified": "2026-12-11"
+}

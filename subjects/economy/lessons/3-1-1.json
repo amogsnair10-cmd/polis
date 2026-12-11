@@ -1,0 +1,187 @@
+{
+ "id": "3-1-1",
+ "title": "Basel Norms and Capital Adequacy",
+ "emoji": "⚖️",
+ "cards": [
+  {
+   "tag": "Why this matters",
+   "h": "Why capital matters in banking",
+   "b": "<p>Banks lend out most of the money that depositors give them. To absorb losses without collapsing, a bank needs a cushion of its own money, called capital. When a loan goes bad, the loss is first taken out of this cushion.</p>\n<p>The 2008 global financial crisis showed that many banks held too little capital and too many risky assets. Basel norms are the global rules that set how much capital, and how much liquid cash, banks must hold. They shape RBI regulation in India, recapitalisation decisions and the health of the banking system.</p>\n<p>For UPSC, this topic appears in questions on financial regulation, global bodies and the difference between capital and liquidity. Keep one simple rule in mind: capital protects against losses, and liquidity protects against runs.</p>"
+  },
+  {
+   "tag": "Core idea",
+   "h": "What the Basel Committee does",
+   "b": "<p>The Basel Committee on Banking Supervision (BCBS) meets at the Bank for International Settlements in Basel, Switzerland. It is a forum of central banks and bank supervisors. It sets standards for how banks should be supervised, and it has no power to make laws.</p>\n<p>Each country adopts the standards through its own regulator. Basel standards are therefore recommendations that national authorities put into their own rules. The RBI applies them to Indian banks and, in many cases, adds stricter requirements of its own.</p>\n<p>This matters for exam answers. A question that says Basel norms are binding treaties is wrong. The norms are global guidelines, and their strength depends on how each country enforces them.</p>\n<p>Basel norms are therefore the common language of bank supervisors. They help regulators compare banks across borders, even when the rules are applied in different ways.</p>"
+  },
+  {
+   "tag": "Key idea",
+   "h": "Basel I: the first common yardstick",
+   "b": "<p>Basel I, agreed in 1988, set a minimum capital ratio of 8 per cent of risk-weighted assets for internationally active banks. It was the first common yardstick for bank capital across countries.</p>\n<p>Basel I also introduced the idea that assets should be weighted by risk. A government security carries a lower risk weight than a corporate loan, so the bank must hold less capital against it. This was a major shift, because earlier rules looked only at the size of the balance sheet.</p>\n<p>The aim was to level the playing field. Banks in countries with weaker rules could not win business simply by holding less capital than their rivals.</p>\n<p>The 8 per cent figure is the key number to remember, and it is measured against risk-weighted assets rather than total assets.</p>"
+  },
+  {
+   "tag": "Key idea",
+   "h": "Basel II: three pillars",
+   "b": "<p>Basel II, issued in 2004, built on Basel I. It rested on three pillars. Pillar one set minimum capital requirements for credit, market and operational risk. Pillar two required supervisory review of each bank's risk and capital. Pillar three required market discipline through public disclosure.</p>\n<p>Basel II allowed larger banks to use their own internal models to measure credit risk, subject to supervisory approval. This gave banks more freedom, but it also relied heavily on their own estimates.</p>\n<p>The crisis that followed showed that the internal models were sometimes too generous. Banks had reported strong capital ratios while holding weak, hard-to-value assets. That lesson led to the next round of reform.</p>\n<p>Pillar three made disclosure part of the rules, so that investors and depositors could judge a bank's risk for themselves.</p>"
+  },
+  {
+   "tag": "Key idea",
+   "h": "Basel III: lessons from 2008",
+   "b": "<p>Basel III was agreed in 2010, after the global financial crisis. It raised the quality of capital, with a stronger focus on common equity, which is the most loss-absorbing form of capital. It also added a capital conservation buffer on top of the minimum, a leverage ratio that does not depend on risk weights, and two liquidity ratios.</p>\n<p>The rules were phased in over several years, so banks had time to build their capital. The aim was to make banks hold more loss-absorbing capital in good times, so they could absorb losses in bad times.</p>\n<p>Basel III also treated liquidity as its own problem. A bank can have enough capital on paper and still fail if depositors withdraw money faster than it can raise cash.</p>"
+  },
+  {
+   "tag": "How it works",
+   "h": "The capital adequacy ratio",
+   "b": "<p>The capital adequacy ratio (CRAR) is calculated as: (Tier 1 capital + Tier 2 capital) ÷ risk-weighted assets. The result is shown as a percentage.</p>\n<p><b>Tier 1 capital</b> is going-concern capital. It is mainly equity and reserves, and it absorbs losses while the bank keeps operating.</p>\n<p><b>Tier 2 capital</b> is gone-concern capital. It includes certain subordinated debt and provisions, and it absorbs losses when the bank is being wound up.</p>\n<p><b>Risk-weighted assets</b> are the bank's loans and investments, each adjusted by its risk weight. A riskier loan adds more to the denominator. So a bank that lends to riskier borrowers needs more capital for the same loan book.</p>\n<p>A higher ratio means a bigger cushion against losses. The ratio is compared with the minimum set by the regulator, not with a fixed global figure alone.</p>"
+  },
+  {
+   "tag": "How it works",
+   "h": "Liquidity: the other half",
+   "b": "<p>Capital protects a bank against losses. Liquidity protects it against runs. Basel III added two liquidity ratios, and both have a minimum of 100 per cent.</p>\n<p>The <b>Liquidity Coverage Ratio (LCR)</b> requires a bank to hold enough high-quality liquid assets to survive a 30-day stress period. These are assets that can be turned into cash quickly, even in a crisis.</p>\n<p>The <b>Net Stable Funding Ratio (NSFR)</b> looks at the longer term. It checks that long-term assets, such as long loans, are funded by stable sources of money over a one-year horizon. Short-term funding that can run away quickly is not enough for them.</p>\n<p>A bank can be well capitalised and still fail if it cannot pay depositors on time. That is why Basel norms measure both.</p>"
+  },
+  {
+   "tag": "Debate",
+   "h": "Are the norms too strict or too weak?",
+   "b": "<p>Supporters argue that higher capital and liquidity rules made the system safer after 2008. Banks now hold more common equity than before the crisis, and large banks are watched more closely. A bank with a thicker cushion can absorb a shock without asking taxpayers for help.</p>\n<p>Critics say tight rules can push some lending to less regulated institutions, where risks are harder to see. They also argue that compliance costs weigh more heavily on smaller banks. Some critics say risk weights lean too much on credit ratings and internal models, which can understate risk when conditions are calm.</p>\n<p>The debate is about balance and design, not about whether capital matters. Most experts agree that a bank needs a cushion. They disagree about how thick it should be and how risk should be measured.</p>"
+  },
+  {
+   "tag": "Compare",
+   "h": "Capital, provisions and liquidity",
+   "b": "<div class=\"box\"><h4>Three different things</h4><ul><li><b>Capital:</b> the bank's own money that absorbs losses.</li><li><b>Provisions:</b> money set aside from profits against a specific bad loan.</li><li><b>Liquidity:</b> cash and easily sold assets used to meet withdrawals.</li></ul></div>\n<p>A bank can have high capital and still be short of cash. It can have plenty of cash and still have weak capital. Basel norms address both problems, but through separate rules.</p>\n<p>A common exam trap is to treat provisions as capital. Provisions are charged against a specific loan and reduce profit. Capital is the wider cushion that absorbs losses across the whole balance sheet.</p>\n<p>Remember that the three rules do different jobs. Keeping them separate in your notes prevents most mistakes in statement questions.</p>"
+  },
+  {
+   "tag": "Indian angle",
+   "h": "Basel III in India",
+   "b": "<p>The RBI adopted Basel III from 2013, with a phased implementation over several years. For Indian scheduled commercial banks, the RBI requires a minimum total CRAR of 9 per cent. This is higher than the 8 per cent Basel minimum, so Indian rules are stricter than the global floor.</p>\n<p>The capital conservation buffer sits on top of the minimum. Domestic systemically important banks face an extra requirement because their failure would hurt the wider system. The RBI also applies its own liquidity rules and reporting standards.</p>\n<p>As of 2025, most Indian banks reported capital ratios above the required level. Check the latest RBI Financial Stability Report before quoting a current figure in an answer.</p>\n<p>The RBI's rules also apply to banks in India that are not listed, so that the same standards cover the whole banking sector.</p>"
+  },
+  {
+   "tag": "Go deeper",
+   "h": "Go deeper: a worked CRAR example",
+   "b": "<p>Take a bank with Tier 1 capital of ₹600 crore, Tier 2 capital of ₹150 crore, and risk-weighted assets of ₹6,000 crore.</p>\n<p><b>Step 1, starting ratio:</b> (600 + 150) ÷ 6,000 = 750 ÷ 6,000 = 12.5 per cent.</p>\n<p><b>Step 2, a new loan:</b> the bank lends ₹1,000 crore to a business with a 100 per cent risk weight. Risk-weighted assets rise to 7,000. The ratio falls to 750 ÷ 7,000 = about 10.7 per cent.</p>\n<p><b>Step 3, a different loan:</b> suppose the same ₹1,000 crore went to housing with a 50 per cent risk weight. Risk-weighted assets would rise by only ₹500 crore, to 6,500. The ratio would be 750 ÷ 6,500 = about 11.5 per cent. The risk weight, not the loan size, decides how much capital is needed.</p>\n<p><b>Step 4, raising equity:</b> from the 100 per cent case, the bank raises ₹200 crore of new Tier 1 equity. Tier 1 becomes 800 and total capital becomes 950. The ratio is 950 ÷ 7,000 = about 13.6 per cent. The Tier 1 ratio alone is 800 ÷ 7,000 = about 11.4 per cent.</p>\n<p>The lesson is simple. Capital needed depends on the risk of the assets, and capital can be raised by retaining profit or by issuing equity. A reader should always ask what the denominator contains.</p>"
+  },
+  {
+   "tag": "Recap",
+   "h": "Recap",
+   "b": "<ul><li>The Basel Committee sits at the BIS in Basel. Its norms are guidelines that countries adopt.</li><li>Basel I (1988) set an 8 per cent minimum. Basel II (2004) had three pillars. Basel III (2010) came after the 2008 crisis.</li><li>CRAR = (Tier 1 + Tier 2) ÷ risk-weighted assets.</li><li>Tier 1 is going-concern capital. Tier 2 is gone-concern capital.</li><li>LCR covers a 30-day stress. NSFR covers one year. Both have a 100 per cent minimum.</li><li>India: RBI requires a minimum CRAR of 9 per cent for scheduled commercial banks.</li></ul>\n<p>Capital and liquidity answer different questions. One asks whether the bank can absorb losses. The other asks whether it can pay depositors today.</p>\n<p>A simple way to recall the norms is to ask three questions: how much capital, how risky are the assets, and how much cash is on hand.</p>"
+  },
+  {
+   "tag": "Exam lens",
+   "h": "Exam lens: answer structure",
+   "b": "<p>A common question asks you to explain the Basel norms and their importance for banking. Use a clear structure: define the norms, explain the three phases, show how capital is measured, and end with the Indian position and the way forward.</p>\n<ul><li><b>Define:</b> Basel norms are global standards for bank capital and liquidity, set by the BCBS.</li><li><b>Phases:</b> Basel I (1988), Basel II (2004), Basel III (2010).</li><li><b>Measure:</b> CRAR = (Tier 1 + Tier 2) ÷ risk-weighted assets.</li><li><b>India:</b> RBI minimum of 9 per cent for scheduled commercial banks.</li><li><b>Way forward:</b> stronger capital, realistic risk weights, and liquidity that holds up under stress.</li></ul>\n<p>Statement questions often turn on one word. Words such as \"binding\", \"only\" and \"always\" usually make a statement false. Words such as \"generally\" and \"may\" often make it true.</p>",
+   "cls": "exam"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Consider the following statements:\n1. Basel I, agreed in 1988, set a minimum capital ratio of 8 per cent of risk-weighted assets.\n2. The Basel Committee on Banking Supervision issues binding treaties that all countries must sign.\nWhich of the statements given above is/are correct?",
+   "o": [
+    "1 only",
+    "2 only",
+    "1 and 2 only",
+    "Neither 1 nor 2"
+   ],
+   "a": 0,
+   "w": "1 is true: Basel I set an 8 per cent minimum. 2 is false: Basel norms are guidelines that countries adopt through their own regulators, not treaties."
+  },
+  {
+   "q": "Consider the following statements:\n1. Tier 2 capital is the going-concern capital that absorbs losses while a bank keeps operating.\n2. The Liquidity Coverage Ratio requires banks to hold enough high-quality liquid assets to survive a 30-day stress.\n3. Basel norms are guidance, and each country applies them through its own regulator.\nWhich of the statements given above is/are correct?",
+   "o": [
+    "1 and 2 only",
+    "2 and 3 only",
+    "1 and 3 only",
+    "1, 2 and 3"
+   ],
+   "a": 1,
+   "w": "1 is false: going-concern capital is Tier 1, and Tier 2 is gone-concern capital. 2 is true: the LCR covers a 30-day stress. 3 is true: national regulators apply the norms."
+  },
+  {
+   "q": "Consider the following statements:\n1. Basel II rests on three pillars, one of which is market discipline through public disclosure.\n2. Basel III was agreed in 1988, after the global financial crisis.\n3. The RBI requires Indian scheduled commercial banks to maintain a minimum CRAR of 8 per cent.\nHow many of the statements given above are correct?",
+   "o": [
+    "Only one",
+    "Only two",
+    "All three",
+    "None"
+   ],
+   "a": 0,
+   "w": "1 is true: the three pillars include market discipline. 2 is false: Basel III was agreed in 2010. 3 is false: the RBI minimum is 9 per cent. Only one is correct."
+  },
+  {
+   "q": "Consider the following statements:\nStatement-I: Basel III set both liquidity ratios, the LCR and the NSFR, at a minimum of 100 per cent.\nStatement-II: Tier 2 capital is the capital that absorbs losses while a bank keeps operating.\nWhich one of the following is correct in respect of the above statements?",
+   "o": [
+    "Both Statement-I and Statement-II are individually true and Statement-II is the correct explanation of Statement-I",
+    "Both Statement-I and Statement-II are individually true but Statement-II is not the correct explanation of Statement-I",
+    "Statement-I is true but Statement-II is false",
+    "Statement-I is false but Statement-II is true"
+   ],
+   "a": 2,
+   "w": "Statement-I is true: both liquidity ratios have a 100 per cent minimum. Statement-II is false: capital that absorbs losses during operation is Tier 1, not Tier 2."
+  },
+  {
+   "q": "Which one of the following is NOT a ratio used in Basel norms?",
+   "o": [
+    "Liquidity Coverage Ratio",
+    "Net Stable Funding Ratio",
+    "Capital adequacy ratio",
+    "Risk-weighted assets"
+   ],
+   "a": 3,
+   "w": "The LCR, the NSFR and the CRAR are ratios. Risk-weighted assets is the base used in the CRAR calculation, not a ratio itself."
+  },
+  {
+   "q": "Which body hosts the Basel Committee on Banking Supervision?",
+   "o": [
+    "The International Monetary Fund in Washington",
+    "The Reserve Bank of India in Mumbai",
+    "The World Bank in New York",
+    "The Bank for International Settlements in Basel"
+   ],
+   "a": 3,
+   "w": "The Basel Committee meets at the Bank for International Settlements in Basel, Switzerland."
+  },
+  {
+   "q": "In the capital adequacy framework, Tier 1 capital is also called:",
+   "o": [
+    "Gone-concern capital",
+    "Going-concern capital",
+    "Deposit capital",
+    "Liquid capital"
+   ],
+   "a": 1,
+   "w": "Tier 1 is going-concern capital, meant to absorb losses while the bank keeps operating."
+  },
+  {
+   "q": "What are risk-weighted assets?",
+   "o": [
+    "Only cash kept in the bank's vault",
+    "Loans and investments adjusted for their risk",
+    "All deposits received by the bank",
+    "The bank's annual profit"
+   ],
+   "a": 1,
+   "w": "Risk-weighted assets are the bank's loans and investments, each adjusted by its risk weight."
+  },
+  {
+   "q": "What is the main purpose of the Basel III liquidity rules?",
+   "o": [
+    "To help a bank survive a short period of heavy withdrawals and stress",
+    "To raise the bank's profit margin",
+    "To set the interest rate on home loans",
+    "To remove the need for capital"
+   ],
+   "a": 0,
+   "w": "The LCR covers a 30-day stress period, so the liquidity rules help banks survive heavy withdrawals and stress."
+  },
+  {
+   "q": "From which year did the RBI start implementing Basel III in India?",
+   "o": [
+    "2004",
+    "2008",
+    "2013",
+    "2019"
+   ],
+   "a": 2,
+   "w": "The RBI adopted Basel III from 2013, with phased implementation over several years."
+  }
+ ],
+ "sources": [],
+ "verified": "2026-12-11"
+}

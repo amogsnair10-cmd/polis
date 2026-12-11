@@ -1,0 +1,187 @@
+{
+ "id": "4-0-3",
+ "title": "Phillips Curve and Stagflation",
+ "emoji": "📉",
+ "cards": [
+  {
+   "tag": "Why this matters",
+   "h": "Why policy faces a trade-off",
+   "b": "<p>Policymakers often face a hard choice. Measures that bring unemployment down can push inflation up, and measures that bring inflation down can raise unemployment. The Phillips curve captures this idea, and its breakdown in the 1970s reshaped economics.</p>\n<p>The topic is central to monetary policy debates, including the RBI's flexible inflation targeting. Should a central bank accept some inflation to protect jobs? Can it do so for long? The answers depend on expectations and on the kind of shock hitting the economy.</p>\n<p>This lesson covers the original curve, the revision by Friedman and Phelps, stagflation in the 1970s, the difficulty of fixing it, and the Indian angle.</p>\n<p>Keep one question in mind: is the economy facing a demand problem or a supply problem?</p>"
+  },
+  {
+   "tag": "Core idea",
+   "h": "The original Phillips curve",
+   "b": "<p>In 1958, the economist A. W. Phillips studied British data on wages and unemployment over a long period. He found an inverse relation. When unemployment was low, wages tended to rise faster. When unemployment was high, wage growth was slower.</p>\n<p>Paul Samuelson and Robert Solow applied the idea to the United States in 1960. They linked unemployment to inflation, rather than to wages alone. Their work suggested that policymakers faced a menu of choices: a little more inflation could buy a lower unemployment rate.</p>\n<p>The curve was attractive because the data of the 1950s and early 1960s seemed to support it. Policymakers came to believe that the economy could be steered by choosing a point on the curve.</p>"
+  },
+  {
+   "tag": "Key idea",
+   "h": "The trade-off view",
+   "b": "<p>The short-run Phillips curve implies a trade-off. Stimulating demand through spending or easy money lowers unemployment and raises inflation. Tightening demand does the reverse. The trade-off was used to guide fiscal and monetary policy in many countries during the 1960s.</p>\n<p>The idea was that the economy's position on the curve could be chosen. A government that wanted lower unemployment could accept higher inflation as the price of the policy.</p>\n<p>The belief was tested in later decades. The trade-off was not as stable as the early data suggested, and the 1970s showed that it could break down. This is the reason the curve is studied as a warning as well as a model.</p>\n<p>The trade-off was attractive because it offered policymakers a simple menu. It also made inflation look like a tool, rather than a cost that spreads through the economy.</p>"
+  },
+  {
+   "tag": "Key idea",
+   "h": "Expectations and the natural rate",
+   "b": "<p>Milton Friedman, in 1968, and Edmund Phelps, in 1967, argued that the trade-off depends on expectations. Workers and firms care about real wages, which are wages adjusted for inflation. If they expect inflation to rise, they will ask for higher nominal wages to keep their real wages steady.</p>\n<p>Once expectations catch up with actual inflation, the lower unemployment disappears. Unemployment returns to its natural rate, which the economy cannot push below for long by inflation alone. In the long run, the Phillips curve is vertical at this natural rate.</p>\n<p>The lesson is that inflation can help unemployment only temporarily, unless it is unexpected. A policy that relies on fooling people into expecting less inflation than actually comes will not last.</p>"
+  },
+  {
+   "tag": "How it works",
+   "h": "Supply shocks and why the curve broke",
+   "b": "<p>In 1973 and again in 1979, oil prices jumped sharply. Oil is an input to almost everything, from transport to fertilisers to plastics. When its price rose, costs rose across the whole economy, and prices followed.</p>\n<p>The result was unusual. Output fell and unemployment rose, while inflation also rose. The simple trade-off could not explain this combination. A supply shock does not move the economy along the curve. It shifts the whole curve outward, so that more inflation and more unemployment occur together.</p>\n<p>This is why economists separated demand shocks from supply shocks. Demand shocks tend to move inflation and unemployment in opposite directions. Supply shocks can push both in the same direction.</p>\n<p>The key lesson is that a shock on the supply side needs a different response from a shock on the demand side. Treating them the same is a common policy error.</p>"
+  },
+  {
+   "tag": "Key idea",
+   "h": "Stagflation",
+   "b": "<p>Stagflation is a combination of stagnation and inflation. Stagnation means weak output and high unemployment. Inflation means prices rising at the same time. The two together were a puzzle for policy, because the usual cures for one made the other worse.</p>\n<p>The term is often credited to Iain Macleod, a British politician, in the 1960s. Stagflation became a major problem in many industrial economies in the 1970s, mainly because of the oil shocks and rising expectations of inflation.</p>\n<p>The experience changed economics. Many economists accepted that expectations matter, that supply shocks can hit both output and prices, and that a stable inflation target can help anchor expectations.</p>\n<p>The episode showed that an economy can be hit by inflation and weak growth at once, which the simple trade-off view could not explain.</p>"
+  },
+  {
+   "tag": "How it works",
+   "h": "Why stagflation is hard to fix",
+   "b": "<p>Tightening demand can bring inflation down, but it deepens unemployment and slows output. Easing demand can protect jobs, but it pushes prices higher. The policy must choose which harm to accept, or find a way to deal with the supply shock itself.</p>\n<p>In the early 1980s, the US central bank under Paul Volcker used very high interest rates to break the inflation spiral. The cost was a deep recession, with high unemployment for a time. The episode showed that stopping inflation can be costly once expectations are set.</p>\n<p>Supply-side measures, such as improving the energy mix, reducing bottlenecks and raising productivity, can help over time. They are slower to work, and they do not fix the shock in the short run.</p>"
+  },
+  {
+   "tag": "Debate",
+   "h": "Is the Phillips curve dead?",
+   "b": "<p>Some economists argue that the curve has become flat in recent decades. In some periods, unemployment fell a long way with little change in inflation. They take this as evidence that the old trade-off has weakened.</p>\n<p>Others argue that inflation expectations are now anchored by credible targets. When people trust the central bank to keep inflation steady, inflation responds less to changes in unemployment. This weakens the link, but it does not remove it.</p>\n<p>Many economists still treat the curve as a useful guide. They ask whether a shock is coming from demand or supply, and whether expectations are stable. The answer decides how much inflation a central bank can accept in return for lower unemployment.</p>\n<p>The curve remains a useful way of thinking about the cost of disinflation, even if the exact slope has changed.</p>"
+  },
+  {
+   "tag": "Compare",
+   "h": "Short run and long run",
+   "b": "<div class=\"box\"><h4>Two versions of the curve</h4><ul><li><b>Short run:</b> an inverse relation between inflation and unemployment. Inflation can buy lower unemployment, for a time.</li><li><b>Long run:</b> vertical at the natural rate of unemployment. Inflation does not lower unemployment permanently.</li></ul></div>\n<p>The difference rests on expectations. In the short run, expectations lag behind actual inflation. In the long run, they catch up.</p>\n<p>A common exam trap is to treat the short-run trade-off as permanent. Read each option for the time frame. An option that says the trade-off holds in the long run is usually wrong.</p>\n<p>Read each option for the time frame and the type of shock. Options that mix the two up are common distractors.</p>"
+  },
+  {
+   "tag": "Indian angle",
+   "h": "Stagflation risk for India",
+   "b": "<p>India has faced periods of high inflation, particularly in food and fuel, over the 2010s and 2020s. As a large importer of crude oil, India is sensitive to oil shocks. A rise in global oil prices pushes up costs for transport, power and fertiliser, and this feeds into prices.</p>\n<p>The RBI's flexible inflation targeting framework, with a 4 per cent CPI target and a 2 to 6 per cent band, aims to anchor expectations. The idea is that supply shocks do not turn into a lasting wage-price spiral. Anchored expectations give the central bank more room to look through a temporary shock.</p>\n<p>As of 2025, the policy question is how to respond to supply shocks without damaging growth and jobs. The latest RBI policy statement should be checked before quoting any current figure.</p>"
+  },
+  {
+   "tag": "Go deeper",
+   "h": "Go deeper: real rates, real wages and an oil shock",
+   "b": "<p>Three worked examples show the idea of real values. All figures are hypothetical.</p>\n<p><b>Example A, real interest rate:</b> the nominal interest rate is 7 per cent and inflation is 5 per cent. The rough real rate is 7 − 5 = 2 per cent. The exact figure is (1.07 ÷ 1.05) − 1 = 1.9 per cent.</p>\n<p><b>Example B, real wage:</b> a worker's wage rises by 6 per cent and inflation is 8 per cent. The real wage changes by (1.06 ÷ 1.08) − 1 = −1.9 per cent. The worker is poorer in real terms, even with a pay rise.</p>\n<p><b>Example C, an oil shock:</b> suppose oil costs rise by 20 per cent, and oil makes up 5 per cent of total costs in the economy. The effect on inflation is about 0.05 × 20 = 1 percentage point. This is a supply shock, and it shifts the curve outward.</p>\n<p>The lesson is that a nominal figure can hide the real change. A reader should always ask whether the question is about the real or the nominal value. This is central to understanding why stagflation hurts so much.</p>"
+  },
+  {
+   "tag": "Recap",
+   "h": "Recap",
+   "b": "<ul><li>Phillips (1958): an inverse relation between unemployment and wage growth, using British data.</li><li>Samuelson and Solow (1960): applied the idea to the US, linking unemployment and inflation.</li><li>Friedman (1968) and Phelps (1967): expectations matter. The long-run curve is vertical at the natural rate.</li><li>Oil shocks of 1973 and 1979 produced stagflation: high inflation with weak output and high unemployment.</li><li>India: the 4 per cent CPI target with a 2 to 6 per cent band helps anchor expectations.</li></ul>\n<p>Ask first whether a shock is on the demand side or the supply side. The answer shapes the policy choice.</p>\n<p>A quick revision set: 1958 for Phillips, 1960 for Samuelson and Solow, 1967 and 1968 for Phelps and Friedman, and 1973 and 1979 for the oil shocks.</p>"
+  },
+  {
+   "tag": "Exam lens",
+   "h": "Exam lens: answer structure",
+   "b": "<p>A common question asks you to explain the Phillips curve, or to discuss why stagflation is hard to control. Use a clear structure: define the curve, show how expectations changed the view, explain stagflation, and end with the policy response.</p>\n<ul><li><b>Define:</b> an inverse relation between inflation and unemployment, from Phillips's 1958 study.</li><li><b>Revision:</b> Friedman and Phelps added expectations. The long-run curve is vertical at the natural rate.</li><li><b>Stagflation:</b> high inflation with weak output and unemployment, after the oil shocks of 1973 and 1979.</li><li><b>Policy:</b> tightening demand deepens unemployment; easing demand adds to prices. Anchored expectations help.</li><li><b>Way forward:</b> credible targets, supply-side measures and careful reading of the type of shock.</li></ul>\n<p>In statement questions, check the time frame, then check whether the shock is a demand or supply one. Options that treat the short-run trade-off as permanent are usually wrong.</p>",
+   "cls": "exam"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Consider the following statements:\n1. A. W. Phillips's 1958 study found an inverse relation between unemployment and wage inflation.\n2. Friedman and Phelps argued that the long-run Phillips curve is horizontal.\nWhich of the statements given above is/are correct?",
+   "o": [
+    "2 only",
+    "1 only",
+    "1 and 2 only",
+    "Neither 1 nor 2"
+   ],
+   "a": 1,
+   "w": "1 is true: Phillips found an inverse relation in British data. 2 is false: Friedman and Phelps argued the long-run curve is vertical at the natural rate."
+  },
+  {
+   "q": "Consider the following statements:\n1. Oil price shocks of 1973 and 1979 are cited as causes of stagflation.\n2. In the long run, the Phillips curve is vertical at the natural rate of unemployment, according to the expectations view.\n3. Stagflation means high inflation together with a fall in unemployment.\nWhich of the statements given above is/are correct?",
+   "o": [
+    "1 and 2 only",
+    "2 and 3 only",
+    "1 and 3 only",
+    "1, 2 and 3"
+   ],
+   "a": 0,
+   "w": "1 is true: the oil shocks of 1973 and 1979 are the usual examples. 2 is true: the expectations view makes the long-run curve vertical. 3 is false: stagflation means high inflation with weak output and high unemployment."
+  },
+  {
+   "q": "Consider the following statements:\n1. A. W. Phillips's study used British data.\n2. The short-run trade-off is the same as the long-run one, according to the expectations view.\n3. The term stagflation is often traced to Iain Macleod.\nHow many of the statements given above are correct?",
+   "o": [
+    "Only two",
+    "All three",
+    "None",
+    "Only one"
+   ],
+   "a": 0,
+   "w": "1 is true: Phillips used UK data. 2 is false: the expectations view says the long run differs from the short run. 3 is true. Two statements are correct."
+  },
+  {
+   "q": "Consider the following statements:\nStatement-I: Stagflation is hard to fix with demand policy alone.\nStatement-II: Easing demand always lowers inflation when the economy is in stagflation.\nWhich one of the following is correct in respect of the above statements?",
+   "o": [
+    "Both Statement-I and Statement-II are individually true and Statement-II is the correct explanation of Statement-I",
+    "Both Statement-I and Statement-II are individually true but Statement-II is not the correct explanation of Statement-I",
+    "Statement-I is true but Statement-II is false",
+    "Statement-I is false but Statement-II is true"
+   ],
+   "a": 2,
+   "w": "Statement-I is true: tightening deepens unemployment and easing adds to prices. Statement-II is false: easing demand does not lower inflation in stagflation, and it can push prices up."
+  },
+  {
+   "q": "Which one of the following is NOT a cause of stagflation?",
+   "o": [
+    "Phillips's 1958 study of wages and unemployment",
+    "The oil price shock of 1973",
+    "The oil price shock of 1979",
+    "Higher input costs spreading through the economy"
+   ],
+   "a": 0,
+   "w": "The two oil shocks and rising input costs are named causes of stagflation. Phillips's 1958 study is the starting point of the curve, not a cause of stagflation."
+  },
+  {
+   "q": "What is the term for weak output and high unemployment together with rising prices?",
+   "o": [
+    "Deflation",
+    "Disinflation",
+    "Reflation",
+    "Stagflation"
+   ],
+   "a": 3,
+   "w": "Stagflation combines stagnation, meaning weak output and high unemployment, with inflation."
+  },
+  {
+   "q": "What did Friedman and Phelps add to the Phillips curve?",
+   "o": [
+    "Tariffs on imports",
+    "Expectations, with a natural rate of unemployment",
+    "A link to the exchange rate",
+    "A rise in the gold price"
+   ],
+   "a": 1,
+   "w": "Friedman and Phelps argued that expectations matter, and that unemployment returns to a natural rate in the long run."
+  },
+  {
+   "q": "With nominal interest at 7 per cent and inflation at 5 per cent, the real interest rate is roughly:",
+   "o": [
+    "About 12 per cent",
+    "About 5 per cent",
+    "About 2 per cent",
+    "About 7 per cent"
+   ],
+   "a": 2,
+   "w": "The real rate is roughly 7 − 5 = 2 per cent, or 1.9 per cent on an exact basis."
+  },
+  {
+   "q": "If oil is 5 per cent of costs and oil prices rise 20 per cent, roughly how much does inflation rise because of this?",
+   "o": [
+    "0.1 percentage point",
+    "5 percentage points",
+    "20 percentage points",
+    "1 percentage point"
+   ],
+   "a": 3,
+   "w": "The effect is about 0.05 × 20 = 1 percentage point."
+  },
+  {
+   "q": "Which economist's 1960 work applied the Phillips idea to US data?",
+   "o": [
+    "John Maynard Keynes",
+    "Paul Samuelson and Robert Solow",
+    "Milton Friedman",
+    "Iain Macleod"
+   ],
+   "a": 1,
+   "w": "Samuelson and Solow applied the idea to the United States in 1960."
+  }
+ ],
+ "sources": [],
+ "verified": "2026-12-11"
+}

@@ -1,0 +1,182 @@
+{
+ "id": "1-1-0",
+ "title": "MSP, CACP and Procurement",
+ "emoji": "🌾",
+ "cards": [
+  {
+   "tag": "Why this matters",
+   "h": "A price floor for farmers",
+   "b": "<p>The <b>Minimum Support Price (MSP)</b> is the price the Union government announces for notified crops before sowing. It shapes what farmers plant, how much income they earn, and how much food grain the government buys for the public system. It also has a fiscal cost and a trade side.</p><p>For UPSC, MSP links agriculture with food security, rural distress, federal roles, WTO rules and the debate on farm reforms. Expect questions on what MSP is, who recommends it, and why farmers want a legal guarantee.</p><p>Remember one thing first: MSP is a <i>floor</i> for prices, not a promise that every farmer will sell at that price. The next cards explain the difference between an announced price and actual purchase.</p><p>For a farmer, the real question is simple: will the price at harvest cover the cost of growing the crop and leave something for the family? MSP is one answer to that question.</p>"
+  },
+  {
+   "tag": "Core idea",
+   "h": "What MSP is, and what it is not",
+   "b": "<p>The Union government announces MSP for <b>14 kharif crops and 6 rabi crops</b>, as of 2025. The Cabinet Committee on Economic Affairs approves the price on the basis of advice from the Commission for Agricultural Costs and Prices (CACP).</p><p>MSP is a minimum price. It is not a legal right. No farmer can go to court to force the government to buy at MSP, and the government does not buy every crop at that price. Sugarcane is different: its fair and remunerative price (FRP) is set separately and is not an MSP.</p><ul><li>Price floors protect farmers when market prices fall.</li><li>Actual buying happens mainly for wheat and rice, and in some states for pulses and oilseeds.</li></ul><p>Keep two ideas apart in your answers: the announcement of a price, and procurement at that price.</p>"
+  },
+  {
+   "tag": "Key institution",
+   "h": "CACP: the body that recommends prices",
+   "b": "<p>The <b>Commission for Agricultural Costs and Prices (CACP)</b> began in 1965 as the Agricultural Prices Commission. It was renamed CACP in 1985. It is an attached office of the Ministry of Agriculture and Farmers Welfare and gives recommendations, not final decisions.</p><p>Each year, CACP prepares a report on prices for each crop. It looks at several factors:</p><ul><li>the cost of production, using several cost concepts</li><li>demand and supply, and domestic and world prices</li><li>the price of other crops, to keep farmers' choices balanced</li><li>the terms of trade between farm and non-farm goods</li><li>the likely effect on consumers and on the government's finances</li></ul><p>The government can accept or change the recommendation. In practice, it usually sets the MSP close to CACP's advice, but not always exactly.</p>"
+  },
+  {
+   "tag": "Core idea",
+   "h": "A2, A2+FL and C2: three cost concepts",
+   "b": "<p>Cost is at the heart of MSP debates. Three terms are used.</p><ul><li><b>A2</b>: paid-out costs, such as seed, fertiliser, pesticides, hired labour, fuel and irrigation charges.</li><li><b>A2+FL</b>: A2 plus an imputed value for family labour. This is the basis CACP uses for most crops.</li><li><b>C2</b>: the most comprehensive measure. It adds rent paid for leased land and an interest charge on the farmer's own capital, along with the cost of family labour and owned land.</li></ul><p>Because C2 includes items that A2+FL leaves out, a price fixed on A2+FL can look low to farmers who count C2. This gap is why farmers' groups often argue that the MSP is too low.</p><p>Check the exact list of inputs for each concept before you answer a question on them.</p>"
+  },
+  {
+   "tag": "Key idea",
+   "h": "The Swaminathan Commission and C2 plus 50%",
+   "b": "<p>The National Commission on Farmers, chaired by <b>M.S. Swaminathan</b>, submitted its reports between 2004 and 2006. It recommended that MSP be set at least <b>50% above the C2 cost</b> of production.</p><p>Farmers' organisations have made this demand central to their protests. It has not been adopted in full. Governments have raised MSP over the years, and in 2018 the government announced that kharif MSP would be set at 1.5 times the A2+FL cost. That is an A2+FL formula, not the C2 formula.</p><div class=\"box\"><h4>Two formulas, two bases</h4>C2 plus 50% is the Swaminathan formula. 1.5 times A2+FL is the 2018 formula. Do not mix the bases.</div><p>The demand has also been debated on principle. Supporters say the farmer's full cost, including the value of owned land, should be covered. Critics reply that a price set on full cost could be out of line with market prices.</p>"
+  },
+  {
+   "tag": "Debate",
+   "h": "The case for and against a legal guarantee",
+   "b": "<p>Supporters of a legal guarantee say it would give farmers a safety net. A guaranteed price would reduce distress sales, when farmers sell cheap just to pay debts, and would make farm income less risky.</p><p>Critics raise several objections. An open-ended guarantee would cost the government heavily, since it would have to buy any crop that the market does not absorb. It could push farmers towards water-intensive crops, such as paddy in Punjab and Haryana, and away from pulses and oilseeds. It may also make exports harder, because high domestic prices make Indian produce less competitive in world markets.</p><p>WTO rules matter too. Trade-distorting domestic support is limited for developing countries, and India's public stock-holding and MSP support have been disputed at the WTO (as of 2025).</p>"
+  },
+  {
+   "tag": "Core idea",
+   "h": "Procurement: who buys and how",
+   "b": "<p>Procurement is the buying side of MSP. It is the link between the announced price and the farmer's income.</p><ul><li><b>Food Corporation of India (FCI)</b> buys wheat and rice for the central pool, which supplies the public distribution system. State agencies also buy, often at mandis.</li><li><b>NAFED and other cooperatives</b> buy pulses and oilseeds in some years.</li><li><b>PM-AASHA</b>, launched in 2018, covers pulses, oilseeds and copra through three components: a price support scheme, a price deficiency payment scheme, and a pilot for physical procurement.</li></ul><p>A deficiency payment means the government pays farmers the gap between MSP and the market price, instead of buying the crop. This is cheaper for the state, but it reaches fewer farmers in a physical sense.</p>"
+  },
+  {
+   "tag": "Indian angle",
+   "h": "Punjab, Haryana and the wheat-rice cycle",
+   "b": "<p>Procurement is heavily concentrated. Most wheat and paddy bought for the central pool come from a few states, mainly Punjab and Haryana, along with parts of Uttar Pradesh and Madhya Pradesh. Assured buying at MSP has encouraged a paddy-wheat rotation in these areas.</p><p>The result is a trade-off. Farmers in these states gain a stable income, but paddy needs a lot of water, and groundwater has fallen sharply in parts of Punjab and Haryana. Diversifying into pulses, oilseeds or millets is one policy response, but farmers want a guaranteed buyer before they switch.</p><p>Eastern states have had lower procurement, which shows that MSP alone does not guarantee income gains across India. Farmers in such states often sell to traders below the MSP.</p>"
+  },
+  {
+   "tag": "Go deeper",
+   "h": "Working out MSP and procurement payments",
+   "b": "<p>Numbers make MSP clearer. The MSP for common paddy for 2025-26 was <b>Rs 2,369 per quintal</b> (as of 2025; check the latest announcement). One quintal is 100 kg.</p><p>Suppose a farmer sells <b>20 quintals</b> of paddy to a procurement centre at MSP. The payment is 20 × 2,369 = <b>Rs 47,380</b>. If the market price that week was Rs 2,000 per quintal, the same sale would bring Rs 40,000. In this case, the MSP adds Rs 7,380.</p><p>Now the cost side. For illustration only, suppose a crop's A2+FL cost is Rs 1,200 per quintal and its C2 cost is Rs 1,500 per quintal. The Swaminathan formula, C2 plus 50%, gives 1,500 + 750 = <b>Rs 2,250 per quintal</b>. The 2018 formula, 1.5 times A2+FL, gives 1.5 × 1,200 = <b>Rs 1,800 per quintal</b>.</p><p>The gap between Rs 1,800 and Rs 2,250 is the cost of choosing one formula over the other. It shows why the choice of cost base matters so much in debates on MSP.</p><p>Remember that the MSP payment is made on the quantity actually sold at the centre, so a farmer who sells less earns less, even at the same price.</p>"
+  },
+  {
+   "tag": "Recap",
+   "h": "Key points in one place",
+   "b": "<ul><li>MSP is a minimum price announced for 14 kharif and 6 rabi crops (as of 2025). It is not a legal right.</li><li>CACP, set up as the Agricultural Prices Commission in 1965, recommends prices. The Cabinet approves them.</li><li>A2 is paid-out cost, A2+FL adds family labour, and C2 adds rent and interest on owned capital.</li><li>The Swaminathan formula is C2 plus 50%. The 2018 formula is 1.5 times A2+FL.</li><li>FCI buys wheat and rice for the central pool. PM-AASHA covers pulses, oilseeds and copra.</li><li>The debate turns on fiscal cost, crop choice, water use and WTO limits.</li></ul><p>Keep announcement, recommendation and procurement separate in every answer.</p><p>Lastly, the gap between a price announced for the season and the amount a farmer actually receives depends on procurement and on the state's buying capacity.</p>"
+  },
+  {
+   "tag": "Exam lens",
+   "h": "How this shows up in UPSC",
+   "cls": "exam",
+   "b": "<p>UPSC often tests definitions and the cost concepts. A common trap is a statement that makes MSP a legal right, or that gives CACP the final say. Both are false.</p><p>Watch for swapped terms. A2 and C2 differ by rent and interest. The Swaminathan formula is C2 plus 50%, not A2+FL plus 50%. Procurement is mainly for wheat and rice through FCI.</p><p>Typical questions include statement-type items on CACP and cost concepts, and a 150-word answer on the case for a legal MSP guarantee.</p><div class=\"box\"><h4>Answer structure</h4>Define MSP and its limits. Explain the cost formulas. Give the case for and against a legal guarantee, with fiscal and crop-mix points. End with a balanced view: price support plus procurement, diversification and market reform.</div>"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Consider the following statements about the Minimum Support Price (MSP):\n1. MSP is a legal right that farmers can enforce in court.\n2. The Commission for Agricultural Costs and Prices recommends MSP levels to the government.\nWhich of the statements given above is/are correct?",
+   "o": [
+    "1 only",
+    "2 only",
+    "1 and 2 only",
+    "Neither 1 nor 2"
+   ],
+   "a": 1,
+   "w": "1 is false: MSP carries no legal guarantee. 2 is true: CACP gives recommendations, and the government decides. Only 2 is correct."
+  },
+  {
+   "q": "Consider the following statements about cost concepts used for MSP:\n1. A2 covers paid-out costs such as seed, fertiliser and hired labour.\n2. A2+FL adds an imputed value for family labour to A2.\n3. C2 leaves out rent on leased land and interest on owned capital.\nWhich of the statements given above is/are correct?",
+   "o": [
+    "1 and 2 only",
+    "2 and 3 only",
+    "1 and 3 only",
+    "1, 2 and 3"
+   ],
+   "a": 0,
+   "w": "1 is true: A2 is paid-out cost. 2 is true: A2+FL adds family labour. 3 is false: C2 includes rent and interest, so it is the most comprehensive."
+  },
+  {
+   "q": "Consider the following statements about the Swaminathan Commission:\n1. It recommended an MSP at least 50% above the C2 cost.\n2. It was chaired by M.S. Swaminathan.\n3. Its recommendations have been adopted in full and are now a legal guarantee.\nHow many of the statements given above are correct?",
+   "o": [
+    "All three",
+    "None",
+    "Only one",
+    "Only two"
+   ],
+   "a": 3,
+   "w": "1 is true, and 2 is true. 3 is false: the recommendation has not been adopted in full and gives no legal guarantee. Only two are correct."
+  },
+  {
+   "q": "Consider the following statements:\nStatement-I: Procurement of wheat and rice is concentrated in a few northern states.\nStatement-II: Punjab and Haryana grow wheat and paddy on a large scale, and much of the central pool buying comes from them.\nWhich one of the following is correct in respect of the above statements?",
+   "o": [
+    "Statement-I is true but Statement-II is false",
+    "Statement-I is false but Statement-II is true",
+    "Both Statement-I and Statement-II are individually true and Statement-II is the correct explanation of Statement-I",
+    "Both Statement-I and Statement-II are individually true but Statement-II is not the correct explanation of Statement-I"
+   ],
+   "a": 2,
+   "w": "Both are true. Statement-II explains Statement-I, because heavy wheat and paddy output in these states is why procurement is concentrated there."
+  },
+  {
+   "q": "Which one of the following is NOT a component of PM-AASHA?",
+   "o": [
+    "Price support scheme",
+    "Price deficiency payment scheme",
+    "Pilot for physical procurement",
+    "Guaranteed purchase of every crop at C2 plus 50%"
+   ],
+   "a": 3,
+   "w": "The first three are PM-AASHA components. The fourth is not part of the scheme, and the C2 plus 50% formula has not been adopted in full."
+  },
+  {
+   "q": "Which body, set up in 1965 as the Agricultural Prices Commission, recommends MSP levels?",
+   "o": [
+    "NABARD",
+    "CACP",
+    "NITI Aayog",
+    "FCI"
+   ],
+   "a": 1,
+   "w": "CACP, renamed in 1985, recommends MSP. NABARD, NITI Aayog and FCI have other roles."
+  },
+  {
+   "q": "Which agency is the main buyer of wheat and rice for the central pool?",
+   "o": [
+    "NAFED",
+    "Reserve Bank of India",
+    "Cotton Corporation of India",
+    "Food Corporation of India"
+   ],
+   "a": 3,
+   "w": "The Food Corporation of India buys wheat and rice for the central pool. The other options do not run that pool."
+  },
+  {
+   "q": "Which cost concept includes rent on leased land and interest on owned capital?",
+   "o": [
+    "C2",
+    "A2+FL",
+    "A2",
+    "Paid-out costs only"
+   ],
+   "a": 0,
+   "w": "C2 adds rent on leased land and interest on owned capital. A2 and A2+FL leave these out."
+  },
+  {
+   "q": "In which year was PM-AASHA launched?",
+   "o": [
+    "2014",
+    "2016",
+    "2018",
+    "2020"
+   ],
+   "a": 2,
+   "w": "PM-AASHA was launched in 2018, covering pulses, oilseeds and copra."
+  },
+  {
+   "q": "Which cost concept does CACP use as the basis for most crops?",
+   "o": [
+    "A2",
+    "A2+FL",
+    "C2",
+    "C2 plus 50%"
+   ],
+   "a": 1,
+   "w": "CACP uses A2+FL as the basis for most crops. C2 is the more comprehensive measure that farmers often argue for."
+  }
+ ],
+ "sources": [
+  "CACP, Price Policy Reports (current edition)",
+  "Ministry of Agriculture and Farmers Welfare, MSP announcements for 2025-26",
+  "National Commission on Farmers (M.S. Swaminathan), Reports 2004-2006",
+  "PM-AASHA scheme guidelines, 2018"
+ ],
+ "verified": "2026-12-11"
+}

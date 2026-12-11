@@ -1,0 +1,192 @@
+{
+ "id": "2-1-3",
+ "title": "Energy Mix: Coal, Renewables and Nuclear",
+ "emoji": "⚡",
+ "cards": [
+  {
+   "tag": "Why this matters",
+   "h": "Why the energy mix is in the syllabus",
+   "b": "<p>Energy is an input to almost every good and service. Factories, homes, farms and transport all need power or fuel. The mix of sources decides the cost of that power, how safe the supply is and how much carbon India adds to the air.</p><p>For GS-III, energy questions cover coal, renewables, nuclear power, grid problems and climate commitments. Examiners often ask about targets and schemes, but the harder questions ask about trade-offs, such as jobs in coal states against the need to cut emissions.</p><p>Read this topic as a balance. India needs cheap and reliable power now, and it has promised a cleaner mix later. Both goals shape the policy choices. The best answers keep both the energy and the economic argument in view.</p>"
+  },
+  {
+   "tag": "Core idea",
+   "h": "Installed capacity and actual generation",
+   "b": "<p>Two numbers are often confused. <b>Installed capacity</b> is the maximum output a power plant can produce, measured in megawatts (MW) or gigawatts (GW). <b>Electricity generation</b> is the energy actually produced over a period, measured in kilowatt-hours or units.</p><p>A plant with large capacity may still generate little if it runs only for part of the year. Solar plants, for example, produce power only during daylight, and their output varies with cloud cover and season. That is why a country can have a high installed capacity of solar and still depend on coal for most of its electricity.</p><p>Always ask which number a question is about. Capacity shows what can be built. Generation shows what is actually supplied to homes and factories.</p>"
+  },
+  {
+   "tag": "Key idea",
+   "h": "Coal: still the backbone",
+   "b": "<p>Coal is India's largest source of electricity, and a large share of power generation still comes from coal-fired plants. <b>Coal India Limited</b> is the main public sector producer. Coal supply is also linked to railways, because most coal moves by train from mines to power stations.</p><p>The <b>Coal Mines (Special Provisions) Act, 2015</b> allowed private firms to mine coal for their own use, and a later round of commercial auctions allowed sales in the open market. These reforms aimed at more domestic output and less import dependence.</p><p>Coal remains important for reliable base-load power. It also carries the heaviest carbon cost, so the long-term plan is to reduce its share while keeping supply secure. Coal's share of the mix is a result of cost, reliability and the scale of existing plants, not only of policy.</p>"
+  },
+  {
+   "tag": "Key idea",
+   "h": "Renewable targets and the National Solar Mission",
+   "b": "<p>The <b>Jawaharlal Nehru National Solar Mission</b>, launched in 2010, was the first large push for solar power in India. It set targets, supported solar parks and helped bring down the cost of solar modules over the following decade.</p><p>At COP26 in 2021, India announced a target of <b>500 GW of non-fossil capacity by 2030</b>, and a goal of net zero emissions by 2070. These are national commitments, not legal limits, but they guide the planning of new generation and transmission.</p><p>The <b>Electricity Act, 2003</b> supports renewables through renewable purchase obligations (RPOs), which require distribution companies to buy a set share of their power from renewable sources. Targets set the direction, but actual additions depend on land, grid links and the speed of approvals.</p>"
+  },
+  {
+   "tag": "Key idea",
+   "h": "Rooftop solar and the PM Surya Ghar scheme",
+   "b": "<p>Rooftop solar puts generation close to where the power is used. It reduces pressure on long-distance lines and can cut a household's bill. The <b>PM Surya Ghar Muft Bijli Yojana</b>, launched in February 2024, offers subsidies for rooftop solar on homes, with a target of one crore households.</p><p>Large solar plants are often built in solar parks and connected to the national grid through the <b>inter-state transmission system</b> (ISTS). Sending power from a state with good sunshine to a state with high demand needs strong transmission, and that is a common bottleneck.</p><p>Rooftop and utility-scale projects serve different needs. Rooftop solar helps homes and small businesses. Utility-scale projects supply large volumes at a lower cost per unit, but they need land and transmission.</p>"
+  },
+  {
+   "tag": "Key idea",
+   "h": "Capacity factor and variable power",
+   "b": "<p>The <b>capacity factor</b> of a plant is the energy it actually produces over a period, divided by the energy it would produce if it ran at full capacity all the time. A coal plant may run at a capacity factor of 60 to 70 per cent. A solar plant may run at around 20 per cent or a little more, depending on the site.</p><p>Solar and wind are variable. Their output depends on weather and time of day. Grid operators must balance supply and demand every minute, so variable power needs backup from storage, flexible plants or better transmission across regions.</p><p>This is why a plan for renewables is also a plan for storage and grid upgrades. Adding solar capacity without these links can leave power unused or cause supply gaps at night.</p>"
+  },
+  {
+   "tag": "Key idea",
+   "h": "Nuclear power",
+   "b": "<p>Nuclear power is run under the <b>Atomic Energy Act, 1962</b>. The <b>Nuclear Power Corporation of India Limited</b> (NPCIL) operates most of India's nuclear reactors. Nuclear plants provide steady, low-carbon power that runs day and night, which makes them useful for base load.</p><p>Nuclear's share of electricity is small. It is only a few per cent of total generation, so it cannot replace coal alone. Building a reactor takes many years and large capital. The cost and the safety rules make the sector slow to expand.</p><p>The Union Budget 2025-26 announced a nuclear energy mission for small modular reactors (SMRs), as a way to add nuclear capacity in smaller, factory-built units. Its results are a matter for later years. For exam answers, treat nuclear as a steady, low-carbon option with long lead times.</p>"
+  },
+  {
+   "tag": "Key idea",
+   "h": "Green hydrogen",
+   "b": "<p><b>Green hydrogen</b> is hydrogen made by splitting water with electricity from renewable sources. It can store energy and replace fossil fuels in heavy industry, fertiliser and some transport. It is seen as a hard-to-replace fuel for sectors that cannot run on batteries alone.</p><p>The <b>National Green Hydrogen Mission</b> was launched in January 2023 with an outlay of about ₹19,744 crore. It supports production, electrolyser manufacturing and the building of hubs where hydrogen is made and used.</p><p>The cost of green hydrogen is still high compared with fossil-based hydrogen. The mission's role is to bring down that cost through scale, supply chains and demand from industry. Its success depends on falling electrolyser costs and steady demand from heavy industry. Early projects often need support until costs fall, which is why the mission offers incentives.</p>"
+  },
+  {
+   "tag": "Debate",
+   "h": "A just transition for coal states",
+   "b": "<p>Coal mines and power plants employ many people in states such as Jharkhand, Odisha and Chhattisgarh. Their local tax base and local jobs depend on coal. A rapid shift to renewables could leave these areas with fewer jobs and less revenue, unless new industries and skills arrive.</p><p>The idea of a <b>just transition</b> is that workers and regions should share the gains of the shift. This can mean retraining, new industries in old coal districts, and support for people who lose jobs. The aim is to move away from coal without leaving behind the people who depend on it.</p><p>The debate is about pace and fairness. Faster change cuts emissions sooner, but it can strain local economies. Slower change keeps jobs longer, but it adds carbon and leaves the country more exposed to later shocks.</p>"
+  },
+  {
+   "tag": "Indian angle",
+   "h": "Discoms and the UDAY scheme",
+   "b": "<p>Power distribution companies, called <b>discoms</b>, are the link between generators and consumers. Many discoms have run up large losses and debts over the years, because tariffs fell short of costs and some consumers did not pay on time. This weakens the whole power chain, including the payments due to generators.</p><p>The <b>Ujwal DISCOM Assurance Yojana</b> (UDAY), launched in 2015, was a scheme for states to take over part of discom debt and improve operations. It aimed at lower losses, better metering and more reliable supply.</p><p>For exam answers, link discoms to renewables. Renewable generators need timely payment, and weak discoms add risk to new projects. A strong energy transition needs strong distribution companies. Late payments by discoms can also delay the lenders that finance renewable projects.</p>"
+  },
+  {
+   "tag": "Go deeper",
+   "h": "Go deeper: comparing two plants by capacity factor",
+   "b": "<p>This is an illustrative example with assumed numbers. A year has 8,760 hours. Compare two plants, each rated at 1 MW.</p><p><b>Step 1: a solar plant.</b> Assume a capacity factor of 20 per cent. Energy produced in a year is 1 MW times 8,760 hours times 0.20, which is 1,752 MWh, or about 1,750 units of electricity sent to the grid.</p><p><b>Step 2: a coal plant.</b> Assume a capacity factor of 70 per cent. Energy produced is 1 MW times 8,760 hours times 0.70, which is 6,132 MWh. The coal plant delivers about 3.5 times as much energy per year, from the same rated size.</p><p><b>Step 3: what it shows.</b> Rated capacity alone cannot compare plants. A 1 MW solar plant and a 1 MW coal plant look equal on paper, yet the coal plant supplies far more energy over a year. The solar plant may also cost less per unit of energy it produces, but it needs storage or backup for hours without sun.</p><p>Plain lesson: when a question compares sources, check whether it is about capacity or about energy, and whether the capacity factor has been applied.</p>"
+  },
+  {
+   "tag": "Recap",
+   "h": "Recap: the energy chain",
+   "b": "<p>Power in India comes from a mix of coal, renewables, nuclear and other sources. Each has a different role, cost and risk.</p><ul><li><b>Coal:</b> the largest share of electricity, with reforms that opened commercial mining under the Coal Mines (Special Provisions) Act, 2015.</li><li><b>Renewables:</b> 500 GW of non-fossil capacity by 2030 and net zero by 2070, announced at COP26 in 2021.</li><li><b>Solar:</b> the National Solar Mission (2010), and the PM Surya Ghar scheme (2024) for rooftops.</li><li><b>Nuclear:</b> run under the Atomic Energy Act, 1962, with a small share and long build times.</li><li><b>Grid and money:</b> capacity factor, storage, transmission and the health of discoms.</li></ul><p>In any answer, name the source, its role in the mix and the grid or money constraint it faces.</p>"
+  },
+  {
+   "tag": "Exam lens",
+   "cls": "exam",
+   "h": "Exam lens: how to answer",
+   "b": "<p>UPSC asks about energy through targets, trade-offs and reforms. A strong answer names the source, its role, the constraint and one balanced line on the transition.</p><p><b>Sample question (GS-III style):</b> Why is India's energy transition slow even though renewable capacity is growing fast? Points to cover: coal still supplies most power and anchors jobs in coal states. Renewables are variable, so they need storage, transmission and backup. Weak discoms can delay payments and deter investment. Remedies include grid upgrades, rooftop and distributed solar, and a just transition for coal regions.</p><p><b>Answer structure:</b> (1) state the paradox, (2) give two reasons on the supply side and one on the money side, (3) name two remedies, (4) end with a balanced view on pace and fairness.</p><p>Watch for traps: capacity and generation are different numbers. The 500 GW target is for 2030, not 2025. Coal is not a non-fossil source.</p>"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Consider the following statements:\n1. The National Solar Mission was launched in 2010.\n2. India's net zero target is 2050.\nWhich of the statements given above is/are correct?",
+   "o": [
+    "1 only",
+    "2 only",
+    "1 and 2 only",
+    "Neither 1 nor 2"
+   ],
+   "a": 0,
+   "w": "1 is true: the Jawaharlal Nehru National Solar Mission began in 2010. 2 is false: the net zero target announced at COP26 is 2070."
+  },
+  {
+   "q": "Which target was announced at COP26 for non-fossil capacity?",
+   "o": [
+    "100 GW by 2025",
+    "1,000 GW by 2040",
+    "500 GW by 2030",
+    "50 GW by 2030"
+   ],
+   "a": 2,
+   "w": "India announced 500 GW of non-fossil capacity by 2030 at COP26."
+  },
+  {
+   "q": "Consider the following statements:\n1. The National Green Hydrogen Mission was launched in 2010.\n2. The PM Surya Ghar Muft Bijli Yojana aims at rooftop solar for households.\nWhich of the statements given above is/are correct?",
+   "o": [
+    "1 only",
+    "1 and 2 only",
+    "2 only",
+    "Neither 1 nor 2"
+   ],
+   "a": 2,
+   "w": "1 is false: the green hydrogen mission was launched in January 2023. 2 is true: the scheme supports rooftop solar for homes."
+  },
+  {
+   "q": "Which company operates most of India's nuclear reactors?",
+   "o": [
+    "Nuclear Power Corporation of India Limited",
+    "Coal India Limited",
+    "Solar Energy Corporation of India",
+    "NTPC"
+   ],
+   "a": 0,
+   "w": "The Nuclear Power Corporation of India Limited, NPCIL, operates most nuclear reactors."
+  },
+  {
+   "q": "Consider the following statements:\n1. Installed capacity and electricity generation mean the same thing.\n2. Solar and wind output depends on weather and time of day.\n3. The Atomic Energy Act, 1962 governs nuclear energy in India.\nHow many of the statements given above are correct?",
+   "o": [
+    "Only one",
+    "Only two",
+    "All three",
+    "None"
+   ],
+   "a": 1,
+   "w": "1 is false: capacity is the maximum output, generation is the energy produced. 2 is true: solar and wind are variable. 3 is true: the Atomic Energy Act, 1962 governs nuclear energy. Two are correct."
+  },
+  {
+   "q": "Which one of the following is NOT a non-fossil source of electricity?",
+   "o": [
+    "Coal",
+    "Solar",
+    "Wind",
+    "Nuclear"
+   ],
+   "a": 0,
+   "w": "Coal is a fossil fuel. Solar, wind and nuclear are non-fossil or low-carbon sources."
+  },
+  {
+   "q": "Statement-I: Coal remains the largest source of India's electricity even as renewables grow.\nStatement-II: Renewable power is cheaper to build in every state, so coal is no longer needed.\nWhich one of the following is correct in respect of the above statements?",
+   "o": [
+    "Both Statement-I and Statement-II are individually true and Statement-II is the correct explanation of Statement-I",
+    "Both Statement-I and Statement-II are individually true but Statement-II is not the correct explanation of Statement-I",
+    "Statement-I is false but Statement-II is true",
+    "Statement-I is true but Statement-II is false"
+   ],
+   "a": 3,
+   "w": "Statement-I is true: coal still supplies most power. Statement-II is false: renewables are variable, and their cost and value depend on storage and transmission."
+  },
+  {
+   "q": "In which year was the PM Surya Ghar Muft Bijli Yojana launched?",
+   "o": [
+    "2010",
+    "2024",
+    "2019",
+    "2021"
+   ],
+   "a": 1,
+   "w": "The PM Surya Ghar Muft Bijli Yojana was launched in February 2024."
+  },
+  {
+   "q": "Which mission was launched in January 2023 to promote green hydrogen?",
+   "o": [
+    "National Solar Mission",
+    "National Electric Mobility Mission",
+    "National Coal Gasification Mission",
+    "National Green Hydrogen Mission"
+   ],
+   "a": 3,
+   "w": "The National Green Hydrogen Mission was launched in January 2023."
+  },
+  {
+   "q": "What is the capacity factor of a power plant?",
+   "o": [
+    "The price paid per unit of power",
+    "Energy actually produced over a period, as a share of the energy it would produce at full capacity",
+    "The share of power the plant uses itself",
+    "The number of hours the plant is shut"
+   ],
+   "a": 1,
+   "w": "The capacity factor compares actual output with the output at full capacity over the same period."
+  }
+ ],
+ "sources": [
+  "Ministry of Power, Electricity Act, 2003 and related rules",
+  "Ministry of New and Renewable Energy, National Solar Mission and PM Surya Ghar scheme",
+  "UNFCCC, COP26 outcomes (2021), India's national statements",
+  "Union Budget 2025-26 speech, nuclear energy announcements"
+ ],
+ "verified": "2026-12-11"
+}

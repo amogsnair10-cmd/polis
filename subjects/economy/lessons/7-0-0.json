@@ -1,0 +1,186 @@
+{
+ "id": "7-0-0",
+ "title": "Poverty Estimation: Lakdawala to Rangarajan",
+ "emoji": "📏",
+ "cards": [
+  {
+   "tag": "Why this matters",
+   "h": "Counting the poor",
+   "b": "<p>Poverty numbers shape welfare schemes, budgets and political debate. But there is no single poverty line. Each committee has chosen a different way to decide who is poor, and the answer changes with the method. A student who knows the sequence of committees can explain why the numbers differ.</p><p>UPSC asks about the committees and their methods, the meaning of a poverty line and a headcount ratio, and the newer multidimensional measures. Learn the sequence first: calorie norms, then consumption spending, then a new basket, then a higher line.</p><p>Economists and journalists often quote different poverty figures for the same year, and most of the difference comes from the line, not from the people. Knowing the method lets you explain the gap.</p>"
+  },
+  {
+   "tag": "Core idea",
+   "h": "Calorie norms: Dandekar and Rath",
+   "b": "<p>The earliest official measures of poverty used <b>calorie norms</b>. The idea was simple: a person needs a certain amount of food energy to work. Dandekar and Rath, in a study published in 1971, set a daily norm of roughly 2,250 calories a person in rural areas and about 2,100 in urban areas. Later planning papers used a slightly higher rural norm of about 2,400 calories.</p><p>A person who could not buy enough food to reach the norm was counted as poor. The method is easy to explain but has a weakness. It assumes food is the only need, and it treats a fixed calorie target as the same at every income.</p><p>The approach is simple to explain, which is why it dominated for decades. Its limit is that two people with the same calorie intake can have very different needs.</p>"
+  },
+  {
+   "tag": "Core idea",
+   "h": "Lakdawala: consumption spending",
+   "b": "<p>In 1993 the <b>Lakdawala Committee</b> moved India's measure away from the calorie norm alone. It used <b>per capita consumption expenditure</b>, meaning what people actually spent, to decide who was poor. Poverty lines were set state by state, so that the cost of living in each state was reflected.</p><p>This was a more realistic way to measure poverty, because it looked at spending on all goods and services, not only food. It also allowed for price differences across states. Its weakness was that the lines were still anchored to an old consumption basket, which became out of date as spending habits changed.</p><p>The shift marked a move from what people need to what they actually spend. That was an important change in method.</p>"
+  },
+  {
+   "tag": "Key figures",
+   "h": "Tendulkar: a new basket of needs",
+   "b": "<p>The <b>Tendulkar Expert Group</b>, reporting in 2009, dropped the calorie norm as the basis for poverty lines. Instead it used a basket of goods and services, including health, education and clothing, priced for rural and urban areas separately. It also used a mixed reference period for the consumption data.</p><p>Using this line, the headcount ratio fell from about 37 per cent in 2004-05 to about 30 per cent in 2009-10. The method was more closely tied to actual spending, but it still set the line low, and critics said it did not match the cost of a decent life.</p><p>The choice of basket is a value judgement. Including health and education costs makes the line higher in real terms, which is a point critics still debate.</p>"
+  },
+  {
+   "tag": "Key figures",
+   "h": "Rangarajan: a higher line",
+   "b": "<p>The <b>Rangarajan Committee</b>, reporting in 2014, set a higher poverty line. For 2011-12 it put the rural line at about Rs 32 per person per day, or around Rs 972 a month, and the urban line at about Rs 47 per day, or around Rs 1,407 a month. These are in prices of that year.</p><p>Using this line, the poverty ratio for 2011-12 came to about 29.5 per cent. The Tendulkar line for the same year gave a figure of about 22 per cent. The gap between the two shows how much the choice of line matters. A higher line counts more people as poor.</p><p>The committee's figures were used widely in policy debate, and they showed that the same survey data can produce very different poverty counts depending on the line.</p>"
+  },
+  {
+   "tag": "Core idea",
+   "h": "Headcount ratio and the poverty line",
+   "b": "<p>Three terms recur in every poverty debate.</p><ul><li><b>Poverty line:</b> the amount of spending needed per person to meet basic needs, set in rupees.</li><li><b>Headcount ratio:</b> the share of the population whose spending falls below the poverty line.</li><li><b>Poverty gap:</b> how far, on average, the poor are below the line, showing how deep poverty is.</li></ul><p>The headcount ratio is the figure most often quoted. It tells you how many people are poor, but not how poor they are. The poverty gap adds the depth. Two countries can have the same headcount but very different gaps.</p><p>A headcount ratio rises when more people fall below the line, even if the poorest have not become poorer. It is a count, not a measure of depth.</p>"
+  },
+  {
+   "tag": "Core idea",
+   "h": "Global lines and multidimensional poverty",
+   "b": "<p>Poverty is also measured across countries. The World Bank sets an international extreme poverty line in dollars, adjusted for purchasing power. The line has been revised several times, most recently in 2025. Countries use it to compare, but national lines remain the basis for Indian policy.</p><p>Income alone misses some things. The <b>National Multidimensional Poverty Index</b>, prepared by NITI Aayog, looks at health, education and living standards. Living standards include cooking fuel, sanitation, drinking water, electricity, housing, assets and bank accounts. A household is poor if it is deprived in a set share of these indicators.</p><p>The global line is useful for comparing countries, but it is not a substitute for the national line used in Indian policy. Its level depends on the purchasing power of the currencies used.</p>"
+  },
+  {
+   "tag": "Debate",
+   "h": "Which line is right?",
+   "b": "<p>There is no neutral answer, and the debate is about values as much as data.</p><div class='box'><h4>The case for low lines</h4>A low line targets the most urgent need, so limited welfare money reaches the poorest. Overstated poverty can distort policy choices.</div><div class='box'><h4>The case for higher lines</h4>A low line hides real hardship, especially for health, schooling and housing costs. Calorie norms ignore spending on non-food needs that rising incomes bring.</div><p>Most analysts now accept that the line should track actual spending. The live questions are which spending to include and how survey data are compared over time.</p><p>Each side claims to represent the real experience of poor households. The disagreement is over method, data and values together, which is why the debate persists.</p>"
+  },
+  {
+   "tag": "Indian angle",
+   "h": "What the latest surveys show",
+   "b": "<p>India has returned to household consumption surveys in recent years, after a gap. Government statements and some researchers argued that poverty fell sharply in the 2010s and early 2020s. Other analysts questioned whether surveys from different years can be compared, because questions and sample designs changed.</p><p>The multidimensional index showed a large fall in deprivation between 2013-14 and 2022-23, with tens of crores of people moving out of multidimensional poverty. As of 2025, students should treat each figure as a claim to be checked against the survey method, not as a settled number.</p><p>Students should be ready to explain the links between the spending data, the line and the headcount. That chain runs through every answer on this topic.</p><p>Check the figures against the source before quoting them.</p>"
+  },
+  {
+   "tag": "Go deeper",
+   "h": "A worked example: the poverty line and the headcount ratio",
+   "b": "<p>Take an illustrative household and sample, not real data. The rural poverty line is Rs 32.4 per person per day, which is about Rs 972 a month.</p><ul><li><b>Step 1: convert the line to a monthly figure.</b> Rs 32.4 a day times 30 days is about Rs 972 a month, the figure used above.</li><li><b>Step 2: find per-capita spending for a household.</b> A family of four spends Rs 3,600 a month in total. Per-capita spending is 3,600 / 4 = Rs 900.</li><li><b>Step 3: compare.</b> Rs 900 is below Rs 972, so every member of this family counts as poor.</li></ul><p>Now the headcount ratio. Suppose a sample of 1,000 rural people is surveyed. If 300 of them have per-capita spending below the line, the headcount ratio is 300 / 1,000 = <b>30 per cent</b>.</p><p>Notice what happens when the line rises. Suppose the line moves up by Rs 100 a month to Rs 1,072. Our family at Rs 900 is still poor, and more people may now fall below the new line. The headcount ratio rises even though spending has not changed. This is why the choice of line can change the story.</p><p>The poverty gap also matters. If the family's spending is Rs 900 against a line of Rs 972, the shortfall is Rs 72 per person per month. Summing such shortfalls across the poor, and dividing by the population, gives an idea of how deep poverty runs.</p>"
+  },
+  {
+   "tag": "Recap",
+   "h": "Recap: the key points",
+   "b": "<ul><li>Dandekar and Rath (1971) used calorie norms to define poverty.</li><li>The Lakdawala Committee (1993) moved to per-capita consumption spending with state-level lines.</li><li>The Tendulkar Expert Group (2009) dropped the calorie norm and used a new basket.</li><li>The Rangarajan Committee (2014) set a higher line, giving about 29.5 per cent poverty for 2011-12.</li><li>The headcount ratio is the share below the line. The poverty gap shows depth.</li><li>NITI Aayog's multidimensional index adds health, education and living standards.</li></ul><p>Keep the sequence in mind: calorie norms, then spending, then a new basket, then a higher line, and finally a multidimensional view that goes beyond money. Each step answered a criticism of the one before. Remember that dates and committee names are often tested directly.</p>"
+  },
+  {
+   "tag": "Exam lens",
+   "h": "Exam lens: how to answer",
+   "cls": "exam",
+   "b": "<p><b>Typical questions (practice only).</b> 'Trace the evolution of the poverty line in India and discuss its limitations.' 'Why did the Tendulkar and Rangarajan lines produce different poverty estimates?' 'What is multidimensional poverty? Explain its significance.'</p><p><b>Answer structure.</b></p><ol><li>Start with the calorie norm of Dandekar and Rath (1971) and its weakness.</li><li>Move through Lakdawala (1993), Tendulkar (2009) and Rangarajan (2014), giving one line on each method.</li><li>Define the headcount ratio and the poverty gap.</li><li>Add the multidimensional index and its three dimensions.</li><li>Close with a balanced view: the line matters, and the survey method must be compared carefully.</li></ol><p>Exact years and the names of the committees earn most of the marks here.</p><p>Use one number from the 2011-12 comparison, such as 29.5 per cent against about 22 per cent, to show that the choice of line matters.</p>"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Consider the following statements:\n1. The Rangarajan Committee set a higher poverty line than the Tendulkar line for 2011-12.\n2. The Lakdawala Committee used a calorie norm as its only measure of poverty.\nWhich of the statements given above is/are correct?",
+   "o": [
+    "2 only",
+    "1 only",
+    "1 and 2 only",
+    "Neither 1 nor 2"
+   ],
+   "a": 1,
+   "w": "1 is true: the Rangarajan line was higher and gave a higher ratio. 2 is false: Lakdawala moved to consumption spending, not calories alone."
+  },
+  {
+   "q": "Consider the following statements:\n1. The Tendulkar Expert Group dropped the calorie norm as the sole basis for poverty lines.\n2. The National Multidimensional Poverty Index uses only income data.\n3. The Dandekar and Rath estimates were based on calorie norms.\nWhich of the statements given above is/are correct?",
+   "o": [
+    "1 and 2 only",
+    "2 and 3 only",
+    "1 and 3 only",
+    "1, 2 and 3"
+   ],
+   "a": 2,
+   "w": "1 is true: Tendulkar used a basket, not calories alone. 2 is false: the index uses health, education and living standards. 3 is true: Dandekar and Rath used calorie norms."
+  },
+  {
+   "q": "Consider the following statements:\n1. The headcount ratio is the share of the population below the poverty line.\n2. Calorie-based norms reflect spending on non-food needs.\n3. The World Bank's extreme poverty line is used to compare poverty across countries.\nHow many of the statements given above are correct?",
+   "o": [
+    "Only one",
+    "All three",
+    "None",
+    "Only two"
+   ],
+   "a": 3,
+   "w": "1 is true: the headcount ratio definition. 2 is false: calorie norms focus on food energy. 3 is true: the global line is a comparison tool. Two are correct."
+  },
+  {
+   "q": "Consider the following statements:\nStatement-I: Poverty lines in India are periodically revised.\nStatement-II: Changes in consumption patterns and prices make earlier poverty lines outdated.\nWhich one of the following is correct in respect of the above statements?",
+   "o": [
+    "Both Statement-I and Statement-II are individually true and Statement-II is the correct explanation of Statement-I",
+    "Both Statement-I and Statement-II are individually true but Statement-II is not the correct explanation of Statement-I",
+    "Statement-I is true but Statement-II is false",
+    "Statement-I is false but Statement-II is true"
+   ],
+   "a": 0,
+   "w": "Both are true. Statement-II explains Statement-I: as spending changes, the line is revised to stay meaningful."
+  },
+  {
+   "q": "Which one of the following is NOT a dimension of the NITI Aayog's multidimensional poverty index?",
+   "o": [
+    "Health",
+    "Education",
+    "Living standards",
+    "Income of the head of household"
+   ],
+   "a": 3,
+   "w": "The index uses health, education and living standards. It does not use household income as a dimension."
+  },
+  {
+   "q": "Which committee moved India's poverty measurement to consumption spending, with state-level lines, in 1993?",
+   "o": [
+    "Lakdawala Committee",
+    "Tendulkar Committee",
+    "Rangarajan Committee",
+    "Dandekar and Rath"
+   ],
+   "a": 0,
+   "w": "The Lakdawala Committee (1993) moved to per-capita consumption spending with state-level poverty lines."
+  },
+  {
+   "q": "Which committee dropped the calorie norm as the sole basis for poverty lines in 2009?",
+   "o": [
+    "Lakdawala Committee",
+    "Rangarajan Committee",
+    "Tendulkar Expert Group",
+    "Dandekar and Rath"
+   ],
+   "a": 2,
+   "w": "The Tendulkar Expert Group reported in 2009 and used a basket of goods and services instead of calories alone."
+  },
+  {
+   "q": "What is the headcount ratio?",
+   "o": [
+    "Ratio of exports to imports",
+    "Share of population below the poverty line",
+    "Share of women in the workforce",
+    "Share of income of the top 10 per cent"
+   ],
+   "a": 1,
+   "w": "The headcount ratio is the share of the population whose spending falls below the poverty line."
+  },
+  {
+   "q": "Which three broad dimensions does the NITI Aayog multidimensional poverty index use?",
+   "o": [
+    "Health, education and living standards",
+    "Income, savings and debt",
+    "Health, income and employment",
+    "Education, housing and taxes"
+   ],
+   "a": 0,
+   "w": "The index uses health, education and living standards as its three dimensions."
+  },
+  {
+   "q": "Roughly what poverty ratio did the Rangarajan Committee estimate for 2011-12?",
+   "o": [
+    "About 5 per cent",
+    "About 22 per cent",
+    "About 30 per cent",
+    "About 50 per cent"
+   ],
+   "a": 2,
+   "w": "The Rangarajan Committee estimated a poverty ratio of about 29.5 per cent for 2011-12."
+  }
+ ],
+ "sources": [
+  "Dandekar, V.M. and Rath, N. Poverty in India (1971)",
+  "Rangarajan Committee report on poverty lines (2014)",
+  "NITI Aayog, National Multidimensional Poverty Index (latest)"
+ ],
+ "verified": "2026-12-11"
+}

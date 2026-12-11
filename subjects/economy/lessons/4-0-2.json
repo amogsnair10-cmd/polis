@@ -1,0 +1,187 @@
+{
+ "id": "4-0-2",
+ "title": "CPI, WPI and the New Base Year Series",
+ "emoji": "📊",
+ "cards": [
+  {
+   "tag": "Why this matters",
+   "h": "Why the choice of index matters",
+   "b": "<p>The RBI sets its inflation target on the Consumer Price Index. Governments use the Wholesale Price Index to track price trends in industry and trade. Wage contracts, pensions and some public policy numbers also link to these indices. An index that is out of date can therefore mislead policy and debate.</p>\n<p>Indices are rebased from time to time. A new base year changes the basket of goods, the weights and the levels. This can make old and new numbers look very different, even when the underlying change in prices is similar.</p>\n<p>This lesson explains how the main indices are built, why they differ, why base years change, and what is being updated in India. Read each index with its base year and coverage in mind.</p>\n<p>In exams, the most common traps are the base year, the coverage (for example, services) and whether a question asks for a level or a rate of change.</p>"
+  },
+  {
+   "tag": "Core idea",
+   "h": "What an index number is",
+   "b": "<p>An index number compares prices in a given period with prices in a base period. The base period is set to 100. An index of 112 means prices are 12 per cent above the base period. An index of 95 means prices are 5 per cent below it.</p>\n<p>An index measures change, not the level of prices in rupees. A basket of goods is priced each period, and the total cost is compared with the base. The weight of each item shows its share of spending in the basket.</p>\n<p>Weights matter a great deal. If food has a large weight, a rise in food prices moves the index much more than the same rise in a small item. A good index reflects how households actually spend.</p>"
+  },
+  {
+   "tag": "Key idea",
+   "h": "CPI: what it measures",
+   "b": "<p>The Consumer Price Index (CPI) measures the retail prices that households pay for a fixed basket of goods and services. It is the index that reflects what consumers face in shops, clinics and schools.</p>\n<p>There are several CPI series. The combined CPI covers both rural and urban households. Other series cover rural and urban areas separately, and there is a CPI for industrial workers. The combined CPI with base year 2012 is the series the RBI uses for its inflation target, as of 2025.</p>\n<p>Food and beverages have a large share of the CPI basket, close to half in the 2012 series. This is why food prices dominate many headline inflation readings in India.</p>"
+  },
+  {
+   "tag": "Key idea",
+   "h": "WPI: what it measures",
+   "b": "<p>The Wholesale Price Index (WPI) tracks prices at the wholesale level. It covers primary articles such as farm and mining products, fuel and power, and manufactured products. It does not include services, which are a large part of household spending.</p>\n<p>The WPI base year was moved to 2011-12 in 2017. Governments and analysts use the WPI for trends in industry, trade and input costs. It is a useful signal for how producers' costs are changing, even when consumer prices move more slowly.</p>\n<p>Because the WPI is built on wholesale prices, many goods appear at an earlier stage of the supply chain. A rise in metal prices can show up in the WPI before it reaches shop prices, or it may never fully pass through to the CPI.</p>"
+  },
+  {
+   "tag": "How it works",
+   "h": "Why WPI and CPI can move differently",
+   "b": "<p>WPI and CPI can move in different directions in the same month. This is normal, and it reflects differences in coverage and weights.</p>\n<ul><li><b>Coverage:</b> WPI excludes services. CPI includes services such as health, education and rent.</li><li><b>Stage:</b> WPI measures wholesale prices, many of them intermediate goods. CPI measures the final prices paid by households.</li><li><b>Weights:</b> the two indices give different importance to food, fuel and manufactured goods.</li></ul>\n<p>A sharp fall in wholesale commodity prices can pull WPI down while retail prices, driven by services and food, keep rising. The reverse can also happen. Good analysis reads both indices and asks which one matches the question.</p>"
+  },
+  {
+   "tag": "Key idea",
+   "h": "Why base years change",
+   "b": "<p>Consumption patterns change over time. A basket priced in one base year may miss new products, such as digital services, and may give too much weight to goods that households now buy less often. Over time, the index becomes less accurate as a guide to the cost of living.</p>\n<p>To fix this, statisticians update the base year. They run new household surveys, choose a new basket and set new weights. The new series is then linked to the old one, so that the long-run trend can still be followed.</p>\n<p>Base years are updated periodically, typically after many years. A change in base year is a technical update, but it can be politically sensitive when the numbers move the headline. This is why the method, the basket and the linking must be published openly.</p>"
+  },
+  {
+   "tag": "How it works",
+   "h": "How rebasing works",
+   "b": "<p>Rebasing shifts an index to a new base year. The rule is simple. For each period, divide the old index by the old index value in the new base year, then multiply by 100.</p>\n<p>Example. An index is 250 under the old base. In the new base year, the old index had a value of 120. The rebased value is 250 ÷ 120 × 100 = about 208. The new level looks lower, but the path of prices is the same.</p>\n<p>The key point is that rebasing changes the level, not the rate of change between two periods. The inflation rate between two years is the same before and after rebasing. A student who says rebasing changes inflation has made a basic error.</p>"
+  },
+  {
+   "tag": "Debate",
+   "h": "A new series: better or confusing?",
+   "b": "<p>Supporters of a new series argue that updated baskets capture online shopping, services and modern consumption. A newer basket gives a truer reading of what households pay. It also reflects the real weight of items that have become more important since the old base year.</p>\n<p>Critics say frequent changes can break long-run comparisons and reduce public trust. If the switch changes the headline by a large amount, people may doubt the numbers, especially when they are used for policy and wage negotiations.</p>\n<p>Most experts agree that the answer lies in transparency. Methods should be published clearly, the linking between old and new series should be shown, and the old and new numbers should overlap for a period so that users can compare them.</p>"
+  },
+  {
+   "tag": "Compare",
+   "h": "CPI and WPI at a glance",
+   "b": "<div class=\"box\"><h4>Two indices, two jobs</h4><ul><li><b>CPI:</b> retail prices, household basket, includes services. The RBI's target is set on the combined CPI.</li><li><b>WPI:</b> wholesale prices, excludes services. Used to track industry, trade and input costs.</li></ul></div>\n<p>Both indices use a base year and weights. Both are published by the government statistics ministry. Neither is a measure of output or income, so a question that asks about output should not be answered with either index.</p>\n<p>When an exam question mentions inflation for households or the RBI's target, the answer is usually CPI. When it mentions producer or wholesale prices, the answer is usually WPI.</p>\n<p>A quick test: ask who pays the price. If the buyer is a household, the index is probably CPI. If the buyer is a firm or a trader, the index is probably WPI.</p>"
+  },
+  {
+   "tag": "Indian angle",
+   "h": "The new base year series",
+   "b": "<p>The Ministry of Statistics and Programme Implementation (MoSPI) has been preparing a new CPI series with 2024 as the base year. It is expected to have an updated basket and revised weights, to reflect current household spending.</p>\n<p>As of 2025, the combined CPI with base 2012 remains the series used for the RBI's inflation target. The timing of the switch, and the way the old and new series are linked, have been under discussion. There has also been discussion of replacing the WPI with a producer price index over time.</p>\n<p>Because these decisions are in progress, check MoSPI's latest release and the RBI's latest policy statement before quoting a current base year or series in an answer.</p>"
+  },
+  {
+   "tag": "Go deeper",
+   "h": "Go deeper: worked rebasing and weight examples",
+   "b": "<p>Two worked examples show how the index behaves. Both are hypothetical.</p>\n<p><b>Example A, rebasing a series:</b> a basket costs ₹500 in 2012, so its index is 100 in 2012. In 2024 the same basket costs ₹840, so its 2012-based index is 168. Now rebase to 2024 = 100. For 2025, the old index is 176.4. The new index is 176.4 ÷ 168 × 100 = 105. The inflation rate from 2024 to 2025 is 105 − 100 = 5 per cent. On the old base it is (176.4 − 168) ÷ 168 = 5 per cent too.</p>\n<p><b>Example B, the effect of weights:</b> an item has a weight of 20 per cent in the basket. Its price rises by 10 per cent. Its contribution to the index is 0.20 × 10 = 2 per cent. The headline index rises by about 2 per cent from this item alone. If the same item had a weight of 5 per cent, the rise would be only 0.5 per cent.</p>\n<p><b>Example C, a rebased level:</b> an index is 250 under the old base and 120 in the new base year. Rebased, it is 250 ÷ 120 × 100 = about 208.</p>\n<p>The lesson from these examples is that the level depends on the base year, the rate depends on the change, and the effect of any item depends on its weight. Always check which of the three you are being asked about.</p>"
+  },
+  {
+   "tag": "Recap",
+   "h": "Recap",
+   "b": "<ul><li>An index compares prices with a base period set to 100.</li><li>CPI covers retail prices and includes services. The RBI's target uses the combined CPI with base 2012.</li><li>WPI covers wholesale prices and excludes services. Base year 2011-12.</li><li>Rebasing changes the level, not the rate of inflation between two periods.</li><li>Weights decide how much each item moves the index.</li><li>A new CPI series with base 2024 is being prepared. Check the latest status.</li></ul>\n<p>When you read an index figure, ask three questions: which index, which base year, and is the number a level or a rate? Most wrong options in this topic fail one of these three checks.</p>\n<p>Keep the two indices apart in your notes. CPI is the household index and the RBI's target. WPI is the wholesale index and excludes services. Mixing them up is the most common error in answers.</p>"
+  },
+  {
+   "tag": "Exam lens",
+   "h": "Exam lens: answer structure",
+   "b": "<p>A common question asks you to distinguish between CPI and WPI, or to discuss the need for revising the base year. Use a clear structure: define the indices, compare coverage and use, explain why base years change, and end with a way forward.</p>\n<ul><li><b>Define:</b> CPI measures retail prices for households. WPI measures wholesale prices.</li><li><b>Compare:</b> CPI includes services and drives the RBI's target. WPI excludes services and tracks industry.</li><li><b>Why revise:</b> baskets, weights and spending patterns change over time.</li><li><b>Risks:</b> broken comparisons and lower public trust, if the change is not explained.</li><li><b>Way forward:</b> open methods, linking the series and an overlap period.</li></ul>\n<p>In statement questions, check the coverage first. If services are in the statement, it is likely about CPI. Then check the base year and the difference between a level and a rate.</p>",
+   "cls": "exam"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Consider the following statements:\n1. The combined CPI with base year 2012 is the series used for the RBI's inflation target, as of 2025.\n2. WPI includes services such as health and education.\nWhich of the statements given above is/are correct?",
+   "o": [
+    "2 only",
+    "1 only",
+    "1 and 2 only",
+    "Neither 1 nor 2"
+   ],
+   "a": 1,
+   "w": "1 is true: the combined CPI with base 2012 is used for the target. 2 is false: WPI excludes services."
+  },
+  {
+   "q": "Consider the following statements:\n1. WPI tracks wholesale prices and excludes services.\n2. CPI measures prices faced by households for a fixed basket.\n3. Rebasing an index changes the rate of inflation measured for the same period.\nWhich of the statements given above is/are correct?",
+   "o": [
+    "1 and 2 only",
+    "2 and 3 only",
+    "1 and 3 only",
+    "1, 2 and 3"
+   ],
+   "a": 0,
+   "w": "1 is true: WPI covers wholesale prices and excludes services. 2 is true: CPI covers a fixed household basket. 3 is false: rebasing changes the level, not the rate of change."
+  },
+  {
+   "q": "Consider the following statements:\n1. An index of 112 means prices are 12 per cent above the base period.\n2. Index numbers measure price levels in absolute rupees.\n3. Food and beverages carry a large share in the CPI basket.\nHow many of the statements given above are correct?",
+   "o": [
+    "All three",
+    "None",
+    "Only one",
+    "Only two"
+   ],
+   "a": 3,
+   "w": "1 is true: an index of 112 is 12 per cent above the base of 100. 2 is false: index numbers measure change, not rupee levels. 3 is true. Two statements are correct."
+  },
+  {
+   "q": "Consider the following statements:\nStatement-I: CPI and WPI can move in different directions in the same month.\nStatement-II: WPI and CPI have different coverage and weights, so they reflect different price pictures.\nWhich one of the following is correct in respect of the above statements?",
+   "o": [
+    "Both Statement-I and Statement-II are individually true and Statement-II is the correct explanation of Statement-I",
+    "Both Statement-I and Statement-II are individually true but Statement-II is not the correct explanation of Statement-I",
+    "Statement-I is true but Statement-II is false",
+    "Statement-I is false but Statement-II is true"
+   ],
+   "a": 0,
+   "w": "Both are true. Statement-II explains Statement-I: different coverage and weights let the two indices move apart."
+  },
+  {
+   "q": "Which one of the following is NOT a price index?",
+   "o": [
+    "CPI",
+    "WPI",
+    "IIP",
+    "CPI for industrial workers"
+   ],
+   "a": 2,
+   "w": "CPI, WPI and the CPI for industrial workers are price indices. IIP, the index of industrial production, is not a price index and is not covered here."
+  },
+  {
+   "q": "What is the base value of an index number in its base year?",
+   "o": [
+    "0",
+    "10",
+    "1000",
+    "100"
+   ],
+   "a": 3,
+   "w": "The base period is set to 100."
+  },
+  {
+   "q": "What is the fundamental reason for changing a base year?",
+   "o": [
+    "Consumption patterns change over time",
+    "The RBI prefers a lower index",
+    "Prices never change",
+    "Products stop being sold"
+   ],
+   "a": 0,
+   "w": "Consumption patterns change, so a basket becomes less accurate over time and needs updating."
+  },
+  {
+   "q": "An index was 250 with base 2012 and 120 in the new base year. After rebasing, the old value of 250 becomes approximately:",
+   "o": [
+    "120",
+    "300",
+    "208",
+    "250"
+   ],
+   "a": 2,
+   "w": "250 ÷ 120 × 100 = about 208."
+  },
+  {
+   "q": "An item has a 20 per cent weight in the basket and its price rises 10 per cent. Roughly how much does the index rise because of this item?",
+   "o": [
+    "1 per cent",
+    "2 per cent",
+    "10 per cent",
+    "20 per cent"
+   ],
+   "a": 1,
+   "w": "The contribution is 0.20 × 10 = 2 per cent."
+  },
+  {
+   "q": "How is the rate of inflation between two years calculated from an index?",
+   "o": [
+    "The average of index values",
+    "The difference in base years",
+    "The sum of the two index values",
+    "The change in index values, as a share of the earlier index"
+   ],
+   "a": 3,
+   "w": "The inflation rate is the change in the index divided by the earlier index value."
+  }
+ ],
+ "sources": [],
+ "verified": "2026-12-11"
+}

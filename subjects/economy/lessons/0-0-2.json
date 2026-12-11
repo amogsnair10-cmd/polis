@@ -1,0 +1,182 @@
+{
+ "id": "0-0-2",
+ "title": "HDI, MPI and Other Development Indices",
+ "emoji": "📐",
+ "cards": [
+  {
+   "tag": "Why this matters",
+   "h": "Why indices exist",
+   "b": "<p>Governments, researchers and journalists want to compare countries and track progress with one number. A single index is easy to quote, and it draws attention to areas that income figures miss. The cost is that a single number hides detail. Two countries can get the same score for very different reasons.</p><p>UPSC asks about the Human Development Index (HDI), the Multidimensional Poverty Index (MPI), the inequality-adjusted and gender indices, and a few international rankings. Questions usually test what each index includes, who prepares it, and what it cannot show.</p><p>This lesson explains the HDI first, then the MPI, then the wider family of indices and the debate about them.</p>"
+  },
+  {
+   "tag": "Core idea",
+   "h": "The Human Development Index",
+   "b": "<p>The HDI is a composite index published each year in the Human Development Report by the United Nations Development Programme (UNDP). It scores each country from 0 to 1 on three dimensions:</p><ul><li><b>A long and healthy life:</b> life expectancy at birth.</li><li><b>Knowledge:</b> mean years of schooling for adults and expected years of schooling for children.</li><li><b>A decent standard of living:</b> gross national income per person, adjusted for purchasing power.</li></ul><p>Each dimension gets its own index from 0 to 1, and the three are combined. Since 2010 the combination uses a geometric mean. This means a weak score in one dimension is not fully made up by a strong score in another.</p><p>The HDI was created in 1990 by Mahbub ul Haq, with ideas from Amartya Sen.</p>"
+  },
+  {
+   "tag": "Key idea",
+   "h": "HDI bands and comparisons",
+   "b": "<p>Countries are grouped into four bands: very high, high, medium and low human development. The cut-offs for these bands are set by UNDP and can change over time, so a country's band in one report may differ from its band in another, even when its own score has not changed much.</p><p>This has a practical lesson. Compare a country's position across several years, not just a single rank. A country that moves up a band has made real progress in its underlying indicators, but a small rise in rank may only reflect other countries' changes.</p><p>Students should also note that the HDI is a relative measure. It tells you how a country compares with others on the same three dimensions, not how comfortable its people feel.</p>"
+  },
+  {
+   "tag": "Key idea",
+   "h": "Why the HDI needs adjusting",
+   "b": "<p>The basic HDI shows averages. It does not show how well progress is shared across people, between men and women, or between groups. Three adjusted or specialised indices fill the gap:</p><ul><li><b>Inequality-adjusted HDI (IHDI):</b> discounts each dimension by its inequality across people, so an unequal country scores below its basic HDI.</li><li><b>Gender Inequality Index (GII):</b> introduced in 2010, it measures gaps between women and men in health, empowerment and the labour market.</li><li><b>Gender Development Index (GDI):</b> compares the HDI achievements of women and men.</li></ul><p>The lesson is that a country can have a rising HDI while its inequalities remain large. The adjusted indices show the gap.</p>"
+  },
+  {
+   "tag": "Key idea",
+   "h": "The Multidimensional Poverty Index",
+   "b": "<p>The Multidimensional Poverty Index (MPI) was launched in 2010 by UNDP and the Oxford Poverty and Human Development Initiative. It uses the Alkire-Foster method and asks whether a household is deprived in several areas at once, not only in income.</p><p>It uses 10 indicators in three dimensions, and each dimension has equal weight of one-third:</p><ul><li><b>Health:</b> nutrition and child mortality.</li><li><b>Education:</b> years of schooling and school attendance.</li><li><b>Living standards:</b> cooking fuel, sanitation, drinking water, electricity, housing and assets.</li></ul><p>A person is multidimensionally poor if the weighted deprivations add up to one-third or more. The MPI does not use an income line at all.</p>"
+  },
+  {
+   "tag": "Indian angle",
+   "h": "India's national MPI",
+   "b": "<p>India has its own national MPI, prepared by NITI Aayog. It adapts the global method to Indian conditions and uses indicators that match India's data and development goals. The first national report, released in 2021, used data from the National Family Health Survey of 2015-16. It found that about a quarter of Indians were multidimensionally poor at that time.</p><p>A later report used the next survey round, covering 2019-21, and showed a sharp fall in the share of people who were poor. The gains were uneven, with some states and some groups improving more than others.</p><p>When you quote figures, check the exact numbers and the survey year, and say 'as of 2025' if you cannot confirm the latest report. Students often confuse the global and national MPI, so keep them apart in answers.</p>"
+  },
+  {
+   "tag": "Key idea",
+   "h": "Other well-known indices",
+   "b": "<p>Several other indices are often asked about, and each measures something different:</p><ul><li><b>Global Hunger Index:</b> prepared by the International Food Policy Research Institute (IFPRI) and partner agencies. It combines undernourishment, child stunting, child wasting and child mortality.</li><li><b>World Happiness Report:</b> published since 2012 by the United Nations Sustainable Development Solutions Network. It uses survey data on how people rate their own lives.</li><li><b>Environmental Performance Index:</b> ranks countries on environmental health and ecosystem vitality.</li></ul><p>None of these is a complete measure of a country. Each shows one angle, and each depends on the quality of its data and the weights chosen.</p>"
+  },
+  {
+   "tag": "Key idea",
+   "h": "Amartya Sen's caution",
+   "b": "<p>Amartya Sen, who helped design the HDI, accepted that a simple number can help attention and debate. But he treated it as a partial measure. He argued that a composite score can hide what matters most, because two countries can have the same HDI with very different patterns of health and schooling.</p><p>Sen's view was that people should look at the separate components and at what people are actually able to do with their lives. In his framework, the index is a starting point for discussion, not a final verdict.</p><p>For exam answers, this is a useful balanced line: the HDI is a valuable summary, but it should be read with its components and with the adjusted indices.</p>"
+  },
+  {
+   "tag": "Debate",
+   "h": "Weights, data and choices",
+   "b": "<p>Composite indices require choices. Someone must decide which indicators to include, how to scale them and how to weight them. Those choices can change the ranking. Critics say that indices reflect the values of their designers. Defenders reply that every measure involves choices, and that transparency about the method matters most.</p><p>Data is a practical problem. Many countries lack reliable income, health or survey data, so the index can be only as accurate as the data behind it. The MPI relies heavily on household surveys, which are conducted at intervals, so the figures can be several years old when published.</p><p>The sensible practice is to read the components of an index and not only the headline score.</p>"
+  },
+  {
+   "tag": "Go deeper",
+   "h": "The geometric mean and the MPI cut-off: worked examples",
+   "b": "<p>Why does the HDI use a geometric mean? Take a country with dimension indices of 0.8 for health, 0.6 for education and 0.5 for income. These figures are hypothetical.</p><ul><li>Simple average = (0.8 + 0.6 + 0.5) / 3 = 0.633.</li><li>Geometric mean = cube root of (0.8 x 0.6 x 0.5) = cube root of 0.24, which is about 0.621.</li></ul><p>The difference is small here. Now suppose health falls to 0.2 and income rises to 0.9, with education at 0.6.</p><ul><li>Simple average = (0.2 + 0.6 + 0.9) / 3 = 0.567.</li><li>Geometric mean = cube root of (0.2 x 0.6 x 0.9) = cube root of 0.108, which is about 0.48.</li></ul><p>The geometric mean falls much further, because a very weak dimension drags the whole score down. That is the purpose of the method.</p><p>Now the MPI. Each of the 10 indicators has a weight, and the health and education dimensions each carry one-third of the total. Take a household deprived in child mortality and in years of schooling. Each has weight one-sixth, so the deprivation score is 1/6 + 1/6 = 1/3, or 33 per cent. That meets the cut-off, so the household is poor.</p><p>Another household is deprived in cooking fuel, sanitation and electricity. Each living-standard indicator has weight one-eighteenth, so the score is 3 x 1/18 = 1/6, or 17 per cent. It is not poor, even though it lacks three services.</p>"
+  },
+  {
+   "tag": "Recap",
+   "h": "Recap",
+   "b": "<p>Before moving on, check that you can state each point in one line.</p><ul><li>The HDI scores three dimensions, health, knowledge and living standards, and uses a geometric mean since 2010.</li><li>HDI bands are set by UNDP and can change over time.</li><li>The IHDI adjusts for inequality. The GII and GDI look at gender.</li><li>The MPI uses 10 indicators in three equal dimensions, with a cut-off of one-third. It uses no income line.</li><li>India's national MPI is prepared by NITI Aayog, and it has been updated with later survey data.</li><li>The Global Hunger Index, the World Happiness Report and the Environmental Performance Index each measure one angle.</li></ul>"
+  },
+  {
+   "tag": "Exam lens",
+   "h": "How UPSC tests this",
+   "cls": "exam",
+   "b": "<p>UPSC uses statement and matching questions here. Common traps:</p><ul><li>'The MPI uses income as a dimension.' This is wrong: it has health, education and living standards.</li><li>'The IHDI is the same as the basic HDI.' This is wrong: the IHDI adjusts for inequality.</li><li>'The HDI uses an arithmetic mean.' This is wrong for the current method, which uses a geometric mean since 2010.</li></ul><p><b>Answer structure for a 150-word answer:</b> say what the index measures and who prepares it, name its dimensions, state one strength and one limit, and end with how it should be read alongside other indices. A typical prompt is 'Multidimensional poverty captures more than income poverty. Comment.'</p>"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Consider the following statements:\n1. The HDI combines life expectancy, schooling and income.\n2. The MPI counts a person as poor only when income falls below a fixed line.\nWhich of the statements given above is/are correct?",
+   "o": [
+    "2 only",
+    "1 only",
+    "1 and 2 only",
+    "Neither 1 nor 2"
+   ],
+   "a": 1,
+   "w": "1 is true: the HDI has the three dimensions. 2 is false: the MPI uses no income line, and it looks at deprivations in several areas."
+  },
+  {
+   "q": "Consider the following statements:\n1. The HDI uses the geometric mean to combine its three dimension indices.\n2. The MPI counts a household as poor if its weighted deprivations reach one-third or more.\n3. The IHDI ignores inequality within a country.\nWhich of the statements given above is/are correct?",
+   "o": [
+    "1 and 2 only",
+    "2 and 3 only",
+    "1 and 3 only",
+    "1, 2 and 3"
+   ],
+   "a": 0,
+   "w": "1 is true: the geometric mean has been used since 2010. 2 is true: the cut-off is one-third. 3 is false: the IHDI is the index that adjusts for inequality."
+  },
+  {
+   "q": "Consider the following pairs:\n1. HDI: life expectancy at birth is one of its three dimensions\n2. MPI: developed by Mahbub ul Haq\n3. Global Hunger Index: prepared by IFPRI and partner agencies\nHow many pairs are correctly matched?",
+   "o": [
+    "Only one",
+    "All three",
+    "Only two",
+    "None"
+   ],
+   "a": 2,
+   "w": "1 is correct: a long and healthy life is measured by life expectancy. 2 is wrong: Haq created the HDI, and the MPI uses the Alkire-Foster method. 3 is correct. Two pairs are correct."
+  },
+  {
+   "q": "Consider the following statements:\nStatement-I: The Gender Inequality Index was introduced in 1990 along with the first HDI.\nStatement-II: The GII measures gaps between women and men in health, empowerment and the labour market.\nWhich one of the following is correct in respect of the above statements?",
+   "o": [
+    "Both Statement-I and Statement-II are individually true and Statement-II is the correct explanation of Statement-I",
+    "Both Statement-I and Statement-II are individually true but Statement-II is not the correct explanation of Statement-I",
+    "Statement-I is true but Statement-II is false",
+    "Statement-I is false but Statement-II is true"
+   ],
+   "a": 3,
+   "w": "Statement-I is false: the GII was introduced in 2010, not with the first HDI in 1990. Statement-II is true: the GII measures gender gaps in those three areas."
+  },
+  {
+   "q": "Which one of the following is NOT a dimension of the Multidimensional Poverty Index?",
+   "o": [
+    "Health",
+    "Education",
+    "Living standards",
+    "Income per person"
+   ],
+   "a": 3,
+   "w": "The MPI has health, education and living standards. Income per person is not one of its dimensions."
+  },
+  {
+   "q": "Which organisation publishes the Human Development Report?",
+   "o": [
+    "World Bank",
+    "IMF",
+    "UNDP",
+    "WHO"
+   ],
+   "a": 2,
+   "w": "The HDI is published each year in the Human Development Report by the United Nations Development Programme."
+  },
+  {
+   "q": "What is the weight of each dimension in the MPI?",
+   "o": [
+    "One-third each",
+    "One-half to health",
+    "One-fifth each",
+    "It depends on each state"
+   ],
+   "a": 0,
+   "w": "The three MPI dimensions carry equal weight of one-third each."
+  },
+  {
+   "q": "Which index is the inequality-adjusted version of the HDI?",
+   "o": [
+    "GII",
+    "IHDI",
+    "GHI",
+    "WHR"
+   ],
+   "a": 1,
+   "w": "The IHDI is the inequality-adjusted HDI. The GII is the gender index, and the GHI is the Global Hunger Index."
+  },
+  {
+   "q": "In which year was the Gender Inequality Index introduced?",
+   "o": [
+    "2000",
+    "2010",
+    "2015",
+    "2020"
+   ],
+   "a": 1,
+   "w": "The GII was introduced in 2010."
+  },
+  {
+   "q": "Which body prepared India's national MPI?",
+   "o": [
+    "NITI Aayog",
+    "Planning Commission",
+    "Reserve Bank of India",
+    "Finance Commission"
+   ],
+   "a": 0,
+   "w": "NITI Aayog prepared India's national MPI. The Planning Commission was replaced by NITI Aayog in 2015."
+  }
+ ],
+ "sources": [],
+ "verified": "2026-12-11"
+}

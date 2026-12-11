@@ -1,0 +1,180 @@
+{
+ "id": "6-0-3",
+ "title": "Forex Reserves and External Debt",
+ "emoji": "🏦",
+ "cards": [
+  {
+   "tag": "Why this matters",
+   "h": "Reserves and debt: two sides of one question",
+   "b": "<p>Foreign exchange reserves are India's cushion against shocks. External debt is what the country owes to people and institutions abroad. Together they answer one question: can the economy pay for its imports and its debts if money stops flowing in?</p><p>UPSC asks about the composition of reserves, the measures of adequacy, the kinds of external debt, and the lessons from past crises. Keep the terms precise. Many wrong answers come from mixing up reserves with debt, or a stock with a flow.</p><p>Think of reserves as money in the bank and debt as bills due. A large bank balance does little good if the bills are due tomorrow and most of them are in foreign currency. That is why both sides must be read together.</p>"
+  },
+  {
+   "tag": "Core idea",
+   "h": "What counts as forex reserves",
+   "b": "<p>India's forex reserves are a stock of assets held by the RBI that can be used to pay for imports or settle foreign obligations. They have four main parts:</p><ul><li><b>Foreign currency assets (FCA):</b> the largest part, mostly holdings in US dollars and other major currencies.</li><li><b>Gold:</b> held by the RBI and valued at market prices.</li><li><b>Special Drawing Rights (SDRs):</b> an international reserve asset created by the IMF and allocated to members.</li><li><b>Reserve tranche position:</b> the amount India can draw from the IMF without conditions.</li></ul><p>Reserves are not the same as the government's cash or the central bank's profit. They are assets that the RBI must hold in safe and liquid form.</p><p>Gold is valued at market prices, so the rupee value of reserves rises and falls with gold prices even when the holdings stay the same.</p>"
+  },
+  {
+   "tag": "Key figures",
+   "h": "How reserves move",
+   "b": "<p>Reserves rise and fall with the balance of payments. When the RBI buys dollars in the market, rupees go out and dollars come in, so reserves rise. When it sells dollars to support the rupee, reserves fall. Large inflows of foreign investment and strong exports tend to push reserves up. Large import bills, oil shocks and capital outflows push them down.</p><p>The RBI manages reserves with three aims in order: safety, liquidity and then return. Safety comes first because reserves must be available in an emergency. Returns matter only after the first two are met.</p><p>Reserve policy also has a cost. The RBI does not simply keep adding dollars without limit, because holding them ties up resources and affects the money supply.</p>"
+  },
+  {
+   "tag": "Key figures",
+   "h": "Import cover and the three-month rule",
+   "b": "<p><b>Import cover</b> tells you how many months of imports the reserves can pay for. It is calculated as reserves divided by the monthly import bill.</p><p>In the 1990s a committee on the balance of payments suggested that reserves should cover at least about three months of imports. This became a common rule of thumb. Later, the focus shifted to debt. The Guidotti-Greenspan rule says reserves should at least cover all short-term external debt, that is, debt falling due within one year. Import cover is still useful, but the short-term debt test is the sharper one for a country that borrows abroad.</p><p>The earlier rule and the newer short-term test are both useful, and a careful answer mentions both. They answer different questions.</p>"
+  },
+  {
+   "tag": "Core idea",
+   "h": "External debt: what it includes",
+   "b": "<p><b>External debt</b> is the amount owed to non-residents. It includes:</p><ul><li>commercial borrowings, including <b>external commercial borrowings (ECBs)</b>,</li><li>short-term trade credit,</li><li><b>NRI deposits</b> held in Indian banks,</li><li>multilateral and bilateral loans, and</li><li>rupee-denominated debt held by non-residents.</li></ul><p>Three ratios help judge it. The <b>debt-to-GDP ratio</b> compares the debt with the size of the economy. The <b>short-term share</b> shows how much falls due soon. The <b>debt-service ratio</b> compares annual repayments of principal and interest with current foreign receipts. A rising debt-service ratio means repayments are taking a bigger share of earnings.</p><p>Long-term borrowing is usually cheaper to plan for, but it can still carry currency risk when repaid in dollars. Short-term borrowing is cheaper at first but can dry up quickly.</p>"
+  },
+  {
+   "tag": "Debate",
+   "h": "Are the reserves too large?",
+   "b": "<p>Holding large reserves has a cost. The RBI earns a modest return on its foreign assets, often lower than what it pays on the rupee money it issues to buy dollars. This cost is sometimes called the carry cost.</p><div class='box'><h4>The case for holding more</h4>The 1991 crisis, when gold was moved abroad as collateral, showed how thin reserves can be dangerous. The 2013 taper tantrum showed that capital can leave fast when global interest rates shift.</div><div class='box'><h4>The case for holding less</h4>Large reserves can be spent on better uses. Holding them can keep the rupee artificially steady, which may hide the true price of imports and exports.</div><p>Most economists treat reserves as insurance. The question is how big a premium the country can afford.</p>"
+  },
+  {
+   "tag": "Core idea",
+   "h": "The 1991 lesson: short-term debt",
+   "b": "<p>In 1991 India's reserves fell to a level that covered only a few weeks of imports. Short-term debt was high and foreign lenders became cautious. The government had to act quickly. Gold was moved abroad as collateral to raise foreign currency, and the rupee was devalued. The crisis led to the reforms of 1991.</p><p>The lesson is not that debt is always bad. It is that short-term debt is risky when reserves are thin, because it must be repaid soon, whatever the market mood. Long-term debt and equity give more room. Policy since then has tilted India's external borrowing towards longer maturities and towards equity inflows.</p><p>Some observers argue the reserve pool should be reviewed as the economy grows, so that it stays proportionate to imports and debt. Others prefer to keep a generous buffer.</p>"
+  },
+  {
+   "tag": "Indian angle",
+   "h": "India's reserves and debt in 2024 and 2025",
+   "b": "<p>In 2024, India's forex reserves reached a record above 700 billion US dollars. As of 2025, the level had eased from that peak as the RBI sold dollars to smooth sharp moves in the rupee. The reserves still provided several months of import cover, which kept India well above the traditional three-month rule.</p><p>External debt has also been large, running to around 700 billion dollars as of 2025. Most of it is long-term, and the short-term share is a closely watched number. Students should treat these levels as approximate and check the latest RBI data before relying on them.</p><p>Watch the difference between the stock of reserves and the flow of inflows. A single month's data can move the picture sharply in either direction.</p>"
+  },
+  {
+   "tag": "Go deeper",
+   "h": "A worked example: import cover and the short-term debt test",
+   "b": "<p>Take an illustrative case with round numbers, not a real country's data. A country holds reserves of 600 billion dollars. Its monthly import bill is 50 billion dollars. Its short-term external debt is 180 billion dollars.</p><ul><li><b>Import cover</b> = reserves / monthly imports = 600 / 50 = <b>12 months</b>. This looks comfortable against the three-month rule.</li><li><b>Short-term debt cover</b> = reserves / short-term debt = 600 / 180 = <b>3.3 times</b>, or 333 per cent. The Guidotti-Greenspan test is met, because reserves exceed short-term debt.</li></ul><p>Now add a stress. Suppose foreign investors pull out 100 billion dollars in a quarter, and the RBI uses reserves to meet the outflow. Reserves fall to 500 billion dollars.</p><ul><li>Import cover falls to 500 / 50 = <b>10 months</b>.</li><li>Short-term debt cover falls to 500 / 180 = <b>2.8 times</b>.</li></ul><p>The second test still passes, but the margin is smaller. Economists watch both measures together, because import cover can look strong while short-term debt is building up.</p><p>Finally, the debt-service ratio. If annual repayments are 40 billion dollars and current receipts are 400 billion dollars, the ratio is 40 / 400 = 10 per cent.</p>"
+  },
+  {
+   "tag": "Recap",
+   "h": "Recap: the key points",
+   "b": "<ul><li>Forex reserves are mainly foreign currency assets, with gold, SDRs and the IMF reserve tranche.</li><li>The RBI buys dollars to raise reserves and sells them to support the rupee.</li><li>Import cover measures months of imports. The three-month rule is an old rule of thumb.</li><li>The Guidotti-Greenspan rule says reserves should cover short-term external debt in full.</li><li>External debt includes ECBs, NRI deposits, trade credit and official loans.</li><li>The 1991 crisis showed the danger of thin reserves and short-term debt.</li></ul><p>Reserves are insurance. Debt is a claim on future earnings. Both need to be read together.</p><p>For the exam, always state which measure you are using: import cover, short-term debt cover or the debt-service ratio. Each answers a different question about risk.</p>"
+  },
+  {
+   "tag": "Exam lens",
+   "h": "Exam lens: how to answer",
+   "cls": "exam",
+   "b": "<p><b>Typical questions (practice only).</b> 'What are foreign exchange reserves? Discuss their adequacy for India.' 'Explain the significance of short-term external debt for a developing economy.' 'What lessons does the 1991 crisis hold for reserve management?'</p><p><b>Answer structure.</b></p><ol><li>Define reserves and list their components.</li><li>Explain two adequacy measures: import cover and the short-term debt test.</li><li>Describe external debt and the three ratios that judge it.</li><li>Add one case: 1991 for the lesson, 2013 for the risk of sudden outflows.</li><li>Close with a view that reserves are insurance with a cost.</li></ol><p>Use numbers where you can, and always say which measure you mean.</p><p>Finish with a clear line that ties the numbers to a judgement. Examiners reward an answer that explains what the figures mean for risk, not just what they are.</p>"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Consider the following statements:\n1. Foreign currency assets are the largest component of India's forex reserves.\n2. Gold held by the RBI is excluded from India's forex reserves.\nWhich of the statements given above is/are correct?",
+   "o": [
+    "2 only",
+    "1 only",
+    "1 and 2 only",
+    "Neither 1 nor 2"
+   ],
+   "a": 1,
+   "w": "1 is true: foreign currency assets are the largest part. 2 is false: gold is one of the components of reserves."
+  },
+  {
+   "q": "Consider the following statements:\n1. Special Drawing Rights are an international reserve asset allocated by the IMF.\n2. The reserve tranche position in the IMF is part of India's forex reserves.\n3. Forex reserves are always large enough to cover all external debt in full.\nWhich of the statements given above is/are correct?",
+   "o": [
+    "2 and 3 only",
+    "1 and 3 only",
+    "1 and 2 only",
+    "1, 2 and 3"
+   ],
+   "a": 2,
+   "w": "1 is true: SDRs are an IMF reserve asset. 2 is true: the reserve tranche is a component. 3 is false: reserves need not cover all debt in full; the test is short-term debt."
+  },
+  {
+   "q": "Consider the following statements:\n1. External debt includes NRI deposits and commercial borrowings.\n2. The Guidotti-Greenspan rule says reserves should cover total external debt in full.\n3. Import cover is measured in months of imports.\nHow many of the statements given above are correct?",
+   "o": [
+    "All three",
+    "Only two",
+    "None",
+    "Only one"
+   ],
+   "a": 1,
+   "w": "1 is true: NRI deposits and commercial borrowings are in external debt. 2 is false: the rule covers short-term debt. 3 is true: import cover is in months. Two are correct."
+  },
+  {
+   "q": "Consider the following statements:\nStatement-I: A rise in the RBI's dollar purchases raises India's forex reserves.\nStatement-II: The RBI's dollar purchases add dollar assets to its balance sheet.\nWhich one of the following is correct in respect of the above statements?",
+   "o": [
+    "Both Statement-I and Statement-II are individually true and Statement-II is the correct explanation of Statement-I",
+    "Both Statement-I and Statement-II are individually true but Statement-II is not the correct explanation of Statement-I",
+    "Statement-I is true but Statement-II is false",
+    "Statement-I is false but Statement-II is true"
+   ],
+   "a": 0,
+   "w": "Both are true. Statement-II explains Statement-I: the dollars bought are added to the reserve assets, which is why reserves rise."
+  },
+  {
+   "q": "Which one of the following is NOT part of India's forex reserves?",
+   "o": [
+    "Gold",
+    "Special Drawing Rights",
+    "External commercial borrowings",
+    "Foreign currency assets"
+   ],
+   "a": 2,
+   "w": "Gold, SDRs and foreign currency assets are reserve components. External commercial borrowings are debt owed abroad, not reserves."
+  },
+  {
+   "q": "What does import cover measure?",
+   "o": [
+    "Years of debt repayment",
+    "Share of exports in GDP",
+    "Rupee value against the dollar",
+    "Months of imports that reserves can pay for"
+   ],
+   "a": 3,
+   "w": "Import cover tells you how many months of imports the reserves can pay for, calculated as reserves divided by the monthly import bill."
+  },
+  {
+   "q": "In which year did India's forex reserves first cross 700 billion US dollars?",
+   "o": [
+    "2024",
+    "2021",
+    "2019",
+    "2013"
+   ],
+   "a": 0,
+   "w": "In 2024, reserves reached a record above 700 billion US dollars."
+  },
+  {
+   "q": "Which episode in 1991 forced India to move gold abroad as collateral?",
+   "o": [
+    "Asian financial crisis",
+    "Global financial crisis",
+    "Dutch disease",
+    "Balance of payments crisis"
+   ],
+   "a": 3,
+   "w": "The 1991 balance of payments crisis led India to move gold abroad as collateral to raise foreign currency."
+  },
+  {
+   "q": "What is the name of the 2013 episode when talk of US tapering caused capital outflows?",
+   "o": [
+    "Dutch disease",
+    "Sudden stop",
+    "Taper tantrum",
+    "Twin deficit"
+   ],
+   "a": 2,
+   "w": "The taper tantrum of 2013 refers to outflows from emerging markets when US tapering talk raised interest rate expectations."
+  },
+  {
+   "q": "Which ratio compares annual debt repayments with current foreign receipts?",
+   "o": [
+    "Import cover",
+    "Debt-service ratio",
+    "Statutory liquidity ratio",
+    "Cash reserve ratio"
+   ],
+   "a": 1,
+   "w": "The debt-service ratio compares principal and interest repayments with current foreign receipts."
+  }
+ ],
+ "sources": [
+  "Reserve Bank of India, Annual Report and Handbook of Statistics (latest)",
+  "IMF, Guidotti-Greenspan rule and Assessing Reserve Adequacy"
+ ],
+ "verified": "2026-12-11"
+}

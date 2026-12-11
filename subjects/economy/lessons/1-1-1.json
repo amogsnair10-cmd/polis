@@ -1,0 +1,181 @@
+{
+ "id": "1-1-1",
+ "title": "Public Distribution System and NFSA 2013",
+ "emoji": "🍚",
+ "cards": [
+  {
+   "tag": "Why this matters",
+   "h": "Food grain for the poor, by law",
+   "b": "<p>The <b>Public Distribution System (PDS)</b> is India's main tool for getting subsidised food grain to poor households. It runs through a chain of ration cards, fair price shops, state godowns and the Food Corporation of India. It is one of the largest food programmes in the world.</p><p>For UPSC, this topic brings together food security, targeting, leakage, Aadhaar and cash transfers. Questions often test the rules of the National Food Security Act, 2013, the entitlement amounts, and the reasons the system is criticised.</p><p>Because the system reaches so many households, small changes in its design affect millions of people. Keep a simple chain in mind: grain from government stock, through the state, to the shop, to the card holder.</p><p>The system has a long history. It grew out of wartime rationing and the food shortages of the 1960s, and it has since become a permanent tool of food policy.</p>"
+  },
+  {
+   "tag": "Core idea",
+   "h": "How the PDS works",
+   "b": "<p>Food grain bought by the Food Corporation of India (FCI) goes to state godowns. From there it moves to <b>fair price shops</b>, often called ration shops, which sell to card holders at issue prices. The Centre bears the cost of the grain, and the state bears much of the cost of moving and distributing it.</p><p>The system has changed over time:</p><ul><li><b>Universal PDS</b>: earlier, most households could buy grain at subsidised prices.</li><li><b>Targeted PDS (TPDS)</b>: introduced in <b>1997</b>, it separated households into above and below poverty line groups, with different prices and quantities.</li><li><b>Antyodaya Anna Yojana (AAY)</b>: launched in <b>2000</b> for the poorest families, with a larger monthly quantity.</li></ul><p>NFSA 2013 later brought most of these categories under one legal framework.</p><p>Each state decides the details of its own network, such as the number of shops, the margin paid to dealers and how often stocks are checked. The Centre sets the broad rules and entitlements, which is why the system depends on both levels of government.</p>"
+  },
+  {
+   "tag": "Core idea",
+   "h": "NFSA 2013: coverage and entitlement",
+   "b": "<p>The <b>National Food Security Act, 2013</b>, gives legal entitlements to food grain. It covers about <b>two-thirds of the population</b>, with priority coverage of <b>75% of the rural population</b> and <b>50% of the urban population</b>.</p><ul><li><b>Priority households</b>: <b>5 kg per person per month</b> of food grain.</li><li><b>Antyodaya Anna Yojana households</b>: <b>35 kg per household per month</b>.</li><li><b>Prices fixed in the Act</b>: rice Rs 3, wheat Rs 2 and coarse grains Rs 1 per kg, for the priority group.</li></ul><p>Because the entitlements are in an Act, beneficiaries have a legal basis to seek them through grievance machinery, and the Act sets up state-level oversight.</p><p>The coverage figures are based on population estimates. Since the population has shifted since the census used for the Act, the number of people who should be covered is a regular point of debate.</p>"
+  },
+  {
+   "tag": "Key idea",
+   "h": "Beyond grain: meals and maternity benefit",
+   "b": "<p>NFSA 2013 is not only about rice and wheat. It also covers children and pregnant women.</p><ul><li><b>Maternity benefit</b>: a sum of <b>Rs 6,000</b> for pregnant and lactating women, paid in instalments under the Act.</li><li><b>Child nutrition</b>: free hot cooked meals or take-home rations for young children through the anganwadi system, and midday meals in government schools up to class 8.</li><li><b>Grievance redress</b>: a mechanism at district and state level, with State Food Commissions to monitor the Act.</li></ul><p>The idea is that food security starts before birth. A woman who eats well during pregnancy, and whose child gets meals after birth, is less likely to suffer from malnutrition.</p><p>The meals and benefits are delivered through the health and nutrition system, so the quality of anganwadi centres and health workers matters as much as the law itself.</p>"
+  },
+  {
+   "tag": "Debate",
+   "h": "Leakage and the case for cash",
+   "b": "<p>Leakage is the gap between grain released by the government and grain that reaches the intended family. It can happen at several points: weak weighing, fraud by dealers, diversion to the open market, and ghost cards.</p><p>Some economists argue for <b>direct cash transfers</b>, or food coupons, instead of grain. Cash gives families choice, can reduce diversion, and may cost less to move. Several states have tried cash or coupon schemes, with mixed results.</p><p>Opponents raise concerns. Cash may be spent on things other than food, it can lose value when prices rise, and in some areas bank access is weak. Some propose a hybrid: grain for the poorest, and cash or coupons where markets and banking work well.</p><p>Leakage is often measured by comparing the grain issued with the grain that reached households in surveys. Such surveys give a sense of scale, though the figures vary widely by state.</p>"
+  },
+  {
+   "tag": "Debate",
+   "h": "Inclusion and exclusion errors",
+   "b": "<p>Targeting raises two kinds of error. An <b>inclusion error</b> happens when a non-eligible household gets benefits. An <b>exclusion error</b> happens when an eligible household is left out.</p><p>Both have happened. Old ration card lists were often out of date, and many households did not have their records updated after migration or changes in income. Digitisation, Aadhaar linking and electronic point-of-sale machines have helped reduce duplicate cards and check identity at the shop.</p><p>But linking benefits to Aadhaar can also cause exclusion when biometric authentication fails, for example for elderly people or manual workers whose fingerprints are worn. Critics argue that the cure for one error can cause another.</p><p>Each error has a cost. Inclusion errors waste public money. Exclusion errors can leave a poor family hungry, which is why many experts say a system should first avoid excluding anyone eligible.</p>"
+  },
+  {
+   "tag": "Core idea",
+   "h": "One Nation One Ration Card",
+   "b": "<p><b>One Nation One Ration Card (ONORC)</b> lets a ration card holder draw food grain from any fair price shop in the country, using the same card. It was launched in 2019 and was extended to all states and union territories by 2020 (as of 2025).</p><p>The system uses electronic point-of-sale devices that check the card holder's identity. It helps migrant workers, who move between cities and villages and often keep their card in their home state.</p><p>ONORC does not change the entitlement amount. It changes the place where the card can be used. Portability and the size of the entitlement are two separate ideas, and the exam often tests this difference.</p><p>Portability also helps reduce duplicate cards held in several states, since a single card identity can be checked centrally.</p>"
+  },
+  {
+   "tag": "Indian angle",
+   "h": "Food security beyond the Act",
+   "b": "<p>Food security policy has grown beyond NFSA. During the Covid-19 pandemic, the government launched <b>PM Garib Kalyan Anna Yojana</b>, which gave extra free food grain to poor households. The scheme was later extended and runs to 2028, as of 2025.</p><p>The central pool is also used for other needs, such as open market sales and buffer stocks, which helps keep prices stable. Buffer norms set how much grain must be held at the start of each quarter.</p><p>The big question is cost. Food subsidy is among the largest items in the budget, and its size depends on the procurement price, the stock level and the number of beneficiaries. This ties the PDS directly to the MSP debate.</p><p>Free grain schemes of this kind are funded from the central budget and the food subsidy, so they add to the cost of the PDS and to the pressure on procurement.</p>"
+  },
+  {
+   "tag": "Go deeper",
+   "h": "Go deeper: the entitlement arithmetic",
+   "b": "<p>Entitlement numbers look simple, but they change a lot when you multiply. Here is a worked example with a hypothetical family of five. The figures are for arithmetic only.</p><p>Suppose the family is a <b>priority household</b>. Each member gets 5 kg a month, so the family's entitlement is 5 × 5 = <b>25 kg</b> a month. If all of it is rice at Rs 3 per kg, the family pays 25 × 3 = <b>Rs 75</b> for the month.</p><p>Now suppose the same five-member family is an <b>Antyodaya Anna Yojana household</b>. The entitlement is <b>35 kg per household</b>, whatever the size. That is 35 ÷ 5 = <b>7 kg per person</b>, which is more than the 5 kg priority rate. At Rs 3 per kg of rice, the family pays 35 × 3 = <b>Rs 105</b>.</p><p>Two lessons follow. First, for the AAY group the grain is counted per household, so category matters more than size. Second, for priority households the rule is per person. A large priority family gets more grain in total, but each member still gets only 5 kg. Check the wording of each rule carefully in exam questions.</p>"
+  },
+  {
+   "tag": "Recap",
+   "h": "Key points in one place",
+   "b": "<ul><li>The PDS moves food grain from FCI stocks through state godowns and fair price shops to ration card holders.</li><li>TPDS began in 1997. AAY began in 2000 for the poorest families.</li><li>NFSA 2013 covers about two-thirds of the population, with priority coverage of 75% rural and 50% urban.</li><li>Priority households get 5 kg per person a month. AAY households get 35 kg per household.</li><li>NFSA also covers a Rs 6,000 maternity benefit and child meals.</li><li>One Nation One Ration Card lets a card holder use the card in any state.</li></ul><p>Leakage, exclusion and the cost of food subsidies are the main points of debate.</p><p>Be careful in exams with the word universal. The PDS was once universal, while NFSA uses targeting, so the two are not the same.</p>"
+  },
+  {
+   "tag": "Exam lens",
+   "h": "How this shows up in UPSC",
+   "cls": "exam",
+   "b": "<p>UPSC tests the numbers and the difference between the schemes. Watch for three swaps: 5 kg per person for priority households versus 35 kg per household for AAY; TPDS (1997) versus AAY (2000); and portability (ONORC) versus entitlement size, which ONORC does not change.</p><p>Typical questions include statement-type items on NFSA coverage and entitlements, and a 150-word answer on leakage and the choice between grain and cash.</p><div class=\"box\"><h4>Answer structure</h4>Define the PDS and its legal basis. Give the coverage and entitlement numbers. Explain leakage and exclusion. Then weigh grain against cash, and end with the link to procurement cost and reform.</div><p>A common trap is to confuse the Act with the scheme. NFSA is a law that sets entitlements, while the PDS is the machinery that delivers them. Keep the two apart in your answer.</p>"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Consider the following statements about NFSA 2013:\n1. Priority households get 5 kg of food grain per person per month.\n2. Antyodaya Anna Yojana households get 5 kg per household per month.\nWhich of the statements given above is/are correct?",
+   "o": [
+    "1 only",
+    "2 only",
+    "1 and 2 only",
+    "Neither 1 nor 2"
+   ],
+   "a": 0,
+   "w": "1 is true: 5 kg per person is the priority entitlement. 2 is false: AAY households get 35 kg per household. Only 1 is correct."
+  },
+  {
+   "q": "Consider the following statements:\n1. Under NFSA 2013, pregnant and lactating women can get a maternity benefit of Rs 6,000.\n2. The Targeted PDS was introduced in 2000.\n3. Priority coverage under NFSA is 75% of the rural population.\nWhich of the statements given above is/are correct?",
+   "o": [
+    "1 and 2 only",
+    "2 and 3 only",
+    "1 and 3 only",
+    "1, 2 and 3"
+   ],
+   "a": 2,
+   "w": "1 is true: the maternity benefit is Rs 6,000. 2 is false: TPDS began in 1997, and 2000 is the year AAY began. 3 is true: rural priority coverage is 75%. So 1 and 3 are correct."
+  },
+  {
+   "q": "Consider the following statements about the PDS:\n1. TPDS was introduced in 1997.\n2. AAY was launched in 1997 for the poorest families.\n3. One Nation One Ration Card lets a card holder draw grain at any fair price shop in the country.\nHow many of the statements given above are correct?",
+   "o": [
+    "All three",
+    "None",
+    "Only one",
+    "Only two"
+   ],
+   "a": 3,
+   "w": "1 is true. 2 is false: AAY was launched in 2000. 3 is true. Only two are correct."
+  },
+  {
+   "q": "Consider the following statements:\nStatement-I: Migrant workers can often draw ration from another state under the current system.\nStatement-II: One Nation One Ration Card makes ration entitlements portable across states.\nWhich one of the following is correct in respect of the above statements?",
+   "o": [
+    "Both Statement-I and Statement-II are individually true and Statement-II is the correct explanation of Statement-I",
+    "Both Statement-I and Statement-II are individually true but Statement-II is not the correct explanation of Statement-I",
+    "Statement-I is true but Statement-II is false",
+    "Statement-I is false but Statement-II is true"
+   ],
+   "a": 0,
+   "w": "Both are true. Statement-II explains Statement-I, since portability is what lets a card holder draw grain away from home."
+  },
+  {
+   "q": "Which one of the following is NOT a benefit provided under NFSA 2013?",
+   "o": [
+    "Free hot cooked meals or take-home rations for children",
+    "Maternity benefit of Rs 6,000",
+    "Midday meals for school children up to class 8",
+    "Free cooking gas cylinder for every household"
+   ],
+   "a": 3,
+   "w": "The first three are NFSA benefits. Free cooking gas is not part of NFSA."
+  },
+  {
+   "q": "What is the basic monthly entitlement per person for priority households?",
+   "o": [
+    "3 kg",
+    "10 kg",
+    "5 kg",
+    "35 kg"
+   ],
+   "a": 2,
+   "w": "Priority households get 5 kg of food grain per person per month. The 35 kg figure applies to AAY households per household."
+  },
+  {
+   "q": "Which Act gives legal backing to food entitlements in India?",
+   "o": [
+    "Right to Information Act, 2005",
+    "National Food Security Act, 2013",
+    "Essential Commodities Act, 1955",
+    "Companies Act, 2013"
+   ],
+   "a": 1,
+   "w": "The National Food Security Act, 2013 gives legal entitlements to food grain."
+  },
+  {
+   "q": "In which year did the Targeted PDS begin?",
+   "o": [
+    "1991",
+    "2000",
+    "1997",
+    "2013"
+   ],
+   "a": 2,
+   "w": "TPDS was introduced in 1997. The Act itself came in 2013."
+  },
+  {
+   "q": "What is the price of rice for priority households under NFSA?",
+   "o": [
+    "Rs 2 per kg",
+    "Rs 3 per kg",
+    "Rs 5 per kg",
+    "Rs 1 per kg"
+   ],
+   "a": 1,
+   "w": "Under NFSA, rice for the priority group is fixed at Rs 3 per kg."
+  },
+  {
+   "q": "Which scheme gives 35 kg of grain per household per month?",
+   "o": [
+    "PM-KISAN",
+    "One Nation One Ration Card",
+    "Mid-Day Meal Scheme",
+    "Antyodaya Anna Yojana"
+   ],
+   "a": 3,
+   "w": "Antyodaya Anna Yojana households get 35 kg per household per month."
+  }
+ ],
+ "sources": [
+  "National Food Security Act, 2013 (Act No. 20 of 2013)",
+  "Department of Food and Public Distribution, PDS and ONORC guidelines (current version)",
+  "High Level Committee on FCI restructuring (Shanta Kumar), Report 2015"
+ ],
+ "verified": "2026-12-11"
+}

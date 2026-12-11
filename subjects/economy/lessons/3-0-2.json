@@ -1,0 +1,191 @@
+{
+ "id": "3-0-2",
+ "title": "Monetary Policy: MPC, Repo, CRR and SLR",
+ "emoji": "📊",
+ "cards": [
+  {
+   "tag": "Why this matters",
+   "h": "Why monetary policy is in the syllabus",
+   "b": "<p>Monetary policy is how the central bank influences money, credit and interest rates to keep prices stable and support growth. When prices rise too fast, households lose purchasing power. When growth stalls, jobs and incomes suffer. Monetary policy is the main tool for balancing these two risks.</p><p>For GS-III, this topic appears in questions on inflation, interest rates, banking liquidity and the transmission of policy to loans. Examiners often ask about the tools, the framework and the limits of monetary policy, especially when food prices push inflation up.</p><p>The key idea is that the RBI does not set your loan rate directly. It sets the cost of money for banks, and banks pass that cost on, with a delay and with their own margins.</p>"
+  },
+  {
+   "tag": "Core idea",
+   "h": "What monetary policy does",
+   "b": "<p>Monetary policy works through the cost and quantity of money. When the central bank makes money dearer, borrowing falls, spending slows and demand cools. When it makes money cheaper, borrowing rises, spending picks up and growth gets support.</p><p>The central bank has three main levers. The first is the <b>policy rate</b>, the rate at which it lends or borrows from banks. The second is <b>reserve requirements</b>, which decide how much money banks must hold back. The third is <b>liquidity operations</b>, which add or drain cash from the banking system day to day.</p><p>Monetary policy acts with long and variable lags. A change in the rate today may take months to affect inflation, so the central bank must look ahead, not at last month's figure alone.</p>"
+  },
+  {
+   "tag": "Key idea",
+   "h": "The inflation target",
+   "b": "<p>India uses a <b>flexible inflation targeting</b> framework. The government and the RBI agreed in 2016 that the RBI should keep consumer price inflation (CPI) at <b>4 per cent</b>, with a tolerance band of 2 percentage points on either side. That means the acceptable range is 2 to 6 per cent.</p><p>The word flexible matters. The RBI does not have to hit 4 per cent in every month. It can allow inflation to move within the band, and it can look through some temporary shocks, such as a sudden rise in vegetable prices. The aim is to keep inflation anchored over time.</p><p>The framework was set for a fixed period, and its renewal is a live question. As of 2025, the 4 per cent target with the 2 per cent band remains the reference point, and the next review is due after that period.</p>"
+  },
+  {
+   "tag": "Key idea",
+   "h": "The Monetary Policy Committee",
+   "b": "<p>The <b>Monetary Policy Committee</b> (MPC) was created by an amendment to the RBI Act in 2016. It sets the policy repo rate. The committee has six members. Three are RBI officers, including the Governor. Three are external members appointed by the central government.</p><p>The MPC meets at least four times a year, and decisions are taken by majority vote. The Governor chairs the meetings and has a casting vote if votes are tied. The committee publishes its reasoning, so markets and the public can judge the stance.</p><p>The MPC model was meant to make policy more open and less dependent on one person. Its members are expected to judge inflation and growth on the evidence, not on the wishes of any single interest.</p>"
+  },
+  {
+   "tag": "Key idea",
+   "h": "Repo and reverse repo",
+   "b": "<p>The <b>repo rate</b> is the rate at which the RBI lends money to banks against government securities. It is the main signal of the policy stance. When the RBI cuts the repo rate, its cost of lending falls, and banks can lend more cheaply.</p><p>The <b>reverse repo rate</b> works the other way. It is the rate at which the RBI borrows money from banks, against securities. Since 2022, the standing deposit facility has become the main floor for short-term rates, and the reverse repo is used less often.</p><p>The gap between the repo and reverse repo rates is a corridor. Other standing facilities, such as the marginal standing facility, sit at the top of the corridor, and the standing deposit facility sits at the bottom. Together they keep short-term rates close to the policy stance.</p>"
+  },
+  {
+   "tag": "Key idea",
+   "h": "Standing facilities",
+   "b": "<p>Banks can use standing facilities to manage their short-term cash needs. The <b>marginal standing facility</b> (MSF) lets a bank borrow from the RBI overnight against government securities, at a rate above the repo rate. It is an emergency window when money in the market becomes expensive.</p><p>The <b>standing deposit facility</b> (SDF) was introduced in 2022. It lets banks park surplus funds with the RBI, without needing collateral, at a rate below the repo rate. It gives the RBI a way to absorb extra liquidity when banks have more cash than they can lend.</p><p>Liquidity operations are the day-to-day side of policy. When there is too much cash in the system, the RBI drains it. When cash runs short, the RBI adds it. These operations help the policy rate work in practice.</p>"
+  },
+  {
+   "tag": "Key idea",
+   "h": "Cash reserve ratio",
+   "b": "<p>The <b>cash reserve ratio</b> (CRR) is the share of a bank's net demand and time liabilities that it must keep as cash with the RBI. Net demand and time liabilities are, roughly, the bank's deposits after some adjustments. The rate is set by the RBI and can be changed at any time.</p><p>The CRR money earns no interest. Banks would earn some return if they could lend it out, so a higher CRR cuts their lending capacity and raises their cost. A lower CRR frees up money for loans. That is why CRR is a strong tool for changing the amount of liquidity in the system.</p><p>The CRR is a blunt tool. It hits all banks at the same rate, regardless of their size or risk, and it changes the banks' cost of funds. For this reason, the RBI uses it less often than the policy rate.</p>"
+  },
+  {
+   "tag": "Key idea",
+   "h": "Statutory liquidity ratio",
+   "b": "<p>The <b>statutory liquidity ratio</b> (SLR) is the share of a bank's net demand and time liabilities that it must hold in liquid assets. These assets are cash, gold and approved government securities. The rule comes from the <b>Banking Regulation Act, 1949</b>, and the RBI sets the rate.</p><p>Unlike CRR, SLR money is not kept with the RBI. Banks hold it themselves, mainly as government securities. The securities earn interest, but the bank cannot lend them out. This also creates a steady demand for government bonds, which helps the government raise debt.</p><p>SLR therefore does two jobs. It keeps a buffer of liquid assets for stress, and it links the banking system to government borrowing. Critics say the link can crowd out lending to private borrowers, which is a point to note in debate answers.</p>"
+  },
+  {
+   "tag": "Debate",
+   "h": "Rate cuts and how they reach borrowers",
+   "b": "<p>When the RBI cuts the policy rate, a home loan or a business loan should become cheaper. In practice, the cut reaches borrowers with a lag, and not always in full. Banks weigh their cost of deposits, their risk and their margins before they change lending rates.</p><p>This gap is called weak transmission. It can arise when deposits are slow to reprice, when banks prefer to rebuild their margins or when credit demand is weak. Critics say the central bank must watch transmission closely, while supporters say the rate is one signal among many.</p><p>The debate also covers the trade-off. A rate cut can support growth, but if inflation is high, it can fuel prices further. A rate rise can cool prices, but it can slow investment and jobs. Policy is a balance, not a single choice.</p>"
+  },
+  {
+   "tag": "Indian angle",
+   "h": "Food prices and the inflation basket",
+   "b": "<p>India's CPI includes food with a large weight, so food prices can push headline inflation up sharply. A poor monsoon, a supply shock in vegetables or a rise in edible oil prices can lift inflation even when demand is calm. Monetary policy cannot grow more crops, so its response to such shocks is limited.</p><p>The RBI usually looks through short-lived food shocks, but it watches for second-round effects. If higher food prices push up wages and other prices, inflation may become persistent, and the RBI then has to act more firmly.</p><p>For exam answers, separate the supply shock from the demand shock. Monetary policy is best at dealing with demand-driven inflation. Supply shocks need supply-side measures, such as better storage, imports or market policy.</p>"
+  },
+  {
+   "tag": "Go deeper",
+   "h": "Go deeper: how CRR and SLR lock up deposits",
+   "b": "<p>This is an illustrative example with assumed numbers. Suppose a bank holds ₹10,000 crore of net demand and time liabilities. Assume the CRR is 4 per cent and the SLR is 18 per cent. These rates are used for illustration only and may differ from the rates in force.</p><p><b>Step 1: the cash locked with the RBI.</b> CRR of 4 per cent on ₹10,000 crore is ₹400 crore. The bank must keep this with the RBI, and it earns no interest on it.</p><p><b>Step 2: the liquid assets it must hold.</b> SLR of 18 per cent on the same base is ₹1,800 crore. The bank holds this in cash, gold and government securities, and it cannot lend them out.</p><p><b>Step 3: what is left to lend.</b> Take the base of ₹10,000 crore, subtract ₹400 crore and ₹1,800 crore. The bank has ₹7,800 crore left for loans and investments. About 22 per cent of its deposits are therefore locked away before any lending starts.</p><p><b>Step 4: what a rate change does.</b> If the RBI cuts the CRR to 3 per cent, the locked cash falls to ₹300 crore, and ₹100 crore more becomes lendable. The same cut can add liquidity without any change in the policy rate.</p><p>Plain lesson: CRR and SLR shape how much a bank can lend, even when the policy rate stays the same.</p>"
+  },
+  {
+   "tag": "Recap",
+   "h": "Recap: the policy chain",
+   "b": "<p>Monetary policy moves the cost and amount of money in the economy, and it works with a delay.</p><ul><li><b>Target:</b> CPI inflation at 4 per cent, within a band of 2 per cent on either side, under flexible inflation targeting.</li><li><b>Decision:</b> the six-member MPC meets at least four times a year and sets the repo rate.</li><li><b>Corridor:</b> repo is the main signal, reverse repo is the floor, and the MSF and SDF sit at the edges.</li><li><b>Reserves:</b> CRR is kept with the RBI and earns no interest, while SLR is held as cash, gold and government securities.</li><li><b>Limits:</b> food shocks and weak transmission can blunt policy.</li></ul><p>In an answer, name the target, the tool and the transmission lag. Name the tool, the lag and the limit in a closing line.</p>"
+  },
+  {
+   "tag": "Exam lens",
+   "cls": "exam",
+   "h": "Exam lens: how to answer",
+   "b": "<p>UPSC asks about monetary policy through tools, targets and limits. A strong answer names the target, the tool used to reach it and one constraint on the tool.</p><p><b>Sample question (GS-III style):</b> Explain how the RBI uses the repo rate, the CRR and the SLR to manage liquidity and inflation. Points to cover: the repo rate sets the cost of money and signals the stance. The CRR decides how much cash banks must keep with the RBI, and it changes lending capacity directly. The SLR ties banks to government securities and acts as a buffer. Each tool has limits, such as weak transmission and food-driven inflation.</p><p><b>Answer structure:</b> (1) state the inflation target, (2) explain each tool in one or two lines, (3) name one limit of monetary policy, (4) end with a balanced line on supply-side measures.</p><p>Watch for traps: the Governor has a casting vote, but the MPC has six members, not five. CRR money earns no interest. The reverse repo rate is what the RBI pays to borrow, not what it charges to lend.</p>"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Consider the following statements:\n1. The Monetary Policy Committee must meet at least four times a year.\n2. Decisions of the Monetary Policy Committee are taken by the Finance Minister alone.\nWhich of the statements given above is/are correct?",
+   "o": [
+    "1 only",
+    "2 only",
+    "1 and 2 only",
+    "Neither 1 nor 2"
+   ],
+   "a": 0,
+   "w": "1 is true: the MPC meets at least four times a year. 2 is false: decisions are taken by majority vote of the committee."
+  },
+  {
+   "q": "What is the inflation target under India's flexible inflation targeting framework?",
+   "o": [
+    "4 per cent, with a band of 2 per cent on either side",
+    "2 per cent, with a band of 1 per cent",
+    "6 per cent, with no band",
+    "5 per cent for food only"
+   ],
+   "a": 0,
+   "w": "The target is 4 per cent CPI inflation, with a tolerance band of 2 percentage points on either side."
+  },
+  {
+   "q": "Consider the following statements:\n1. The repo rate is the rate at which the RBI borrows money from banks.\n2. The reverse repo rate is the rate at which the RBI borrows money from banks.\nWhich of the statements given above is/are correct?",
+   "o": [
+    "1 only",
+    "1 and 2 only",
+    "2 only",
+    "Neither 1 nor 2"
+   ],
+   "a": 2,
+   "w": "1 is false: the repo rate is what the RBI charges when it lends to banks. 2 is true: the reverse repo is the rate at which the RBI borrows from banks."
+  },
+  {
+   "q": "Which ratio requires banks to keep a share of their deposits with the RBI, on which they earn no interest?",
+   "o": [
+    "Statutory liquidity ratio",
+    "Cash reserve ratio",
+    "Repo rate",
+    "Bank rate"
+   ],
+   "a": 1,
+   "w": "The cash reserve ratio is kept with the RBI and earns no interest."
+  },
+  {
+   "q": "Consider the following statements:\n1. The Monetary Policy Committee has six members.\n2. The Governor of the RBI has no vote in Monetary Policy Committee decisions.\n3. Securities that banks hold to meet the statutory liquidity ratio include government securities.\nHow many of the statements given above are correct?",
+   "o": [
+    "Only one",
+    "Only two",
+    "All three",
+    "None"
+   ],
+   "a": 1,
+   "w": "1 is true: six members. 2 is false: the Governor has a casting vote if votes are tied. 3 is true: government securities count towards SLR. Two are correct."
+  },
+  {
+   "q": "Statement-I: When the RBI cuts the repo rate, loans generally become cheaper.\nStatement-II: A lower repo rate reduces banks' cost of borrowing from the RBI, which can be passed on to borrowers.\nWhich one of the following is correct in respect of the above statements?",
+   "o": [
+    "Both Statement-I and Statement-II are individually true but Statement-II is not the correct explanation of Statement-I",
+    "Statement-I is true but Statement-II is false",
+    "Both Statement-I and Statement-II are individually true and Statement-II is the correct explanation of Statement-I",
+    "Statement-I is false but Statement-II is true"
+   ],
+   "a": 2,
+   "w": "Both are true. Statement-II gives the mechanism by which a repo cut makes loans cheaper, so it explains Statement-I."
+  },
+  {
+   "q": "Which one of the following is NOT a tool of monetary policy?",
+   "o": [
+    "Repo rate",
+    "Cash reserve ratio",
+    "Statutory liquidity ratio",
+    "Corporate tax rate"
+   ],
+   "a": 3,
+   "w": "The repo rate, CRR and SLR are monetary tools. The corporate tax rate is a fiscal tool set by the government."
+  },
+  {
+   "q": "Which facility lets banks park surplus funds with the RBI without needing collateral?",
+   "o": [
+    "Standing Deposit Facility",
+    "Marginal Standing Facility",
+    "Liquidity Coverage Ratio",
+    "Bank Rate"
+   ],
+   "a": 0,
+   "w": "The standing deposit facility was introduced in 2022 and lets banks park surplus funds with the RBI."
+  },
+  {
+   "q": "Under which law was the Monetary Policy Committee created in 2016?",
+   "o": [
+    "Banking Regulation Act, 1949",
+    "Companies Act, 2013",
+    "The RBI Act, 1934, as amended in 2016",
+    "Finance Act, 2016"
+   ],
+   "a": 2,
+   "w": "The 2016 amendment to the RBI Act created the Monetary Policy Committee."
+  },
+  {
+   "q": "Which policy tool is most often used to signal the RBI's stance?",
+   "o": [
+    "Income tax slabs",
+    "Repo rate",
+    "Fiscal deficit target",
+    "Minimum wage"
+   ],
+   "a": 1,
+   "w": "The repo rate is the main signal of the RBI's policy stance."
+  }
+ ],
+ "sources": [
+  "Reserve Bank of India Act, 1934 (as amended in 2016)",
+  "Banking Regulation Act, 1949, section 24 (statutory liquidity ratio)",
+  "RBI, flexible inflation targeting framework (agreed with the government in 2016)"
+ ],
+ "verified": "2026-12-11"
+}

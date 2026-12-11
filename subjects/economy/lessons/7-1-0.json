@@ -1,0 +1,177 @@
+{
+ "id": "7-1-0",
+ "title": "Jan Dhan, DBT and Direct Benefits",
+ "emoji": "🏦",
+ "cards": [
+  {
+   "tag": "Why this matters",
+   "h": "Money that reaches the person",
+   "b": "<p>Welfare money has long been lost on the way. A subsidy sent to a district could be reduced by delays, middlemen and fake beneficiaries before it reached a family. The government's answer since 2014 has been to pay benefits straight into bank accounts.</p>\n<p>Two linked ideas sit behind this. The first is financial inclusion, through the Pradhan Mantri Jan Dhan Yojana (PMJDY). The second is Direct Benefit Transfer (DBT), which sends a benefit to the beneficiary's own account.</p>\n<p>For UPSC, the topic tests definitions, dates and the reasons for the shift. It links to leakage, Aadhaar and the digital economy, so the facts here come up in several papers.</p>\n<p>The topic also links to direct questions and to essay-style answers on welfare. A good answer treats the account as one step in a longer chain.</p>"
+  },
+  {
+   "tag": "Core idea",
+   "h": "What Jan Dhan accounts offer",
+   "b": "<p>The Pradhan Mantri Jan Dhan Yojana was launched on <b>28 August 2014</b>. Its aim was to bring unbanked households into the formal banking system.</p>\n<ul><li>Accounts can be opened with <b>zero balance</b>, meaning no minimum amount must be kept in the account.</li><li>A RuPay debit card is issued with each account.</li><li>Account holders get a small overdraft facility and an accident insurance cover for the card.</li></ul>\n<p>Opening an account is only the first step. The scheme's wider aims are access to credit, insurance and pensions, along with financial literacy.</p>\n<p>For many households, the account was their first contact with a bank, so the scheme was about habit and trust as much as access. A basic account is a first step toward savings and credit, not the end of the process.</p>"
+  },
+  {
+   "tag": "Core idea",
+   "h": "The JAM trinity",
+   "b": "<p>The three letters stand for <b>J</b>an Dhan accounts, <b>A</b>adhaar numbers and <b>M</b>obile phones. Together they let the state identify a person, know where that person's bank account is and send money to a phone-linked account.</p>\n<p>The combination lowers the cost of paying benefits. Once a beneficiary is verified against an Aadhaar number, a transfer can go straight to the right account. This is the basic logic of DBT.</p>\n<p>Exam tip: JAM is a set of three tools, not a scheme. Remember the three parts and what each one stands for.</p>\n<p>The three pieces work only together. A transfer needs a verified person, a working account and a way to reach that person, and each piece covers one of those needs.</p>"
+  },
+  {
+   "tag": "Core idea",
+   "h": "Direct Benefit Transfer",
+   "b": "<p>Under DBT, a subsidy, scholarship or pension is credited to the bank account of the person it is meant for. It does not pass through a chain of agents, dealers or shops.</p>\n<p>The main gain is less <b>leakage</b>. Leakage is the part of spending that never reaches the intended person, through fake beneficiaries, diversion or middlemen. DBT does not remove all leakage, but it cuts the points at which money can disappear.</p>\n<p>Note the difference between a cash transfer and an in-kind benefit such as grain. DBT is about how the benefit is paid, and it is not the same thing as giving cash in every case. Use the term carefully in exams.</p>\n<p>A simple test of any DBT claim is to ask where money could still go missing: at the bank, at the verification step, or at the point where an eligible person is wrongly excluded.</p>"
+  },
+  {
+   "tag": "Key idea",
+   "h": "The LPG case",
+   "b": "<p>The clearest early example was the LPG subsidy. Under a scheme called <b>PAHAL</b>, the subsidy on domestic LPG cylinders began to be paid into the bank accounts of consumers, instead of being given as a discount at the point of sale.</p>\n<p>The change moved the subsidy from a price discount to a direct credit. The consumer pays the market price first, and the subsidy amount is then credited to the bank account. This made it easier to track who received the subsidy.</p>\n<p>Lesson for answers: DBT changes the mechanism of a benefit, not always its size. A question may ask which of the two is changed, so check whether the statement is about the price or the payment.</p>\n<p>The example shows a point examiners like: the same subsidy can be delivered in a different way without changing its purpose.</p>"
+  },
+  {
+   "tag": "Key idea",
+   "h": "Aadhaar and the courts",
+   "b": "<p>The Aadhaar Act was passed in <b>2016</b>. It set up the unique identity system and allowed Aadhaar to be used for targeted subsidies and benefits under the law.</p>\n<p>In <b>2018</b>, the Supreme Court upheld the Aadhaar Act as valid for welfare schemes. It also struck down a provision that let private bodies demand Aadhaar. The Court did not strike down the whole Act.</p>\n<p>For exams, remember the split: public welfare benefits can use Aadhaar, but private bodies cannot make it compulsory. This is a common statement trap.</p>\n<p>The judgment also shows how courts balance state welfare against privacy. A welfare benefit can use the identity system, but a private company cannot force a person to give up the same data just to get a service.</p>"
+  },
+  {
+   "tag": "Debate",
+   "h": "Exclusion and the digital divide",
+   "b": "<p>Supporters say DBT has saved money, cut duplicate beneficiaries and brought millions of people into the banking system. Many Jan Dhan accounts are held by women, which gives women a bank account in their own name.</p>\n<p>Critics point to exclusion. A household can lose a benefit when its Aadhaar is not linked, when a biometric check fails, or when its bank account is inactive. People who lack phones, literacy or network access can be shut out. One broken link can stop the whole chain.</p>\n<p>A balanced answer says that DBT can reduce leakage but can also create exclusion errors. It then suggests fallback methods and a fast grievance system.</p>\n<p>A strong answer also asks who is left out. A benefit that reaches most people but misses the poorest is still a failure of the scheme's design.</p>"
+  },
+  {
+   "tag": "Indian angle",
+   "h": "DBT across schemes",
+   "b": "<p>DBT now covers many central schemes, such as scholarships, pensions and some farm and welfare benefits. States run their own schemes through the same banking system. The Union government runs a DBT Mission that tracks progress across ministries.</p>\n<p>Each scheme has its own rules about who can receive the money. The common elements are the bank account and the verification step.</p>\n<p>For a case study, pick one scheme and trace the money: who pays, how the amount is set, which bank account receives it, and how the beneficiary can complain. This structure fits most Mains answers on welfare delivery.</p>\n<p>Remember that states differ in how far they have built their own DBT systems, so a national figure can hide large differences between states. Check which scheme is central and which is state-run before you answer.</p>"
+  },
+  {
+   "tag": "Go deeper",
+   "h": "Worked example: leakage",
+   "b": "<p>Here is a worked example with illustrative numbers, not real figures. A state spends Rs 1,000 crore on a food subsidy.</p>\n<p><b>Step 1: the old system.</b> Suppose 30 per cent of the money is lost between the treasury and the family. That is 30 per cent of Rs 1,000 crore, which is Rs 300 crore. Only Rs 700 crore reaches families.</p>\n<p><b>Step 2: the new system.</b> Suppose DBT cuts leakage to 10 per cent. Then 10 per cent of Rs 1,000 crore, which is Rs 100 crore, is lost. Rs 900 crore reaches families.</p>\n<p><b>Step 3: the gain.</b> The budget is the same, but families receive Rs 900 crore minus Rs 700 crore, which is Rs 200 crore more. As a share of the old amount, that is 200 ÷ 700, or about 28.6 per cent more.</p>\n<p><b>Step 4: the check.</b> Leakage fell by 20 percentage points, from 30 to 10. The money reaching families rose by about 28.6 per cent. These are two different measures, and the second is larger because the starting base is smaller.</p>\n<p>Two lessons follow. First, cutting leakage raises the money reaching people even when the budget stays the same. Second, the percentage gain for households can look bigger than the cut in leakage. Watch for statements that mix the two ideas.</p>"
+  },
+  {
+   "tag": "Recap",
+   "h": "Six points to keep",
+   "b": "<ul><li><b>PMJDY:</b> launched 28 August 2014; zero-balance accounts; RuPay card.</li><li><b>JAM:</b> Jan Dhan accounts, Aadhaar numbers and mobile phones.</li><li><b>DBT:</b> the benefit goes to the beneficiary's own account; it cuts leakage.</li><li><b>PAHAL:</b> the LPG subsidy moved into bank accounts.</li><li><b>Aadhaar:</b> Act of 2016; the 2018 judgment upheld it for welfare and struck down the private-use provision.</li><li><b>Trade-off:</b> less leakage, but a risk of exclusion.</li></ul>\n<p>These points cover most questions on this topic. If a statement says DBT has \"eliminated\" leakage or that every scheme is covered in the same way, check it against the trade-off first.</p>\n<p>Read each point aloud as a sentence and check that you can explain it to someone else. This is quick revision, not a substitute for reading the scheme's rules.</p>"
+  },
+  {
+   "tag": "Exam lens",
+   "h": "How this is tested",
+   "b": "<p><b>Prelims style:</b> statements often test a date, a name or a limit. For PMJDY, watch the launch year (2014) and the account type (zero balance). For Aadhaar, the 2016 Act and the 2018 judgment are the usual traps. For DBT, the word \"eliminated\" is a trap, because DBT reduces leakage but does not remove it.</p>\n<p><b>Mains style:</b> \"Direct Benefit Transfer has made welfare delivery more efficient but has also excluded some people. Discuss.\" Structure: define DBT and the JAM link; show the gain with one number; name the exclusion risks; end with a way forward, such as fallback methods and grievance redress.</p>\n<p><b>Status note:</b> figures for Jan Dhan accounts and DBT coverage change every year. As of 2025, check the latest official dashboard before you quote a number.</p>",
+   "cls": "exam"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Consider the following statements about the Pradhan Mantri Jan Dhan Yojana:\n1. It was launched in 2014 and allows accounts to be opened with zero balance.\n2. The Supreme Court struck down the whole Aadhaar Act in 2018.\nWhich of the statements given above is/are correct?",
+   "o": [
+    "2 only",
+    "1 and 2 only",
+    "Neither 1 nor 2",
+    "1 only"
+   ],
+   "a": 3,
+   "w": "1 is correct: the scheme was launched on 28 August 2014, and zero-balance accounts are allowed. 2 is wrong: the Court upheld the Act for welfare and struck down only a provision on private use. So 1 only."
+  },
+  {
+   "q": "Consider the following statements about DBT and leakage:\n1. Leakage is the part of spending that does not reach the intended beneficiary.\n2. Under DBT, the benefit is credited to the beneficiary's own bank account rather than passed through a chain of agents.\n3. DBT has removed all leakage from every scheme.\nWhich of the statements given above is/are correct?",
+   "o": [
+    "1 and 3 only",
+    "1, 2 and 3",
+    "1 and 2 only",
+    "2 and 3 only"
+   ],
+   "a": 2,
+   "w": "1 is correct: leakage is spending that does not reach the intended person. 2 is correct: under DBT the benefit goes to the beneficiary's account. 3 is wrong: DBT reduces leakage but does not remove it everywhere."
+  },
+  {
+   "q": "Consider the following pairs:\n1. JAM: Jan Dhan accounts, Aadhaar numbers and mobile phones\n2. PAHAL: the LPG subsidy paid into bank accounts\n3. Aadhaar Act: passed in 2014\nHow many pairs are correctly matched?",
+   "o": [
+    "All three",
+    "Only one",
+    "None",
+    "Only two"
+   ],
+   "a": 3,
+   "w": "1 is correct: JAM stands for Jan Dhan, Aadhaar and mobile. 2 is correct: PAHAL moved the LPG subsidy into bank accounts. 3 is wrong: the Aadhaar Act was passed in 2016. Two pairs are correct."
+  },
+  {
+   "q": "Consider the following statements:\nStatement-I: Direct benefit transfers have eliminated leakage in every scheme.\nStatement-II: Money sent straight to a bank account skips intermediaries whose margins were a source of leakage.\nWhich one of the following is correct in respect of the above statements?",
+   "o": [
+    "Both Statement-I and Statement-II are individually true and Statement-II is the correct explanation of Statement-I",
+    "Statement-I is true but Statement-II is false",
+    "Both Statement-I and Statement-II are individually true but Statement-II is not the correct explanation of Statement-I",
+    "Statement-I is false but Statement-II is true"
+   ],
+   "a": 3,
+   "w": "Statement-I is false: DBT reduces leakage but has not eliminated it in every scheme. Statement-II is true: skipping intermediaries cuts one source of leakage."
+  },
+  {
+   "q": "Which one of the following is NOT one of the three parts of JAM?",
+   "o": [
+    "Jan Dhan accounts",
+    "Mobile phones",
+    "Ration cards",
+    "Aadhaar numbers"
+   ],
+   "a": 2,
+   "w": "JAM stands for Jan Dhan accounts, Aadhaar numbers and mobile phones. Ration cards are not part of JAM."
+  },
+  {
+   "q": "In which year was the Pradhan Mantri Jan Dhan Yojana launched?",
+   "o": [
+    "2014",
+    "2011",
+    "2016",
+    "2018"
+   ],
+   "a": 0,
+   "w": "The scheme was launched on 28 August 2014."
+  },
+  {
+   "q": "What does DBT stand for in the welfare context?",
+   "o": [
+    "Digital Banking Trust",
+    "Direct Benefit Transfer",
+    "Deferred Benefit Tax",
+    "Direct Bank Transaction"
+   ],
+   "a": 1,
+   "w": "DBT is Direct Benefit Transfer, in which the benefit goes to the beneficiary's own bank account."
+  },
+  {
+   "q": "Which type of account can be opened under PMJDY with no minimum balance?",
+   "o": [
+    "Zero-balance account",
+    "Fixed deposit",
+    "Current account",
+    "Demat account"
+   ],
+   "a": 0,
+   "w": "PMJDY accounts can be opened with zero balance, meaning no minimum amount must be kept."
+  },
+  {
+   "q": "What was the LPG subsidy scheme that moved payments into bank accounts called?",
+   "o": [
+    "SAMPADA",
+    "PAHAL",
+    "NAMASTE",
+    "SWAYAM"
+   ],
+   "a": 1,
+   "w": "PAHAL moved the LPG subsidy into bank accounts."
+  },
+  {
+   "q": "In which year was the Aadhaar Act passed?",
+   "o": [
+    "2016",
+    "2014",
+    "2018",
+    "2008"
+   ],
+   "a": 0,
+   "w": "The Aadhaar Act was passed in 2016. The Supreme Court judgment on it came in 2018."
+  }
+ ],
+ "sources": [],
+ "verified": "2026-12-11"
+}

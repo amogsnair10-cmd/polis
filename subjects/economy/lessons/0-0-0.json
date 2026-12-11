@@ -1,0 +1,182 @@
+{
+ "id": "0-0-0",
+ "title": "GDP, GNP and National Income Accounting",
+ "emoji": "📊",
+ "cards": [
+  {
+   "tag": "Why this matters",
+   "h": "Why GDP numbers matter",
+   "b": "<p>Every few months, news reports say India's economy grew by a certain percentage. That figure comes from national income accounting, the system that counts what a country produces in a year. The government uses it to plan budgets, the central bank uses it when it sets interest rates, and investors use it to judge a country.</p><p>For UPSC, precision is what counts. Many questions turn on one definition: is this item counted or not, is the figure measured at current prices or constant prices, and does it measure production inside the country or income that belongs to its citizens. Students who know these three distinctions can answer most questions in this area.</p><p>This lesson covers the basic terms: GDP, GNP, net and gross measures, and real versus nominal figures.</p>"
+  },
+  {
+   "tag": "Core idea",
+   "h": "What GDP measures",
+   "b": "<p>Gross Domestic Product, or GDP, is the total market value of all final goods and services produced within a country's borders in one year.</p><p>Three phrases in that definition do most of the work. <b>Market value</b> means goods are counted at their selling price, so different goods can be added up. <b>Final</b> means only goods sold to their last user count, not parts sold along the way. <b>Within borders</b> means the place of production matters, not the nationality of the producer.</p><p>So a car made in a foreign-owned factory in India counts in India's GDP. An Indian doctor working in the United States does not add to India's GDP through that work.</p>"
+  },
+  {
+   "tag": "Key idea",
+   "h": "Final goods and double counting",
+   "b": "<p>Suppose a farmer sells wheat for Rs 100 to a flour mill. The mill sells flour to a baker for Rs 150. The baker sells bread to a customer for Rs 250. If every sale were added, the total would be Rs 500. But the grain is counted three times that way.</p><p>This is double counting, and national accounts avoid it. They either count only final goods, or count the <b>value added</b> at each stage. Value added is the sale price minus the cost of inputs bought from others. In the example, the farmer adds Rs 100, the mill adds Rs 50, and the baker adds Rs 100. The total is Rs 250, equal to the price of the bread.</p><p>Transfer payments, such as pensions, subsidies and scholarships, are also left out. They move money from one person to another but create no new output.</p>"
+  },
+  {
+   "tag": "Core idea",
+   "h": "Three ways to measure GDP",
+   "b": "<p>The same total can be reached in three ways, and in theory they should give the same answer.</p><ul><li><b>Product method:</b> add up the value added by every sector, such as farming, manufacturing and services.</li><li><b>Income method:</b> add up what the factors of production earn: wages, rent, interest and profit.</li><li><b>Expenditure method:</b> add up what is spent on final goods. The formula is GDP = C + I + G + (X - M), where C is private consumption, I is investment, G is government spending, X is exports and M is imports.</li></ul><p>In practice the three estimates never match exactly, because the data come from different sources. Statisticians record the gap as a discrepancy term. When an exam question asks which method adds up factor incomes, the answer is the income method.</p>"
+  },
+  {
+   "tag": "Key idea",
+   "h": "GDP, GNP and NNP",
+   "b": "<p>GDP measures production inside the country. GNP, or Gross National Product, measures income earned by the country's residents, wherever they work. The link between them is:</p><p><b>GNP = GDP + Net Factor Income from Abroad (NFIA)</b></p><p>NFIA is what Indians earn abroad, minus what foreigners earn in India, such as profits sent home by foreign firms. Because NFIA can be positive or negative, GNP can be higher or lower than GDP.</p><p>Gross measures include depreciation, the wear and tear of machines and buildings. Net measures subtract it, so <b>Net Domestic Product = GDP - depreciation</b>. India's headline series now uses Gross Value Added at basic prices, with GDP at market prices. Check the current series before quoting figures, and say 'as of 2025' when you give any number.</p>"
+  },
+  {
+   "tag": "Key idea",
+   "h": "Nominal and real GDP",
+   "b": "<p>Nominal GDP is measured at the prices of the year in which the output is produced. Real GDP is measured at constant prices of a chosen base year. Real GDP removes the effect of price changes, so it shows whether the economy really produced more goods and services.</p><p>If output doubles and prices also double, nominal GDP becomes four times the original, while real GDP only doubles.</p><p>The GDP deflator measures the price level: <b>GDP deflator = (Nominal GDP / Real GDP) x 100</b>. A deflator of 120 means prices are 20 per cent higher than in the base year.</p><p>Growth figures quoted in the press are usually real growth, because nominal growth mixes output with inflation.</p>"
+  },
+  {
+   "tag": "Indian angle",
+   "h": "How India's accounts are built",
+   "b": "<p>India's national accounts are compiled by the Ministry of Statistics and Programme Implementation (MoSPI), and its Central Statistics Office prepares them. Until 2015, the base year was 2004-05. In February 2015 the base year moved to 2011-12, and the new series drew on more data sources, including company accounts. Base revisions can change the size of past growth rates, so growth figures from different series are not directly comparable.</p><p>Another Indian point: government services, such as a school lesson, have no market price. They are counted at the cost of providing them. Private services are counted at their market price.</p><p>Revisions after 2015 may have changed the base year again. Verify the latest base year before quoting it, and say 'as of 2025' if you cannot.</p>"
+  },
+  {
+   "tag": "Key idea",
+   "h": "Simon Kuznets and the warning",
+   "b": "<p>Simon Kuznets, an American economist, built much of the modern system of national income accounts in the 1930s, when the United States Congress asked for a measure of the economy's health. He won the Nobel Prize in Economics in 1971.</p><p>Kuznets was careful about what his numbers meant. He warned that national income is not a full measure of welfare. Things that matter to people, such as leisure, the quality of goods and the way output is shared, are not captured by a total. He treated the accounts as a tool for judgement, not as an answer.</p><p>The point for students: GDP is a useful summary of market activity. It was never designed to measure happiness, equality or sustainability.</p>"
+  },
+  {
+   "tag": "Debate",
+   "h": "What GDP leaves out",
+   "b": "<p>GDP counts goods and services that are bought and sold. Several important activities are left out:</p><ul><li><b>Unpaid household work,</b> such as cooking and childcare, mostly done by women.</li><li><b>Environmental damage.</b> A factory that pollutes a river adds to GDP. The later clean-up adds again.</li><li><b>Informal activity,</b> which is hard to measure and often missing from the data.</li><li><b>Distribution.</b> The total says nothing about who receives the income.</li></ul><p>Critics argue that GDP can rise while living conditions fall for many people. Supporters reply that GDP measures output, not welfare, and that other indicators should be read alongside it.</p>"
+  },
+  {
+   "tag": "Go deeper",
+   "h": "Working out real growth",
+   "b": "<p>Suppose an economy produces 500 units in 2020 and 600 units in 2021. Each unit sells for Rs 10 in 2020 and Rs 11 in 2021. These figures are hypothetical.</p><ul><li>Nominal GDP 2020 = 500 x 10 = Rs 5,000.</li><li>Nominal GDP 2021 = 600 x 11 = Rs 6,600.</li><li>Nominal growth = (6,600 - 5,000) / 5,000 = 32 per cent.</li><li>Real GDP is measured at 2020 prices, which are the base year prices: 600 x 10 = Rs 6,000.</li><li>Real growth = (6,000 - 5,000) / 5,000 = 20 per cent.</li><li>GDP deflator 2021 = (6,600 / 6,000) x 100 = 110.</li></ul><p>Of the 32 per cent nominal growth, 20 points are real and the rest is price rise. The deflator of 110 says prices are 10 per cent above the base year. Output really rose by 20 per cent, so the headline nominal figure overstated the gain.</p><p>Now add GNP. Suppose Indians abroad send Rs 200 units of net factor income home, so NFIA is plus 200. GNP = GDP + NFIA = 6,600 + 200 = Rs 6,800 in nominal terms. If NFIA were minus 200, GNP would be Rs 6,400, below GDP. Both results are possible, which is why the sign matters.</p>"
+  },
+  {
+   "tag": "Recap",
+   "h": "Recap",
+   "b": "<p>Before the exam, check that you can state each of these in one line.</p><ul><li>GDP is the market value of final goods and services produced within the country in a year.</li><li>Count value added, not gross sales, to avoid double counting. Leave out transfer payments.</li><li>Three methods: product, income and expenditure. Expenditure: C + I + G + (X - M).</li><li>GNP = GDP + net factor income from abroad. It can be higher or lower than GDP.</li><li>Real GDP removes price changes. Deflator = (Nominal GDP / Real GDP) x 100.</li><li>GDP does not measure welfare, unpaid work, environmental cost or distribution.</li></ul>"
+  },
+  {
+   "tag": "Exam lens",
+   "h": "How UPSC tests this",
+   "cls": "exam",
+   "b": "<p>UPSC uses statement questions here. Three common traps:</p><ul><li>'GNP is always higher than GDP.' This is wrong, because NFIA can be negative.</li><li>'Transfer payments form part of GDP.' This is wrong, because they create no new output.</li><li>'Real GDP is measured at current prices.' This is wrong, because real GDP uses constant prices.</li></ul><p><b>Answer structure for a 150-word answer:</b> define GDP in one line, name the method used, give one example of double counting avoided, and end with the limit of GDP as a welfare measure. A typical prompt is 'Why is GDP an incomplete measure of welfare?' Use three points: unpaid work, environmental cost and distribution.</p>"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Consider the following statements:\n1. GDP counts the market value of final goods and services produced within the country.\n2. GNP is always lower than GDP, because it excludes all income earned from abroad.\nWhich of the statements given above is/are correct?",
+   "o": [
+    "1 only",
+    "2 only",
+    "1 and 2 only",
+    "Neither 1 nor 2"
+   ],
+   "a": 0,
+   "w": "1 is true: GDP counts final goods and services produced within borders. 2 is false: GNP is GDP plus net factor income from abroad, which can be positive or negative, so GNP can be higher."
+  },
+  {
+   "q": "Consider the following statements:\n1. The product, income and expenditure methods should give the same result in principle.\n2. The sale of a second-hand car is added to GDP each time it changes hands.\n3. The value added method avoids double counting of intermediate goods.\nWhich of the statements given above is/are correct?",
+   "o": [
+    "1 and 2 only",
+    "2 and 3 only",
+    "1 and 3 only",
+    "1, 2 and 3"
+   ],
+   "a": 2,
+   "w": "1 is true: in principle the three methods agree. 2 is false: resale of an old car is not new production. 3 is true: only value added counts. So 1 and 3 are correct."
+  },
+  {
+   "q": "Consider the following pairs:\n1. Real GDP: measured at constant prices\n2. GDP deflator: real GDP divided by nominal GDP, multiplied by 100\n3. Net Domestic Product: GDP minus depreciation\nHow many pairs are correctly matched?",
+   "o": [
+    "All three",
+    "Only two",
+    "Only one",
+    "None"
+   ],
+   "a": 1,
+   "w": "1 is correct: real GDP uses base-year prices. 2 is wrong: the deflator is nominal GDP divided by real GDP, times 100. 3 is correct: net measures subtract depreciation. Two pairs are correct."
+  },
+  {
+   "q": "Consider the following statements:\nStatement-I: In the expenditure method, transfer payments such as pensions are added to GDP.\nStatement-II: Transfer payments move money between people but do not create new goods or services.\nWhich one of the following is correct in respect of the above statements?",
+   "o": [
+    "Both Statement-I and Statement-II are individually true and Statement-II is the correct explanation of Statement-I",
+    "Both Statement-I and Statement-II are individually true but Statement-II is not the correct explanation of Statement-I",
+    "Statement-I is true but Statement-II is false",
+    "Statement-I is false but Statement-II is true"
+   ],
+   "a": 3,
+   "w": "Statement-I is false: pensions and subsidies are transfers and are left out of GDP. Statement-II is true: transfers create no new output. Since I is false, II cannot explain it."
+  },
+  {
+   "q": "Which one of the following is NOT counted in India's GDP?",
+   "o": [
+    "Value added by a bakery",
+    "Government school services, counted at cost",
+    "Unpaid cooking done at home",
+    "Output of a private hospital"
+   ],
+   "a": 2,
+   "w": "The bakery's value added, the school services and the private hospital output are all counted. Unpaid cooking at home is not counted, because no payment changes hands and it is household work."
+  },
+  {
+   "q": "Which method of measuring GDP adds up wages, rent, interest and profit?",
+   "o": [
+    "Product method",
+    "Income method",
+    "Expenditure method",
+    "Deflator method"
+   ],
+   "a": 1,
+   "w": "The income method adds up factor earnings. The product method adds value added by sector, and the expenditure method adds spending on final goods."
+  },
+  {
+   "q": "In the expenditure method, GDP = C + I + G + ?",
+   "o": [
+    "X + M",
+    "M - X",
+    "X - M",
+    "Depreciation"
+   ],
+   "a": 2,
+   "w": "Net exports, exports minus imports, complete the formula."
+  },
+  {
+   "q": "What does NFIA stand for?",
+   "o": [
+    "Net Factor Income from Abroad",
+    "National Financial Income Account",
+    "Net Foreign Investment Allowance",
+    "Normal Factor Income Adjustment"
+   ],
+   "a": 0,
+   "w": "NFIA is net factor income from abroad. It is added to GDP to get GNP."
+  },
+  {
+   "q": "What is the GDP deflator?",
+   "o": [
+    "Real GDP divided by nominal GDP, times 100",
+    "Nominal GDP divided by real GDP, times 100",
+    "Nominal GDP minus depreciation",
+    "The growth rate of real GDP"
+   ],
+   "a": 1,
+   "w": "The deflator is (nominal GDP / real GDP) x 100. It measures the price level against the base year."
+  },
+  {
+   "q": "In which year did India move its national accounts base year to 2011-12?",
+   "o": [
+    "2005",
+    "2011",
+    "2020",
+    "2015"
+   ],
+   "a": 3,
+   "w": "The base year was moved to 2011-12 in 2015. The earlier base year was 2004-05."
+  }
+ ],
+ "sources": [],
+ "verified": "2026-12-11"
+}

@@ -1,0 +1,186 @@
+{
+ "id": "7-0-1",
+ "title": "Unemployment Data and PLFS",
+ "emoji": "👷",
+ "cards": [
+  {
+   "tag": "Why this matters",
+   "h": "Jobs and the numbers behind them",
+   "b": "<p>Jobs are the central political and economic question for India. Every year a large number of young people enter the labour market. Unemployment data tell government and citizens whether that entry is working. But the headline rate depends on how the survey defines work and job search, so the definitions matter as much as the figure.</p><p>UPSC asks about the key terms, the survey methods, the data sources, and the debate over what counts as employment. Learn the definitions first. Most errors come from mixing up the labour force with the population.</p><p>Each survey is a snapshot of a particular period. Check the reference period, the age group and the survey type before you compare two figures, because a mismatch can create a false trend.</p>"
+  },
+  {
+   "tag": "Core idea",
+   "h": "Key terms: labour force, LFPR and WPR",
+   "b": "<p>The <b>labour force</b> is the number of people who are either working or actively available and seeking work. Those who are neither working nor looking for work are outside the labour force, even if they are of working age.</p><ul><li><b>Labour force participation rate (LFPR):</b> labour force divided by the total population of the same age group.</li><li><b>Worker population ratio (WPR):</b> employed persons divided by the total population.</li><li><b>Unemployment rate:</b> unemployed persons divided by the labour force.</li></ul><p>Notice the base in each case. The unemployment rate uses the labour force as its base, not the population. This is the most common mistake in exam answers.</p><p>The labour force excludes students and homemakers who are not seeking work, and retired people who have stopped looking. Their status matters for the rate.</p>"
+  },
+  {
+   "tag": "Core idea",
+   "h": "Usual status and current weekly status",
+   "b": "<p>The national survey reports work in two ways.</p><ul><li><b>Usual status</b> looks at the activity a person did for most of the previous year. It captures longer-term work patterns.</li><li><b>Current weekly status (CWS)</b> looks at the seven days before the survey. A person counts as employed if they worked for at least one hour on at least one day in that week.</li></ul><p>CWS is more sensitive to short-term changes, such as a seasonal slowdown in farm work. Usual status gives a steadier picture. Headline monthly figures usually use CWS, so a student should always check which measure a figure refers to.</p><p>The two measures can tell different stories in the same year. A seasonal dip in farm work may raise the weekly count of unemployed while the annual figure barely moves.</p>"
+  },
+  {
+   "tag": "Key figures",
+   "h": "From NSSO rounds to PLFS",
+   "b": "<p>For decades India's employment data came from periodic National Sample Survey Organisation (NSSO) rounds on employment and unemployment. These were large surveys held every few years. The round for 2017-18 produced results that were not released officially in 2019, and the government cited quality concerns. The episode led to a debate about data transparency.</p><p>From 2017 the <b>Periodic Labour Force Survey (PLFS)</b> took over as the main source. It moved to more frequent releases, including quarterly and then monthly estimates. Its design uses both usual status and current weekly status. As of 2025, the Ministry of Statistics and Programme Implementation publishes PLFS data, and it is the reference for most employment questions.</p><p>The survey design and sample size were also debated, which is one reason later surveys were redesigned to report monthly and quarterly results.</p>"
+  },
+  {
+   "tag": "Core idea",
+   "h": "What counts as work",
+   "b": "<p>A survey must decide who counts as employed. Under the PLFS, work includes any activity done for pay or profit. It also includes <b>unpaid work in a family enterprise</b>, such as helping on a family farm or in a family shop. This is why a woman who works on the family farm without wages is counted as employed.</p><p>The rule has a large effect on female labour force participation. Many rural women work in unpaid family roles. Under a narrow definition they would be counted as outside the labour force. Under the broader PLFS definition, their work is recorded, so female participation looks higher than under the older narrow measure.</p><p>The rule is a legal and statistical choice, not a moral one. It aims to record all productive work, while leaving the question of pay and quality to other measures.</p>"
+  },
+  {
+   "tag": "Key figures",
+   "h": "Youth and women: the measures to watch",
+   "b": "<p>Two groups get special attention in employment statistics.</p><ul><li><b>Youth:</b> the youth unemployment rate usually uses the age group 15 to 29. It is often higher than the overall rate, because young people are still looking for their first stable job.</li><li><b>Women:</b> female LFPR and female WPR show how many women are working or looking for work. Gaps between rural and urban areas are also watched closely.</li></ul><p>The overall unemployment rate can hide these gaps. A low national figure may sit alongside high youth unemployment in towns and large unpaid work in villages. A careful answer always splits the data by age, sex and area.</p><p>Youth data also show how education affects job search. Many young people stay in school or training longer, which lowers the labour force count while they study.</p>"
+  },
+  {
+   "tag": "Core idea",
+   "h": "Other sources of employment data",
+   "b": "<p>No single survey covers every corner of the economy. Other sources fill gaps.</p><ul><li><b>EPFO payroll data:</b> counts new members of the provident fund, which covers formal, salaried jobs in covered firms.</li><li><b>Quarterly Employment Survey:</b> run by the Labour Bureau, it covers establishments in the non-farm sector.</li><li><b>Employment exchange records:</b> record registered job seekers, but their coverage has shrunk as online portals took over.</li></ul><p>Payroll data show formal job creation well, but they miss informal work. Household surveys like the PLFS capture informal work, but they are slower and sample-based. Good analysis reads them together.</p><p>Using several sources together gives a fuller picture than any one of them alone. Each source has blind spots, and good analysis names them.</p><p>No single source gives the full picture.</p>"
+  },
+  {
+   "tag": "Debate",
+   "h": "Is being employed enough?",
+   "b": "<p>A person counted as employed is not always well off. The debate is about quality as well as quantity.</p><div class='box'><h4>The case for the current measure</h4>The survey records what people actually do. A narrow measure would hide the work many people depend on. Counting work gives a broad base for policy.</div><div class='box'><h4>The case for more detail</h4>A person working a few hours a week is counted as employed. Underemployment, low pay and self-employment in distress are not captured by the headline rate. A broader view would add measures of hours, earnings and job security.</div><p>Most experts accept the headline rate, but they add measures of quality alongside it.</p><p>Many experts also suggest measuring hours worked and wage levels alongside the headline rate, so that low-quality work is not counted as full success.</p>"
+  },
+  {
+   "tag": "Indian angle",
+   "h": "Recent unemployment figures",
+   "b": "<p>As of 2025, the annual PLFS put India's unemployment rate for people aged 15 and above at around 3 per cent. This is a low headline figure. Urban youth unemployment, however, was considerably higher than the national average, and the gap between rural and urban areas remained notable.</p><p>Students should also watch the labour force participation rate, which has been low by global standards, especially for women. A rising participation rate can push the unemployment rate up if new entrants cannot find jobs. Read the two numbers together, and check the latest PLFS release before quoting any figure.</p><p>Students should be ready to explain the link between the headline rate, participation and the quality of jobs in the same answer.</p>"
+  },
+  {
+   "tag": "Go deeper",
+   "h": "A worked example: how one change moves the unemployment rate",
+   "b": "<p>Take an illustrative group, not real data. Consider 1,000 people aged 15 and above.</p><ul><li><b>Labour force:</b> 600 people are working or looking for work. LFPR = 600 / 1,000 = <b>60 per cent</b>.</li><li><b>Employed:</b> 570 people have work. WPR = 570 / 1,000 = <b>57 per cent</b>.</li><li><b>Unemployed:</b> 600 - 570 = 30 people. Unemployment rate = 30 / 600 = <b>5 per cent</b>.</li></ul><p>Notice that the unemployment rate uses the labour force as its base. If the base were the population, the answer would be 3 per cent, which is wrong for this measure.</p><p>Now a change. Suppose 80 people who were outside the labour force start looking for work, and none find a job. The labour force rises to 680, and the number of employed stays at 570. Unemployed people now number 680 - 570 = 110.</p><ul><li>New unemployment rate = 110 / 680 = <b>16.2 per cent</b>.</li><li>New LFPR = 680 / 1,000 = <b>68 per cent</b>.</li></ul><p>The unemployment rate jumped from 5 to 16.2 per cent, even though no one lost a job. Rising participation can raise measured unemployment. This is why analysts read the rate together with LFPR and WPR.</p>"
+  },
+  {
+   "tag": "Recap",
+   "h": "Recap: the key points",
+   "b": "<ul><li>The labour force is the employed plus the unemployed who are actively seeking work.</li><li>LFPR uses the population as its base. The unemployment rate uses the labour force.</li><li>The PLFS reports usual status and current weekly status. CWS is the headline monthly measure.</li><li>Unpaid family work counts as employment, which raises measured female participation.</li><li>Youth is usually the age group 15 to 29.</li><li>EPFO payroll data, the Quarterly Employment Survey and employment exchange records complement household surveys.</li></ul><p>Remember the base for each rate. LFPR and WPR use population, the unemployment rate uses the labour force, and youth uses the age group 15 to 29. A quick check on the base will save many marks in the exam. Practise a worked example once before the test.</p>"
+  },
+  {
+   "tag": "Exam lens",
+   "h": "Exam lens: how to answer",
+   "cls": "exam",
+   "b": "<p><b>Typical questions (practice only).</b> 'Explain the key concepts used in measuring unemployment in India.' 'Why is the unemployment rate sometimes a misleading indicator of labour market health?' 'Discuss the sources of employment data in India and their limitations.'</p><p><b>Answer structure.</b></p><ol><li>Define the labour force and the three rates: LFPR, WPR and unemployment.</li><li>Explain the PLFS methods: usual status and current weekly status.</li><li>Describe the definition of work and its effect on female participation.</li><li>List other data sources and their coverage.</li><li>Close with a balanced view: the headline rate needs quality measures and a reading of participation.</li></ol><p>Use the correct base for each rate. Examiners often deduct marks for the wrong base.</p><p>Use one short numerical example, such as the 5 per cent and 16.2 per cent figures from the worked example, to show how participation can move the rate.</p>"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Consider the following statements:\n1. The unemployment rate is the share of the labour force that is unemployed.\n2. The worker population ratio counts unemployed people as employed.\nWhich of the statements given above is/are correct?",
+   "o": [
+    "2 only",
+    "1 only",
+    "1 and 2 only",
+    "Neither 1 nor 2"
+   ],
+   "a": 1,
+   "w": "1 is true: the unemployment rate uses the labour force as its base. 2 is false: the WPR counts only employed people."
+  },
+  {
+   "q": "Consider the following statements:\n1. Current weekly status refers to activity in the seven days before the survey.\n2. Usual status looks at the activity a person did for most of the previous year.\n3. The labour force includes people who are neither working nor seeking work.\nWhich of the statements given above is/are correct?",
+   "o": [
+    "1 and 3 only",
+    "2 and 3 only",
+    "1, 2 and 3",
+    "1 and 2 only"
+   ],
+   "a": 3,
+   "w": "1 is true: CWS covers the last seven days. 2 is true: usual status covers the year. 3 is false: such people are outside the labour force."
+  },
+  {
+   "q": "Consider the following statements:\n1. LFPR is the labour force divided by the total population of the same age group.\n2. A rising LFPR always lowers the unemployment rate.\n3. EPFO payroll data cover the entire informal sector.\nHow many of the statements given above are correct?",
+   "o": [
+    "Only two",
+    "All three",
+    "Only one",
+    "None"
+   ],
+   "a": 2,
+   "w": "1 is true: the LFPR definition. 2 is false: a rising LFPR can raise unemployment if new entrants do not find jobs. 3 is false: EPFO covers formal, salaried jobs. Only one is correct."
+  },
+  {
+   "q": "Consider the following statements:\nStatement-I: Unpaid work on a family farm is counted as employment in the PLFS.\nStatement-II: The PLFS counts any work done for pay or family gain, even for a few hours.\nWhich one of the following is correct in respect of the above statements?",
+   "o": [
+    "Statement-I is true but Statement-II is false",
+    "Both Statement-I and Statement-II are individually true but Statement-II is not the correct explanation of Statement-I",
+    "Statement-I is false but Statement-II is true",
+    "Both Statement-I and Statement-II are individually true and Statement-II is the correct explanation of Statement-I"
+   ],
+   "a": 3,
+   "w": "Both are true. Statement-II explains Statement-I: family work counts because the definition covers work done for family gain."
+  },
+  {
+   "q": "Which one of these is NOT a main employment data source?",
+   "o": [
+    "Periodic Labour Force Survey",
+    "EPFO payroll data",
+    "Quarterly Employment Survey",
+    "Employment exchange records"
+   ],
+   "a": 0,
+   "w": "EPFO data, the Quarterly Employment Survey and employment exchange records are alternative sources. The PLFS is the main household survey."
+  },
+  {
+   "q": "What does LFPR stand for?",
+   "o": [
+    "Living fund per recipient",
+    "Labour force participation rate",
+    "Labour force population ratio",
+    "Labour force poverty rate"
+   ],
+   "a": 1,
+   "w": "LFPR is the labour force participation rate."
+  },
+  {
+   "q": "Which survey is now the main official source of India's employment data?",
+   "o": [
+    "National Family Health Survey",
+    "Annual Survey of Industries",
+    "Periodic Labour Force Survey",
+    "Census of India"
+   ],
+   "a": 2,
+   "w": "The Periodic Labour Force Survey became the main official source of employment data from 2017."
+  },
+  {
+   "q": "Which age group is usually used for youth unemployment?",
+   "o": [
+    "10 to 19",
+    "18 to 35",
+    "25 to 40",
+    "15 to 29"
+   ],
+   "a": 3,
+   "w": "Youth unemployment usually uses the age group 15 to 29."
+  },
+  {
+   "q": "What does current weekly status measure?",
+   "o": [
+    "Income of the household",
+    "Activity in the seven days before the survey",
+    "Activity over the last ten years",
+    "Hours worked in a month"
+   ],
+   "a": 1,
+   "w": "Current weekly status looks at the activity in the seven days before the survey."
+  },
+  {
+   "q": "How is the unemployment rate defined?",
+   "o": [
+    "Employed as a share of population",
+    "Labour force as a share of employed",
+    "Unemployed as a share of the labour force",
+    "Unemployed as a share of total population"
+   ],
+   "a": 2,
+   "w": "The unemployment rate is the unemployed as a share of the labour force."
+  }
+ ],
+ "sources": [
+  "MoSPI, Periodic Labour Force Survey annual and monthly reports (latest)",
+  "Labour Bureau, Quarterly Employment Survey (latest)",
+  "EPFO, monthly payroll data (latest)"
+ ],
+ "verified": "2026-12-11"
+}

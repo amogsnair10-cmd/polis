@@ -1,0 +1,182 @@
+{
+ "id": "5-1-0",
+ "title": "Direct Taxes: Income Tax and Corporate Tax",
+ "emoji": "🧾",
+ "cards": [
+  {
+   "tag": "Why this matters",
+   "h": "The tax that falls on the taxpayer",
+   "b": "<p>Direct taxes are levied on a person or company, and the same person or company is meant to bear the burden. Income tax and corporate tax are the two biggest direct taxes. Together they decide how much of a salary, a profit or a dividend is kept by the earner and how much goes to the state.</p><p>For years, income tax in India was governed by the Income-tax Act, 1961, which was built over many amendments. As of 2025, Parliament passed a new Income-tax Act to replace it, with the new law set to take effect from April 2026. Check the latest status before quoting the details, because the rules and the section numbers are being rewritten.</p><p>Direct taxes matter for fairness, for saving and investment, and for how much the government can spend. In exam answers, the points to get right are the definition of a direct tax, the constitutional basis of income tax, and the main rate structures. Those points give a solid base for almost any question on taxation.</p>"
+  },
+  {
+   "tag": "Core idea",
+   "h": "Who may tax income, and what is left out",
+   "b": "<p>Income tax is covered by Entry 82 of the Union List in the Seventh Schedule. That entry gives Parliament the power to tax income other than agricultural income. Agricultural income is outside the Union's income tax, and it is dealt with under the State List, which lets states tax it.</p><p>Article 265 applies to every tax. No tax can be levied or collected except by authority of law. So every rate and every exemption in income tax must rest on a statute passed by Parliament, and the Finance Act changes it each year.</p><p>The defining feature of a direct tax is that the person who is charged the tax is meant to bear it. You cannot easily shift the burden to someone else. This sets direct taxes apart from indirect taxes such as GST, where the seller collects the tax from the buyer and passes it on.</p>"
+  },
+  {
+   "tag": "Key idea",
+   "h": "Income tax slabs and the two regimes",
+   "b": "<p>Individuals can choose between two regimes. The old regime allows many deductions and exemptions, such as those under Section 80C. The new regime offers lower slab rates but gives up most of those deductions. The new regime became the default for individual taxpayers from FY 2023-24, although taxpayers can still opt for the old one.</p><p>As of 2025, changes made in the Union Budget meant that income up to Rs 12 lakh a year would have no tax payable under the new regime, through a rebate. A standard deduction for salaried people was also raised under the new regime from FY 2025-26. These figures change with each budget, so check the latest budget before quoting them.</p><p>The slabs are progressive. Each higher layer of income is taxed at a higher rate, so a person with more income pays a larger share. Understanding the progressive idea is more useful for exams than memorising every slab.</p>"
+  },
+  {
+   "tag": "Key idea",
+   "h": "Corporate tax and the 2019 cut",
+   "b": "<p>Companies pay corporate tax on their profits. In 2019 the government introduced a concessional regime for domestic companies. A company that gives up most exemptions and deductions can pay a base rate of 22 percent. A surcharge and a cess are added on top, which lifts the effective rate to about 25.17 percent in the usual case.</p><p>The same budget set a lower base rate of 15 percent for new domestic manufacturing companies that set up and start production by a set date, and that also give up most exemptions. Surcharge and cess apply here too, so the effective rate is a little higher than 15 percent.</p><p>The cut was meant to attract investment and bring India's corporate tax closer to rates in competing economies. Whether it did so is debated. For exam purposes, know the two base rates, the condition of giving up exemptions, and the fact that surcharge and cess sit on top.</p>"
+  },
+  {
+   "tag": "Key idea",
+   "h": "Other direct taxes and what was abolished",
+   "b": "<p>Capital gains tax is charged on profits from selling assets such as shares, property and bonds. Short-term and long-term gains are taxed differently. Securities transaction tax is charged on certain share market trades. Both are part of the wider direct tax system, and both change with the budget.</p><p>Two taxes have gone. Dividend distribution tax, which companies paid when they declared dividends, was abolished from April 2020. Dividends are now taxed in the hands of the shareholder at the shareholder's own rate. Wealth tax was abolished in the 2015 budget, and a surcharge on the very rich was introduced in its place.</p><p>The lesson from these changes is that the direct tax system keeps moving. A tax that existed for years can disappear when policy changes, so always check whether a tax is current before using it in an answer.</p>"
+  },
+  {
+   "tag": "Mechanics",
+   "h": "From gross income to tax payable",
+   "b": "<p>To find the tax, start with gross income. Subtract the allowed deductions to get taxable income. Apply the slab rates to the taxable income to get the basic tax. If income is high enough, a surcharge is added on top of that tax. Finally, a health and education cess of 4 percent is added on the tax and surcharge together.</p><p>The Tax Deducted at Source system collects tax in advance. The payer, such as an employer or a bank, deducts tax from certain payments and deposits it with the government. The person receiving the income then gets credit for the amount deducted. This spreads the tax over the year and reduces the risk of non-payment.</p><p>A permanent account number, or PAN, links each taxpayer's income and transactions across records. It is used in tax filing, in TDS credits and in many financial dealings. A PAN is the key identifier that lets the tax system match one person's income across different sources.</p>"
+  },
+  {
+   "tag": "Debate",
+   "h": "Old regime or new? Simple or generous?",
+   "b": "<p>Supporters of the new regime say it is simple. Most people do not need to plan around many deductions, and the lower slabs give everyone a cleaner choice. Critics say the new regime removes the incentives that encouraged saving through instruments such as insurance and pension schemes, and that the old regime remains better for people with many eligible deductions.</p><p>A second debate is about corporate tax. The 2019 cut reduced the rate, but it also asked companies to give up exemptions. Some argue that the fall in rates was a clear signal to investors. Others argue that the investment response was weaker than expected, and that the cut mostly reduced the tax paid by already profitable firms.</p><p>A third debate is about stability. Frequent changes in direct tax rules make planning hard for households and firms. Many people want a simpler, longer-lasting code, and the new Income-tax Act is part of that effort.</p>"
+  },
+  {
+   "tag": "Indian angle",
+   "h": "A narrow base and a few payers",
+   "b": "<p>Only a small share of India's population files income tax returns, and fewer still pay tax in large amounts. A large part of the workforce is in agriculture or the informal sector, where income is hard to track. This narrow base is one reason the government relies heavily on indirect taxes such as GST.</p><p>Agricultural income is outside the Union's income tax, which is a result of the Union List and State List split. Because of this, states can tax agricultural income under their own laws, but in practice few states do so. The distinction is a common exam point because it shows how the Constitution divides tax powers.</p><p>Widening the base depends on better data, digital records and simpler rules. Tools such as PAN, digital returns and third-party reporting help the department see more income, while keeping compliance manageable for ordinary taxpayers.</p>"
+  },
+  {
+   "tag": "Common confusions",
+   "h": "Terms that get mixed up",
+   "b": "<p>Several terms look alike, and exam questions often swap them.</p><ul><li><b>Direct and indirect tax.</b> A direct tax, such as income tax, is borne by the person charged. An indirect tax, such as GST, is collected through prices and passed on to the buyer.</li><li><b>Income tax and corporate tax.</b> Income tax applies to individuals and other taxpayers. Corporate tax applies to the profits of companies, under its own set of rates.</li><li><b>Surcharge and cess.</b> A surcharge is a percentage added to the tax on higher incomes. A cess is a levy for a specific purpose, here the health and education cess of 4 percent.</li><li><b>Base rate and effective rate.</b> The base rate is the headline percentage. The effective rate includes surcharge and cess.</li></ul><p>Read each question for which of these terms it uses before you choose an answer.</p>"
+  },
+  {
+   "tag": "Go deeper",
+   "h": "A worked example: the effective corporate rate",
+   "b": "<p>Take an illustrative company that earns a profit of Rs 100 crore. These are made-up numbers, used only to show the arithmetic. Assume a 22 percent base rate, a surcharge of 10 percent on the tax, and a cess of 4 percent on the tax plus surcharge.</p><p>The base tax is 22 percent of 100, which is 22. The surcharge is 10 percent of 22, which is 2.2. The tax and surcharge together come to 24.2. The cess is 4 percent of 24.2, which is 0.968. The total tax is 24.2 plus 0.968, which is 25.168.</p><p>As a share of profit, 25.168 divided by 100 gives 25.17 percent. That is the effective rate, and it explains why the base rate of 22 percent is not the full burden.</p><p>Now try the 15 percent rate for a new manufacturing company with the same profit. The base tax is 15. The surcharge is 1.5, so the tax and surcharge come to 16.5. The cess is 4 percent of 16.5, which is 0.66. The total is 17.16, or 17.16 percent of profit.</p><p>Notice the pattern. Surcharge and cess multiply the base rate by 1.1 and then by 1.04, so the effective rate is the base rate times 1.144. Check this with 22 times 1.144, which gives 25.168. Learn the multiplier, and you can compute the effective rate for any base in seconds.</p>"
+  },
+  {
+   "tag": "Recap",
+   "h": "Recap",
+   "b": "<ul><li>Income tax falls under Entry 82 of the Union List. It excludes agricultural income, which states may tax.</li><li>No tax can be levied except by law (Article 265).</li><li>The new regime became the default from FY 2023-24. The old regime remains available.</li><li>The 2019 corporate rates are 22 percent and 15 percent, with conditions, plus surcharge and cess.</li><li>Dividend distribution tax was abolished from April 2020. Wealth tax was abolished in the 2015 budget.</li><li>TDS collects tax in advance. PAN links income across records.</li></ul><p>Remember the base and effective rate difference when you see corporate tax numbers in a question. Also remember that direct taxes are borne by the person charged, which is the simplest way to tell them apart from GST and other indirect taxes.</p><p>Check the current status of any tax before you quote it in an answer, because the list of direct taxes has changed over time.</p>"
+  },
+  {
+   "tag": "Exam lens",
+   "h": "How UPSC asks it",
+   "cls": "exam",
+   "b": "<p><b>Likely questions.</b> 'Distinguish between direct and indirect taxes, with examples from the Indian system.' 'Why is agricultural income kept outside the Union's income tax?' 'Discuss the effect of the 2019 corporate tax changes on investment.'</p><p><b>Answer structure.</b></p><ol><li>Define a direct tax and state who bears the burden.</li><li>Explain income tax under Entry 82 and the exclusion of agricultural income.</li><li>Describe the two regimes and the progressive slabs.</li><li>Explain the corporate tax rates, the conditions and the effective rate.</li><li>Discuss the investment debate with evidence on both sides.</li><li>Close with the need for stable, simple direct tax law.</li></ol><p>A short calculation of the effective rate shows examiners that your figures are precise. Use the base rate and the effective rate with their correct labels, and do not mix the 22 percent figure with the 25.17 percent figure in one sentence.</p><p>Finish with a clear view. For example, you may say that the rate cut is useful only when it is paired with a simple, stable tax code and a fair base.</p>"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Consider the following statements about the taxation of agricultural income:\n1. Agricultural income is outside the scope of the Union's income tax.\n2. Agricultural income is taxed by the Union under the same law as other income.\nWhich of the statements given above is/are correct?",
+   "o": [
+    "1 only",
+    "2 only",
+    "1 and 2 only",
+    "Neither 1 nor 2"
+   ],
+   "a": 0,
+   "w": "1 is true: Entry 82 excludes agricultural income from the Union's income tax. 2 is false: agricultural income is not taxed by the Union under the income tax law."
+  },
+  {
+   "q": "Consider the following statements about corporate tax in India:\n1. Under the 2019 option, a domestic company can pay a base rate of 22 percent if it gives up most exemptions.\n2. New manufacturing companies can opt for a base rate of 25 percent.\n3. Surcharge and cess are added on top of the base rate.\nWhich of the statements given above is/are correct?",
+   "o": [
+    "1 and 2 only",
+    "2 and 3 only",
+    "1 and 3 only",
+    "1, 2 and 3"
+   ],
+   "a": 2,
+   "w": "1 is true: the 22 percent base needs giving up most exemptions. 2 is false: the base rate for new manufacturing companies is 15 percent. 3 is true: surcharge and cess sit on top."
+  },
+  {
+   "q": "Consider the following pairs:\n1. Direct tax: the burden falls on the person on whom it is levied\n2. Dividend distribution tax: still levied on companies in 2025\n3. Wealth tax: abolished in the 2015 budget\nHow many pairs are correctly matched?",
+   "o": [
+    "Only one",
+    "Only two",
+    "All three",
+    "None"
+   ],
+   "a": 1,
+   "w": "1 is correct. 2 is wrong: dividend distribution tax was abolished from April 2020. 3 is correct. Two pairs are matched correctly."
+  },
+  {
+   "q": "Consider the following statements:\nStatement-I: Income tax is a direct tax because its burden cannot be passed on to someone else.\nStatement-II: In a direct tax, the person on whom the tax is levied actually pays it.\nWhich one of the following is correct in respect of the above statements?",
+   "o": [
+    "Statement-I is true but Statement-II is false",
+    "Statement-I is false but Statement-II is true",
+    "Both Statement-I and Statement-II are individually true but Statement-II is not the correct explanation of Statement-I",
+    "Both Statement-I and Statement-II are individually true and Statement-II is the correct explanation of Statement-I"
+   ],
+   "a": 3,
+   "w": "Statement-II is true: a direct tax is borne by the person charged. Statement-I is true: since the burden stays with that person, it is a direct tax. Statement-II explains Statement-I."
+  },
+  {
+   "q": "Which one of the following is NOT a direct tax?",
+   "o": [
+    "Income tax",
+    "Corporate tax",
+    "Capital gains tax",
+    "Goods and Services Tax"
+   ],
+   "a": 3,
+   "w": "Income tax, corporate tax and capital gains tax are direct taxes. Goods and Services Tax is an indirect tax, collected through prices."
+  },
+  {
+   "q": "Under which Entry of the Union List is income tax covered?",
+   "o": [
+    "Entry 46",
+    "Entry 82",
+    "Entry 42",
+    "Entry 17"
+   ],
+   "a": 1,
+   "w": "Entry 82 of the Union List covers taxes on income other than agricultural income. Entry 46 of the State List covers agricultural income tax."
+  },
+  {
+   "q": "What is the health and education cess rate on income tax, as of 2025?",
+   "o": [
+    "2 percent",
+    "4 percent",
+    "10 percent",
+    "12 percent"
+   ],
+   "a": 1,
+   "w": "The health and education cess is 4 percent, added on the tax and surcharge together."
+  },
+  {
+   "q": "Which regime became the default for individual taxpayers from FY 2023-24?",
+   "o": [
+    "Old regime",
+    "Simplified regime",
+    "Presumptive regime",
+    "New regime"
+   ],
+   "a": 3,
+   "w": "The new regime, with lower slab rates and fewer deductions, became the default from FY 2023-24. Taxpayers can still choose the old regime."
+  },
+  {
+   "q": "Which Act governed income tax under the older structure?",
+   "o": [
+    "Companies Act, 2013",
+    "GST Act, 2017",
+    "Income-tax Act, 1961",
+    "Finance Act, 2019"
+   ],
+   "a": 2,
+   "w": "The Income-tax Act, 1961 governed income tax under the older structure, before the new Income-tax Act took its place."
+  },
+  {
+   "q": "What is the purpose of Tax Deducted at Source (TDS)?",
+   "o": [
+    "To collect tax in advance from income at the time of payment",
+    "To abolish income tax for small earners",
+    "To replace the GST",
+    "To tax agricultural income"
+   ],
+   "a": 0,
+   "w": "TDS collects tax at the time of payment, spreading collection through the year. It does not abolish income tax, replace GST or tax agricultural income."
+  }
+ ],
+ "sources": [],
+ "verified": "2026-12-11"
+}
