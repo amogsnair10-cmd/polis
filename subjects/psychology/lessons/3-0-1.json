@@ -1,0 +1,188 @@
+{
+ "id": "3-0-1",
+ "title": "Operant Conditioning: Skinner's Boxes",
+ "emoji": "🐀",
+ "cards": [
+  {
+   "tag": "Why this matters",
+   "h": "Why a slot machine is hard to leave",
+   "b": "<p>A slot machine pays out at random, and players keep pulling the lever. A dog learns to sit when it hears the word, because sitting earns a treat. A child tidies their room for a sticker chart. All of these work through <b>operant conditioning</b>, which is learning from the consequences of what we do.</p><p>Classical conditioning is about what comes before a response, such as a bell before food. Operant conditioning is about what comes after. The key question is whether an action is followed by something that makes it more or less likely to happen again.</p><p>This lesson looks at how consequences shape behaviour, and how the American psychologist <b>B. F. Skinner</b> turned the process into a precise science. His ideas are behind many everyday tools, from classroom reward systems to the design of mobile games, and they are also a source of debate.</p>"
+  },
+  {
+   "tag": "Core idea",
+   "h": "Consequences shape behaviour",
+   "b": "<p>Behaviour that is followed by a good result tends to increase. Behaviour followed by a bad result tends to decrease. A <b>reinforcer</b> is anything that makes a behaviour more likely. A <b>punisher</b> is anything that makes it less likely. The effect is judged by what happens to the behaviour, not by what we intended.</p><p>There are two ways to reinforce, and two ways to punish. <b>Positive</b> means something is added. <b>Negative</b> means something is removed. So positive reinforcement adds a reward, and negative reinforcement removes an unpleasant thing, such as a loud alarm that stops when you switch it off. Positive punishment adds something unpleasant, and negative punishment removes something pleasant. The words describe what happens to the situation, not whether it feels nice.</p>"
+  },
+  {
+   "tag": "Core idea",
+   "h": "The law of effect",
+   "b": "<p>Long before Skinner, the American psychologist <b>Edward Thorndike</b> studied learning in cats. In his 1898 thesis, published as <i>Animal Intelligence</i>, cats were placed in puzzle boxes. To escape, they had to pull a loop or press a lever. At first they acted at random. Over repeated trials, the successful action came faster, because it led to escape.</p><p>Thorndike called this the <b>law of effect</b>. Actions followed by a satisfying result are strengthened, and those followed by discomfort are weakened. The idea was simple, but it changed how psychologists thought about learning. Skinner later took it and made it more precise, by measuring the rate of responses rather than the time to escape.</p>"
+  },
+  {
+   "tag": "Key thinker",
+   "h": "Skinner and the operant chamber",
+   "b": "<p><b>B. F. Skinner</b> built a box with a lever or a disc that an animal could press. Each press could deliver a food pellet, a tone or a light. The box cut out distractions and recorded every response automatically. In his 1938 book <i>The Behavior of Organisms</i>, Skinner described how rats and pigeons learned to press and peck when rewarded.</p><p>The Skinner box, or operant chamber, became a standard tool. It made it possible to measure response rates exactly, and to see how small changes in reward changed behaviour. Because each animal served as its own record, researchers could watch learning unfold, session by session.</p>"
+  },
+  {
+   "tag": "Key thinker",
+   "h": "Schedules: when the reward comes",
+   "b": "<p>In their 1957 book <i>Schedules of Reinforcement</i>, <b>Charles Ferster</b> and Skinner described how the timing of rewards shapes behaviour. Four basic <b>schedules</b> are the most important.</p><ul><li><b>Fixed ratio:</b> a reward after a set number of responses, such as every tenth press.</li><li><b>Variable ratio:</b> a reward after an unpredictable number of responses, on average a set number.</li><li><b>Fixed interval:</b> a reward for the first response after a set time.</li><li><b>Variable interval:</b> a reward for the first response after an unpredictable time.</li></ul><p>Variable ratio schedules tend to produce high, steady response rates. This is why gambling is so hard to stop, and why a player keeps pulling the lever even after many losses.</p>"
+  },
+  {
+   "tag": "Key thinker",
+   "h": "Superstition in the pigeon",
+   "b": "<p>In 1948 Skinner published a short paper called <i>'Superstition' in the Pigeon</i>. Hungry pigeons were given food at fixed intervals, whatever they did. Each bird soon developed a repeated action, such as turning in circles or bobbing its head, just before the food came. The food had arrived by accident after the action, so the action was reinforced.</p><p>Skinner used this to suggest that human superstitions can grow from similar accidental links between action and reward. The idea is still discussed. Researchers note, though, that human superstitions also involve beliefs and explanations, not just reinforcement, so the pigeon study is a model rather than a full account.</p>"
+  },
+  {
+   "tag": "Core idea",
+   "h": "Shaping: building new behaviour",
+   "b": "<p>Some behaviours are too complex to wait for. Skinner used <b>shaping</b>, also called successive approximations. You reward a rough first step toward the goal, then only closer steps, then only the final act. A trainer teaching a pigeon to turn in a full circle would reward a small turn first, then a larger one, until the full turn was reached.</p><p>During the Second World War, Skinner worked on a project that used pigeons to guide missiles by pecking at a screen. The project was not used in the end, but it shows how far the method was pushed. Shaping remains a central tool in animal training and in behaviour therapy, where small steps are rewarded on the way to a bigger change.</p>"
+  },
+  {
+   "tag": "Debate",
+   "h": "Does punishment work?",
+   "b": "<p>Punishment can stop a behaviour quickly. A child who touches a hot stove learns fast. But Skinner argued that punishment often works badly. It suppresses behaviour rather than teaching a better alternative, and the behaviour can return once the punisher is gone. Punishment can also cause fear, anger or avoidance, and it can teach people to escape or hide rather than change.</p><p>Modern reviews generally agree that rewarding wanted behaviour works better than punishing unwanted behaviour. Punishment still has a place for dangerous acts, where the first lesson must be immediate and clear. Even there, the best practice pairs it with teaching a safer choice. The evidence favours rewarding the behaviour you want.</p>"
+  },
+  {
+   "tag": "Try it",
+   "h": "Try it: shape a small habit",
+   "b": "<p>Choose one habit you want, such as a five-minute walk or a glass of water before coffee. Break it into steps. The first step should be so small it feels silly. Reward each step you complete with something you enjoy, such as a song or a tick on a chart.</p><p>After a week, raise the bar slightly. Stop rewarding the tiny step and reward the bigger one. Notice when the behaviour starts to continue without the reward. You have just used the same method Skinner used on pigeons, with the same logic: reward the step, then the next one.</p>"
+  },
+  {
+   "tag": "Go deeper",
+   "h": "Go deeper: how a Skinner box study ran",
+   "b": "<p>A typical operant study puts an animal in the chamber and sets a schedule. A cumulative recorder then logged each response. The recorder moved paper steadily while a pen stepped up with each press, so the slope of the line showed the rate. A steep slope meant fast responding. A flat line meant a pause. Researchers could compare schedules, reward sizes and delays, using the same animal across many sessions.</p><p>The design is strong because each animal serves as its own control. Changes in behaviour can be tied directly to changes in the schedule, and the same animal is tested many times. This makes small effects easier to see and repeat, and it is one reason the method spread through the field.</p><p><b>Limitations.</b> Most of the early work used rats and pigeons in tightly controlled boxes, so results may not carry over straight to people or to messy real life. Studies with people show that human behaviour is also shaped by instructions and beliefs. When people are told the rule, they may follow the rule rather than the schedule. Explaining why a reward works has also been debated for decades, and reinforcement describes patterns better than it explains minds.</p>"
+  },
+  {
+   "tag": "Recap",
+   "h": "Recap: consequences matter",
+   "b": "<ul><li>Reinforcement increases a behaviour, and punishment decreases it.</li><li>Positive means adding something, and negative means removing something. Both can reinforce or punish.</li><li>Thorndike's law of effect (1898): satisfying results strengthen an action.</li><li>Skinner's operant chamber measures responses precisely, and his 1938 book described rats and pigeons.</li><li>Schedules, fixed or variable, by ratio or by interval. Variable ratio gives high, steady rates.</li><li>Shaping builds complex behaviour step by step, by rewarding closer approximations.</li></ul><p>Consequences are powerful, so it pays to ask what a reward is really teaching.</p>"
+  },
+  {
+   "tag": "Exam lens",
+   "cls": "exam",
+   "h": "Exam lens: likely questions",
+   "b": "<p><b>1. Distinguish positive and negative reinforcement.</b> Outline: positive reinforcement adds a reward. Negative reinforcement removes an unpleasant stimulus. Both increase the behaviour. Give one example of each.</p><p><b>2. Which schedule gives the highest steady response rate?</b> Outline: variable ratio, because the reward depends on the number of responses and cannot be predicted. Use the gambling example, and contrast it with fixed interval, where responding often pauses after each reward.</p><p><b>3. Assess whether punishment is an effective way to change behaviour.</b> Outline: punishment suppresses behaviour quickly, but the effect can fade and cause fear or avoidance. Rewarding a better alternative works better. Punishment can still be useful for dangerous acts.</p>"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Consider the following statements:\n1. Negative reinforcement adds a reward to make a behaviour more likely.\n2. Positive punishment adds something unpleasant to make a behaviour less likely.\nWhich of the statements given above is/are correct?",
+   "o": [
+    "1 only",
+    "1 and 2 only",
+    "2 only",
+    "Neither 1 nor 2"
+   ],
+   "a": 2,
+   "w": "1 is false: negative reinforcement removes something unpleasant. 2 is true: positive punishment adds something unpleasant. So only 2 is correct."
+  },
+  {
+   "q": "Consider the following statements:\n1. In his 1898 work, Thorndike used puzzle boxes to study cats.\n2. Skinner's 1938 book The Behavior of Organisms described rats and pigeons learning under reward.\n3. Shaping means rewarding only the final act, with no earlier steps.\nWhich of the statements given above is/are correct?",
+   "o": [
+    "1 and 3 only",
+    "2 and 3 only",
+    "1 and 2 only",
+    "1, 2 and 3"
+   ],
+   "a": 2,
+   "w": "1 is true: puzzle boxes. 2 is true: rats and pigeons. 3 is false: shaping rewards closer approximations, step by step, not only the final act."
+  },
+  {
+   "q": "Consider the following statements:\n1. A variable ratio schedule gives the reward after an unpredictable number of responses.\n2. A fixed interval schedule gives the reward after an unpredictable time.\n3. Punishment always teaches a better alternative behaviour.\nHow many of the statements given above are correct?",
+   "o": [
+    "All three",
+    "Only one",
+    "Only two",
+    "None"
+   ],
+   "a": 1,
+   "w": "1 is true: variable ratio. 2 is false: that describes a variable interval schedule. 3 is false: punishment often teaches nothing about the alternative. Only one is correct."
+  },
+  {
+   "q": "Consider the following statements:\nStatement-I: Variable ratio schedules tend to produce high, steady response rates.\nStatement-II: In Skinner's 1948 pigeon study, the birds developed repeated actions after food arrived by accident.\nWhich one of the following is correct in respect of the above statements?",
+   "o": [
+    "Both Statement-I and Statement-II are individually true and Statement-II is the correct explanation of Statement-I",
+    "Both Statement-I and Statement-II are individually true but Statement-II is not the correct explanation of Statement-I",
+    "Statement-I is true but Statement-II is false",
+    "Statement-I is false but Statement-II is true"
+   ],
+   "a": 1,
+   "w": "Both are true. Statement-II is about superstition, not about why variable ratio schedules give steady responding, so it is not the explanation."
+  },
+  {
+   "q": "Which one of the following is NOT one of the four basic schedules of reinforcement named in the lesson?",
+   "o": [
+    "Fixed ratio",
+    "Variable interval",
+    "Fixed interval",
+    "Continuous delay"
+   ],
+   "a": 3,
+   "w": "Fixed ratio, variable interval and fixed interval are named in the lesson. Continuous delay is not one of the four schedules."
+  },
+  {
+   "q": "What is the name for anything that makes a behaviour more likely?",
+   "o": [
+    "A punisher",
+    "A reinforcer",
+    "A schedule",
+    "A shaping step"
+   ],
+   "a": 1,
+   "w": "A reinforcer makes a behaviour more likely. A punisher makes it less likely."
+  },
+  {
+   "q": "Which principle says satisfying results strengthen actions?",
+   "o": [
+    "Law of effect",
+    "Law of contiguity",
+    "Law of averages",
+    "Law of closure"
+   ],
+   "a": 0,
+   "w": "Thorndike's law of effect says satisfying results strengthen the actions that lead to them."
+  },
+  {
+   "q": "What is the name of the box Skinner used to record responses?",
+   "o": [
+    "Puzzle box",
+    "Cumulative box",
+    "Operant chamber",
+    "Observation room"
+   ],
+   "a": 2,
+   "w": "Skinner's box is called an operant chamber. Thorndike's puzzle box was a different device."
+  },
+  {
+   "q": "What did 'Superstition' in the Pigeon describe?",
+   "o": [
+    "Pigeons developing repeated actions after accidental rewards",
+    "Pigeons refusing food",
+    "Pigeons flying in formation",
+    "Pigeons learning language"
+   ],
+   "a": 0,
+   "w": "Food came by accident after an action, and the birds repeated the action."
+  },
+  {
+   "q": "What is shaping?",
+   "o": [
+    "Removing all rewards",
+    "Punishing mistakes",
+    "Waiting for a behaviour to happen by chance",
+    "Rewarding each closer step toward a goal"
+   ],
+   "a": 3,
+   "w": "Shaping rewards a rough first step, then closer steps, until the final act is learned."
+  }
+ ],
+ "sources": [
+  "Thorndike, E. L. (1898). Animal intelligence: an experimental study of the associative processes in animals. Psychological Review Monograph.",
+  "Skinner, B. F. (1938). The Behavior of Organisms: An Experimental Analysis. Appleton-Century.",
+  "Ferster, C. B. and Skinner, B. F. (1957). Schedules of Reinforcement. Appleton-Century-Crofts.",
+  "Skinner, B. F. (1948). 'Superstition' in the pigeon. Journal of Experimental Psychology.",
+  "Staddon, J. E. R. and Cerutti, D. T. (2003). Operant conditioning. Annual Review of Psychology."
+ ],
+ "verified": "2026-12-11"
+}

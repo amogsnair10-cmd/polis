@@ -1,0 +1,187 @@
+{
+ "id": "1-0-0",
+ "title": "Neurons and How Signals Travel",
+ "emoji": "⚡",
+ "cards": [
+  {
+   "tag": "Why this matters",
+   "h": "Every thought runs on cells",
+   "b": "<p>Every thought you have, every memory and every feeling runs on cells that send signals. Those cells are <b>neurons</b>. A widely cited estimate puts the human brain at about 86 billion neurons, though counts differ between studies. Each neuron can connect to thousands of others, which makes the network very complicated.</p>\n<p>Understanding one neuron is the first step to understanding the biology of behaviour. If you know how a single cell sends a signal, you can follow how drugs, hormones and injuries change what people do and feel. The cards that follow trace a signal from the input end to the output end.</p>\n<p>Do not worry about the chemistry yet. The big idea is simple. A neuron receives input, decides whether to fire, and passes a message on to the next cell.</p>"
+  },
+  {
+   "tag": "Core idea",
+   "h": "The parts of a neuron",
+   "b": "<p>A neuron has three main parts. The <b>dendrites</b> are branching fibres that receive signals from other cells. The <b>cell body</b> holds the nucleus and helps decide whether a signal should continue. The <b>axon</b> is a long fibre that carries the signal away, sometimes over a long distance. At the far end, the <b>axon terminals</b> release chemicals to the next cell.</p>\n<p>Many axons are wrapped in <b>myelin</b>, a fatty sheath made by glial cells. Myelin speeds up the signal and keeps it from leaking away. Think of the neuron as a relay line. Messages come in through many small wires, are checked in the middle, and leave through one long cable with branches at the end.</p>\n<p>The diagram shows the main parts in a simple line.</p><svg class=\"d\" viewBox=\"0 0 320 130\" role=\"img\" aria-label=\"Parts of a neuron\">\n<defs><marker id=\"ar100\" markerWidth=\"8\" markerHeight=\"8\" refX=\"7\" refY=\"3\" orient=\"auto\"><path d=\"M0,0 L7,3 L0,6 Z\" fill=\"#5d6474\"/></marker></defs>\n<line x1=\"6\" y1=\"40\" x2=\"62\" y2=\"62\" stroke=\"#2f6f7a\" stroke-width=\"2\"/>\n<line x1=\"6\" y1=\"88\" x2=\"62\" y2=\"70\" stroke=\"#2f6f7a\" stroke-width=\"2\"/>\n<line x1=\"20\" y1=\"64\" x2=\"60\" y2=\"64\" stroke=\"#2f6f7a\" stroke-width=\"2\"/>\n<ellipse cx=\"96\" cy=\"65\" rx=\"34\" ry=\"27\" fill=\"#dceaec\" stroke=\"#2f6f7a\" stroke-width=\"1.5\"/>\n<text x=\"96\" y=\"69\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1d2433\">Cell body</text>\n<line x1=\"130\" y1=\"65\" x2=\"200\" y2=\"65\" stroke=\"#a8792a\" stroke-width=\"5\"/>\n<rect x=\"150\" y=\"58\" width=\"16\" height=\"14\" fill=\"#f1e4c6\" stroke=\"#a8792a\"/>\n<rect x=\"178\" y=\"58\" width=\"16\" height=\"14\" fill=\"#f1e4c6\" stroke=\"#a8792a\"/>\n<line x1=\"200\" y1=\"65\" x2=\"236\" y2=\"65\" stroke=\"#a8792a\" stroke-width=\"2\"/>\n<circle cx=\"248\" cy=\"46\" r=\"5\" fill=\"#a3362a\"/>\n<circle cx=\"248\" cy=\"65\" r=\"5\" fill=\"#a3362a\"/>\n<circle cx=\"248\" cy=\"84\" r=\"5\" fill=\"#a3362a\"/>\n<line x1=\"236\" y1=\"65\" x2=\"244\" y2=\"48\" stroke=\"#a8792a\" stroke-width=\"2\"/>\n<line x1=\"236\" y1=\"65\" x2=\"244\" y2=\"82\" stroke=\"#a8792a\" stroke-width=\"2\"/>\n<text x=\"40\" y=\"118\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1d2433\">Dendrites</text>\n<text x=\"96\" y=\"122\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1d2433\">Cell body</text>\n<text x=\"176\" y=\"118\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1d2433\">Axon, myelin</text>\n<text x=\"272\" y=\"118\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1d2433\">Terminals</text>\n</svg>"
+  },
+  {
+   "tag": "Key idea",
+   "h": "Electricity inside the cell",
+   "b": "<p>A neuron at rest carries an electrical difference across its membrane. The inside is more negative than the outside, at about minus 70 millivolts. Pumps and channels in the membrane keep that difference in place.</p>\n<p>When a neuron receives enough stimulation, sodium ions rush in and the inside briefly becomes positive. Potassium ions then flow out, and the cell resets. This brief spike is the <b>action potential</b>, and it travels down the axon.</p>\n<p>The spike is <b>all or none</b>. It either fires fully or does not fire at all. A stronger stimulus does not make a bigger spike. Instead, it makes the neuron fire more often. Information is carried in the rate and timing of spikes.</p>"
+  },
+  {
+   "tag": "Key idea",
+   "h": "Myelin makes signals faster",
+   "b": "<p>Signals travel quickly along myelinated axons. The spike seems to jump from one gap to the next. The gaps are called <b>nodes of Ranvier</b>, and this jumping is called <b>saltatory conduction</b>, from a Latin word meaning to jump.</p>\n<p>Without myelin, the spike must be regenerated along every small section of the axon, which is slower. Myelin also insulates the axon. This matters for health. In <b>multiple sclerosis</b>, the immune system damages myelin, and signals slow or fail. Symptoms vary, depending on which pathways are affected.</p>\n<p>The same logic applies across the nervous system. Speed is not a luxury. Timing is part of how the brain computes, so healthy myelin is part of healthy thinking and movement.</p>"
+  },
+  {
+   "tag": "Key idea",
+   "h": "The synapse: a gap and a messenger",
+   "b": "<p>The point where one neuron meets another is called the <b>synapse</b>. Charles Sherrington coined the term in 1897. The two cells usually do not touch. Between them is a tiny gap called the synaptic cleft.</p>\n<p>When the spike reaches the axon terminal, small packets called vesicles release <b>neurotransmitters</b> into the gap. These chemicals cross the cleft and bind to receptors on the next cell. A receptor works like a lock, and only certain messengers fit it.</p>\n<p>After the signal, the chemical is cleared in one of several ways. It may be broken down, or taken back into the sending cell. That process is called <b>reuptake</b>. Many drugs act by changing these steps, which is why they can alter mood or attention.</p>"
+  },
+  {
+   "tag": "Key idea",
+   "h": "Otto Loewi's frog heart",
+   "b": "<p>For a time, scientists argued about whether signals between cells were electrical or chemical. In 1921, Otto Loewi ran an experiment that helped settle the question. He stimulated a frog's vagus nerve, which slowed the heart. Then he collected fluid from that heart and passed it over a second heart. The second heart also slowed down.</p>\n<p>The result suggested that a chemical carried the message. Loewi called the substance <i>Vagusstoff</i>. Henry Dale, working on related chemicals, helped show that these messengers could be identified and studied. Loewi and Dale shared the 1936 Nobel Prize in Physiology or Medicine.</p>\n<p>This was a turning point. It showed that synapses can be chemical as well as electrical, and it opened the door to all the neurotransmitter research that followed.</p>"
+  },
+  {
+   "tag": "Key idea",
+   "h": "Cajal and the neuron doctrine",
+   "b": "<p>In the late 1800s, many scientists thought the nervous system was a continuous net. Camillo Golgi used a silver stain that made single neurons visible. Santiago Ramón y Cajal used Golgi's stain, then drew what he saw in fine detail. He concluded that the nervous system is made of separate cells.</p>\n<p>This idea became known as the <b>neuron doctrine</b>. Cajal argued that neurons are distinct units, connected at specific points, and that signals pass through them in one direction. Golgi disagreed with much of Cajal's view, yet the two shared the 1906 Nobel Prize in Physiology or Medicine.</p>\n<p>Cajal's drawings still appear in textbooks. They show how a single cell's branches reach across a region, and they remain a striking reminder of what careful observation can reveal.</p>"
+  },
+  {
+   "tag": "Debate",
+   "h": "Is the brain a computer?",
+   "b": "<p>Neurons are often compared to switches, and the brain to a computer. The comparison helps, but it hides important differences. A computer chip runs on a fixed clock and clean signals. Neurons are noisy, slower than chips, and their behaviour changes with use.</p>\n<p>Chemistry matters too. One neurotransmitter can change how a whole group of cells responds, depending on the receptor. Hormones, blood flow and glial cells also shape the signal. Glia, once thought to be mere support cells, are now known to take part in communication.</p>\n<p>Critics say the computer metaphor can make us think of the brain as a simple logic machine. Defenders reply that simplified models of neurons have been very useful. Both views are worth holding at once. Use the analogy, then ask where it breaks.</p>"
+  },
+  {
+   "tag": "In real life",
+   "h": "Try it: measure your reaction",
+   "b": "<p>You can measure a simple reaction time with a friend and a ruler. Hold the ruler at its top end, so the zero mark sits between your friend's thumb and first finger. Your friend should be ready to close their fingers. Let go without warning, and let the ruler fall. Note the mark where the fingers close, then repeat several times.</p>\n<p>To turn distance into time, use the formula t equals the square root of 2d divided by g, where d is the distance in metres and g is about 9.8. Most people land somewhere near a fifth of a second. That delay includes the eye's signal, processing in the brain, and the message from the brain to the hand.</p>\n<p>Try it when you are rested, then again when you are tired. Your result may shift, which is a neat reminder that neural speed depends on the state of the body.</p>"
+  },
+  {
+   "tag": "Go deeper",
+   "h": "The squid axon that explained the spike",
+   "b": "<p>The most famous experiment on neuron signals used the giant nerve fibre of a squid. In the early 1950s, Alan Hodgkin and Andrew Huxley recorded the electrical currents across the membrane of this axon at a marine laboratory in England. The fibre is wide enough to insert tiny electrodes, which made the measurements possible.</p>\n<p>Their method, called the voltage clamp, held the membrane at a chosen voltage and measured the current needed to keep it there. By changing the ions in the surrounding water, they separated the sodium and potassium currents. From these results they built a set of equations that describe how the spike rises and falls. Their 1952 work is still taught today.</p>\n<p>The limitation is obvious. Squid and human neurons are different, and a giant axon is not a typical cell. Many human neurons have branching dendrites, many types of ion channel and far more complex inputs. The equations describe the spike well, but not the whole life of a neuron. Hodgkin and Huxley shared the 1963 Nobel Prize with John Eccles. Their model remains a powerful starting point, not a complete picture.</p>"
+  },
+  {
+   "tag": "Recap",
+   "h": "What to remember",
+   "b": "<ul>\n<li>Neurons receive, decide and pass on messages. The brain holds very many of them.</li>\n<li>Dendrites receive, the cell body decides, and the axon carries the signal to the terminals.</li>\n<li>The action potential is an all-or-none spike, and the rate of spikes carries information.</li>\n<li>Myelin speeds signals by letting them jump between nodes of Ranvier.</li>\n<li>At the synapse, neurotransmitters cross a tiny gap and bind to receptors, then are cleared.</li>\n<li>Loewi (1921) and Cajal (neuron doctrine) shaped the picture we use today.</li>\n</ul>\n<p>Keep the chain in mind: input, decision, spike, synapse, next cell. Every later lesson in this part builds on it.</p>"
+  },
+  {
+   "tag": "Exam lens",
+   "cls": "exam",
+   "h": "Quiz-style revision",
+   "b": "<p><b>1. Describe the path of a signal through a neuron.</b></p>\n<ul><li>Dendrites receive signals, and the cell body decides whether to fire.</li><li>The action potential travels down the axon, speeded by myelin.</li><li>Axon terminals release neurotransmitters into the synapse.</li></ul>\n<p><b>2. Why is the action potential described as all or none?</b></p>\n<ul><li>It either fires fully or does not fire at all.</li><li>A stronger stimulus fires the neuron more often, not more strongly.</li><li>Information is carried in the rate and timing of spikes.</li></ul>\n<p><b>3. What did Loewi's frog heart experiment show?</b></p>\n<ul><li>Signals between cells can be chemical, not only electrical.</li><li>A substance collected from one heart slowed a second heart.</li><li>The work shared the 1936 Nobel Prize with Henry Dale.</li></ul>"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Consider the following statements:\n1. The axon carries the signal away from the cell body toward the axon terminals.\n2. Myelin is a fluid that carries neurotransmitters across the synapse.\nWhich of the statements given above is/are correct?",
+   "o": [
+    "2 only",
+    "1 and 2 only",
+    "Neither 1 nor 2",
+    "1 only"
+   ],
+   "a": 3,
+   "w": "1 is true: the axon carries the signal away from the cell body. 2 is false: myelin is a fatty sheath around axons, not a fluid carrying chemicals across the synapse."
+  },
+  {
+   "q": "Consider the following statements:\n1. The resting potential of a neuron is about minus 70 millivolts.\n2. Action potentials are stronger when a neuron is more strongly stimulated.\n3. Sodium ions flow into the neuron during the action potential.\nWhich of the statements given above is/are correct?",
+   "o": [
+    "2 and 3 only",
+    "1 and 3 only",
+    "1 and 2 only",
+    "1, 2 and 3"
+   ],
+   "a": 1,
+   "w": "1 is true: about minus 70 millivolts at rest. 2 is false: the action potential is all or none. 3 is true: sodium rushes in during the spike."
+  },
+  {
+   "q": "Consider the following statements:\n1. Santiago Ramón y Cajal and Camillo Golgi shared the 1906 Nobel Prize in Physiology or Medicine.\n2. Otto Loewi's frog heart experiment of 1921 suggested that chemicals carry signals across synapses.\n3. Charles Sherrington coined the word synapse in 1906.\nHow many of the statements given above are correct?",
+   "o": [
+    "Only one",
+    "All three",
+    "Only two",
+    "None"
+   ],
+   "a": 2,
+   "w": "1 is true: the two shared the 1906 prize. 2 is true: Loewi's frog heart work. 3 is false: Sherrington coined synapse in 1897. Two are correct."
+  },
+  {
+   "q": "Consider the following statements:\nStatement-I: Myelinated axons conduct signals faster than unmyelinated ones.\nStatement-II: Myelin lets the signal jump between gaps called nodes of Ranvier instead of travelling along every part of the axon.\nWhich one of the following is correct in respect of the above statements?",
+   "o": [
+    "Statement-I is true but Statement-II is false",
+    "Both Statement-I and Statement-II are individually true but Statement-II is not the correct explanation of Statement-I",
+    "Both Statement-I and Statement-II are individually true and Statement-II is the correct explanation of Statement-I",
+    "Statement-I is false but Statement-II is true"
+   ],
+   "a": 2,
+   "w": "Both are true. The jumping between nodes is the reason myelinated axons are faster, so Statement-II explains Statement-I."
+  },
+  {
+   "q": "Which one of the following is NOT a part of a neuron?",
+   "o": [
+    "Dendrite",
+    "Axon terminal",
+    "Cell body",
+    "Synaptic cleft"
+   ],
+   "a": 3,
+   "w": "Dendrites, axon terminals and the cell body are parts of a neuron. The synaptic cleft is the gap between two neurons."
+  },
+  {
+   "q": "What is the fatty layer around many axons that speeds up signals?",
+   "o": [
+    "Myelin",
+    "Dendrite",
+    "Cortex",
+    "Synapse"
+   ],
+   "a": 0,
+   "w": "Myelin is the fatty sheath that speeds signals by saltatory conduction."
+  },
+  {
+   "q": "What is the all-or-none electrical spike that travels down an axon called?",
+   "o": [
+    "Resting potential",
+    "Action potential",
+    "Reuptake",
+    "Myelination"
+   ],
+   "a": 1,
+   "w": "The action potential is the brief spike that travels down the axon."
+  },
+  {
+   "q": "Which scientist shared the 1936 Nobel Prize with Henry Dale for showing chemical transmission across synapses?",
+   "o": [
+    "Charles Sherrington",
+    "Alan Hodgkin",
+    "Santiago Ramón y Cajal",
+    "Otto Loewi"
+   ],
+   "a": 3,
+   "w": "Otto Loewi, with Henry Dale, shared the 1936 Nobel Prize for work on chemical transmission."
+  },
+  {
+   "q": "What did Hodgkin and Huxley study in their 1952 work?",
+   "o": [
+    "The squid giant axon",
+    "Human dreams",
+    "Rat maze learning",
+    "Monkey dopamine neurons"
+   ],
+   "a": 0,
+   "w": "Hodgkin and Huxley recorded currents across the membrane of the squid giant axon."
+  },
+  {
+   "q": "How many neurons does the human brain contain, by one widely cited count?",
+   "o": [
+    "About 86 billion",
+    "About 86 million",
+    "About 8.6 thousand",
+    "About 860 billion"
+   ],
+   "a": 0,
+   "w": "A widely cited estimate puts the human brain at about 86 billion neurons."
+  }
+ ],
+ "sources": [
+  "Hodgkin, A. L., & Huxley, A. F. (1952). A quantitative description of membrane current and its application to conduction and excitation in nerve. Journal of Physiology.",
+  "Loewi, O. (1921). Über humorale Übertragbarkeit der Herznervenwirkung. Pflügers Archiv.",
+  "Azevedo, F. A. C., et al. (2009). Equal numbers of neuronal and nonneuronal cells make the human brain an isometrically scaled-up primate brain. Journal of Comparative Neurology.",
+  "Kandel, E. R., Koester, J. D., Mack, S. H., & Siegelbaum, S. A. (eds.). Principles of Neural Science. McGraw-Hill (current edition)."
+ ],
+ "verified": "2026-12-11"
+}

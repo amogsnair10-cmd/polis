@@ -1,0 +1,188 @@
+{
+ "id": "3-0-0",
+ "title": "Classical Conditioning: Pavlov's Dogs",
+ "emoji": "🔔",
+ "cards": [
+  {
+   "tag": "Why this matters",
+   "h": "Your body learned that sound",
+   "b": "<p>You hear a dentist's drill far down the corridor and feel your shoulders tense. A jingle from an ice-cream van makes you hungry, even when you are not. A notification sound makes you reach for your phone before you have decided to. None of these reactions were chosen. Your body learned them.</p><p>This is <b>classical conditioning</b>. It is the process in which a neutral signal comes to trigger a reaction that used to need a different trigger. It is one of the simplest forms of learning, and it shows up in fear, taste, advertising and habit.</p><p>Many everyday feelings are shaped this way. A song can bring back a summer, and the smell of a hospital can make a visitor uneasy. This lesson starts with the discovery that made the idea famous, then looks at how the link is built, how it fades and how it can be studied.</p>"
+  },
+  {
+   "tag": "Core idea",
+   "h": "Pavlov's dogs and the bell",
+   "b": "<p>The Russian physiologist <b>Ivan Pavlov</b> studied digestion in dogs. He noticed that the dogs began to salivate before the food arrived, at the sight of the lab attendant or the sound of footsteps. He turned this into an experiment. He rang a bell, then gave food, again and again. After a while, the bell alone made the dogs salivate. Pavlov won the 1904 Nobel Prize in Physiology or Medicine for his digestion work, not for conditioning.</p><p>The food is an <b>unconditioned stimulus</b> (UCS), and the saliva it triggers is an <b>unconditioned response</b> (UCR). No learning is needed for that link. The bell starts as a <b>neutral stimulus</b>. After pairing, it becomes a <b>conditioned stimulus</b> (CS), and the saliva it triggers is a <b>conditioned response</b> (CR).</p>"
+  },
+  {
+   "tag": "Core idea",
+   "h": "How the link is built",
+   "b": "<p>Learning is strongest when the neutral signal comes just before the important event. A bell that rings a second before food works better than one that rings an hour before. Repetition helps too, though it is not enough on its own.</p><p>The more important idea is <b>contingency</b>. In 1968 the psychologist <b>Robert Rescorla</b> showed that what matters is whether the signal predicts the event. In his study, a tone that warned of shock was useful only when shocks were more likely during the tone than outside it. When the shock was just as likely either way, the animals learned little. The brain learns predictions, not simple pairings.</p><p>This is why a bell that rings every day but never brings food will fail to produce much saliva for long.</p>"
+  },
+  {
+   "tag": "Core idea",
+   "h": "Extinction, recovery and generalising",
+   "b": "<p>If the bell rings again and again without food, the saliva response fades. This is <b>extinction</b>. Extinction does not erase the link. After a rest, the response can come back for a while, which is <b>spontaneous recovery</b>.</p><p><b>Generalisation</b> means the response spreads to similar signals. A dog trained with a high tone may salivate to a slightly lower one. <b>Discrimination</b> is the reverse. The animal learns to tell signals apart, for example by responding only to the high tone and not to the low one. Discrimination training is often used to sharpen a response.</p><p>These four ideas describe how conditioned responses rise, fade and spread. They also explain why old fears can return, even after a long period of calm.</p>"
+  },
+  {
+   "tag": "Key thinker",
+   "h": "Watson and Little Albert",
+   "b": "<p>In 1920 the American psychologist <b>John B. Watson</b> and his graduate student <b>Rosalie Rayner</b> tried to condition fear in an infant they called Albert. Albert was under a year old. At first he was not afraid of a white rat. When he reached for the rat, the team struck a steel bar with a hammer behind his head, creating a loud noise. After a few pairings, Albert cried and turned away at the rat alone.</p><p>The study was published as <i>Conditioned Emotional Reactions</i> in 1920. It showed that fear can be learned, and it fed the idea that emotional habits are built by experience. Watson argued that many adult fears could be traced to early pairings like this one, a bold claim that later research has tested and qualified.</p>"
+  },
+  {
+   "tag": "Key thinker",
+   "h": "Garcia and the taste of sickness",
+   "b": "<p>In 1966 the psychologists <b>John Garcia</b> and <b>Robert Koelling</b> ran a study with rats. The rats drank flavoured water, and were then made ill by radiation or by a drug, sometimes hours later. Afterwards they avoided the flavour, even though the sickness came long after the drink. The rats did not learn the same link between a light and a sound paired with the sickness.</p><p>This challenged the idea that learning needs a close time gap, and that any signal can be paired with any outcome. Rats seem prepared to link taste with stomach upset. The finding is now called the <b>Garcia effect</b>, and it shows that conditioning depends on the animal's biology, not only on timing.</p>"
+  },
+  {
+   "tag": "Debate",
+   "h": "The Little Albert problem",
+   "b": "<p>Watson's study would not be allowed today. The infant was not given informed consent, the fear was deliberately created, and the team did not clearly reverse it. Ethics rules for research with children now demand far more care, and many psychologists see the study as a warning about what can go wrong.</p><p>The study also raised doubts about its own claims. The team tested only one child, and Watson's reports leave gaps. Researchers later tried to identify the child, and their suggestions have been debated. Some doubt that Albert's fear lasted as long as reported. Treat the study as an early and important example, not a reliable proof of how fear works in general.</p>"
+  },
+  {
+   "tag": "Debate",
+   "h": "Learning predictions, not links",
+   "b": "<p>Conditioning was once explained as simple stimulus-response links, formed by pairing. Later work suggests that the animal forms expectations. The bell leads the dog to expect food, and the saliva is one way of getting ready for it.</p><p>This view explains extinction well. When the bell no longer predicts food, the expectation changes, and the response fades. It also helps explain contingency, as Rescorla showed. Critics note that the cognitive view is harder to test, and some researchers still prefer simpler accounts. The debate is about how much thinking is involved, not about whether conditioning is real.</p>"
+  },
+  {
+   "tag": "Try it",
+   "h": "Try it: spot a conditioned response",
+   "b": "<p>Pick a sound that you hear every day. It may be a phone notification, a kettle clicking off or the chime of a lift. Over the next day, notice what your body does when it sounds: a glance at the phone, a little tension, a sense of expectation.</p><p>Now list the signals that trigger you. Which are the neutral sounds that became meaningful because they were paired with something important? You may find the answer surprises you. This is classical conditioning working in ordinary life, and noticing it is the first step to changing a habit.</p>"
+  },
+  {
+   "tag": "Go deeper",
+   "h": "Go deeper: Pavlov's method and its limits",
+   "b": "<p>Pavlov's experiments were careful. To measure saliva without a mess, he used surgery to move a dog's salivary duct so that drops collected outside the cheek into a graduated tube. The dog was held in a quiet room, often in a harness. Signals were given by a metronome, a bell or a light. Drops were counted on each trial, so the response could be measured precisely over many sessions.</p><p>The method made conditioning measurable. Pavlov could vary the delay between signal and food, test extinction, and watch the response spread to similar signals. Many of the terms used in psychology today, such as extinction and generalisation, came from this work.</p><p><b>Limitations.</b> The studies used surgery and dogs in a tightly controlled lab, which is very different from natural life. Pavlov explained much of his work in terms of reflexes and the nervous system, and his theory of the brain is no longer accepted in detail. Later researchers found that conditioning depends on expectation and context, not just timing. Many results are robust, but the strong claims about the simple reflex are more limited than early textbooks suggested.</p>"
+  },
+  {
+   "tag": "Recap",
+   "h": "Recap: signals that learn",
+   "b": "<ul><li>An unconditioned stimulus triggers an unconditioned response with no learning needed.</li><li>After pairing, a neutral signal becomes a conditioned stimulus, with a conditioned response.</li><li>Pavlov's dogs salivated to a bell. Pavlov won the 1904 Nobel Prize for digestion work.</li><li>Rescorla (1968) showed that the signal must predict the event, not just come before it.</li><li>Extinction, spontaneous recovery, generalisation and discrimination shape the response over time.</li><li>Watson and Rayner (1920) conditioned fear in Little Albert. Garcia and Koelling (1966) showed rats link taste with sickness.</li></ul><p>Conditioning is a fast, useful and sometimes unfair kind of learning.</p>"
+  },
+  {
+   "tag": "Exam lens",
+   "cls": "exam",
+   "h": "Exam lens: likely questions",
+   "b": "<p><b>1. Define classical conditioning and give one example.</b> Outline: a neutral stimulus, paired with an unconditioned stimulus, becomes a conditioned stimulus that triggers a conditioned response. Example: the bell and the food, or a phone chime.</p><p><b>2. Explain extinction and spontaneous recovery.</b> Outline: extinction is repeated presentation of the conditioned stimulus without the unconditioned stimulus, so the conditioned response fades. Spontaneous recovery is the return of the response after a rest. Extinction is not erasure.</p><p><b>3. Assess the claim that pairing alone explains conditioning.</b> Outline: Rescorla showed that contingency matters. Garcia showed that biology constrains which links form. The cognitive view adds expectation. Conclusion: pairing is necessary but not sufficient.</p>"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Consider the following statements:\n1. In Pavlov's experiments, the bell was the unconditioned stimulus that made the dogs salivate.\n2. Pavlov won the 1904 Nobel Prize in Physiology or Medicine for his digestion work.\nWhich of the statements given above is/are correct?",
+   "o": [
+    "1 only",
+    "2 only",
+    "1 and 2 only",
+    "Neither 1 nor 2"
+   ],
+   "a": 1,
+   "w": "1 is false: food is the unconditioned stimulus, and the bell becomes the conditioned stimulus. 2 is true: the Nobel was for digestion, not conditioning. Only 2 is correct."
+  },
+  {
+   "q": "Consider the following statements:\n1. Rescorla's 1968 work showed that the signal must predict the event, not just appear before it.\n2. Garcia and Koelling's rats learned to link a flavour with sickness even when the sickness came hours later.\n3. In Watson and Rayner's 1920 study, Little Albert was afraid of the rat from the start.\nWhich of the statements given above is/are correct?",
+   "o": [
+    "1 and 3 only",
+    "2 and 3 only",
+    "1 and 2 only",
+    "1, 2 and 3"
+   ],
+   "a": 2,
+   "w": "1 is true: contingency, not just timing. 2 is true: the taste-sickness link spanned hours. 3 is false: Albert was not afraid of the rat at first, and became afraid after the pairings."
+  },
+  {
+   "q": "Consider the following statements:\n1. Extinction erases the conditioned link completely, so it can never return.\n2. Generalisation means the response spreads to similar signals.\n3. Discrimination means the animal learns to tell signals apart.\nHow many of the statements given above are correct?",
+   "o": [
+    "All three",
+    "Only one",
+    "Only two",
+    "None"
+   ],
+   "a": 2,
+   "w": "1 is false: extinction does not erase the link, and spontaneous recovery can bring it back. 2 is true: generalisation. 3 is true: discrimination. Only two are correct."
+  },
+  {
+   "q": "Consider the following statements:\nStatement-I: In Pavlov's dogs, a bell that rings before food can produce saliva on its own after training.\nStatement-II: The bell becomes a conditioned stimulus because it is repeatedly paired with food, so it comes to predict the food.\nWhich one of the following is correct in respect of the above statements?",
+   "o": [
+    "Both Statement-I and Statement-II are individually true and Statement-II is the correct explanation of Statement-I",
+    "Both Statement-I and Statement-II are individually true but Statement-II is not the correct explanation of Statement-I",
+    "Statement-I is true but Statement-II is false",
+    "Statement-I is false but Statement-II is true"
+   ],
+   "a": 0,
+   "w": "Both are true, and Statement-II explains Statement-I. The bell gains its power by predicting food, so it can produce saliva alone."
+  },
+  {
+   "q": "Which one of the following is NOT one of the processes named for conditioned responses in the lesson?",
+   "o": [
+    "Extinction",
+    "Spontaneous recovery",
+    "Generalisation",
+    "Reflection"
+   ],
+   "a": 3,
+   "w": "Extinction, spontaneous recovery and generalisation are named in the lesson. Reflection is not one of the processes."
+  },
+  {
+   "q": "What is the name for a stimulus that starts out neutral and triggers a response after pairing?",
+   "o": [
+    "Unconditioned stimulus",
+    "Conditioned stimulus",
+    "Unconditioned response",
+    "Extinction"
+   ],
+   "a": 1,
+   "w": "After pairing with food, the bell becomes a conditioned stimulus."
+  },
+  {
+   "q": "What fades when a bell rings repeatedly without food?",
+   "o": [
+    "The conditioned response",
+    "The food itself",
+    "The bell's volume",
+    "The dog's sense of smell"
+   ],
+   "a": 0,
+   "w": "Repeated presentation without food causes extinction of the conditioned response."
+  },
+  {
+   "q": "Which study used a white rat to make an infant afraid?",
+   "o": [
+    "Watson and Rayner (1920)",
+    "Pavlov (1904)",
+    "Skinner (1938)",
+    "Bandura (1961)"
+   ],
+   "a": 0,
+   "w": "Watson and Rayner conditioned fear in Little Albert using a white rat."
+  },
+  {
+   "q": "Which researchers found that rats learned to avoid a flavour linked to sickness?",
+   "o": [
+    "Hubel and Wiesel",
+    "Garcia and Koelling",
+    "Penfield and Boldrey",
+    "Melzack and Wall"
+   ],
+   "a": 1,
+   "w": "Garcia and Koelling's 1966 study with rats showed the taste-sickness link."
+  },
+  {
+   "q": "What did Garcia's findings challenge?",
+   "o": [
+    "The existence of taste",
+    "The Nobel Prize",
+    "The idea that any signal can be linked with any outcome",
+    "The use of rats in labs"
+   ],
+   "a": 2,
+   "w": "Rats seem prepared to link taste with sickness, which challenged the idea that any signal can link with any outcome."
+  }
+ ],
+ "sources": [
+  "Pavlov, I. P. (1927). Conditioned Reflexes. Oxford University Press.",
+  "Watson, J. B. and Rayner, R. (1920). Conditioned emotional reactions. Journal of Experimental Psychology.",
+  "Rescorla, R. A. (1968). Probability of shock in the presence and absence of CS in fear conditioning. Journal of Comparative and Physiological Psychology.",
+  "Garcia, J. and Koelling, R. A. (1966). Relation of cue to consequence in avoidance learning. Psychonomic Science.",
+  "Beck, H. P. et al. (2009). Little Albert: a neurologically impaired child. History of Psychology."
+ ],
+ "verified": "2026-12-11"
+}

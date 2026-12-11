@@ -1,0 +1,193 @@
+{
+ "id": "3-1-1",
+ "title": "Long-Term Memory and the Forgetting Curve",
+ "emoji": "📉",
+ "cards": [
+  {
+   "tag": "Why this matters",
+   "h": "Memories that last, and ones that do not",
+   "b": "<p>Some memories last a lifetime. You can still recall the smell of a childhood kitchen or the tune of a nursery rhyme. Others vanish within a day, such as the room number you were told at breakfast. Why do some memories last while others fade?</p><p>This lesson covers <b>long-term memory</b>, the store that holds information over long periods. We look at how memories are formed, how they are kept, and how they are lost. The question has practical weight too. Students want to remember for exams, older adults want to keep their memories sharp, and anyone learning a skill wants it to stay.</p><p>Along the way we meet one famous experiment on forgetting, one famous patient who could not form new memories, and some modern work that tests whether the old results still hold.</p>"
+  },
+  {
+   "tag": "Core idea",
+   "h": "Kinds of long-term memory",
+   "b": "<p>In 1972 the Canadian psychologist <b>Endel Tulving</b> proposed a split between <b>episodic memory</b>, which is memory of personal events located in time and place, and <b>semantic memory</b>, which is general knowledge such as facts and word meanings. You remember that you were at a wedding last summer (episodic). You know that Paris is the capital of France (semantic).</p><p>Later researchers added other kinds, including <b>procedural memory</b> for skills, such as riding a bike or typing. Some long-term memory is <b>explicit</b>, meaning you can say what you remember. Procedural memory is <b>implicit</b>: it shows up in what you do, not in what you can state. Both kinds are long-term, but they rely on different brain systems.</p>"
+  },
+  {
+   "tag": "Core idea",
+   "h": "How memories are made to stick",
+   "b": "<p>New memories must be <b>encoded</b>, and then <b>consolidated</b>. Encoding turns experience into a form the brain can store. Consolidation takes time, and it stabilises the memory so that it survives. The <b>hippocampus</b>, a seahorse-shaped structure deep in the temporal lobe, plays a key role in forming new episodic and semantic memories. Over time, memories are spread across wider areas of the cortex.</p><p>Meaning helps. Information linked to other knowledge, or to strong emotion, tends to stick longer. Rehearsal helps too, but the form of rehearsal matters. Simply reading the same page again is much less effective than recalling it from memory, which is one of the main themes of this lesson.</p>"
+  },
+  {
+   "tag": "Key thinker",
+   "h": "Patient H.M.",
+   "b": "<p>In 1953 a patient known for decades as <b>H.M.</b> had the inner parts of both temporal lobes removed, including the hippocampus, to treat severe epilepsy. The surgery reduced his seizures, but it left a striking effect. H.M. could no longer form new lasting memories of events. He could hold a conversation, but the conversation was gone a few minutes later, and he could meet the same person again and not recognise them.</p><p>The neuropsychologist <b>Brenda Milner</b> studied him for decades. In a 1957 paper with <b>William Scoville</b>, she described his loss of recent memory. Yet H.M. could still learn new motor skills. In one task he traced a star in a mirror, and he improved over days without remembering the practice sessions. This showed that different kinds of memory use different brain systems.</p>"
+  },
+  {
+   "tag": "Key thinker",
+   "h": "Ebbinghaus and the forgetting curve",
+   "b": "<p>In 1885 the German psychologist <b>Hermann Ebbinghaus</b> published <i>On Memory</i>. He tested himself by memorising lists of <b>nonsense syllables</b>, made-up strings of letters, so that old knowledge would not help. He measured how much he could relearn after gaps, using a method he called <b>savings</b>. The less time relearning took, the more had been saved.</p><p>He found that forgetting was fast at first, then slowed. Within a day he had lost a large share of what he had learned, but a good part of what remained lasted much longer. The shape of this decline is called the <b>forgetting curve</b>, and it is one of the best-known graphs in psychology.</p>"
+  },
+  {
+   "tag": "Key thinker",
+   "h": "Spacing beats cramming",
+   "b": "<p>Ebbinghaus also tested how practice was spread out. Learning a list in a few long sessions was less effective than the same total practice spread across several days. This is the <b>spacing effect</b>. Repeated, spaced review keeps memories alive, while cramming produces quick results that fade faster.</p><p>The spacing effect has been found in many studies since, with words, facts and skills. Its size and best timing still depend on the material and the person. Even so, the basic pattern is one of the most robust findings in learning research, and it is the reason revision schedules are built around gaps between sessions.</p>"
+  },
+  {
+   "tag": "Key thinker",
+   "h": "Bahrick and the yearbook study",
+   "b": "<p>In 1975 <b>Harry Bahrick</b> and colleagues tested people who had graduated from high school years earlier. Participants were shown yearbook photos and asked to recognise classmates and to name them. Those tested about 15 years after graduating recognised most faces and names with high accuracy. Those tested nearly 50 years later were still doing well at recognition, though recall of names had fallen.</p><p>The study suggests that some very old memories last a long time, especially when they are rehearsed and tested. The finding is often quoted, but the sample was specific, and the results depend on the test used. Recognition is easier than free recall, so a high score on a recognition test is not the same as a full memory.</p>"
+  },
+  {
+   "tag": "Debate",
+   "h": "Does the forgetting curve replicate?",
+   "b": "<p>The forgetting curve is one of psychology's best-known graphs, but it has been tested less often than textbooks suggest. Ebbinghaus was the only subject in his main work, and he used nonsense material that few people learn in daily life. Those are real limits, and they matter when the curve is applied to meaningful study.</p><p>In 2015 <b>Jaap Murre</b> and <b>Joeri Dros</b> repeated Ebbinghaus's study with modern methods and found a broadly similar curve. The replication was useful, but it was small, and the details depend on the material and the method used. Treat the curve as a useful model of how forgetting slows, not as an exact law that holds for every memory.</p>"
+  },
+  {
+   "tag": "Debate",
+   "h": "Desirable difficulties",
+   "b": "<p>Some kinds of practice feel harder, and that is part of why they work. In 1994 the psychologist <b>Robert Bjork</b> described <b>desirable difficulties</b>, such as spacing practice, testing yourself and mixing topics. These slow down learning in the short term, but they make memories last longer and transfer better to new situations.</p><p>Rereading a chapter feels productive, because the material feels familiar. But familiarity is not the same as memory. Students who test themselves often remember more a week later, even though they felt less confident at the time. Bjork's work has changed how many teachers plan revision, and it is a useful warning about the sense of fluency.</p>"
+  },
+  {
+   "tag": "Try it",
+   "h": "Try it: a three-step review",
+   "b": "<p>Pick something you want to remember, such as five facts from this lesson. Read them once. Then close the page and write down what you can recall, without looking.</p><p>Schedule two more short tests: one the next day, and one three days later. Test yourself each time instead of rereading. Notice which facts slipped, and go over them again. You have now used spacing and testing, the two strongest methods from this lesson.</p>"
+  },
+  {
+   "tag": "Go deeper",
+   "h": "Go deeper: how Ebbinghaus measured forgetting",
+   "b": "<p>Ebbinghaus built lists of nonsense syllables, each made of a consonant, a vowel and a consonant, so that the material had no meaning to lean on. He learned each list by reading it aloud at a steady beat, repeating it until he could recite it without error. He then waited a set time and relearned the same list. The time it took to relearn, compared with the first time, gave the savings: the share of the original learning he still had.</p><p>The design allowed exact measurement. Every trial used the same material and rate, so changes in savings were easy to compare across intervals and practice schedules. Testing the same list again and again also let him see how spacing changed the results.</p><p><b>Limitations.</b> The main subject was Ebbinghaus himself, so results come from one person, working under strict and unusual conditions. Nonsense syllables lack the meaning that helps real memories last, so the curve may overstate how fast meaningful material fades. Later researchers used more people and more meaningful material, and the results were broadly similar, but with differences. The curve is a valuable guide, not a universal law.</p>"
+  },
+  {
+   "tag": "Recap",
+   "h": "Recap: how long-term memory works",
+   "b": "<ul><li>Episodic memory holds personal events, semantic memory holds facts, and procedural memory holds skills (Tulving, 1972).</li><li>Memories are encoded and then consolidated, and the hippocampus plays a key role in forming new ones.</li><li>Patient H.M., after surgery in 1953, could not form new lasting memories, though he could still learn some skills.</li><li>Ebbinghaus (1885) showed that forgetting is fast at first, then slows.</li><li>Spacing beats cramming, and testing beats rereading.</li><li>Replication by Murre and Dros (2015) supports the curve's broad shape, with caveats.</li></ul><p>Test yourself, space your practice, and expect the first days to matter most.</p>"
+  },
+  {
+   "tag": "Exam lens",
+   "cls": "exam",
+   "h": "Exam lens: likely questions",
+   "b": "<p><b>1. Explain the difference between episodic and semantic memory.</b> Outline: episodic memory is personal events, located in time and place. Semantic memory is general knowledge. Give one example of each, and name Tulving (1972).</p><p><b>2. What does the case of H.M. show about memory?</b> Outline: the hippocampus is needed to form new explicit memories. Procedural learning was still possible without remembering the practice. So different memory systems rely on different brain areas.</p><p><b>3. Assess the forgetting curve as evidence for how memory works.</b> Outline: Ebbinghaus showed rapid early loss that slows over time, and the spacing effect followed. Limits: one subject, nonsense material. Murre and Dros (2015) found a broadly similar curve. It is a useful model, not a universal law.</p>"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Consider the following statements:\n1. Episodic memory holds general knowledge, such as word meanings.\n2. Procedural memory holds skills, such as riding a bicycle.\nWhich of the statements given above is/are correct?",
+   "o": [
+    "1 only",
+    "2 only",
+    "1 and 2 only",
+    "Neither 1 nor 2"
+   ],
+   "a": 1,
+   "w": "1 is false: general knowledge is semantic memory. Episodic memory holds personal events. 2 is true: procedural memory holds skills. Only 2 is correct."
+  },
+  {
+   "q": "Consider the following statements:\n1. Patient H.M. lost the ability to form new lasting memories of events after his surgery.\n2. Ebbinghaus found that forgetting was steady and did not slow down over time.\n3. Bahrick's 1975 study found that high school classmates could still recognise many faces decades later.\nWhich of the statements given above is/are correct?",
+   "o": [
+    "2 and 3 only",
+    "1 and 2 only",
+    "1 and 3 only",
+    "1, 2 and 3"
+   ],
+   "a": 2,
+   "w": "1 is true: H.M. could not form new lasting event memories. 2 is false: forgetting was fast at first, then slowed. 3 is true: recognition of classmates decades later. So 1 and 3 are correct."
+  },
+  {
+   "q": "Consider the following statements:\n1. Spacing practice over several days tends to beat cramming.\n2. Ebbinghaus used meaningful sentences as his main test material.\n3. Rereading a chapter is usually more effective than testing yourself.\nHow many of the statements given above are correct?",
+   "o": [
+    "Only two",
+    "None",
+    "Only one",
+    "All three"
+   ],
+   "a": 2,
+   "w": "1 is true: the spacing effect. 2 is false: he used nonsense syllables. 3 is false: testing is usually more effective than rereading. Only one is correct."
+  },
+  {
+   "q": "Consider the following statements:\nStatement-I: Replications of Ebbinghaus's curve have shown the same exact curve for every person and every kind of material.\nStatement-II: Ebbinghaus used nonsense syllables, which lack the meaning that helps real memories last.\nWhich one of the following is correct in respect of the above statements?",
+   "o": [
+    "Statement-I is false but Statement-II is true",
+    "Statement-I is true but Statement-II is false",
+    "Both Statement-I and Statement-II are individually true but Statement-II is not the correct explanation of Statement-I",
+    "Both Statement-I and Statement-II are individually true and Statement-II is the correct explanation of Statement-I"
+   ],
+   "a": 0,
+   "w": "Statement-I is false: replications found a broadly similar curve, with differences. Statement-II is true: nonsense syllables lack meaning."
+  },
+  {
+   "q": "Which one of the following is NOT one of the kinds of long-term memory named in the lesson?",
+   "o": [
+    "Episodic memory",
+    "Semantic memory",
+    "Procedural memory",
+    "Sensory memory"
+   ],
+   "a": 3,
+   "w": "Episodic, semantic and procedural memory are kinds of long-term memory named in the lesson. Sensory memory is a short-lived store, not long-term."
+  },
+  {
+   "q": "What is the name for memory of personal events located in time and place?",
+   "o": [
+    "Semantic memory",
+    "Iconic memory",
+    "Episodic memory",
+    "Procedural memory"
+   ],
+   "a": 2,
+   "w": "Episodic memory holds personal events located in time and place."
+  },
+  {
+   "q": "Which brain structure is key to forming new memories?",
+   "o": [
+    "Brainstem",
+    "Hippocampus",
+    "Medulla",
+    "Pons"
+   ],
+   "a": 1,
+   "w": "The hippocampus plays a key role in forming new episodic and semantic memories."
+  },
+  {
+   "q": "What did Ebbinghaus call the method of measuring relearning?",
+   "o": [
+    "Chunking",
+    "Shaping",
+    "Priming",
+    "Savings"
+   ],
+   "a": 3,
+   "w": "Ebbinghaus called his measure of relearning savings."
+  },
+  {
+   "q": "Which effect describes better memory from practice spread across days?",
+   "o": [
+    "Spacing effect",
+    "Serial position effect",
+    "Stroop effect",
+    "Placebo effect"
+   ],
+   "a": 0,
+   "w": "The spacing effect is the advantage of practice spread over time compared with cramming."
+  },
+  {
+   "q": "What is a desirable difficulty?",
+   "o": [
+    "A practice method that feels harder but helps memory last",
+    "A test that is too easy to be useful",
+    "A memory that cannot be recalled at all",
+    "A type of nonsense syllable"
+   ],
+   "a": 0,
+   "w": "Bjork's desirable difficulties, such as spacing and testing, feel harder but help memory last."
+  }
+ ],
+ "sources": [
+  "Tulving, E. (1972). Episodic and semantic memory. In Tulving and Donaldson (eds), Organization of Memory. Academic Press.",
+  "Scoville, W. B. and Milner, B. (1957). Loss of recent memory after bilateral hippocampal lesions. Journal of Neurology, Neurosurgery and Psychiatry.",
+  "Ebbinghaus, H. (1885). Über das Gedächtnis (On Memory). Duncker and Humblot.",
+  "Bahrick, H. P., Bahrick, P. O. and Wittlinger, R. P. (1975). Fifty years of memory for names and faces. Journal of Experimental Psychology: General.",
+  "Murre, J. M. J. and Dros, J. (2015). Replication and analysis of Ebbinghaus' forgetting curve. PLoS ONE."
+ ],
+ "verified": "2026-12-11"
+}

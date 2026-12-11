@@ -1,0 +1,193 @@
+{
+ "id": "2-0-2",
+ "title": "Hearing, Touch and Body Sense",
+ "emoji": "👂",
+ "cards": [
+  {
+   "tag": "Why this matters",
+   "h": "More senses than sight",
+   "b": "<p>Close your eyes and touch your nose. You did it without looking. Stand on one leg, and your inner ear and muscles keep you upright. Hear a phone buzz in a bag, and you know roughly where it is. Feel a pinch on the back of your hand, and you know exactly where it landed.</p><p>These senses work quietly. We notice them mainly when they fail. A person with a damaged inner ear can feel dizzy and unsteady. A person who loses feeling in a hand may drop cups without knowing why. Hearing, touch and the body senses are easy to take for granted, yet each one is a finely tuned system.</p><p>This lesson covers four senses. Hearing turns pressure waves into pitch and loudness. Touch covers several kinds of skin receptor. The vestibular sense tracks balance, and proprioception tracks where each limb is. Together they build a steady sense of where you are and what is touching you.</p>"
+  },
+  {
+   "tag": "Core idea",
+   "h": "Sound, pitch and loudness",
+   "b": "<p>Sound is a wave of pressure moving through air. The number of waves per second is the <b>frequency</b>, measured in hertz (Hz). Higher frequency is heard as higher <b>pitch</b>. The size of the wave, its <b>amplitude</b>, is heard as <b>loudness</b>. Loudness is measured in <b>decibels</b> (dB), on a scale that is logarithmic, so equal steps on the scale are not equal steps in the amount of sound energy.</p><p>Most young people can hear sounds from about 20 Hz up to about 20,000 Hz. The top end usually falls with age, and long exposure to loud noise can damage hearing at any age. Roughly speaking, a rise of 10 dB sounds about twice as loud. Earplugs at concerts are a simple way to protect the hair cells described in the next card.</p>"
+  },
+  {
+   "tag": "Core idea",
+   "h": "The cochlea and its hair cells",
+   "b": "<p>Sound enters the ear and makes the eardrum move. The vibration passes through three small bones into the <b>cochlea</b>, a fluid-filled spiral in the inner ear. Inside, the <b>basilar membrane</b> vibrates at different places for different frequencies. High pitches make one part move most, and low pitches make another part move most.</p><p><b>Hair cells</b> sit on this membrane in rows. When they bend, they release chemical signals that trigger nerve impulses. Each place on the membrane is tuned to a different pitch, so the brain can read pitch from where the activity happens. Loud noise can damage the hair cells. In humans, damaged hair cells do not grow back, so the loss is usually permanent.</p>"
+  },
+  {
+   "tag": "Key thinker",
+   "h": "Rayleigh: how we locate sound",
+   "b": "<p>How does the brain know where a sound comes from? In 1907 the British physicist <b>Lord Rayleigh</b>, John William Strutt, proposed the <b>duplex theory</b> of sound direction. A sound from one side reaches the nearer ear slightly earlier. That is a difference in <b>time</b>. The sound is also a little louder at the nearer ear, because the head blocks the path to the far ear. That is a difference in <b>level</b>.</p><p>The brain uses both clues. Time differences help most for low-pitched sounds, whose waves are long enough to wrap around the head. Level differences help most for high-pitched sounds, because the head blocks them better. The theory is a good starting point, though it does not explain every case, such as sounds straight ahead or directly above.</p>"
+  },
+  {
+   "tag": "Key thinker",
+   "h": "Penfield's map of the body",
+   "b": "<p>In 1937 the neurosurgeon <b>Wilder Penfield</b> and his colleague <b>Edwin Boldrey</b> stimulated the surface of the brain in awake patients who were having surgery for epilepsy. Patients reported where they felt touch, and the team drew a map of the body on the brain's surface. The map, called a <b>homunculus</b>, or little man, shows the body in a distorted form.</p><p>The lips, tongue and hands take up far more space on the map than the back or the legs. That matches the high number of touch receptors in those areas, and the fine control we need for speech and grip. The sensory map lies in the <b>somatosensory cortex</b>, a strip just behind the central fissure. A similar strip nearby maps movement.</p>"
+  },
+  {
+   "tag": "Key thinker",
+   "h": "Touch: many kinds of receptor",
+   "b": "<p>Touch is not one sense. The skin holds several kinds of receptor, each suited to a different signal. <b>Meissner corpuscles</b> respond to light touch and movement across the skin. <b>Merkel cells</b> respond to steady pressure and fine detail, such as texture. <b>Pacinian corpuscles</b> respond to deep pressure and vibration. <b>Ruffini endings</b> respond to stretch in the skin.</p><p>The fingertips have far more receptors than the back, so they can feel two points that are close together. The distance needed to feel two separate points is small on the fingertip and much larger on the back. That is why the brain's map gives so much space to the hands, and why reading braille is done with the fingers.</p>"
+  },
+  {
+   "tag": "Key thinker",
+   "h": "Pain and the gate",
+   "b": "<p>In 1965 the psychologists <b>Ronald Melzack</b> and <b>Patrick Wall</b> published the <b>gate control theory of pain</b> in the journal <i>Science</i>. They proposed that the spinal cord has a kind of gate. Signals from small pain fibres open the gate, and signals from large touch fibres can close it. Activity from the brain can also influence the gate.</p><p>The theory explains why rubbing a bumped knee can ease the pain. It was influential and helped pain research grow. Later work has refined many details, so the gate is best seen as a useful model, not an exact wiring diagram. Even so, the idea that pain is shaped by more than damage alone is now widely accepted.</p>"
+  },
+  {
+   "tag": "Key thinker",
+   "h": "Body sense: balance and position",
+   "b": "<p>The <b>vestibular system</b> in the inner ear tells you about head movement and balance. Three <b>semicircular canals</b>, set at right angles to each other, sense rotation of the head. Two small organs called <b>otolith organs</b> sense gravity and straight-line movement, such as speeding up in a lift.</p><p><b>Proprioception</b> is the sense of where your body parts are. Sensors in muscles, tendons and joints report stretch and position. You can touch your nose with your eyes shut because of proprioception. Together with the vestibular system, it keeps you upright and steady, even on uneven ground, and it lets you walk without looking at your feet.</p>"
+  },
+  {
+   "tag": "Debate",
+   "h": "Phantom limbs and the mirror box",
+   "b": "<p>Many people who lose an arm or leg still feel it, a sensation called a <b>phantom limb</b>. Some feel pain in the missing limb. In 1996 the neuroscientist <b>V. S. Ramachandran</b> and his colleague Diane Rogers-Ramachandran used a <b>mirror box</b>. The patient placed the intact hand in one side and looked into a mirror, so the reflection looked like the missing hand. Some patients reported relief when the reflection seemed to move.</p><p>The results have been influential, but later trials have been small and mixed. Some patients improved, and others did not. Researchers still debate how much of the effect is due to the mirror and how much to expectation. Treat mirror therapy as promising, not proven.</p>"
+  },
+  {
+   "tag": "Try it",
+   "h": "Try it: two points on your skin",
+   "b": "<p>You need two pencils, or a paper clip opened into two points. Ask a friend to touch your fingertip with both points at once, lightly. Ask whether you feel one point or two. Move the points apart until you feel two, and note the gap. Now repeat on the back of your forearm.</p><p>The gap on the forearm will be much larger. The fingertip has many more receptors packed closer together, so it can separate closer points. This is also why the brain's map gives so much space to the hands. Try it on your lips too. You may be surprised how small the gap can be there.</p>"
+  },
+  {
+   "tag": "Go deeper",
+   "h": "Go deeper: how Penfield mapped the brain",
+   "b": "<p>Penfield's team operated on people with severe epilepsy. Under local anaesthetic, the patient stayed awake, and the surgeon exposed the surface of the brain. A small electrical probe touched one spot at a time. The patient then said what they felt, such as a tingle in the thumb or a twitch in the lip. The surgeon marked each spot on a drawing. Over many patients, the team built the body maps.</p><p>The design let researchers link brain areas to sensations directly in living people, which was rare at the time. The maps also showed that the body is represented in an orderly sequence along the cortex, with neighbouring body parts usually mapped next to each other.</p><p><b>Limitations.</b> The patients had epilepsy, and the affected tissue may not match a healthy brain. The reports depended on what patients could describe, and the electrical probe affected small areas, so the maps were approximate. The little man is a useful picture, not a precise map. Later brain imaging in healthy volunteers has refined the picture and shown that individual maps can differ in size and shape.</p>"
+  },
+  {
+   "tag": "Recap",
+   "h": "Recap: senses beyond sight",
+   "b": "<ul><li>Pitch comes from frequency, and loudness from amplitude. Hertz and decibels measure them.</li><li>The cochlea's hair cells turn vibrations into nerve signals. In humans, damaged hair cells do not regrow.</li><li>Lord Rayleigh's duplex theory: time differences help with low sounds, and level differences with high ones.</li><li>Penfield's homunculus gives the lips and hands the most space on the sensory map.</li><li>Skin holds several receptor types. Fingertips separate closer points than the back does.</li><li>The vestibular system and proprioception keep you balanced and aware of your limbs.</li></ul><p>Next time you walk in the dark, notice how much you rely on these quiet senses.</p>"
+  },
+  {
+   "tag": "Exam lens",
+   "cls": "exam",
+   "h": "Exam lens: likely questions",
+   "b": "<p><b>1. Explain how the brain locates a sound.</b> Outline: the duplex theory. Time differences between the ears work best for low-pitched sounds. Level differences work best for high-pitched sounds. Both clues are used together.</p><p><b>2. Why are the fingertips more sensitive than the back?</b> Outline: more touch receptors packed closer together, so closer points can be separated. The fingertips also take up more space on the somatosensory map.</p><p><b>3. Assess the use of mirror therapy for phantom pain.</b> Outline: the 1996 study by Ramachandran and Rogers-Ramachandran was influential. Later trials are small and mixed. Expectation may play a part. Conclusion: promising, but not proven.</p>"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Consider the following statements:\n1. The cochlea contains hair cells that turn vibrations into nerve signals.\n2. Damaged hair cells in humans grow back quickly after loud noise.\nWhich of the statements given above is/are correct?",
+   "o": [
+    "2 only",
+    "1 only",
+    "1 and 2 only",
+    "Neither 1 nor 2"
+   ],
+   "a": 1,
+   "w": "1 is true: hair cells release signals when they bend. 2 is false: in humans, damaged hair cells do not grow back, so the loss is usually permanent. Only 1 is correct."
+  },
+  {
+   "q": "Consider the following statements:\n1. Rayleigh's duplex theory uses time and level differences between the ears to locate sound.\n2. Penfield's homunculus shows that the lips and hands take up much more space than the back.\n3. Melzack and Wall's gate control theory says pain is a simple direct line from skin to brain.\nWhich of the statements given above is/are correct?",
+   "o": [
+    "1 and 3 only",
+    "2 and 3 only",
+    "1 and 2 only",
+    "1, 2 and 3"
+   ],
+   "a": 2,
+   "w": "1 is true: the duplex theory. 2 is true: the hands and lips take large map space. 3 is false: the gate control theory describes a gate in the spinal cord that can open or close signals."
+  },
+  {
+   "q": "Consider the following statements:\n1. The semicircular canals help detect rotation of the head.\n2. Proprioception tells the brain where the limbs are without needing to look.\n3. Touch receptors are equally dense across the whole skin.\nHow many of the statements given above are correct?",
+   "o": [
+    "Only two",
+    "All three",
+    "Only one",
+    "None"
+   ],
+   "a": 0,
+   "w": "1 is true: the three canals sense rotation. 2 is true: proprioception reports limb position. 3 is false: fingertips have far more receptors than the back. Two are correct."
+  },
+  {
+   "q": "Consider the following statements:\nStatement-I: The fingertip can feel two close points that the back of the forearm cannot separate.\nStatement-II: The fingertip has more touch receptors packed closer together, and more space on the brain's body map.\nWhich one of the following is correct in respect of the above statements?",
+   "o": [
+    "Statement-I is false but Statement-II is true",
+    "Statement-I is true but Statement-II is false",
+    "Both Statement-I and Statement-II are individually true but Statement-II is not the correct explanation of Statement-I",
+    "Both Statement-I and Statement-II are individually true and Statement-II is the correct explanation of Statement-I"
+   ],
+   "a": 3,
+   "w": "Both are true. Statement-II explains Statement-I: more receptors, packed closer, and more map space let the fingertip separate closer points."
+  },
+  {
+   "q": "Which one of the following is NOT a skin receptor named in the lesson?",
+   "o": [
+    "Meissner corpuscles",
+    "Merkel cells",
+    "Pacinian corpuscles",
+    "Olfactory bulbs"
+   ],
+   "a": 3,
+   "w": "Meissner corpuscles, Merkel cells and Pacinian corpuscles are skin receptors named in the lesson. Olfactory bulbs belong to smell and are not named there."
+  },
+  {
+   "q": "Which inner-ear structure holds the hair cells for hearing?",
+   "o": [
+    "The cochlea",
+    "The cornea",
+    "The retina",
+    "The iris"
+   ],
+   "a": 0,
+   "w": "The cochlea holds the basilar membrane and the hair cells."
+  },
+  {
+   "q": "In what unit is loudness measured?",
+   "o": [
+    "Hertz",
+    "Decibels",
+    "Lumens",
+    "Newtons"
+   ],
+   "a": 1,
+   "w": "Loudness is measured in decibels. Hertz measures frequency, which is heard as pitch."
+  },
+  {
+   "q": "Which part of the brain holds the body's sensory map?",
+   "o": [
+    "The occipital lobe",
+    "The somatosensory cortex",
+    "The cerebellum",
+    "The brainstem"
+   ],
+   "a": 1,
+   "w": "The map lies in the somatosensory cortex, a strip just behind the central fissure."
+  },
+  {
+   "q": "Which structures sense rotation of the head?",
+   "o": [
+    "Semicircular canals",
+    "Otolith organs only",
+    "The cochlea",
+    "The eardrum"
+   ],
+   "a": 0,
+   "w": "The three semicircular canals sense rotation, while the otolith organs sense gravity and straight-line movement."
+  },
+  {
+   "q": "Which theory explains pain by a gate in the spinal cord?",
+   "o": [
+    "Duplex theory",
+    "Trichromatic theory",
+    "Gate control theory",
+    "Gestalt theory"
+   ],
+   "a": 2,
+   "w": "Melzack and Wall's gate control theory describes a gate in the spinal cord."
+  }
+ ],
+ "sources": [
+  "Rayleigh, Lord (1907). On our perception of sound direction. Philosophical Magazine.",
+  "Penfield, W. and Boldrey, E. (1937). Somatic motor and sensory representation in the cerebral cortex of man as studied by electrical stimulation. Brain.",
+  "Melzack, R. and Wall, P. D. (1965). Pain mechanisms: a new theory. Science.",
+  "Ramachandran, V. S. and Rogers-Ramachandran, D. (1996). Synaesthesia in phantom limbs induced with mirrors. Proceedings of the Royal Society B.",
+  "Penfield, W. and Rasmussen, T. (1950). The Cerebral Cortex of Man. Macmillan."
+ ],
+ "verified": "2026-12-11"
+}

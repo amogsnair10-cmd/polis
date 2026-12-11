@@ -1,0 +1,188 @@
+{
+ "id": "2-0-1",
+ "title": "Perceptual Constancy and Illusions",
+ "emoji": "🧩",
+ "cards": [
+  {
+   "tag": "Why this matters",
+   "h": "Your brain guesses, and usually wins",
+   "b": "<p>A photo of a dress went viral in 2015. Some people saw it as blue and black. Others saw white and gold. The picture was the same for everyone. The difference lay in how each brain judged the light falling on the dress, and what it assumed about that light.</p><p>Perception is not a simple read-out of the world. It is the brain's best judgment, built from clues. Usually those judgments are excellent, so good that we rarely notice them. Sometimes they fail in ways that expose the shortcuts. Illusions are not just glitches to be ignored. They are windows into how perception works.</p><p>This lesson looks at two ideas. The first is <b>constancy</b>, which keeps things looking stable as the light and distance change. The second is <b>illusions</b>, which show where those shortcuts can go wrong. Keep both in mind as you read the examples, because they are two sides of the same coin.</p>"
+  },
+  {
+   "tag": "Core idea",
+   "h": "Constancy: things keep their look",
+   "b": "<p>A friend walking away from you gets smaller on your retina, but you do not think they are shrinking. This is <b>size constancy</b>. The brain takes distance into account and keeps the size the same. Similar rules apply to <b>shape constancy</b>, where a tilted plate still looks round, and to <b>brightness constancy</b>, where a white shirt looks white in shade. <b>Colour constancy</b> works the same way, so a red apple still looks red under yellow street lights.</p><p>Constancy is clever, because the retina alone cannot tell you how far away something is or how bright the light is. The brain combines the image with clues about the scene and uses them to correct the picture. Most of the time the correction is right. That is why we rarely notice it working.</p>"
+  },
+  {
+   "tag": "Core idea",
+   "h": "Clues about depth",
+   "b": "<p>The brain estimates distance from <b>depth cues</b>. Some work with one eye. <b>Relative size</b> tells you that of two similar objects, the bigger one is probably closer. <b>Linear perspective</b> makes parallel lines seem to meet in the distance, as railway tracks do. <b>Texture gradient</b> makes pebbles look finer as they recede. <b>Interposition</b> tells you that an object which blocks another is closer.</p><p>Others need both eyes. Each eye sees a slightly different view, and the brain turns that difference into a sense of depth. Cues usually agree. When they conflict, the brain picks the most likely story. Many illusions happen when the cues point to a false scene, and the brain accepts the story without checking it.</p>"
+  },
+  {
+   "tag": "Core idea",
+   "h": "Grouping: the Gestalt rules",
+   "b": "<p>In 1912 the psychologist <b>Max Wertheimer</b> showed that a row of lights flashing in turn can look like one light moving. He called this the <b>phi phenomenon</b>. It was one of the starting points for the <b>Gestalt</b> school, from the German word for shape or form.</p><p>Gestalt psychologists argued that the brain sees wholes, not just parts. Their grouping rules include <b>proximity</b>, where nearby items group together, <b>similarity</b>, where alike items group together, <b>closure</b>, where gaps are filled to make a whole, and <b>good continuation</b>, where lines are seen to carry on smoothly. These rules help explain how a scatter of dots becomes a face, a letter or a shape.</p>"
+  },
+  {
+   "tag": "Key thinker",
+   "h": "Gregory: perception as a hypothesis",
+   "b": "<p>In the 1970s and 1980s, the British psychologist <b>Richard Gregory</b> argued that perception works like <b>hypothesis testing</b>. The brain offers its best guess about what is out there, and the senses check it against new information. In his view, an illusion happens when a guess that works in normal scenes turns out to be wrong for a strange one.</p><p>Gregory's book <i>The Intelligent Eye</i> (1970) made this case for general readers. The idea fits well with the depth cues above, and it is still widely taught. Researchers now test it in more detail, asking exactly which assumptions the brain makes and how quickly it updates them when the evidence changes.</p>"
+  },
+  {
+   "tag": "Key thinker",
+   "h": "The Ames room",
+   "b": "<p>The American researcher <b>Adelbert Ames Jr.</b> built a distorted room in the 1940s. From the front it looks like an ordinary rectangular room. In fact, the back wall is a trapezoid, and the floor and ceiling are shaped so that one corner is much further away than the other.</p><p>Viewed through a peephole with one eye, a person standing in the far corner looks enormous, and a person in the near corner looks tiny. Viewers assume the room is a normal box, and they judge size from that assumption. Two people who are actually the same height can look like giant and child. The room is a clear example of an illusion caused by a wrong guess about the scene, not by a fault in the eye.</p>"
+  },
+  {
+   "tag": "Key thinker",
+   "h": "The Müller-Lyer illusion",
+   "b": "<p>In 1889 the German physician and sociologist <b>Franz Carl Müller-Lyer</b> published a pair of lines of equal length. Each has fins at its ends, angled one way on one line and the other way on the second. The two lines look different in length, even when you measure them and know they are equal.</p><p>The illusion is stubborn. Knowing about it does not switch it off. This suggests that the effect comes from the way the visual system handles edges and angles, not from a simple mistake of judgment. Researchers still argue about the exact cause, and several explanations are in use. What is clear is that the effect is strong and easy to repeat, which is why it became a favourite demonstration in textbooks.</p>"
+  },
+  {
+   "tag": "Debate",
+   "h": "Are illusions the same everywhere?",
+   "b": "<p>In 1963 the anthropologist <b>Marshall Segall</b>, with <b>Donald Campbell</b> and <b>Melville Herskovits</b>, reported that people from different places saw the Müller-Lyer illusion differently. Those who lived in <b>carpentered</b> environments, full of square corners and straight lines, were more fooled by it. Groups from more open, rounded surroundings were less affected. The result suggested that the way we learn to see depends on the world we grow up in.</p><p>The idea is still debated. Later studies raised questions about the samples used, and many experiments were done with students from Western universities. The authors of a 2010 review argued that such samples are unusual, so results may not hold for everyone. Culture may shape perception, but the size of the effect is open to dispute.</p>"
+  },
+  {
+   "tag": "Try it",
+   "h": "Try it: the shadow checkerboard",
+   "b": "<p>Search online for <i>Adelson's checker shadow illusion</i>, the picture made by Edward Adelson of MIT in 1995. It shows a checkerboard with a shadow falling across it. Square A looks dark, and square B, which sits in the light, looks pale.</p><p>Now cover everything except squares A and B, and a thin strip of the same grey joining them. Look again. The two squares are the same grey. The shadow and the surrounding pattern were tricking your brain into correcting for the lighting, which is brightness constancy at work. Even when you know the trick, the brain keeps making the correction.</p>"
+  },
+  {
+   "tag": "Go deeper",
+   "h": "Go deeper: the Ames room and its limits",
+   "b": "<p>Ames built his room so that the viewer looks through one peephole. With one eye, the view matches the flat picture the brain expects. That is the design's key. When viewers use both eyes or move around, the illusion weakens, because the binocular and motion cues reveal the true shape of the room.</p><p>The design shows the power of assumptions. Viewers assume a rectangular room, then judge the people's size from the room's shape. The effect fits Gregory's idea of perception as hypothesis testing, because the wrong hypothesis is strong enough to override what a careful observer might otherwise notice.</p><p><b>Limitations.</b> The Ames room is a trick set-up, built to fool the viewer. It is a demonstration, not a typical scene. The effect depends on the peephole, the lighting and the people's clothing, and some popular accounts have described it more strongly than the evidence supports. A careful reader should ask what was measured, how many viewers were tested, and whether the result held in other settings. Simple classroom demonstrations are often more informative than the famous set piece.</p>"
+  },
+  {
+   "tag": "Recap",
+   "h": "Recap: constancy and illusions",
+   "b": "<ul><li>Constancy keeps size, shape, brightness and colour looking stable as conditions change.</li><li>Depth cues such as relative size and linear perspective let the brain estimate distance.</li><li>Gestalt rules group parts into wholes: proximity, similarity, closure and good continuation.</li><li>Gregory argued that perception is a hypothesis that the senses test.</li><li>The Ames room shows how a wrong guess about a room's shape makes people look the wrong size.</li><li>Segall and colleagues found that the Müller-Lyer illusion varied across cultures, though the size of the effect is debated.</li></ul><p>Remember the pattern: the brain makes a fast, confident guess, and illusions appear where that guess is wrong.</p>"
+  },
+  {
+   "tag": "Exam lens",
+   "cls": "exam",
+   "h": "Exam lens: likely questions",
+   "b": "<p><b>1. Why does a distant car look roughly the same size as a nearby one?</b> Outline: size constancy. The retinal image of the distant car is smaller, but the brain uses distance cues to correct it, so the car keeps its apparent size.</p><p><b>2. Compare the Ames room with the Müller-Lyer illusion.</b> Outline: the Ames room is a scene-based illusion, where wrong assumptions about a room's shape distort size. The Müller-Lyer is a line-based illusion, which persists even after you know about it. Both show that perception involves inference.</p><p><b>3. Assess the claim that illusions are the same in all cultures.</b> Outline: Segall and colleagues found differences linked to environment. Later critiques point to sample bias. Conclusion: some cultural influence is likely, but how large it is remains debated.</p>"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Consider the following statements:\n1. Size constancy makes a person far away look smaller than they really are.\n2. The Gestalt grouping rules describe how the brain groups items by proximity and similarity.\nWhich of the statements given above is/are correct?",
+   "o": [
+    "1 only",
+    "2 only",
+    "1 and 2 only",
+    "Neither 1 nor 2"
+   ],
+   "a": 1,
+   "w": "1 is false: size constancy keeps a distant person looking their real size. 2 is true: proximity and similarity are two Gestalt grouping rules. So only 2 is correct."
+  },
+  {
+   "q": "Consider the following statements:\n1. The Müller-Lyer lines, with fins at their ends, look different in length although they are equal.\n2. Segall and colleagues in 1963 found that people in all cultures were equally fooled by the Müller-Lyer illusion.\n3. Richard Gregory described perception as a kind of hypothesis testing.\nWhich of the statements given above is/are correct?",
+   "o": [
+    "1 and 3 only",
+    "2 and 3 only",
+    "1 and 2 only",
+    "1, 2 and 3"
+   ],
+   "a": 0,
+   "w": "1 is true: the illusion is line-based and strong. 2 is false: they found differences linked to environment. 3 is true: Gregory's hypothesis view. So 1 and 3 are correct."
+  },
+  {
+   "q": "Consider the following statements:\n1. Brightness constancy helps a white shirt look white in shade as well as in sun.\n2. Depth cues such as linear perspective help the brain judge distance.\n3. Gestalt grouping rules say the brain never groups separate items together.\nHow many of the statements given above are correct?",
+   "o": [
+    "Only one",
+    "All three",
+    "None",
+    "Only two"
+   ],
+   "a": 3,
+   "w": "1 is true: brightness constancy. 2 is true: linear perspective is a depth cue. 3 is false: the Gestalt rules are about grouping items. Only two are correct."
+  },
+  {
+   "q": "Consider the following statements:\nStatement-I: The Ames room makes two people of the same height look very different in size.\nStatement-II: The room is built to look like an ordinary rectangular room through a peephole, and viewers judge size from that wrong shape.\nWhich one of the following is correct in respect of the above statements?",
+   "o": [
+    "Statement-I is true but Statement-II is false",
+    "Both Statement-I and Statement-II are individually true but Statement-II is not the correct explanation of Statement-I",
+    "Both Statement-I and Statement-II are individually true and Statement-II is the correct explanation of Statement-I",
+    "Statement-I is false but Statement-II is true"
+   ],
+   "a": 2,
+   "w": "Both are true, and Statement-II explains Statement-I. The room looks rectangular from the peephole, so viewers' size judgments come from the wrong shape."
+  },
+  {
+   "q": "Which one of the following is NOT one of the monocular depth cues named in the lesson?",
+   "o": [
+    "Relative size",
+    "Linear perspective",
+    "Texture gradient",
+    "Phi phenomenon"
+   ],
+   "a": 3,
+   "w": "Relative size, linear perspective and texture gradient are depth cues named in the lesson. The phi phenomenon is a Gestalt effect about motion, not a depth cue."
+  },
+  {
+   "q": "Which term describes the brain keeping an object's size the same as it moves away?",
+   "o": [
+    "Size constancy",
+    "Accommodation",
+    "Saccade",
+    "Closure"
+   ],
+   "a": 2,
+   "w": "Size constancy keeps the apparent size stable even though the retinal image shrinks."
+  },
+  {
+   "q": "Which illusion uses lines with fins at their ends?",
+   "o": [
+    "Ames room",
+    "Checker shadow",
+    "Phi phenomenon",
+    "Müller-Lyer"
+   ],
+   "a": 3,
+   "w": "The Müller-Lyer illusion uses lines with fins at their ends."
+  },
+  {
+   "q": "Which researcher described perception as hypothesis testing?",
+   "o": [
+    "Richard Gregory",
+    "Max Wertheimer",
+    "Adelbert Ames",
+    "Edward Adelson"
+   ],
+   "a": 0,
+   "w": "Richard Gregory argued that perception works like testing a hypothesis."
+  },
+  {
+   "q": "What term did Segall and colleagues use for environments full of square corners and straight lines?",
+   "o": [
+    "Open",
+    "Urban",
+    "Carpentered",
+    "Rounded"
+   ],
+   "a": 2,
+   "w": "People from carpentered environments were more fooled by the Müller-Lyer illusion."
+  },
+  {
+   "q": "What was the viral dress picture debate about?",
+   "o": [
+    "Whether the dress was real",
+    "Why people saw different colours in the same photo",
+    "Which camera took the photo",
+    "How old the dress was"
+   ],
+   "a": 1,
+   "w": "Some viewers saw blue and black, others white and gold, in the same photo."
+  }
+ ],
+ "sources": [
+  "Gregory, R. L. (1970). The Intelligent Eye. Weidenfeld and Nicolson.",
+  "Segall, M. H., Campbell, D. T. and Herskovits, M. J. (1963). Cultural differences in the perception of geometric illusions. Science.",
+  "Henrich, J., Heine, S. J. and Norenzayan, A. (2010). The weirdest people in the world? Behavioral and Brain Sciences.",
+  "Gibson, J. J. (1979). The Ecological Approach to Visual Perception. Houghton Mifflin.",
+  "Adelson, E. H. (1995). Checker shadow illusion. Massachusetts Institute of Technology, web demonstration."
+ ],
+ "verified": "2026-12-11"
+}

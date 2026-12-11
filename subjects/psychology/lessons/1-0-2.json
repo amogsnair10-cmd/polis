@@ -1,0 +1,192 @@
+{
+ "id": "1-0-2",
+ "title": "Neurotransmitters: Dopamine, Serotonin and More",
+ "emoji": "🧪",
+ "cards": [
+  {
+   "tag": "Why this matters",
+   "h": "Chemical messengers set the mood",
+   "b": "<p>You may have heard that a mood is just chemistry. The truth is more interesting. Chemicals called <b>neurotransmitters</b> carry messages across the synapse. They help decide how fast a cell fires, how alert you feel, how much you want something and how well you sleep. Small shifts can change many systems at once.</p>\n<p>Neurotransmitters are often sold in headlines as simple causes or cures. That story is too neat. The same chemical can act in different places, and its effect depends on which receptor it reaches. A drug that changes one chemical can therefore change mood, movement and appetite together.</p>\n<p>This lesson covers the main messengers and the research that shaped our view of them. We will look at what each one is known for, and where the simple stories fall apart.</p>"
+  },
+  {
+   "tag": "Core idea",
+   "h": "Fast, slow, excitatory, inhibitory",
+   "b": "<p>Neurotransmitters differ in several ways. Some act in milliseconds, opening ion channels directly. Others act more slowly through receptors that start chains of events inside the cell. Some make the next cell more likely to fire. Others make it less likely.</p>\n<p>This is the split between <b>excitatory</b> and <b>inhibitory</b> messages. Excitation pushes a neuron toward its firing threshold. Inhibition holds it back. The brain relies on both. Too much excitation can contribute to seizures, and too much inhibition can slow thinking. Balance matters.</p>\n<p>Receptors add another layer. The same messenger can have several receptor types, each with its own effect. A single chemical can therefore act in very different ways in different regions.</p>"
+  },
+  {
+   "tag": "Key idea",
+   "h": "Glutamate and GABA",
+   "b": "<p>Two messengers do much of the everyday work in the brain. <b>Glutamate</b> is the main excitatory messenger. It drives most fast signalling in the cortex and is involved in learning and memory. Its activity has to be controlled, because too much can damage cells.</p>\n<p><b>GABA</b>, short for gamma-aminobutyric acid, is the main inhibitory messenger. It calms neurons and keeps activity in check. Many widely used medicines for anxiety and sleep act on GABA receptors, which shows how central this system is to the brain's brakes.</p>\n<p>Glutamate and GABA are often described as a pair. Together they set the balance of the brain's circuits. When that balance is disturbed, the effects can show up as seizures, anxiety or poor attention.</p>"
+  },
+  {
+   "tag": "Key idea",
+   "h": "Acetylcholine: muscles and memory",
+   "b": "<p><b>Acetylcholine</b> was one of the first messengers to be identified, through work in the 1920s that built on Otto Loewi's experiments. It is the chemical used where nerves meet muscles, so it is essential for voluntary movement. In the brain, acetylcholine helps with attention, learning and memory.</p>\n<p>Changes in the acetylcholine system are linked to Alzheimer's disease. In that condition, neurons that use acetylcholine are lost in some regions. Medicines that raise acetylcholine levels are used to ease some symptoms, though they do not stop the disease.</p>\n<p>Acetylcholine is a good example of one chemical serving different jobs. At the muscle, its effect is quick and strong. In the brain, it adjusts attention and the strength of memory traces.</p>"
+  },
+  {
+   "tag": "Key idea",
+   "h": "Dopamine, movement and Parkinson's",
+   "b": "<p><b>Dopamine</b> is linked with reward, motivation and movement. Its role in movement became clear in the 1950s and 1960s. Parkinson's disease involves loss of dopamine-producing neurons in a region called the substantia nigra. Patients develop tremor, slowness and stiffness.</p>\n<p>Arvid Carlsson showed in the late 1950s that dopamine is a messenger in its own right, not only a step on the way to other chemicals. He received the Nobel Prize in 2000, shared with Paul Greengard and Eric Kandel, for discoveries about how signals work in the nervous system.</p>\n<p>Treatments for Parkinson's often use L-DOPA, a precursor that the brain turns into dopamine. This shows how central dopamine is to movement, and why its loss has such visible effects.</p>"
+  },
+  {
+   "tag": "Key idea",
+   "h": "Schultz and the surprise signal",
+   "b": "<p>For years, dopamine was linked simply with pleasure. The picture became more precise in the 1990s. Wolfram Schultz and colleagues recorded the activity of dopamine neurons in monkeys. They gave the monkeys drops of juice at unpredictable times, and watched how the neurons responded.</p>\n<p>At first, the neurons fired when the juice arrived unexpectedly. When a light or sound reliably came before the reward, the neurons began to fire at the warning cue instead. When the expected reward did not arrive, activity dropped below its usual level. The pattern matched a learning idea called a prediction error.</p>\n<p>In 1997, Schultz, with Peter Dayan and Read Montague, published an influential account. In their view, dopamine signals whether an outcome is better or worse than expected. That idea shaped how researchers think about learning, habits and addiction.</p>"
+  },
+  {
+   "tag": "Key idea",
+   "h": "Serotonin and SSRIs",
+   "b": "<p><b>Serotonin</b> is linked with mood, sleep, appetite and some aspects of social behaviour. Most serotonin neurons sit in the brainstem, but their connections reach widely. Serotonin acts through many receptor types, which makes its effects hard to pin to one function.</p>\n<p>Many antidepressants are <b>SSRIs</b>, selective serotonin reuptake inhibitors. They slow the removal of serotonin from the synapse, so more of it stays available. Patients often wait weeks before a benefit appears, which suggests that changes over time matter as well as the chemical itself.</p>\n<p>Serotonin is not the whole story of mood, and it is not a simple switch. Its role is real, but many factors work together, including stress, sleep, social life and genes.</p>"
+  },
+  {
+   "tag": "Debate",
+   "h": "The chemical imbalance story",
+   "b": "<p>You may have heard that depression is caused by a chemical imbalance, usually of serotonin. The idea was popular for decades. It made treatment sound simple: correct the chemical, and the mood improves. It also helped reduce stigma by framing depression as a medical condition.</p>\n<p>Researchers have challenged the simple version. In 2022, a large review in <i>Molecular Psychiatry</i>, led by Joanna Moncrieff and colleagues, examined many studies. It concluded that there was no simple evidence that depression is caused by low serotonin. The authors did not say antidepressants are useless, but they questioned the explanation.</p>\n<p>Defenders argue that serotonin and other systems do matter, and that the review has its own critics. The wise position is to hold the neat story loosely. Mood is shaped by brain chemistry, but also by life, and the chemistry is not a single lever.</p>"
+  },
+  {
+   "tag": "Key idea",
+   "h": "Endorphins and noradrenaline",
+   "b": "<p>Two more messengers help round out the picture. <b>Endorphins</b> are natural chemicals that reduce pain and can produce a feeling of calm. They act on opioid receptors, the same receptors targeted by some painkillers. People often link them with the runner's high, though the evidence on that point is mixed.</p>\n<p><b>Noradrenaline</b>, also called norepinephrine, supports alertness, arousal and attention. It is released by neurons in the brainstem and reaches wide areas of the brain. When you are startled or focused, noradrenaline helps the brain prioritise the sudden signal.</p>\n<p>These messengers show how chemistry shapes both body and mind. Pain relief, alertness and the feeling of effort all depend on how well these systems work together.</p>"
+  },
+  {
+   "tag": "In real life",
+   "h": "Try it: a dopamine myth check",
+   "b": "<p>You may have seen posts claiming that a certain habit gives you a dopamine hit. The phrase is catchy, but it oversimplifies. Dopamine is involved in motivation, learning and prediction. It is not a simple pleasure button, and it is rarely released in one neat burst.</p>\n<p>Try this test. The next time you read a claim about a dopamine hit, ask three questions. Which chemical is said to change? Was it measured, or only assumed? Does the claim explain the learning, the wanting or the pleasure?</p>\n<p>Many claims fall apart when you ask. Dopamine research is real and useful, but it is detailed. A careful answer usually includes words like \"linked to\" and \"depends on.\" Be wary of confident claims that leave out how the system actually works.</p>"
+  },
+  {
+   "tag": "Go deeper",
+   "h": "Wanting, liking and the limits of animal studies",
+   "b": "<p>Schultz's experiments were carefully designed. Monkeys sat with a fluid tube near the mouth. Tones and lights served as warnings, and the timing of the juice was varied. Researchers recorded single dopamine neurons while the animals learned, which let them see responses change as expectations changed.</p>\n<p>The design still has limits. Recordings came from a small number of animals, and each neuron was studied in a narrow set of conditions. Behaviour in a lab is not the same as human choice in daily life. The studies show a link between neuron activity and reward prediction, not a full account of why the animal acted.</p>\n<p>Later work raised a further question. Kent Berridge and Terry Robinson distinguished between <i>wanting</i> and <i>liking</i>. Dopamine may drive how much we want something, the urge to pursue it, without always changing how much we enjoy it once it arrives. This distinction matters for addiction, where craving can stay strong even when pleasure has faded. The field is still working out the details.</p>"
+  },
+  {
+   "tag": "Recap",
+   "h": "What to remember",
+   "b": "<ul>\n<li>Neurotransmitters are chemical messengers that cross the synapse and bind to receptors.</li>\n<li>Glutamate is the main excitatory messenger. GABA is the main inhibitory messenger.</li>\n<li>Acetylcholine links nerves to muscles and supports attention and memory.</li>\n<li>Dopamine supports reward, motivation and movement. Its loss in Parkinson's affects movement.</li>\n<li>Schultz's monkey work linked dopamine to prediction errors, not simple pleasure.</li>\n<li>Serotonin matters for mood and sleep. The simple chemical imbalance story is contested.</li>\n</ul>\n<p>Chemistry is one part of a larger system. Ask what a claim says about the chemical, the circuit and the person's life together.</p>"
+  },
+  {
+   "tag": "Exam lens",
+   "cls": "exam",
+   "h": "Quiz-style revision",
+   "b": "<p><b>1. How do excitatory and inhibitory messengers differ?</b></p>\n<ul><li>Excitatory messengers, such as glutamate, make the next cell more likely to fire.</li><li>Inhibitory messengers, such as GABA, make it less likely to fire.</li><li>The brain balances both, and imbalance can show up as seizures or poor attention.</li></ul>\n<p><b>2. What did Schultz's monkey studies show about dopamine?</b></p>\n<ul><li>Dopamine neurons responded to unexpected rewards.</li><li>They shifted their firing to a cue that predicted reward.</li><li>Their activity dropped when an expected reward failed to arrive.</li></ul>\n<p><b>3. Why is the chemical imbalance story contested?</b></p>\n<ul><li>A 2022 review in Molecular Psychiatry found no simple evidence of low serotonin as the cause.</li><li>Mood depends on many factors, including stress, sleep and social life.</li><li>Neurotransmitters act through receptors and circuits, not as single switches.</li></ul>"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Consider the following statements:\n1. Glutamate is the brain's main excitatory neurotransmitter.\n2. GABA is the brain's main excitatory neurotransmitter.\nWhich of the statements given above is/are correct?",
+   "o": [
+    "2 only",
+    "1 and 2 only",
+    "Neither 1 nor 2",
+    "1 only"
+   ],
+   "a": 3,
+   "w": "1 is true: glutamate is the main excitatory messenger. 2 is false: GABA is the main inhibitory messenger."
+  },
+  {
+   "q": "Consider the following statements:\n1. In Schultz's monkey studies, dopamine neurons responded to unexpected rewards.\n2. Serotonin is mainly linked to mood, sleep and appetite.\n3. Acetylcholine is the brain's main inhibitory neurotransmitter.\nWhich of the statements given above is/are correct?",
+   "o": [
+    "2 and 3 only",
+    "1 and 3 only",
+    "1 and 2 only",
+    "1, 2 and 3"
+   ],
+   "a": 2,
+   "w": "1 is true: the unexpected-reward finding. 2 is true: serotonin's roles. 3 is false: GABA is the main inhibitory messenger; acetylcholine is linked to muscles and memory."
+  },
+  {
+   "q": "Consider the following pairs:\n1. Parkinson's disease: loss of dopamine-producing neurons\n2. Arvid Carlsson: Nobel Prize for work on how dopamine and other signals function\n3. Serotonin: its loss causes Parkinson's disease\nHow many pairs are correctly matched?",
+   "o": [
+    "All three",
+    "Only two",
+    "Only one",
+    "None"
+   ],
+   "a": 1,
+   "w": "1 is correct: dopamine loss in Parkinson's. 2 is correct: Carlsson's 2000 Nobel. 3 is wrong: Parkinson's is linked to dopamine loss, not serotonin. Two are correct."
+  },
+  {
+   "q": "Consider the following statements:\nStatement-I: Some antidepressants raise serotonin levels in the synapse.\nStatement-II: SSRIs slow the removal of serotonin from the synapse by blocking its reuptake.\nWhich one of the following is correct in respect of the above statements?",
+   "o": [
+    "Both Statement-I and Statement-II are individually true and Statement-II is the correct explanation of Statement-I",
+    "Both Statement-I and Statement-II are individually true but Statement-II is not the correct explanation of Statement-I",
+    "Statement-I is true but Statement-II is false",
+    "Statement-I is false but Statement-II is true"
+   ],
+   "a": 0,
+   "w": "Both are true. Blocking reuptake is the mechanism that keeps serotonin higher in the synapse, so Statement-II explains Statement-I."
+  },
+  {
+   "q": "Which one of the following is NOT a neurotransmitter?",
+   "o": [
+    "Dopamine",
+    "Serotonin",
+    "Glutamate",
+    "Myelin"
+   ],
+   "a": 3,
+   "w": "Dopamine, serotonin and glutamate are neurotransmitters. Myelin is the fatty sheath around axons."
+  },
+  {
+   "q": "Which neurotransmitter is the brain's main inhibitory messenger?",
+   "o": [
+    "GABA",
+    "Glutamate",
+    "Dopamine",
+    "Serotonin"
+   ],
+   "a": 0,
+   "w": "GABA calms neurons and keeps activity in check."
+  },
+  {
+   "q": "Which neurotransmitter is most linked to reward and movement?",
+   "o": [
+    "Serotonin",
+    "Dopamine",
+    "GABA",
+    "Acetylcholine"
+   ],
+   "a": 1,
+   "w": "Dopamine is linked with reward, motivation and movement."
+  },
+  {
+   "q": "Which chemical do SSRI antidepressants affect by slowing its reuptake?",
+   "o": [
+    "Serotonin",
+    "Glutamate",
+    "Acetylcholine",
+    "Endorphin"
+   ],
+   "a": 0,
+   "w": "SSRIs slow the removal of serotonin from the synapse."
+  },
+  {
+   "q": "What did Schultz's monkey studies suggest dopamine neurons respond to most strongly?",
+   "o": [
+    "Loud sounds only",
+    "Unexpected rewards",
+    "Electric shocks",
+    "Sleep cycles"
+   ],
+   "a": 1,
+   "w": "The dopamine neurons fired most strongly when a reward arrived unexpectedly."
+  },
+  {
+   "q": "Which neurotransmitter is linked to muscle movement and memory?",
+   "o": [
+    "Endorphin",
+    "GABA",
+    "Norepinephrine",
+    "Acetylcholine"
+   ],
+   "a": 3,
+   "w": "Acetylcholine links nerves to muscles and supports attention and memory."
+  }
+ ],
+ "sources": [
+  "Schultz, W., Dayan, P., & Montague, P. R. (1997). A neural substrate of prediction and reward. Science.",
+  "Berridge, K. C., & Robinson, T. E. (1998). What is the role of dopamine in reward: hedonic impact, reward learning, or incentive salience? Brain Research Reviews.",
+  "Moncrieff, J., Cooper, R. E., Stockmann, T., Amendola, S., Hengartner, M. P., & Horowitz, M. A. (2022). The serotonin theory of depression: a systematic umbrella review of the evidence. Molecular Psychiatry.",
+  "Carlsson, A. (1959). The occurrence, distribution and physiological role of catecholamines in the nervous system. Pharmacological Reviews."
+ ],
+ "verified": "2026-12-11"
+}

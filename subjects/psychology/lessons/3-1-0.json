@@ -1,0 +1,188 @@
+{
+ "id": "3-1-0",
+ "title": "Sensory, Short-Term and Working Memory",
+ "emoji": "🧠",
+ "cards": [
+  {
+   "tag": "Why this matters",
+   "h": "Why you forgot the number",
+   "b": "<p>You look up a phone number, walk to the other phone and find the digits have gone. You walk into a room and forget why you came. These small failures are useful. They show that memory is not one thing. It is a chain of stores, each with its own limits, and each one can drop information along the way.</p><p>This lesson covers the first links in that chain. <b>Sensory memory</b> holds raw input for a moment. <b>Short-term memory</b> holds a small amount of information for a few seconds. <b>Working memory</b> holds and manipulates that information while you use it. Most of what you do all day depends on these stores, even though you rarely notice them.</p><p>Later lessons look at long-term memory, and at why memories fade or change. Here the focus is on the moment-to-moment machinery, and on the research that mapped it.</p>"
+  },
+  {
+   "tag": "Core idea",
+   "h": "A three-store model",
+   "b": "<p>In 1968 the psychologists <b>Richard Atkinson</b> and <b>Richard Shiffrin</b> proposed the <b>multi-store model</b>. Information moves through three stores. The <b>sensory register</b> receives everything briefly. Attention moves some of it into the <b>short-term store</b>, which holds a few items for seconds. Rehearsal, such as repeating a number under your breath, can move items on into the <b>long-term store</b>, which holds information for very long periods.</p><p>The model was a useful map, and it is still taught. But it is a simplification. Later research showed that the stores are not as neat as the diagram suggests. How you process information matters as much as where it is stored, and the same store can behave differently depending on the task.</p>"
+  },
+  {
+   "tag": "Core idea",
+   "h": "Sensory memory lasts a blink",
+   "b": "<p>Sensory memory holds a large amount of raw input for a very short time. <b>Iconic memory</b> is the visual version, and it lasts well under a second. <b>Echoic memory</b> is the auditory version. It lasts longer, a few seconds, which is why you can often replay the last thing someone said to you.</p><p>In 1960 George Sperling flashed a grid of 12 letters, in three rows of four, for about 50 milliseconds. When people were asked to report all the letters, they could recall only about four or five. But when a tone told them which row to report, they could report almost any row correctly. The full picture had been briefly held, then faded within about a second.</p>"
+  },
+  {
+   "tag": "Key thinker",
+   "h": "Miller's magic number",
+   "b": "<p>In 1956 the American psychologist <b>George Miller</b> published a famous paper, 'The Magical Number Seven, Plus or Minus Two'. He argued that people can hold about seven items in mind at once, across many kinds of material. Items could be combined into <b>chunks</b>, which raised how much could be held. A phone number split into groups is easier to hold than the same digits in one long string.</p><p>Later researchers have argued that the true limit is smaller. The psychologist Nelson Cowan argued in 2001 that about four chunks is a better estimate once rehearsal and grouping are controlled. Miller's paper is still a classic, and his point about chunking has lasted. The exact number, however, is now debated.</p>"
+  },
+  {
+   "tag": "Key thinker",
+   "h": "How fast short-term memory fades",
+   "b": "<p>In 1959 Lloyd and Margaret Peterson tested how long a few letters stay in mind when rehearsal is blocked. People saw a set of three consonants, then counted backwards from a number. The counting stopped them repeating the letters. After a short delay, they were asked to recall the letters.</p><p>After about 18 seconds, people recalled only a small share of the letters. The study showed that short-term memory fades quickly unless we rehearse. It also showed that the decline is caused by time and interference from the counting, not only by how many items there are. This is why a phone number can vanish while you are looking for a pen.</p>"
+  },
+  {
+   "tag": "Key thinker",
+   "h": "Working memory: a workspace",
+   "b": "<p>In 1974 <b>Alan Baddeley</b> and <b>Graham Hitch</b> proposed <b>working memory</b>, a workspace where information is held and manipulated. Their model has a <b>central executive</b> that directs attention, a <b>phonological loop</b> for sounds and words, and a <b>visuospatial sketchpad</b> for images and locations. In 2000 Baddeley added an <b>episodic buffer</b> that links these systems to long-term memory.</p><p>Working memory explains why you can follow a sentence, or do mental arithmetic, while you hold something else in mind. It also explains why trying to do two verbal tasks at once is harder than doing one verbal task and one visual task.</p>"
+  },
+  {
+   "tag": "Debate",
+   "h": "One store or several?",
+   "b": "<p>Not everyone accepts that short-term memory is a separate store. In 1972 <b>Fergus Craik</b> and <b>Robert Lockhart</b> proposed <b>levels of processing</b>. Information processed deeply, for meaning, is remembered better than information processed shallowly, for sound or appearance. On this view, memory depends on depth of processing, not on separate stores.</p><p>The debate is still alive. Supporters of the store model point to some brain-damaged patients who kept short-term skills while losing long-term memory. Critics say these cases can be explained by different kinds of processing. Both sides agree that rehearsal and meaning matter, and that the stores are a useful way to describe what the brain does.</p>"
+  },
+  {
+   "tag": "Debate",
+   "h": "Can you really multitask?",
+   "b": "<p>Working memory has limits, and they show up when people try to do two things at once. Two tasks that use the same channel, such as reading and listening to speech, compete for the same resources. Tasks that use different channels, such as walking and talking, clash far less.</p><p>Many people believe they multitask well. Research on attention suggests that switching between tasks has costs, and that these costs often go unnoticed. The honest answer is that quick switching is possible, but it is slower and more error-prone than most people expect. Working memory is a workspace, and a crowded workspace makes mistakes more likely.</p>"
+  },
+  {
+   "tag": "Try it",
+   "h": "Try it: the phone-number test",
+   "b": "<p>Ask a friend to read a seven-digit number aloud. Repeat it silently once. Then count backwards from 50 in threes, out loud, for about 15 seconds. Now write down the number.</p><p>Most people do worse than they expect. The counting blocks rehearsal, just as in the Peterson study. Now try again, but this time split the number into two groups, such as three digits and four. Grouping into chunks often helps, which shows that it is how the information is organised, not only how much there is.</p>"
+  },
+  {
+   "tag": "Go deeper",
+   "h": "Go deeper: Sperling's partial report design",
+   "b": "<p>Sperling used a tachistoscope, a device that showed the letters for a very brief time. In the full-report condition, a participant saw the grid, then wrote down as many letters as they could. Most people recalled four or five. In the partial-report condition, the grid vanished and a tone sounded straight after. A high tone meant report the top row, a medium tone the middle row, and a low tone the bottom row. Because the tone came after the grid had gone, people could not simply look at the letters again.</p><p>The partial report showed that people held nearly all the letters for a brief moment. Accuracy fell as the tone was delayed, which shows how quickly the trace fades. This is the best early evidence for a brief visual store, and it is still cited in textbooks.</p><p><b>Limitations.</b> Iconic memory is hard to study because it fades so fast. Tests rely on people's reports, and the results depend on the timing of the tone and the brightness of the display. The partial report shows how long the trace lasts, but it does not show what the brain does with it. The core result is robust, though the interpretation is still under discussion.</p>"
+  },
+  {
+   "tag": "Recap",
+   "h": "Recap: the first stores",
+   "b": "<ul><li>Sensory memory holds raw input for a moment. Iconic (visual) memory lasts under a second, and echoic (auditory) memory lasts a few seconds.</li><li>Sperling (1960) showed that almost the whole grid was held briefly, but only about four or five letters could be reported in full.</li><li>Short-term memory holds a few items: about seven (Miller, 1956) or about four (Cowan, 2001).</li><li>Peterson and Peterson (1959): recall fades quickly without rehearsal.</li><li>Baddeley and Hitch (1974): working memory has a central executive and two systems for sound and images.</li><li>Craik and Lockhart (1972) argued that depth of processing matters more than separate stores.</li></ul><p>Rehearse, group, and think about meaning, and the early stores hold on much longer.</p>"
+  },
+  {
+   "tag": "Exam lens",
+   "cls": "exam",
+   "h": "Exam lens: likely questions",
+   "b": "<p><b>1. Describe the difference between iconic and echoic memory.</b> Outline: both are sensory stores. Iconic memory is visual and lasts under a second. Echoic memory is auditory and lasts a few seconds. Give one everyday example for each.</p><p><b>2. What did Peterson and Peterson show about short-term memory?</b> Outline: letters were forgotten quickly when rehearsal was blocked by counting. Recall fell sharply after about 18 seconds, showing that rehearsal and time both matter.</p><p><b>3. Assess whether short-term memory is a separate store.</b> Outline: the multi-store model (Atkinson and Shiffrin) treats it as a store. Craik and Lockhart's levels of processing argue for depth instead. Patient evidence supports both views. Conclusion: the store-versus-process debate is not fully settled.</p>"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Consider the following statements:\n1. Iconic memory is the visual form of sensory memory, and it lasts about a second.\n2. Echoic memory is the visual form of sensory memory, and it lasts longer than iconic memory.\nWhich of the statements given above is/are correct?",
+   "o": [
+    "2 only",
+    "Neither 1 nor 2",
+    "1 only",
+    "1 and 2 only"
+   ],
+   "a": 2,
+   "w": "1 is true: iconic memory is visual and lasts well under a second. 2 is false: echoic memory is the auditory form. Only 1 is correct."
+  },
+  {
+   "q": "Consider the following statements:\n1. Sperling's 1960 partial report showed that people held almost all of a letter grid briefly.\n2. Miller's 1956 paper argued that people can hold about seven items, with chunking raising the amount.\n3. Baddeley and Hitch's 1974 model placed the central executive inside the phonological loop.\nWhich of the statements given above is/are correct?",
+   "o": [
+    "2 and 3 only",
+    "1 and 3 only",
+    "1 and 2 only",
+    "1, 2 and 3"
+   ],
+   "a": 2,
+   "w": "1 is true: the partial report showed nearly all letters were held. 2 is true: Miller's magic number and chunking. 3 is false: the central executive directs the systems, and the loop is one of them."
+  },
+  {
+   "q": "Consider the following statements:\n1. Without rehearsal, short-term memory fades quickly.\n2. Cowan's 2001 work suggested the limit is about seven chunks.\n3. Working memory includes a central executive that directs attention.\nHow many of the statements given above are correct?",
+   "o": [
+    "All three",
+    "Only one",
+    "Only two",
+    "None"
+   ],
+   "a": 2,
+   "w": "1 is true: the Peterson study. 2 is false: Cowan suggested about four chunks. 3 is true: the central executive. Only two are correct."
+  },
+  {
+   "q": "Consider the following statements:\nStatement-I: Most people can recall all of a 12-letter grid after a brief flash.\nStatement-II: Sperling's full report recall was only about four or five letters, yet partial report showed that nearly all letters had been held briefly.\nWhich one of the following is correct in respect of the above statements?",
+   "o": [
+    "Both Statement-I and Statement-II are individually true and Statement-II is the correct explanation of Statement-I",
+    "Both Statement-I and Statement-II are individually true but Statement-II is not the correct explanation of Statement-I",
+    "Statement-I is true but Statement-II is false",
+    "Statement-I is false but Statement-II is true"
+   ],
+   "a": 3,
+   "w": "Statement-I is false, because full report recall was about four or five letters. Statement-II is true, because partial report showed that nearly all letters were held briefly."
+  },
+  {
+   "q": "Which one of the following is NOT one of the parts of Baddeley and Hitch's working memory model named in the lesson?",
+   "o": [
+    "Central executive",
+    "Iconic store",
+    "Phonological loop",
+    "Visuospatial sketchpad"
+   ],
+   "a": 1,
+   "w": "The central executive, phonological loop and visuospatial sketchpad are parts of working memory. The iconic store is a sensory store, not part of working memory."
+  },
+  {
+   "q": "Which store holds raw visual input for about a second?",
+   "o": [
+    "Iconic memory",
+    "Echoic memory",
+    "Long-term memory",
+    "Working memory"
+   ],
+   "a": 0,
+   "w": "Iconic memory is the visual sensory store, lasting well under a second."
+  },
+  {
+   "q": "What did Miller's 1956 paper call the number of items people can hold?",
+   "o": [
+    "The law of effect",
+    "The magical number seven, plus or minus two",
+    "A schedule of reinforcement",
+    "The forgetting curve"
+   ],
+   "a": 1,
+   "w": "Miller's paper argued that people can hold about seven items, plus or minus two."
+  },
+  {
+   "q": "What is the name for grouping items into meaningful units that help memory?",
+   "o": [
+    "Chunking",
+    "Cueing",
+    "Shaping",
+    "Priming"
+   ],
+   "a": 0,
+   "w": "Grouping items into chunks raises how much working memory can hold."
+  },
+  {
+   "q": "Which part of working memory directs attention?",
+   "o": [
+    "Phonological loop",
+    "Visuospatial sketchpad",
+    "Episodic buffer",
+    "Central executive"
+   ],
+   "a": 3,
+   "w": "The central executive directs attention in Baddeley and Hitch's model."
+  },
+  {
+   "q": "Which idea says deep processing creates better memory?",
+   "o": [
+    "Levels of processing",
+    "Multi-store model",
+    "Gate control theory",
+    "Law of effect"
+   ],
+   "a": 0,
+   "w": "Craik and Lockhart's levels of processing says deeper, meaning-based processing leads to better memory."
+  }
+ ],
+ "sources": [
+  "Atkinson, R. C. and Shiffrin, R. M. (1968). Human memory: a proposed system and its control processes. In Spence and Spence (eds), The Psychology of Learning and Motivation.",
+  "Sperling, G. (1960). The information available in brief visual presentations. Psychological Monographs.",
+  "Miller, G. A. (1956). The magical number seven, plus or minus two. Psychological Review.",
+  "Cowan, N. (2001). The magical number 4 in short-term memory. Behavioral and Brain Sciences.",
+  "Baddeley, A. D. and Hitch, G. (1974). Working memory. In Bower (ed.), The Psychology of Learning and Motivation."
+ ],
+ "verified": "2026-12-11"
+}
