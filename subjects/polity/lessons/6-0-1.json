@@ -1,0 +1,177 @@
+{
+ "id": "6-0-1",
+ "title": "E-Governance and Public Policy",
+ "emoji": "🖥️",
+ "cards": [
+  {
+   "tag": "Why this matters",
+   "h": "Technology as a tool of the State",
+   "b": "<p>Public policy is what government chooses to do about a problem. E-governance is one of the most visible ways it does this now. A ration card, a passport or a land record can be handled on a screen, not at a counter. The promise is fewer middlemen, faster service and less scope for corruption.</p>\n<p>UPSC asks about this area through three themes: Digital India, Aadhaar and direct benefit transfer, and the balance between privacy and welfare. You need the dates and laws, but also a view on the trade-offs.</p>\n<p>This lesson moves in order. It starts with e-governance, then policy-making, then the Indian cases, then the debate and a model answer. Keep one idea in mind throughout: a digital system is only as good as the people who can use it.</p>"
+  },
+  {
+   "tag": "Core idea",
+   "h": "What e-governance means",
+   "b": "<p>E-governance is the use of information and communication technology to deliver public services, improve contact with citizens and make government work faster and more openly. It is a tool, not a goal in itself.</p>\n<p>The usual division is by who the services are for. <b>G2C</b> means government to citizen, such as a certificate or a pension. <b>G2B</b> means government to business, such as a licence or a tax filing. <b>G2G</b> means one government office to another, such as sharing a database between departments.</p>\n<p>Two benefits are usually listed. Services can be available at any time, and the record of each step makes officers easier to check. Both benefits depend on good design and on citizens being able to use the system.</p>"
+  },
+  {
+   "tag": "Key idea",
+   "h": "National e-Governance Plan and Digital India",
+   "b": "<p>The National e-Governance Plan (NeGP) was approved in 2006. It grouped many projects into a single plan, so that state and central systems could be built to shared standards.</p>\n<p>Digital India was launched on 1 July 2015. It rests on three visions: digital infrastructure as a utility for every citizen, governance and services on demand, and digital empowerment of citizens. Its tools include <b>DigiLocker</b>, where documents are stored online and can be shared with officials, and <b>UMANG</b>, a single app for many government services.</p>\n<p>Digital India is not one law. It is a programme, so its success depends on budgets, cooperation between the Centre and the states, and the spread of internet access in villages. Many states also run their own portals, so a citizen may use a state site for a state service and a central site for a national one.</p>"
+  },
+  {
+   "tag": "Key idea",
+   "h": "What public policy is",
+   "b": "<p>A public policy is a course of action that government chooses to deal with a problem. It can be a law, a scheme, a rule or a decision not to act. A policy has a goal, a set of tools and a way to judge results.</p>\n<p>Most policy-making follows a rough cycle. The steps are <b>agenda setting</b> (the problem gets attention), <b>formulation</b> (options are drawn up), <b>adoption</b> (a decision is taken, often by a legislature or cabinet), <b>implementation</b> (officials run the scheme) and <b>evaluation</b> (results are checked, and the policy is changed or ended).</p>\n<p>Real policy rarely moves in a straight line. Problems can drop off the agenda, and implementation can differ from the plan on paper. Good answers show this gap. The stages also overlap and loop back. A scheme may be evaluated, redesigned and adopted again.</p>"
+  },
+  {
+   "tag": "Key idea",
+   "h": "Lowi's types of policy",
+   "b": "<p>Theodore Lowi argued that policies differ by how they affect people, and that this shapes the politics around them. The main types are these.</p>\n<ul>\n<li><b>Distributive:</b> spreads benefits across many groups, such as roads, subsidies or grants. Conflict is usually low, because the costs are spread out too.</li>\n<li><b>Regulatory:</b> sets rules for behaviour, such as licences or pollution limits. Industry often lobbies hard against these.</li>\n<li><b>Redistributive:</b> moves resources from one group to another, such as progressive taxes or land reform. These create the most conflict.</li>\n</ul>\n<p>Lowi later added a fourth type, constituent policy, which changes the rules of the political system itself. Students often confuse these types with the stages of the policy cycle, so keep the two lists apart in your notes. A tax that falls harder on the rich is a clear example of a redistributive policy.</p>"
+  },
+  {
+   "tag": "Key idea",
+   "h": "How decisions are made",
+   "b": "<p>Two models are often compared. The <b>rational-comprehensive</b> model says that decision-makers list all options, weigh their costs and benefits, and pick the best one. It is clear on paper but hard to use in real life, because information is limited and goals conflict.</p>\n<p>Charles Lindblom's <b>incremental</b> model, from 1959, says that policy usually moves in small steps. He called this \"muddling through\". Small changes are easier to agree on and easier to undo if they fail. A state that tests a cash transfer in two districts before a statewide roll-out is a clear example.</p>\n<p>In practice, governments mix the two. They use big plans on paper and small, tested steps in the field. Lindblom's point is that the realistic model is often better than the perfect one.</p>"
+  },
+  {
+   "tag": "Indian angle",
+   "h": "JAM, Aadhaar and direct benefit transfer",
+   "b": "<p>The Jan Dhan, Aadhaar and mobile (JAM) trinity links three systems: bank accounts for every household, a unique identity number, and mobile phones. Together they allow government money to go straight to a beneficiary's account. This is called direct benefit transfer (DBT). The idea is that money reaches the right person directly, without a middleman taking a cut.</p>\n<p>The Unique Identification Authority of India (UIDAI) was set up in 2009. Aadhaar was given a legal base by the Aadhaar (Targeted Delivery of Financial and Other Subsidies, Benefits and Services) Act, 2016. Aadhaar is a 12-digit number issued to residents.</p>\n<p>DBT has reduced leakages in some schemes, but it has also excluded some people whose biometrics fail or whose links are not updated. Officials and courts have had to balance speed against exclusion.</p>"
+  },
+  {
+   "tag": "Debate",
+   "h": "Privacy, exclusion and the digital divide",
+   "b": "<p>Critics raise three concerns. The first is exclusion. People in remote areas may lack internet or phones, and a failed fingerprint scan can block a ration or a pension. The second is privacy. A large database of personal data can be misused, or can make surveillance easier. The third is cyber security, since a single system can be attacked.</p>\n<p>The Supreme Court made privacy a fundamental right in 2017, in the Puttaswamy case. The government then passed the Digital Personal Data Protection Act, 2023, which sets rules on how personal data is collected and used.</p>\n<p>Supporters reply that digital records reduce the chance for an officer to demand a bribe, and that every transaction leaves a trail that can be audited. The debate is about design: whether the system protects people who are left out, and whether data is collected only when it is needed.</p>"
+  },
+  {
+   "tag": "Go deeper",
+   "h": "Puttaswamy, Aadhaar and the limits of mandatory ID",
+   "b": "<p>Two judgments shape this area. In August 2017, a nine-judge bench held in <i>Justice K.S. Puttaswamy v Union of India</i> that the right to privacy is part of the right to life and personal liberty under Article 21. The Court did not say that privacy is absolute. It said any intrusion must meet a test of law, need and proportionality.</p>\n<p>In September 2018, a five-judge bench upheld the Aadhaar Act in its main features. It agreed that Aadhaar could be required for welfare benefits under the Act. But it struck down Section 57, which had let private bodies demand Aadhaar. The Court also said Aadhaar could not be made compulsory for opening a bank account or getting a mobile connection.</p>\n<p>The exam trap is to treat the 2018 case as a full win for the government, or as a full loss. It was a split result. The Court allowed the scheme but drew a firm line around private use.</p>\n<p>For mains answers, these cases are best used to show the balance between the State's need to deliver and the citizen's right to privacy. Quote the year and the holding, not just the name.</p>"
+  },
+  {
+   "tag": "Recap",
+   "h": "Quick recap",
+   "b": "<ul>\n<li><b>E-governance:</b> ICT used to deliver services. G2C, G2B and G2G.</li>\n<li><b>NeGP:</b> approved in 2006. <b>Digital India:</b> launched 1 July 2015, with three visions.</li>\n<li><b>DigiLocker:</b> online documents. <b>UMANG:</b> one app for many services.</li>\n<li><b>Policy cycle:</b> agenda, formulation, adoption, implementation, evaluation.</li>\n<li><b>Lowi:</b> distributive, regulatory, redistributive, and constituent.</li>\n<li><b>Decision models:</b> rational-comprehensive (ideal) versus Lindblom's incremental \"muddling through\".</li>\n<li><b>JAM and DBT:</b> Jan Dhan, Aadhaar and mobile. UIDAI (2009). Aadhaar Act (2016).</li>\n<li><b>Privacy:</b> Puttaswamy (2017). DPDP Act (2023).</li>\n</ul>\n<p>Two points deserve a final check. First, Digital India is a programme, not a law. Second, privacy is a fundamental right, but it is not absolute. Any intrusion must meet a test of law, need and proportionality.</p>\n<p>Keep these dates and names in one list before the exam, and check each one against the card that gives it.</p>"
+  },
+  {
+   "tag": "Exam lens",
+   "cls": "exam",
+   "h": "Model answer: Digital India",
+   "b": "<p><i>Typical question: Digital India has improved service delivery but has also raised concerns about exclusion and privacy. Discuss.</i></p>\n<p>Keep the answer balanced. The benefits are real, the risks are real, and the best answer shows both.</p>\n<div class=\"box\"><h4>Answer outline</h4><ol>\n<li><b>Intro:</b> Digital India (2015) uses technology to make services easier to reach.</li>\n<li><b>Gains:</b> DBT through JAM; DigiLocker; fewer middlemen; audit trails.</li>\n<li><b>Exclusion:</b> failed biometrics, no phone or internet, weak help at the last mile.</li>\n<li><b>Privacy:</b> Puttaswamy (2017) made privacy a fundamental right; the DPDP Act (2023) sets rules.</li>\n<li><b>Way forward:</b> fallback options for people who are excluded, data limited to what is needed, digital literacy, independent audits.</li>\n</ol></div>\n<div class=\"box\"><h4>Revision table</h4><ul>\n<li><b>1 July 2015:</b> Digital India launched</li>\n<li><b>2016:</b> Aadhaar Act</li>\n<li><b>2017:</b> Puttaswamy, privacy a fundamental right</li>\n<li><b>2018:</b> Aadhaar judgment</li>\n<li><b>2023:</b> DPDP Act</li>\n</ul></div>"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Consider the following statements:\n1. The Digital India programme was launched on 1 July 2015 and rests on three visions.\n2. Digital India is a law passed by Parliament that makes digital services compulsory for every department.\nWhich of the statements given above is/are correct?",
+   "o": [
+    "2 only",
+    "1 only",
+    "Neither 1 nor 2",
+    "1 and 2 only"
+   ],
+   "a": 1,
+   "w": "1 is true: the programme was launched on 1 July 2015, with three visions. 2 is false: Digital India is a programme, not one law."
+  },
+  {
+   "q": "Consider the following statements:\n1. Under G2C, a service such as a pension certificate goes from government to citizen.\n2. G2B means one government office sharing a database with another office.\n3. The National e-Governance Plan was approved in 2006.\nWhich of the statements given above is/are correct?",
+   "o": [
+    "2 and 3 only",
+    "1 and 2 only",
+    "1 and 3 only",
+    "1, 2 and 3"
+   ],
+   "a": 2,
+   "w": "1 is true: G2C is government to citizen. 2 is false: one office sharing a database with another is G2G, while G2B is government to business. 3 is true: the plan was approved in 2006."
+  },
+  {
+   "q": "Consider the following statements:\n1. The Lindblom incremental model says policy moves in small steps, and he called this 'muddling through'.\n2. The rational-comprehensive model is the one governments follow most closely in practice.\n3. Two benefits of e-governance are services available at any time, and a record of each step that makes officers easier to check.\nHow many of the statements given above are correct?",
+   "o": [
+    "Only one",
+    "All three",
+    "Only two",
+    "None"
+   ],
+   "a": 2,
+   "w": "1 is true: that is Lindblom's point. 2 is false: the rational model is clear on paper but hard to use in real life. 3 is true: those are the usual benefits. Two are correct."
+  },
+  {
+   "q": "Consider the following statements:\nStatement-I: Digital systems can exclude people even when they are meant to help.\nStatement-II: A failed fingerprint scan can block a person from getting a ration or a pension.\nWhich one of the following is correct in respect of the above statements?",
+   "o": [
+    "Both Statement-I and Statement-II are individually true and Statement-II is the correct explanation of Statement-I",
+    "Both Statement-I and Statement-II are individually true but Statement-II is not the correct explanation of Statement-I",
+    "Statement-I is true but Statement-II is false",
+    "Statement-I is false but Statement-II is true"
+   ],
+   "a": 0,
+   "w": "Both statements are true. A failed scan is a clear example of how a digital system can exclude people, so Statement-II explains Statement-I."
+  },
+  {
+   "q": "Which one of the following is NOT one of the types of policy in Lowi's typology?",
+   "o": [
+    "Distributive",
+    "Regulatory",
+    "Redistributive",
+    "Symbolic"
+   ],
+   "a": 3,
+   "w": "Distributive, regulatory and redistributive are types Lowi set out. Constituent is the later fourth type. Symbolic is not one of them."
+  },
+  {
+   "q": "What does DigiLocker mainly do?",
+   "o": [
+    "Stores documents online that can be shared with officials",
+    "Pays pensions directly to bank accounts",
+    "Issues passports to citizens",
+    "Maintains the voter list for elections"
+   ],
+   "a": 0,
+   "w": "DigiLocker stores documents online, and they can be shared with officials."
+  },
+  {
+   "q": "In the policy cycle, which stage is when a decision is formally taken, often by a legislature or cabinet?",
+   "o": [
+    "Agenda setting",
+    "Adoption",
+    "Implementation",
+    "Evaluation"
+   ],
+   "a": 1,
+   "w": "Adoption is the stage when the decision is taken. Implementation comes after it."
+  },
+  {
+   "q": "Which three elements make up the JAM trinity?",
+   "o": [
+    "Jan Suraksha, Aadhaar and mobile",
+    "Jan Dhan, Ayushman and mobile",
+    "Jan Dhan, Aadhaar and mail",
+    "Jan Dhan, Aadhaar and mobile"
+   ],
+   "a": 3,
+   "w": "JAM stands for Jan Dhan bank accounts, Aadhaar and mobile phones."
+  },
+  {
+   "q": "Which body was set up in 2009 to issue Aadhaar numbers?",
+   "o": [
+    "CAG",
+    "UIDAI",
+    "Lokpal",
+    "NITI Aayog"
+   ],
+   "a": 1,
+   "w": "The Unique Identification Authority of India was set up in 2009."
+  },
+  {
+   "q": "Which law sets rules on how personal data is collected and used, passed in 2023?",
+   "o": [
+    "Digital Personal Data Protection Act, 2023",
+    "Aadhaar Act, 2016",
+    "Information Technology Act, 2000",
+    "Right to Information Act, 2005"
+   ],
+   "a": 0,
+   "w": "The Digital Personal Data Protection Act, 2023 sets the rules on personal data."
+  }
+ ],
+ "sources": [],
+ "verified": "2026-12-11"
+}

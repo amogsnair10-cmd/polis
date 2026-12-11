@@ -140,5 +140,15 @@
   "dir": "subjects/sociology",
   "theme": "agora",
   "foot": ""
+ },
+ {
+  "id": "polity",
+  "name": "Indian Polity",
+  "full": "GS Paper II: Constitution and governance",
+  "title": "Lex",
+  "motto": "One lesson a day.<br>The whole Constitution, step by step.",
+  "dir": "subjects/polity",
+  "theme": "lex",
+  "foot": ""
  }
 ]

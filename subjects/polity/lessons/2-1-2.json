@@ -1,0 +1,185 @@
+{
+ "id": "2-1-2",
+ "title": "Legislative Procedure and Bills",
+ "emoji": "📜",
+ "cards": [
+  {
+   "tag": "Why this matters",
+   "h": "How a bill becomes an Act",
+   "b": "<p>A bill is a draft law. Once both Houses pass it and the President gives assent, it becomes an Act. Examiners ask about the types of bills, the path a money bill takes, and the President's options. These questions test whether you know the Article numbers and the time limits.</p><p>The basic path is easy to picture: introduce, debate, pass in each House, send to the other House, then assent. The exceptions are what make the topic hard. Money bills follow a shorter path, and constitutional amendments need special majorities.</p><div class='box'><h4>Key articles</h4>Article 107 covers the passage of ordinary bills. Article 110 defines money bills. Article 111 covers assent.</div><p>The Article numbers are easy to mix up, so link each one to its job as you revise.</p>"
+  },
+  {
+   "tag": "Core idea",
+   "h": "Three kinds of bill",
+   "b": "<ul><li><b>Ordinary bill</b>: any subject except money bills. It can start in either House and must be passed by both.</li><li><b>Money bill</b> (Article 110): deals only with taxes, borrowing, the Consolidated Fund, or matters incidental to these. It can be introduced only in the Lok Sabha, and the Speaker certifies it.</li><li><b>Constitutional amendment bill</b> (Article 368): changes the Constitution and needs a special majority in each House.</li></ul><p>Financial bills form a wider group. Some contain money provisions but are not money bills, and some need the President's recommendation before they can be introduced (Article 117).</p><p>Government bills are introduced by ministers. Private members' bills are introduced by MPs who are not ministers.</p><p>Some bills concern both the Union and the States. Such bills still follow the ordinary path, unless they are money bills or constitutional amendments.</p>"
+  },
+  {
+   "tag": "Key idea",
+   "h": "The money bill path",
+   "b": "<p>A money bill starts in the Lok Sabha. Once it passes there, it goes to the Rajya Sabha. The Rajya Sabha must return it within 14 days, with or without recommendations (Article 109).</p><ul><li>If the Rajya Sabha recommends changes, the Lok Sabha may accept some, all or none of them.</li><li>If the Rajya Sabha does nothing within 14 days, the bill is deemed passed by both Houses after that period.</li><li>The Rajya Sabha cannot reject a money bill.</li></ul><p>This is why money bills are powerful. The Lok Sabha, which has the confidence of the government, has the final word on taxes and spending.</p><p>In practice, a money bill is a Lok Sabha bill. The Rajya Sabha can comment on it and suggest changes, but it cannot stop it.</p>"
+  },
+  {
+   "tag": "Key idea",
+   "h": "The ordinary bill path",
+   "b": "<p>An ordinary bill goes through three readings in each House. The first reading introduces the bill and its purpose. The second reading is the main debate, with clause-by-clause consideration and amendments. The third reading is the final vote on the bill as a whole.</p><p>The bill then goes to the other House, which can pass it, amend it or reject it. If the two Houses disagree, the President may summon a joint sitting (Article 108).</p><svg class='d' viewBox='0 0 320 210' role='img' aria-label='Path of an ordinary bill'><rect x='20' y='8' width='280' height='34' rx='6' fill='#dceaec' stroke='#2f6f7a'/><text x='160' y='30' text-anchor='middle' font-size='13' fill='#1d2433'>Introduced in either House</text><line x1='160' y1='42' x2='160' y2='58' stroke='#5d6474' stroke-width='2'/><rect x='20' y='58' width='280' height='34' rx='6' fill='#dceaec' stroke='#2f6f7a'/><text x='160' y='80' text-anchor='middle' font-size='13' fill='#1d2433'>Passed by the first House</text><line x1='160' y1='92' x2='160' y2='108' stroke='#5d6474' stroke-width='2'/><rect x='20' y='108' width='280' height='34' rx='6' fill='#dceaec' stroke='#2f6f7a'/><text x='160' y='130' text-anchor='middle' font-size='13' fill='#1d2433'>Passed by the second House</text><line x1='160' y1='142' x2='160' y2='158' stroke='#5d6474' stroke-width='2'/><rect x='20' y='158' width='280' height='34' rx='6' fill='#f1e4c6' stroke='#a8792a'/><text x='160' y='180' text-anchor='middle' font-size='13' fill='#1d2433'>President's assent: an Act</text></svg><p>Each stage has its own purpose. The first reading is largely formal. The second reading is where members test the clauses and move amendments, and it is often the longest stage. The third reading is a vote on the bill as a whole. The bill then goes to the other House, which runs similar stages.</p>"
+  },
+  {
+   "tag": "Key idea",
+   "h": "The President's options on a bill",
+   "b": "<p>When a bill reaches the President, there are three options (Article 111):</p><ul><li><b>Give assent</b>: the bill becomes an Act.</li><li><b>Withhold assent</b>: the bill does not become law.</li><li><b>Return the bill</b> with a message, for reconsideration. This option applies to bills other than money bills.</li></ul><p>If Parliament passes the returned bill again, with or without changes, the President must give assent. The President cannot block a bill for good once Parliament insists on it.</p><p>Assent is the final step. A bill passed by both Houses does not become an Act until assent is given. That step is the point at which a bill becomes law.</p><p>Once a bill is assented to, it is published in the Gazette of India and comes into force as the Act provides.</p>"
+  },
+  {
+   "tag": "Debate",
+   "h": "Are ordinances a shortcut?",
+   "b": "<p>The President can issue an ordinance under Article 123 when Parliament is not in session and urgent action is needed. A Governor has a similar power under Article 213 for State legislatures. An ordinance has the force of law, but it must be laid before Parliament when it reassembles. It lapses six weeks after Parliament reassembles, or earlier if withdrawn.</p><p>Critics say ordinances are used to avoid debate. They point to bills promulgated as ordinances just before a session, when the House could have debated them. Supporters reply that real emergencies cannot wait for a session.</p><p>The Supreme Court has said the ordinance power is an exception, not a shortcut around the legislature. See the Go deeper card.</p><p>The real question is less about the power itself than about how often it is used, and whether the urgency was genuine.</p>"
+  },
+  {
+   "tag": "Indian angle",
+   "h": "Bills passed by State legislatures",
+   "b": "<p>A bill passed by a State legislature goes to the Governor. Under Article 200, the Governor may give assent, withhold assent, return the bill for reconsideration (except a money bill), or reserve it for the President's consideration.</p><p>The Constitution itself requires some categories of State bill to be reserved for the President. Once a bill is reserved, the President can give or refuse assent (Article 201).</p><p>This creates a federal check that is often debated. Governors have sometimes delayed or reserved bills, and critics say this blocks State law-making. Supporters say the Governor is a constitutional check on the State government.</p><p>The Governor's choice can matter a great deal for State policy. A reserved bill waits for the President's decision, which can take time.</p>"
+  },
+  {
+   "tag": "Key idea",
+   "h": "Constitutional amendments",
+   "b": "<p>Article 368 sets the procedure. An amendment bill can be introduced in either House. It must be passed in each House by a special majority:</p><ul><li>a majority of the total membership of the House, and</li><li>a majority of not less than two-thirds of the members present and voting.</li></ul><p>Some amendments also need ratification by at least half of the State legislatures. These cover matters such as the President's election, the powers of the Union and the States, and the representation of States in Parliament.</p><p>Once passed, an amendment bill must be presented to the President, who must give assent. That is a difference from ordinary bills, where the President has a choice.</p><p>An amendment therefore needs wider consensus than an ordinary law, which is why such changes are rare.</p>"
+  },
+  {
+   "tag": "Key idea",
+   "h": "Private members' bills",
+   "b": "<p>Any MP who is not a minister can introduce a private member's bill. These bills are debated on set days. Most are not passed, because the government's own bills take most of the time. Still, a private member's bill can force a debate on a neglected issue.</p><p>A few private members' bills have been passed. The great majority fail, are withdrawn, or lapse when the Lok Sabha is dissolved. The government controls much of the agenda.</p><div class='box'><h4>Exam point</h4>A private member's bill is introduced by an MP who is not a minister. A bill introduced by a minister is a government bill, even if it is controversial.</div><p>An MP who wants to introduce such a bill must give notice, and bills are taken up according to the House's rules and any ballot.</p>"
+  },
+  {
+   "tag": "Go deeper",
+   "h": "D.C. Wadhwa and the misuse of ordinances",
+   "b": "<p>In <i>D.C. Wadhwa v State of Bihar</i> (1987), the Supreme Court examined the Bihar government's practice of repeatedly re-promulgating ordinances. Many ordinances had been issued again and again over more than a decade, without being placed before the legislature as bills. The Court held that this was an abuse of the power in Article 213 and a fraud on the Constitution.</p><p>The Court said the ordinance power is an exception. It must be used only in cases of real urgency, and it cannot be used to bypass the legislature. Re-promulgating an ordinance in the same form, once it has lapsed, denies the legislature its proper role.</p><p>The judgment matters for two reasons. First, it shows that the ordinance route is controlled by the courts, not only by Parliament. Second, it draws a clear line between urgency and convenience.</p><div class='box'><h4>Exam trap</h4>The ordinance power is in Article 123 for the President and in Article 213 for the Governor. An ordinance lapses six weeks after Parliament reassembles. It is not a permanent law unless Parliament turns it into an Act.</div><p>The judgment is also a reminder that the rule of law applies to governments as much as to citizens.</p>"
+  },
+  {
+   "tag": "Recap",
+   "h": "Recap: bills, assent and ordinances",
+   "b": "<p>These points cover most bill questions. Check each against its Article.</p><ul><li>Money bills start in the Lok Sabha and are certified by the Speaker (Article 110).</li><li>The Rajya Sabha must return a money bill within 14 days (Article 109).</li><li>Ordinary bills need both Houses. A deadlock may lead to a joint sitting (Article 108).</li><li>The President may give assent, withhold it, or return a non-money bill (Article 111).</li><li>Constitutional amendments need a special majority, and some need State ratification (Article 368).</li><li>Ordinances lapse six weeks after Parliament reassembles (Articles 123 and 213).</li></ul><p>Revise these points with their Article numbers. Many questions combine two of them, such as a money bill and its assent, so keep both in view. Check each one aloud before the exam.</p>"
+  },
+  {
+   "tag": "Exam lens",
+   "cls": "exam",
+   "h": "Exam lens: money bill or ordinary bill?",
+   "b": "<p>Typical question: \"Distinguish between a money bill and a financial bill. Explain the role of the Rajya Sabha in passing a money bill.\"</p><p><b>Answer structure</b>: define a money bill (Article 110) and its certification by the Speaker. Explain the 14-day rule (Article 109) and why the Rajya Sabha cannot block the bill. Then define financial bills (Article 117). End with a line on the balance between the two Houses.</p><ul><li>Money bill: Lok Sabha first, Speaker certifies, Rajya Sabha returns within 14 days.</li><li>Ordinary bill: both Houses, joint sitting if deadlocked, then assent or return.</li><li>Ordinance: Article 123 or 213, lapses six weeks after reassembly.</li></ul><p>Trap: a money bill never goes to a joint sitting, and the President's return option does not apply to it.</p>"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Consider the following statements:\n1. A money bill can be introduced only in the Lok Sabha.\n2. The Rajya Sabha can reject a money bill passed by the Lok Sabha.\nWhich of the statements given above is/are correct?",
+   "o": [
+    "1 only",
+    "2 only",
+    "1 and 2 only",
+    "Neither 1 nor 2"
+   ],
+   "a": 0,
+   "w": "1 is true: money bills start only in the Lok Sabha. 2 is false: the Rajya Sabha can only return the bill with recommendations within 14 days."
+  },
+  {
+   "q": "Consider the following statements:\n1. An amendment to the Constitution needs a majority of the total membership of each House and a two-thirds majority of those present and voting.\n2. An ordinance lapses six weeks after Parliament reassembles.\n3. A bill passed by both Houses becomes law as soon as both Houses pass it, without the President's assent.\nWhich of the statements given above is/are correct?",
+   "o": [
+    "2 and 3 only",
+    "1 and 2 only",
+    "1 and 3 only",
+    "1, 2 and 3"
+   ],
+   "a": 1,
+   "w": "1 is true (Article 368). 2 is true: the six-week rule. 3 is false: assent is needed before a bill becomes an Act. So 1 and 2."
+  },
+  {
+   "q": "Consider the following statements:\n1. The Speaker of the Lok Sabha presides over a joint sitting of both Houses.\n2. A money bill is sent to a joint sitting if the Rajya Sabha rejects it.\n3. The President can return a bill other than a money bill for reconsideration.\nHow many of the statements given above are correct?",
+   "o": [
+    "Only one",
+    "All three",
+    "None",
+    "Only two"
+   ],
+   "a": 3,
+   "w": "1 is true: the Speaker presides. 2 is false: money bills never go to a joint sitting. 3 is true: a non-money bill can be returned. Two are correct."
+  },
+  {
+   "q": "Consider the following statements:\nStatement-I: The Rajya Sabha can delay a money bill by at most fourteen days.\nStatement-II: The Rajya Sabha can only recommend changes to a money bill, and cannot reject it.\nWhich one of the following is correct in respect of the above statements?",
+   "o": [
+    "Both Statement-I and Statement-II are individually true but Statement-II is not the correct explanation of Statement-I",
+    "Statement-I is true but Statement-II is false",
+    "Both Statement-I and Statement-II are individually true and Statement-II is the correct explanation of Statement-I",
+    "Statement-I is false but Statement-II is true"
+   ],
+   "a": 2,
+   "w": "Both are true. The Rajya Sabha's power over money bills is limited to recommendations and a 14-day return. Because it cannot reject the bill, its delay is limited to 14 days."
+  },
+  {
+   "q": "Which one of the following is NOT a feature of a money bill?",
+   "o": [
+    "It starts in the Lok Sabha",
+    "The Speaker certifies it as a money bill",
+    "The Rajya Sabha must approve it before it becomes law",
+    "The Rajya Sabha may return it with recommendations within 14 days"
+   ],
+   "a": 2,
+   "w": "The first, second and fourth are features under Articles 109 and 110. The Rajya Sabha does not need to approve a money bill; if it does nothing for 14 days, the bill is deemed passed."
+  },
+  {
+   "q": "Which Article sets out the procedure for amending the Constitution?",
+   "o": [
+    "Article 79",
+    "Article 123",
+    "Article 368",
+    "Article 111"
+   ],
+   "a": 2,
+   "w": "Article 368 sets out the special procedure, including the two-thirds majority and State ratification for some amendments."
+  },
+  {
+   "q": "Which case criticised the repeated re-promulgation of ordinances by the Bihar government?",
+   "o": [
+    "D.C. Wadhwa case",
+    "Golaknath case",
+    "Minerva Mills case",
+    "Maneka Gandhi case"
+   ],
+   "a": 0,
+   "w": "D.C. Wadhwa v State of Bihar (1987) held that repeated re-promulgation of ordinances was an abuse of the ordinance power."
+  },
+  {
+   "q": "Who can introduce a private member's bill?",
+   "o": [
+    "Any Member of Parliament who is not a minister",
+    "Only the Prime Minister",
+    "Only the Finance Minister",
+    "Only the President"
+   ],
+   "a": 0,
+   "w": "A private member's bill is introduced by an MP who is not a minister."
+  },
+  {
+   "q": "Under which Article can a Governor reserve a State bill for the President's consideration?",
+   "o": [
+    "Article 111",
+    "Article 213",
+    "Article 352",
+    "Article 200"
+   ],
+   "a": 3,
+   "w": "Article 200 lets the Governor reserve a State bill for the President."
+  },
+  {
+   "q": "When does a bill passed by both Houses become an Act?",
+   "o": [
+    "When it is published in the newspapers",
+    "When the President gives assent",
+    "When the Speaker signs the bill",
+    "When the Chief Justice approves it"
+   ],
+   "a": 1,
+   "w": "A bill becomes an Act when the President gives assent (Article 111)."
+  }
+ ],
+ "sources": [
+  "Constitution of India, Articles 107 to 111, 117, 123, 200, 201, 213 and 368",
+  "D.C. Wadhwa v State of Bihar (1987)"
+ ],
+ "verified": "2026-12-11"
+}

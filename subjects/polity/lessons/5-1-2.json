@@ -1,0 +1,187 @@
+{
+ "id": "5-1-2",
+ "title": "Representation of People Act",
+ "emoji": "📜",
+ "cards": [
+  {
+   "tag": "Why this matters",
+   "h": "Why this matters",
+   "b": "<p>Every election in India runs on two laws passed by Parliament in the early 1950s: the Representation of the People Act, 1950 and the Representation of the People Act, 1951. Together they decide who can vote, who can stand, how seats are drawn, what counts as an illegal practice, and how election disputes are heard.</p><p>UPSC tests these laws in a very specific way. Questions ask about section numbers, minimum ages, the sentence that leads to disqualification and the forum for an election petition. A small mistake in a number is enough to make an option wrong.</p><p>This lesson covers the main rules, the key changes and the case that reshaped the disqualification law.</p><p>Read each section number as a clue the examiner may test directly.</p>"
+  },
+  {
+   "tag": "Two Acts",
+   "h": "The two Acts of 1950 and 1951",
+   "b": "<p>The two Acts divide the work of an election between them.</p><ul><li><b>Representation of the People Act, 1950:</b> deals with the allocation of seats in the House of the People and the State Legislatures, the delimitation of constituencies, and the preparation of electoral rolls.</li><li><b>Representation of the People Act, 1951:</b> deals with the conduct of elections, the qualifications and disqualifications of members, corrupt practices and election disputes.</li></ul><p>A simple way to remember it is that the 1950 Act builds the roll and the map, and the 1951 Act runs the contest and decides who may take part. Both Acts are enforced with the help of the Election Commission of India.</p><p>In short, the 1950 Act is about who is counted and where, while the 1951 Act is about how the contest is fought.</p>"
+  },
+  {
+   "tag": "Voting age",
+   "h": "Who can vote: adult suffrage",
+   "b": "<p>Article 326 of the Constitution provides for elections to the House of the People and the Legislative Assemblies on the basis of adult suffrage. This means every citizen who meets the age and other conditions can vote.</p><p>The original age limit was 21. The <b>61st Amendment Act, 1988</b> reduced it to 18. The change meant that many young citizens gained the vote, and it aligned the voting age with other adult rights in the law.</p><p>Note that Article 326 sets the principle of adult suffrage. The exact age is the part that the amendment changed. Exam questions often mix these two points, so keep them separate in your notes.</p><p>In short, the principle is in Article 326, and the number is in the amendment.</p>"
+  },
+  {
+   "tag": "Who can contest",
+   "h": "Who can contest an election",
+   "b": "<p>Qualifications to stand for election are set out in the Constitution and the 1951 Act. For Parliament, a candidate for the Lok Sabha must be at least 25 years old, and a candidate for the Rajya Sabha must be at least 30. A candidate for a State Legislative Assembly must be at least 25.</p><p>A candidate must also be an elector for a seat in the relevant area, and must be a citizen of India. These are the basic qualifications. Disqualifications are a separate matter, and they are the next card.</p><p>Remember that qualifications are about being eligible to stand. Disqualifications stop a person who is otherwise eligible from standing or from keeping a seat.</p><p>Note that the Rajya Sabha age is higher than the Lok Sabha age, a difference examiners often test.</p>"
+  },
+  {
+   "tag": "Disqualification",
+   "h": "Conviction and disqualification: Section 8",
+   "b": "<p>Section 8 of the 1951 Act lists offences for which a person can be disqualified after conviction. The most important rule is in Section 8(3). A person convicted of an offence and sentenced to imprisonment of <b>at least two years</b> is disqualified from the date of conviction.</p><p>The disqualification continues after the sentence ends. It runs for six years from the date of release. In that time, the person cannot stand for election.</p><p>The rule applies to conviction, not to a mere charge. A person who has been accused but not convicted is not disqualified under this section.</p><p>In short, a short sentence does not trigger this rule. The line is drawn at two years, and the six-year clock starts only after release.</p>"
+  },
+  {
+   "tag": "Section 8(4)",
+   "h": "The protection that was struck down",
+   "b": "<p>Until 2013, Section 8(4) of the 1951 Act gave a sitting member of Parliament or a State Legislature some protection. If a sitting member was convicted, the disqualification did not take effect while the member filed an appeal or a revision, for up to three months, and in the meantime the member kept the seat.</p><p>Critics said this protection let a convicted lawmaker keep the seat while the case dragged on. The debate raised a basic question: should a sitting legislator be treated differently from an ordinary citizen? The answer shaped the Supreme Court's ruling in 2013.</p><p>The protection was removed by the Supreme Court in 2013, and the case is covered in the Go deeper card below.</p><p>Keep in mind that this protection was temporary and applied only to sitting members.</p>"
+  },
+  {
+   "tag": "Disclosure",
+   "h": "Candidates must disclose",
+   "b": "<p>Transparency for voters is a key idea in modern election law. In <i>Union of India v. Association for Democratic Reforms</i> (2002), the Supreme Court required every candidate to file an affidavit with the nomination. The affidavit must disclose criminal cases, assets and liabilities, and educational qualifications.</p><p>The purpose is to let voters make an informed choice. A voter who knows about criminal cases or assets can weigh the candidate's record. The ruling made disclosure a basic part of the election process.</p><p>Later changes to the law added similar disclosure duties in statute. The core idea remains the same: the voter has a right to know about the candidate.</p><p>In short, the candidate must tell voters what cases are pending, what the candidate owns and what the candidate has studied.</p>"
+  },
+  {
+   "tag": "Corrupt practices",
+   "h": "Corrupt practices and illegal practices",
+   "b": "<p>The 1951 Act defines corrupt practices in Section 123. These include bribery of voters, undue influence on electors, and appeals to vote on the grounds of religion, race, caste, community or language. Such acts can lead to the election of a candidate being set aside.</p><p>Other illegal practices include exceeding the expenditure limit and failing to keep proper accounts of election spending. These are treated as offences that can affect the candidate's seat and future candidacy.</p><p>The difference between a corrupt practice and an illegal practice is a common exam point. Corrupt practices strike at the freedom and fairness of the vote, and they carry the more serious consequences.</p><p>In short, corrupt practices corrupt the vote itself, while illegal practices break the rules of the contest.</p>"
+  },
+  {
+   "tag": "Election disputes",
+   "h": "Election disputes go to the courts by petition",
+   "b": "<p>Article 329(b) of the Constitution bars courts from interfering with the electoral process while an election is underway. Once the election is over, challenges to the result must be made through an <b>election petition</b>.</p><p>Under the 1951 Act, election petitions are heard by the High Court of the state concerned. The petitioner must follow the Act's procedure and time limits. This keeps election disputes in a single, specialised channel, and it avoids disruption in the middle of an election.</p><p>The Supreme Court can hear an appeal from the High Court's decision, but a petition cannot simply be filed in the Supreme Court as the first step. The route is the election petition, first to the High Court.</p><p>In short, the route is the High Court first, then the Supreme Court on appeal.</p>"
+  },
+  {
+   "tag": "Debate",
+   "h": "Is the law tough enough?",
+   "b": "<p>Reformers argue that the law has not kept pace with the growth of criminal cases in politics. They point out that a person facing serious charges can still contest, and that trials often drag on for years. Some want a faster trial system for lawmakers, or a stronger rule that bars candidates with pending serious charges.</p><p>Others raise a different concern. Disqualification by mere accusation could be used to remove rivals, so it must be tied to conviction. They also argue that voters, not courts, should have the final say, provided that the candidate's record is fully disclosed.</p><p>The middle ground is clear: strong disclosure, fair trials and a rule that ties disqualification to proven conviction.</p><p>Both sides want a fair, informed electorate. The difference lies in the tools they prefer.</p>"
+  },
+  {
+   "tag": "Go deeper",
+   "h": "Lily Thomas (2013): ending the protection",
+   "b": "<p>In <i>Lily Thomas v. Union of India</i> (2013), the Supreme Court took up a challenge to Section 8(4). The Court held that the protection was unconstitutional. Its reasoning was that a legislator who is convicted and sentenced should not keep the seat simply because an appeal is pending, and that the law could not treat sitting lawmakers more favourably than others.</p><p>The Court's view was that the rule of disqualification should apply from the date of conviction, in the same way for everyone. This made a sitting member's conviction bite at once, with the usual right of appeal still available.</p><p>The decision reshaped the law, and it made the timing of conviction and disqualification a central point in later debates. It also shows how a court can strike down a provision of an ordinary law that conflicts with the Constitution's equality principle.</p><p>Students should remember the year, the Section and the outcome, as these are often tested together.</p><div class=\"box\"><h4>Exam trap</h4><p>Lily Thomas struck down Section 8(4). It did not change the basic two-year rule in Section 8(3). Do not say that the case set the voting age or created the election petition.</p></div>"
+  },
+  {
+   "tag": "Recap",
+   "h": "Recap",
+   "b": "<ul><li><b>1950 Act:</b> seats, delimitation and electoral rolls. <b>1951 Act:</b> conduct of elections, disqualifications, corrupt practices and disputes.</li><li><b>Voting age:</b> Article 326 sets adult suffrage. The 61st Amendment (1988) reduced the age to 18.</li><li><b>Candidates:</b> minimum age 25 for the Lok Sabha and 30 for the Rajya Sabha.</li><li><b>Section 8(3):</b> conviction with at least two years in prison leads to disqualification, for six years after release.</li><li><b>Disputes:</b> Article 329(b). Election petitions go to the High Court under the 1951 Act.</li></ul><p>Read the list before the exam and check every number. If an option changes 25 to 30, 8(3) to 8(4), or 326 to 329, it is probably the wrong option.</p><p>Keep Article 329(b) and the election petition route in mind for any question about disputes.</p>"
+  },
+  {
+   "tag": "Exam lens",
+   "h": "Exam lens: how to answer",
+   "b": "<p>UPSC asks precise questions on this topic. Make a short list for each Act: its main subjects, its key sections, and the Article it works with.</p><ul><li>Check the section numbers: 8(3) for conviction, 8(4) for the struck-down protection, and 123 for corrupt practices.</li><li>Watch for options that send election disputes straight to the Supreme Court, or that give the 1950 Act the subject of corrupt practices.</li></ul><p><b>Answer structure:</b> define the term in one line, give the Act and section, explain the rule and its purpose, then state one criticism and end with a balanced view on whether the law protects the voter.</p><p><b>Sample question:</b> 'Disqualification of convicted legislators strengthens democracy. Comment.' Start with Section 8(3), then Lily Thomas, then the case for disclosure, then the risk of misuse.</p>",
+   "cls": "exam"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Consider the following statements about elections in India:\n1. Voting age was reduced to 18 by the 61st Amendment in 1988.\n2. Election disputes can be taken directly to the Supreme Court as the first step under Article 329.\nWhich of the statements given above is/are correct?",
+   "o": [
+    "1 only",
+    "2 only",
+    "1 and 2 only",
+    "Neither 1 nor 2"
+   ],
+   "a": 0,
+   "w": "1 is true: the 61st Amendment (1988) reduced the voting age to 18. 2 is false: Article 329(b) routes election disputes through election petitions, first to the High Court. Only 1 is correct."
+  },
+  {
+   "q": "Consider the following statements:\n1. The Representation of the People Act, 1950 deals with the allocation of seats and the preparation of electoral rolls.\n2. The Representation of the People Act, 1951 deals with the conduct of elections and disqualifications.\n3. Corrupt practices are defined in Section 8 of the Representation of the People Act, 1951.\nWhich of the statements given above is/are correct?",
+   "o": [
+    "2 and 3 only",
+    "1 and 3 only",
+    "1 and 2 only",
+    "1, 2 and 3"
+   ],
+   "a": 2,
+   "w": "1 is true: the 1950 Act covers seats and rolls. 2 is true: the 1951 Act covers conduct and disqualification. 3 is false: corrupt practices are in Section 123, not Section 8. So 1 and 2 only."
+  },
+  {
+   "q": "Consider the following pairs:\n1. Minimum age to contest a Lok Sabha seat: 25 years\n2. Minimum age to contest a Rajya Sabha seat: 25 years\n3. Route for election disputes: election petition in the High Court\nHow many pairs are correctly matched?",
+   "o": [
+    "Only one",
+    "All three",
+    "None",
+    "Only two"
+   ],
+   "a": 3,
+   "w": "Pair 1 is correct: the minimum age for the Lok Sabha is 25. Pair 2 is wrong: for the Rajya Sabha it is 30. Pair 3 is correct: election disputes go by petition to the High Court. Two are correct."
+  },
+  {
+   "q": "Consider the following statements:\nStatement-I: Candidates must now file an affidavit disclosing criminal cases, assets and educational qualifications.\nStatement-II: In 2002, the Supreme Court required candidates to disclose these details, in the Association for Democratic Reforms case.\nWhich one of the following is correct in respect of the above statements?",
+   "o": [
+    "Both Statement-I and Statement-II are individually true and Statement-II is the correct explanation of Statement-I",
+    "Both Statement-I and Statement-II are individually true but Statement-II is not the correct explanation of Statement-I",
+    "Statement-I is true but Statement-II is false",
+    "Statement-I is false but Statement-II is true"
+   ],
+   "a": 0,
+   "w": "Both statements are true. The 2002 Supreme Court ruling is the source of the disclosure duty, so Statement-II explains Statement-I."
+  },
+  {
+   "q": "Which one of the following is NOT a corrupt practice under the Representation of the People Act, 1951?",
+   "o": [
+    "Bribery of voters",
+    "Undue influence on electors",
+    "Appeals to vote on grounds of religion",
+    "Filing an election petition"
+   ],
+   "a": 3,
+   "w": "Bribery, undue influence and appeals on religion, caste or language are corrupt practices under Section 123. Filing an election petition is the lawful route for challenging a result."
+  },
+  {
+   "q": "Which Constitutional Amendment reduced the voting age to 18?",
+   "o": [
+    "42nd Amendment",
+    "61st Amendment",
+    "73rd Amendment",
+    "91st Amendment"
+   ],
+   "a": 1,
+   "w": "The 61st Amendment Act, 1988 reduced the voting age from 21 to 18."
+  },
+  {
+   "q": "Under which Article must challenges to election results go through an election petition?",
+   "o": [
+    "Article 324",
+    "Article 326",
+    "Article 329",
+    "Article 356"
+   ],
+   "a": 2,
+   "w": "Article 329(b) requires election disputes to be raised through an election petition, heard under the 1951 Act."
+  },
+  {
+   "q": "What is the minimum age to contest a Rajya Sabha seat?",
+   "o": [
+    "30 years",
+    "25 years",
+    "35 years",
+    "21 years"
+   ],
+   "a": 0,
+   "w": "A candidate for the Rajya Sabha must be at least 30 years old."
+  },
+  {
+   "q": "What is the minimum prison sentence that leads to disqualification under Section 8(3)?",
+   "o": [
+    "Six months",
+    "One year",
+    "Two years",
+    "Five years"
+   ],
+   "a": 2,
+   "w": "Under Section 8(3), a sentence of at least two years leads to disqualification from the date of conviction."
+  },
+  {
+   "q": "Which 2013 Supreme Court case struck down the protection in Section 8(4) of the 1951 Act?",
+   "o": [
+    "Kesavananda Bharati",
+    "Lily Thomas",
+    "Vineet Narain",
+    "S. R. Bommai"
+   ],
+   "a": 1,
+   "w": "Lily Thomas v. Union of India (2013) struck down the protection in Section 8(4)."
+  }
+ ],
+ "sources": [],
+ "verified": "2026-12-11"
+}

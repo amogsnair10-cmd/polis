@@ -41,7 +41,7 @@
   {
    "tag": "Indian angle",
    "h": "Indian sampling and national surveys",
-   "b": "<p>In India, much large-scale data comes from the National Sample Survey, run by the National Sample Survey Office, which has conducted sample surveys since 1950. These surveys use sampling to estimate household consumption, employment and other features of the whole population from a much smaller group.</p><p>The Census of India is different. It tries to count the whole population, and it is held every ten years. A sociologist uses census data to describe caste, language and literacy patterns, and sample surveys to study changes within those patterns.</p><p>Indian sociologists have also combined methods. Village studies used participant observation and interviews, while later surveys brought in statistics. A good Indian example in an answer shows how a researcher would choose between these tools.</p>"
+   "b": "<p>In India, much large-scale data comes from the National Sample Survey, run by the National Sample Survey Office (NSSO), which has conducted sample surveys since 1950. In May 2019 the NSSO and the Central Statistics Office were merged into the National Statistical Office (NSO) under MoSPI, so recent releases carry the NSO name. These surveys use sampling to estimate household consumption, employment and other features of the whole population from a much smaller group.</p><p>The Census of India is different. It tries to count the whole population, and it is held every ten years. A sociologist uses census data to describe caste, language and literacy patterns, and sample surveys to study changes within those patterns.</p><p>Indian sociologists have also combined methods. Village studies used participant observation and interviews, while later surveys brought in statistics. A good Indian example in an answer shows how a researcher would choose between these tools.</p>"
   },
   {
    "tag": "Go deeper",
@@ -164,12 +164,12 @@
    "q": "Which Indian body has conducted sample surveys since 1950?",
    "o": [
     "Election Commission of India",
-    "National Sample Survey Office",
+    "National Sample Survey Office (now part of the National Statistical Office)",
     "Planning Commission",
     "Lok Sabha Secretariat"
    ],
    "a": 1,
-   "w": "The National Sample Survey Office runs sample surveys, which have been conducted since 1950."
+   "w": "The National Sample Survey Office runs sample surveys, which have been conducted since 1950. In 2019 it was merged with the CSO into the National Statistical Office."
   }
  ],
  "sources": [],

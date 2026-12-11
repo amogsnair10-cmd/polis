@@ -76,7 +76,7 @@
    "q": "Consider the following statements:\n1. Sociology usually works at the level of groups, classes, castes and families.\n2. Psychology asks mainly what happened in one historical case.\n3. History can be studied without any attention to time.\nWhich of the statements given above is/are correct?",
    "o": [
     "2 and 3 only",
-    "1 and 2 only",
+    "1 only",
     "1, 2 and 3",
     "1 and 3 only"
    ],
@@ -161,14 +161,14 @@
    "w": "The lesson mentions M.N. Srinivas, who used village fieldwork to study social change."
   },
   {
-   "q": "What did classical economics treat the market as?",
+   "q": "How did classical economics, from Adam Smith onward, treat the market?",
    "o": [
-    "The family",
-    "The state",
-    "The market",
-    "The caste"
+    "As a self-regulating system driven by self-interest",
+    "As a network embedded in kinship and religion",
+    "As a ritual system fixed by caste rules",
+    "As a service that only the state can run"
    ],
-   "a": 2,
+   "a": 0,
    "w": "The lesson says classical economics treated the market as a self-regulating system."
   }
  ],

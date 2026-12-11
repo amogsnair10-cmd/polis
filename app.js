@@ -20,7 +20,7 @@ function rmark(id,q,ok){S.rev=S.rev||[];let r=S.rev.find(r=>r.id===id&&r.q===q);
 let PYQ={};
 /* ---------- Inspector Lumen (mascot): poses live in art/lumen/<sheet>-<n>.webp ---------- */
 const LUM=(k,c='')=>`<img class="lum ${c}" src="art/lumen/${k}.webp" alt="" loading="lazy" decoding="async" onerror="this.remove()">`;
-const SUBJPOSE={psir:'subjects-a-1',history:'subjects-a-2',geography:'subjects-a-3',environment:'subjects-a-4',world:'subjects-a-5',communism:'subjects-a-6',astronomy:'subjects-b-1',physics:'subjects-b-2',chemistry:'subjects-b-3',biology:'subjects-b-4',quantum:'subjects-b-5',anthropology:'subjects-a-2',sociology:'subjects-a-3'};
+const SUBJPOSE={psir:'subjects-a-1',history:'subjects-a-2',geography:'subjects-a-3',environment:'subjects-a-4',world:'subjects-a-5',communism:'subjects-a-6',astronomy:'subjects-b-1',physics:'subjects-b-2',chemistry:'subjects-b-3',biology:'subjects-b-4',quantum:'subjects-b-5',anthropology:'subjects-a-2',sociology:'subjects-a-3',polity:'subjects-a-1'};
 function renderLumen(){}
 const endPose=f=>f>=.999?'sunglasses-2':f>=.8?'streak-1':f>=.6?'expressions-angles-4':f>=.3?'expressions-angles-2':'daily-6';
 /* ---------- points, levels and badges ----------

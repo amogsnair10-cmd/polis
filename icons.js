@@ -12,5 +12,6 @@ chemistry:'<path d="M9 3h6M10 3v6L4.5 18.5A1.6 1.6 0 0 0 6 21h12a1.6 1.6 0 0 0 1
 biology:'<path d="M7 3c0 6 10 6 10 12s-10 3-10 6M17 3c0 6-10 6-10 12s10 3 10 6"/><path d="M8.5 6h7M8.5 18h7M10 12h4"/>',
 anthropology:'<circle cx="12" cy="7" r="3.5"/><path d="M5 21c0-5 3-8 7-8s7 3 7 8M9 6.5h.01M15 6.5h.01"/>',
 sociology:'<circle cx="8" cy="8" r="2.6"/><circle cx="17" cy="9" r="2.2"/><path d="M3 20c0-4 2.2-6 5-6s5 2 5 6M13 20c0-3 1.6-5 4-5s4 2 4 5"/>',
+polity:'<path d="M12 3v18M6 21h12M5 7h14M5 7l-2.5 7h5zM19 7l-2.5 7h5z"/>',
 quantum:'<path d="M2 12c2-6 4-6 6 0s4 6 6 0 4-6 6 0 2 3 2 3"/><circle cx="12" cy="12" r="9" stroke-dasharray="2 3"/>'};
 const icon=(id,cls='ic')=>`<svg class="${cls}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${ICONS[id]||ICONS.psir}</svg>`;
