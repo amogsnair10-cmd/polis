@@ -1,0 +1,181 @@
+{
+ "id": "0-0-1",
+ "title": "Arguments: Premises, Conclusions and Validity",
+ "emoji": "🧩",
+ "cards": [
+  {
+   "tag": "Why this matters",
+   "h": "Why an argument is not a quarrel",
+   "b": "<p>Most people use the word \"argument\" to mean a fight. In philosophy and in law, an argument means something else: a set of reasons offered to support a claim. A good argument shows the listener why a conclusion should be believed. A weak one just repeats the claim, or says it more loudly.</p><p>This matters for the UPSC. Essays and interviews reward answers that give reasons, not bare assertions. Once you can take an argument apart, you can judge speeches, editorials and policy papers more fairly.</p><p>This lesson covers premises, conclusions, validity and soundness. It also looks at one classic argument form and at the Nyaya school's own method of reasoning.</p>"
+  },
+  {
+   "tag": "Core idea",
+   "h": "Premises and conclusions",
+   "b": "<p>An argument has premises and a conclusion. The premises are the reasons. The conclusion is the claim that the reasons are meant to support. Signal words help you find them. \"Therefore\", \"hence\", \"so\" and \"it follows that\" usually come before a conclusion. \"Because\", \"since\" and \"given that\" usually come before a premise.</p><p>Take a simple example: \"All humans are mortal. Socrates is human. Therefore Socrates is mortal.\" The first two lines are premises. The last line is the conclusion. Written this way, the structure is easy to test.</p>"
+  },
+  {
+   "tag": "Key idea",
+   "h": "Validity: the form, not the facts",
+   "b": "<p>A deductive argument is <b>valid</b> when its conclusion must be true if its premises are true. Validity is a claim about the form of an argument. An argument can be valid and still have a false premise. For example: \"All cats are made of gold. Tom is a cat. So Tom is made of gold.\" The form works, but the first premise is false.</p><p>An argument can also be invalid. \"All dogs bark. Rex barks. So Rex is a dog.\" The premises could be true, yet the conclusion does not follow, since other animals also bark.</p><svg class=\"d\" viewBox=\"0 0 320 170\" role=\"img\" aria-label=\"Two premises lead to a conclusion\"><rect x=\"20\" y=\"8\" width=\"280\" height=\"36\" rx=\"8\" fill=\"#dceaec\" stroke=\"#2f6f7a\"/><text x=\"160\" y=\"31\" text-anchor=\"middle\" font-size=\"12\" fill=\"#1d2433\">Premise: All men are mortal</text><rect x=\"20\" y=\"54\" width=\"280\" height=\"36\" rx=\"8\" fill=\"#dceaec\" stroke=\"#2f6f7a\"/><text x=\"160\" y=\"77\" text-anchor=\"middle\" font-size=\"12\" fill=\"#1d2433\">Premise: Socrates is a man</text><line x1=\"160\" y1=\"92\" x2=\"160\" y2=\"110\" stroke=\"#5d6474\" stroke-width=\"2\"/><polygon points=\"152,108 168,108 160,122\" fill=\"#5d6474\"/><rect x=\"20\" y=\"128\" width=\"280\" height=\"36\" rx=\"8\" fill=\"#f1e4c6\" stroke=\"#a8792a\"/><text x=\"160\" y=\"151\" text-anchor=\"middle\" font-size=\"12\" fill=\"#1d2433\">Conclusion: Socrates is mortal</text></svg>"
+  },
+  {
+   "tag": "Key idea",
+   "h": "Soundness: valid and true",
+   "b": "<p>An argument is <b>sound</b> when it is valid and all its premises are true. A sound argument must have a true conclusion. Logic checks validity. Facts check the premises. Good reasoning needs both.</p><p>Logic alone cannot tell us which premises are true. That work belongs to evidence, science or history. So a valid argument is only a start. A careful reader asks two questions: does the conclusion follow, and are the reasons true?</p>"
+  },
+  {
+   "tag": "Key idea",
+   "h": "Aristotle and the syllogism",
+   "b": "<p>Aristotle, the Greek philosopher, set out the <b>syllogism</b> in his <i>Prior Analytics</i>. A syllogism has two premises and a conclusion, with three terms. Aristotle studied which forms are valid and which are not. The classic example is \"All men are mortal; Socrates is a man; therefore Socrates is mortal.\"</p><p>Later logicians built on this work, and modern logic has grown far beyond it. Still, the idea of a valid form that works for any content is one of the most useful tools a student can learn.</p>"
+  },
+  {
+   "tag": "Debate",
+   "h": "Do logic and truth come apart?",
+   "b": "<p>Logicians say validity is about form, so a valid argument can have false premises. Critics ask why we should care about such arguments. The reply is that validity shows what follows from what we believe. If an argument is valid and its conclusion is false, one of its premises must be false. That tells us where to look.</p><p>Some critics add that everyday reasoning is rarely deductive. Most real arguments rely on evidence, probability and context, so a strict test of validity can miss what matters. Both views have force, and the debate continues in later lessons on knowledge and science.</p>"
+  },
+  {
+   "tag": "Indian angle",
+   "h": "Nyaya's five-part argument",
+   "b": "<p>The Nyaya school, one of the six orthodox schools, built a careful method for argument. Its classic argument has five parts, called the <i>panchavayava</i>: the claim (<i>pratijna</i>), the reason (<i>hetu</i>), the example (<i>udaharana</i>), the application to the case (<i>upanaya</i>), and the conclusion (<i>nigamana</i>).</p><p>The standard example is a hill. The claim is that the hill has fire. The reason is that it shows smoke. The example is a kitchen, where smoke and fire go together. The application says the hill has smoke like the kitchen. The conclusion says the hill has fire. Nyaya is the school most closely linked with logic and valid knowledge.</p>"
+  },
+  {
+   "tag": "In real life",
+   "h": "Try it: find the conclusion",
+   "b": "<p>Take a letter to the editor, or a social media post on an issue you know. Underline the conclusion. Then list the premises. Ask: do the premises really support the conclusion? Could they all be true while the conclusion is still false?</p><p>You will often find a claim with a lot of feeling and few reasons. Mark what is missing. This habit slows your reading, and it makes you harder to fool.</p>"
+  },
+  {
+   "tag": "Go deeper",
+   "h": "Go deeper: two valid forms and one common error",
+   "b": "<p>Logicians name valid forms so that a reader can check an argument without knowing its topic. Two forms appear often. The first is called <b>modus ponens</b>. It says: if P, then Q; P; so Q. For example, \"If it rains, the ground gets wet. It rains. So the ground gets wet.\" If the premises are true, the conclusion must be true.</p><p>The second is <b>modus tollens</b>. It says: if P, then Q; not Q; so not P. \"If the fire is lit, the room is warm. The room is not warm. So the fire is not lit.\" Again, the form guarantees the conclusion when the premises hold. Both forms are valid even when the topic is strange or the facts are unclear.</p><p>A common mistake is to reverse the second premise and the conclusion of the first form. \"If it rains, the ground gets wet. The ground is wet. So it rained.\" This looks like modus ponens, but it is invalid. The ground might be wet from a hose. Logicians call this affirming the consequent, and it is a good test case for students.</p><p>Why does this matter outside logic? Public debate is full of arguments of the second kind. When someone says \"the policy failed, so the reform was wrong\", check whether the form works. A valid form with a false premise still fails, but at least you know where the real dispute lies. Logic gives you the map. Facts still have to be checked on the ground.</p>"
+  },
+  {
+   "tag": "Recap",
+   "h": "Recap: the main points",
+   "b": "<ul><li>An argument has premises (reasons) and a conclusion (the claim they support).</li><li>Valid: if the premises are true, the conclusion must be true. This is about form.</li><li>Sound: valid, with all premises true.</li><li>Aristotle studied the syllogism in his Prior Analytics.</li><li>Nyaya's five-part argument has a claim, a reason, an example, an application and a conclusion.</li><li>Modus ponens and modus tollens are valid. Affirming the consequent is invalid.</li></ul><p>Logic checks the shape of an argument. Evidence checks the premises. You need both to judge a claim.</p>"
+  },
+  {
+   "tag": "Exam lens",
+   "h": "How exam questions test it",
+   "b": "<p><b>Likely question 1.</b> \"Distinguish between a valid argument and a sound argument. Give examples.\"<br>Answer outline: define validity as the form that guarantees the conclusion; define soundness as validity plus true premises; give an example of a valid argument with a false premise; close with why both checks matter.</p><p><b>Likely question 2.</b> \"Truth and validity are different. Comment.\"<br>Answer outline: explain that validity concerns form and truth concerns content; use an example with a false premise; show that a valid argument with a false conclusion must have a false premise; end with the role of evidence.</p><p><b>Likely question 3.</b> \"Compare the syllogism of Aristotle with the five-part argument of the Nyaya school.\"<br>Answer outline: describe the Aristotelian syllogism and its three terms; describe the five parts in Nyaya, with the hill example; note the shared interest in valid form and the difference in structure and purpose.</p>",
+   "cls": "exam"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Consider the following statements:\n1. A sound argument is valid and has only true premises.\n2. A valid argument must have a true conclusion, even if one of its premises is false.\nWhich of the statements given above is/are correct?",
+   "o": [
+    "2 only",
+    "1 and 2 only",
+    "1 only",
+    "Neither 1 nor 2"
+   ],
+   "a": 2,
+   "w": "1 is true: soundness needs validity and true premises. 2 is false: a valid argument with a false premise can still have a false conclusion."
+  },
+  {
+   "q": "Which words usually come before a premise, rather than a conclusion?",
+   "o": [
+    "Because",
+    "Therefore",
+    "Hence",
+    "So"
+   ],
+   "a": 0,
+   "w": "Because, since and given that usually introduce premises. Therefore, hence and so usually introduce conclusions."
+  },
+  {
+   "q": "Consider the following statements:\n1. Modus ponens, in the form if P then Q; P; so Q, is a valid form.\n2. Affirming the consequent, in the form if P then Q; Q; so P, is a valid form.\n3. All men are mortal; Socrates is a man; so Socrates is mortal, is an example of a valid syllogism.\nWhich of the statements given above is/are correct?",
+   "o": [
+    "1 and 2 only",
+    "2 and 3 only",
+    "1, 2 and 3",
+    "1 and 3 only"
+   ],
+   "a": 3,
+   "w": "1 is true: modus ponens is valid. 2 is false: affirming the consequent is invalid. 3 is true: the Socrates example is a valid syllogism."
+  },
+  {
+   "q": "Which term in Nyaya's five-part argument names the reason?",
+   "o": [
+    "Pratijna",
+    "Hetu",
+    "Udaharana",
+    "Nigamana"
+   ],
+   "a": 1,
+   "w": "Pratijna is the claim, hetu is the reason, udaharana is the example and nigamana is the conclusion."
+  },
+  {
+   "q": "Consider the following pairs:\n1. Premise: a reason offered in support of a claim\n2. Conclusion: words such as because and since mark it\n3. Pratijna: the claim in the Nyaya five-part argument\nHow many pairs are correctly matched?",
+   "o": [
+    "Only two",
+    "All three",
+    "Only one",
+    "None"
+   ],
+   "a": 0,
+   "w": "1 is correct: a premise is a reason. 2 is wrong: because and since usually mark premises, not conclusions. 3 is correct: pratijna is the claim. Two pairs are correct."
+  },
+  {
+   "q": "What is a valid argument?",
+   "o": [
+    "One where every premise is true",
+    "One with three premises",
+    "One where the conclusion must be true if the premises are true",
+    "One that uses an example"
+   ],
+   "a": 2,
+   "w": "In a valid argument the form guarantees the conclusion when the premises hold. True premises are a separate requirement, for soundness."
+  },
+  {
+   "q": "Consider the following statements:\nStatement-I: An argument can be valid even when one of its premises is false.\nStatement-II: Validity concerns the form of an argument, not the truth of its content.\nWhich one of the following is correct in respect of the above statements?",
+   "o": [
+    "Both Statement-I and Statement-II are individually true but Statement-II is not the correct explanation of Statement-I",
+    "Statement-I is true but Statement-II is false",
+    "Statement-I is false but Statement-II is true",
+    "Both Statement-I and Statement-II are individually true and Statement-II is the correct explanation of Statement-I"
+   ],
+   "a": 3,
+   "w": "Both are true. Validity is about form, so a valid argument can have a false premise. That is why Statement-II explains Statement-I."
+  },
+  {
+   "q": "Which one of the following is NOT a valid form of argument named in this lesson?",
+   "o": [
+    "Modus ponens",
+    "Affirming the consequent",
+    "Modus tollens",
+    "Syllogism (all men are mortal)"
+   ],
+   "a": 1,
+   "w": "Modus ponens, modus tollens and the Socrates syllogism are valid. Affirming the consequent is invalid."
+  },
+  {
+   "q": "In the Nyaya example of the hill, what is inferred?",
+   "o": [
+    "It has fire",
+    "It has no smoke",
+    "It is a kitchen",
+    "It is a lake"
+   ],
+   "a": 0,
+   "w": "The hill has smoke, and where smoke is seen with fire, as in a kitchen, the inference is that the hill has fire."
+  },
+  {
+   "q": "Which Greek thinker set out the syllogism in his Prior Analytics?",
+   "o": [
+    "Plato",
+    "Socrates",
+    "Aristotle",
+    "Zeno"
+   ],
+   "a": 2,
+   "w": "Aristotle studied valid syllogisms in the Prior Analytics."
+  }
+ ],
+ "sources": [
+  "Aristotle. Prior Analytics.",
+  "Gautama. Nyaya Sutras, with Vatsyayana's Nyaya Bhasya (dates of both are debated; the Sutras are usually placed in the early centuries CE).",
+  "Copi, I. M. and Cohen, C. Introduction to Logic (standard textbook; several editions)."
+ ],
+ "verified": "2026-12-11"
+}

@@ -1,0 +1,189 @@
+{
+ "id": "2-1-0",
+ "title": "Trolley Problems and Moral Intuitions",
+ "emoji": "🚃",
+ "cards": [
+  {
+   "tag": "Why this matters",
+   "h": "Would you pull the lever?",
+   "b": "<p>A runaway trolley will hit five workers on the track. You can pull a lever to divert it onto a side track, where it will kill one worker. Many people say they would pull the lever. Now change the case. You stand on a footbridge over the track, and the only way to stop the trolley is to push a large stranger off the bridge. Many people say they would not push him. Why does the answer change, when the numbers stay the same?</p><p>The trolley problem was introduced by the philosopher Philippa Foot in a 1967 paper on abortion and the doctrine of double effect. It has since become one of the most discussed thought experiments in ethics. It tests our moral intuitions, the quick judgements we make about cases.</p><p>This lesson looks at the cases, the doctrine behind them, the brain studies that followed, and the question of whether intuitions can be trusted.</p>"
+  },
+  {
+   "tag": "Core idea",
+   "h": "The switch, the footbridge and the loop",
+   "b": "<p>Foot's original case was a driver whose brakes have failed. He can steer onto a track with one person or stay on the main track with five. Most people think the driver may switch tracks, even though one person will die.</p><p>Judith Jarvis Thomson developed the footbridge case in the 1970s and 1980s. In it, the only way to stop the trolley is to push a large man onto the track. He dies, but his body stops the trolley and saves five. Thomson asked why the switch case and the footbridge case seem so different when both save five by letting one die.</p><p>Later variants added more features, such as a side track that loops back to the main track. Each variant tests which feature of a case seems to matter to us.</p>"
+  },
+  {
+   "tag": "Key idea",
+   "h": "The doctrine of double effect",
+   "b": "<p>The <b>doctrine of double effect</b> says that an act with both a good and a bad effect may be permitted when three conditions hold. The good effect must be intended, the bad effect must be only foreseen, and the bad effect must not be the means to the good.</p><p>In the switch case, the death of the one is foreseen but not intended. It is a side effect of diverting the trolley. In the footbridge case, the man's death is the means by which the trolley is stopped. That difference is what the doctrine is meant to capture.</p><p>The idea has a long history. The thirteenth-century thinker Thomas Aquinas used a version of it when discussing self-defence. Foot used the driver case to ask whether the doctrine tracks moral truth, or whether it only matches our feelings.</p>"
+  },
+  {
+   "tag": "Key idea",
+   "h": "Intuitions as evidence",
+   "b": "<p>A moral intuition is an immediate judgement that something is right or wrong, often before we can give reasons. Philosophers use intuitions as evidence, much as scientists use observations. If a theory says that pushing the man is fine, but nearly everyone finds that wrong, the theory has a problem.</p><p>John Rawls, in <i>A Theory of Justice</i> (1971), described a method of <b>reflective equilibrium</b>. We move between principles and particular judgements, adjusting each until they fit together. Trolley cases are useful tools in this process.</p><p>But intuitions can be wrong. They can change with the wording of a case, the order in which we see cases, or the culture we come from. So philosophers treat them as evidence to weigh, not as final truth.</p>"
+  },
+  {
+   "tag": "Key study",
+   "h": "Greene and the brain",
+   "b": "<p>In 2001 the psychologist Joshua Greene and colleagues published a brain-imaging study in the journal <i>Science</i>. Volunteers were given trolley cases while their brains were scanned with fMRI. Personal cases, such as the footbridge, produced more activity in areas linked to emotion. Impersonal cases, such as the switch, produced more activity in areas linked to working memory and reasoning.</p><p>The authors suggested that emotional responses drive the judgement that pushing the man is wrong. They proposed that the difference reflects two kinds of processing, one fast and emotional and one slower and more deliberate.</p><p>The study became famous and was widely reported. Its authors were careful, however, and the claims that followed often went beyond what the scans showed.</p>"
+  },
+  {
+   "tag": "Debate",
+   "h": "Does the brain settle the ethics?",
+   "b": "<p>Greene argued that emotional responses may be less reliable than careful reasoning in these cases. On this view, the footbridge intuition is a leftover of emotion that does not track what is really right.</p><p>Critics reply that the origin of a judgement does not show whether it is right or wrong. Knowing where a feeling comes from does not tell us whether it is misleading. There is also a gap between a scan and a moral conclusion. Brain activity tells us what happens, not what ought to happen.</p><p>A further worry is that the switch and footbridge cases differ in many ways, such as physical contact and the sense of being the author of the death. So the brain differences may reflect those features, not two modes of moral reasoning.</p>"
+  },
+  {
+   "tag": "In real life",
+   "h": "Trolley logic in hospitals",
+   "b": "<p>The doctrine of double effect appears in medicine. Suppose a patient in severe pain is given morphine. The aim is relief, and the drug may also shorten the patient's life. Many doctors would say the shortening is a foreseen side effect, not the aim. Some medical ethicists use the doctrine to explain this, while others reject it as too neat.</p><p>Another example is triage. When a hospital has too few ventilators, staff must decide who gets one. These choices involve weighing numbers, need and the difference between what is intended and what is foreseen. The trolley cases give students a way to see those trade-offs more clearly.</p>"
+  },
+  {
+   "tag": "Indian angle",
+   "h": "Hard choices in the Mahabharata and Buddhist intention",
+   "b": "<p>The <i>Mahabharata</i> is full of hard choices. In the Drona Parva, the Pandava side wants to defeat the teacher Drona. Drona's son Ashvatthama is believed killed, and the news is spread in a misleading way. Yudhishthira, who was known for never lying, says that Ashvatthama is dead, and mumbles that it is an elephant with that name. The text then says that his chariot, which had been travelling above the ground, touched the earth after the words were spoken.</p><p>Buddhist ethics places great weight on intention. The Buddha is recorded as saying that intention is karma, which means that the mind behind an act shapes its moral effect (Anguttara Nikaya 6.63). This focus on the mind is close in spirit to the double effect's attention to what is intended.</p><p>These traditions do not give the same answers as the trolley cases. But they show that Indian ethics has long asked how a choice, and the mind behind it, should be judged.</p>"
+  },
+  {
+   "tag": "In real life",
+   "h": "Try it: intention or foresight?",
+   "b": "<p>Think of a real decision you made that had a bad side effect. For example, you may have cancelled a plan that upset a friend. Ask two questions. Did I aim at the bad effect, or did I only foresee it? Was the bad effect the means to my good aim?</p><p>Notice whether your answers change how guilty you feel. Many people feel more responsible for what they aim at than for what they foresee, but the difference is not always clear. Write down a case where it was hard to tell which was which.</p><p>Then try the same two questions on a case you read about in the news. The exercise shows how the doctrine works in ordinary life.</p>"
+  },
+  {
+   "tag": "Go deeper",
+   "h": "Go deeper: why the footbridge feels different",
+   "b": "<p>The footbridge case raises a question that goes beyond trolleys. In pushing the man, we seem to use him as a means to save the five. Kant's second formula, the one from the lesson on his ethics, says never to use a person merely as a means. On that reading, the footbridge is wrong for a reason that has nothing to do with the numbers.</p><p>The switch case, by contrast, does not seem to use the one person. His death is a side effect of diverting the trolley. Yet the difference is hard to put into words. Thomson's later variants were designed to test whether the difference lies in using someone, in physical contact, or in something else.</p><p>Some philosophers accept the footbridge verdict and try to explain it through the use of persons. Others argue that the verdict reflects a feeling that does not hold up under reflection. A third group thinks the puzzle shows that our moral rules are less tidy than we would like.</p><p>For a student, the value of the case lies in the question it raises. What exactly makes a harm wrong, and does the reason lie in the act, in the intention, or in the person harmed? Different answers lead to different theories.</p>"
+  },
+  {
+   "tag": "Recap",
+   "h": "Recap: the main points",
+   "b": "<ul><li>Philippa Foot introduced the trolley problem in 1967, in a paper about abortion and double effect.</li><li>The doctrine of double effect separates harm that is intended from harm that is only foreseen.</li><li>Intuitions are used as evidence, and reflective equilibrium adjusts principles and judgements until they fit.</li><li>Greene's brain study linked emotion with the footbridge verdict, but a scan cannot settle which judgement is right.</li></ul>"
+  },
+  {
+   "tag": "Exam lens",
+   "h": "How exam questions test it",
+   "b": "<p>Questions here test the difference between intended and foreseen harm, and whether brain studies can settle moral questions. Statement questions often reverse the intended and foreseen parts of the doctrine, or turn \"may\" into \"must\".</p><div class=\"box\"><h4>Answer structure</h4><ol><li>Define the doctrine of double effect or the term in question.</li><li>Give the trolley case, such as the switch or the footbridge.</li><li>Compare with a rival view, such as Greene's or Kant's.</li><li>Evaluate, with one strength and one criticism.</li></ol></div><p>Key terms: trolley problem, doctrine of double effect, intuition, reflective equilibrium, the footbridge, the switch.</p>",
+   "cls": "exam"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Consider the following statements about the trolley problem:\n1. Philippa Foot introduced the trolley problem in 1967.\n2. Brain scans have shown which moral judgement is correct.\nWhich of the statements given above is/are correct?",
+   "o": [
+    "1 only",
+    "2 only",
+    "1 and 2 only",
+    "Neither 1 nor 2"
+   ],
+   "a": 0,
+   "w": "1 is true: Foot's 1967 paper. 2 is false: Greene's scans do not show which judgement is right."
+  },
+  {
+   "q": "What is the doctrine of double effect about?",
+   "o": [
+    "The cost of medicine",
+    "Intended harm versus foreseen harm",
+    "The size of a crowd",
+    "The order of votes"
+   ],
+   "a": 1,
+   "w": "The doctrine separates harm that is intended from harm that is only foreseen."
+  },
+  {
+   "q": "Consider the following statements about the doctrine of double effect:\n1. It distinguishes harm that is intended from harm that is only foreseen.\n2. It says that any foreseen harm is always forbidden.\n3. Aquinas used a version of this idea when discussing self-defence.\nWhich of the statements given above is/are correct?",
+   "o": [
+    "2 and 3 only",
+    "1 and 2 only",
+    "1 and 3 only",
+    "1, 2 and 3"
+   ],
+   "a": 2,
+   "w": "1 is true: the core distinction. 2 is false: foreseen harm may be permitted under conditions. 3 is true: Aquinas used the idea."
+  },
+  {
+   "q": "What is reflective equilibrium?",
+   "o": [
+    "A rule that votes on ethics",
+    "A balance of trade",
+    "Agreement with the majority",
+    "Adjusting principles and judgements until they fit"
+   ],
+   "a": 3,
+   "w": "Rawls's reflective equilibrium adjusts principles and particular judgements against each other until they fit."
+  },
+  {
+   "q": "Consider the following statements about moral intuitions:\n1. Philosophers often treat intuitions as evidence in ethics.\n2. Reflective equilibrium means adjusting principles and judgements against each other.\n3. Intuitions are always reliable guides to truth.\nHow many of the statements given above are correct?",
+   "o": [
+    "All three",
+    "Only two",
+    "Only one",
+    "None"
+   ],
+   "a": 1,
+   "w": "1 is correct: intuitions are weighed as evidence. 2 is correct: the method of reflective equilibrium. 3 is wrong: intuitions can be wrong. Two are correct."
+  },
+  {
+   "q": "Consider the following statements:\nStatement-I: Some philosophers use trolley cases to test moral principles.\nStatement-II: Trolley cases produce strong intuitions that help show whether a principle fits our judgements.\nWhich one of the following is correct in respect of the above statements?",
+   "o": [
+    "Both Statement-I and Statement-II are individually true and Statement-II is the correct explanation of Statement-I",
+    "Statement-I is true but Statement-II is false",
+    "Statement-I is false but Statement-II is true",
+    "Both Statement-I and Statement-II are individually true but Statement-II is not the correct explanation of Statement-I"
+   ],
+   "a": 0,
+   "w": "Both statements are true. The strong intuitions the cases produce are the reason they are used to test principles, so Statement-II explains Statement-I."
+  },
+  {
+   "q": "Which one of the following is NOT one of the trolley variants named in this lesson?",
+   "o": [
+    "The switch",
+    "The footbridge",
+    "The loop",
+    "The sealed box"
+   ],
+   "a": 3,
+   "w": "The switch, the footbridge and the loop are named in the lesson. The sealed box is not."
+  },
+  {
+   "q": "In the 2001 brain study, what was used to look at brain activity?",
+   "o": [
+    "Surveys only",
+    "Blood tests",
+    "Brain scans (fMRI)",
+    "School records"
+   ],
+   "a": 2,
+   "w": "Greene and colleagues used fMRI brain scans while volunteers judged trolley cases."
+  },
+  {
+   "q": "In the Mahabharata episode, what half-truth does Yudhishthira say?",
+   "o": [
+    "Ashvatthama is dead",
+    "Drona has won the war",
+    "Krishna has left Kurukshetra",
+    "The war is over"
+   ],
+   "a": 0,
+   "w": "Yudhishthira says that Ashvatthama is dead, and adds that it is an elephant with that name."
+  },
+  {
+   "q": "In Buddhist thought, what is said to be karma?",
+   "o": [
+    "Wealth",
+    "Lineage",
+    "Intention",
+    "Ritual alone"
+   ],
+   "a": 2,
+   "w": "The Buddha is recorded as saying that intention is karma, so the mind behind an act shapes its moral effect."
+  }
+ ],
+ "sources": [
+  "Foot, P. (1967). The Problem of Abortion and the Doctrine of the Double Effect. Oxford Review, 5.",
+  "Thomson, J.J. (1985). The Trolley Problem. Yale Law Journal, 94.",
+  "Greene, J.D., Sommerville, R.B., Nystrom, L.E., Darley, J.M. and Cohen, J.D. (2001). An fMRI investigation of emotional engagement in moral judgment. Science.",
+  "Rawls, J. (1971). A Theory of Justice. Cambridge, MA: Harvard University Press.",
+  "Mahabharata, Drona Parva.",
+  "Anguttara Nikaya 6.63."
+ ],
+ "verified": "2026-12-11"
+}

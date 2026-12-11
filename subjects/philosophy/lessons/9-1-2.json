@@ -1,0 +1,186 @@
+{
+ "id": "9-1-2",
+ "title": "Philosophy of Mind and Artificial Intelligence",
+ "emoji": "🤖",
+ "cards": [
+  {
+   "tag": "Why this matters",
+   "h": "Could a machine ever really think?",
+   "b": "<p>Chatbots now write essays, answer questions and hold long conversations. Many people wonder whether they understand what they say, or whether they only produce words that look right. Is there a real difference between a system that behaves intelligently and one that thinks? The question is old, but it feels more urgent than ever.</p><p>Philosophy of mind asks what the mind is, how it relates to the brain and body, and whether a machine could have one. These questions link to psychology, neuroscience and computer science. They also touch on law, ethics and our sense of what makes humans distinctive.</p><p>This lesson covers the classic dualist view, Alan Turing's test, functionalism, John Searle's Chinese Room, and the hard problem of consciousness. It ends with Indian views on mind and consciousness. The aim is to show what is at stake, not to settle the debate.</p>"
+  },
+  {
+   "tag": "Core idea",
+   "h": "The mind-body puzzle: Descartes and after",
+   "b": "<p>In his <i>Meditations</i> (1641), René Descartes argued that mind and body are two different kinds of substance. The body is extended in space and divisible. The mind is a thinking thing, not extended in space, and it knows itself through thought. This view is called dualism.</p><p>Dualism raised a problem: how can an immaterial mind move a material body? Descartes suggested that the two interact in the pineal gland, a view most modern readers reject. Later thinkers defended physicalism instead, the view that mental states are brain states or depend wholly on physical processes.</p><p>In 1974 Thomas Nagel asked what it is like to be a bat. The phrase became a way to describe conscious experience. Whatever science says about a bat's brain, Nagel argued, it might leave out the subjective point of view. The question is still central to the debate.</p>"
+  },
+  {
+   "tag": "Key idea",
+   "h": "Turing's test: judge the behaviour",
+   "b": "<p>In 1950 Alan Turing published \"Computing Machinery and Intelligence\" in the journal <i>Mind</i>. He asked whether machines can think, and then replaced that question with a practical one. In his imitation game, a human judge chats by text with a hidden human and a hidden machine. If the judge cannot reliably tell which is the machine, the machine passes the test.</p><p>Turing's test focused on behaviour. It did not ask how the machine works, or whether it has feelings. Turing thought that questions about inner states were too vague to be useful, and that the imitation game gave a clear and testable standard.</p><p>The test is famous for its simplicity. Critics say it measures only convincing conversation, not understanding. Still, it set the agenda for the field and made the question of machine intelligence something we can discuss with precision.</p>"
+  },
+  {
+   "tag": "Key idea",
+   "h": "Functionalism: the mind as a role",
+   "b": "<p>Functionalism says that mental states are defined by their causal role, not by the stuff they are made of. A pain is whatever state is caused by injury, causes distress and leads to avoidance. On this view, the same mental state could be realised in a brain, in a silicon chip or in some other system, as long as it plays the right role.</p><p>The idea was developed by Hilary Putnam and others in the 1960s. It is often linked to the idea of multiple realisability. It suggests that the mind is more like software than hardware, although the analogy has limits. Functionalism gave philosophers a way to take machines seriously without saying that they are just wires.</p><p>Critics ask whether a role-based account can capture what it feels like to have an experience. If two systems play the same role but differ in feeling, functionalism seems to leave something out. This is the worry Nagel raised, now applied to machines.</p>"
+  },
+  {
+   "tag": "Key idea",
+   "h": "Searle's Chinese Room (1980)",
+   "b": "<p>In 1980 John Searle published \"Minds, Brains, and Programs\". He imagined a person who does not speak Chinese, locked in a room. The person receives Chinese symbols through a slot and follows a rulebook that tells them which symbols to send back. To people outside, the replies look like fluent Chinese. The person inside understands nothing.</p><p>Searle's point was that a program works by manipulating symbols according to their form, which he called syntax. It does not, by itself, supply meaning, which he called semantics. Running a program is not enough for understanding, however convincing the output looks.</p><p>The argument is a direct challenge to Turing's test and to strong AI, the view that a suitably programmed computer really has a mind. Searle's target was the claim that programs alone can produce understanding.</p>"
+  },
+  {
+   "tag": "Debate",
+   "h": "The replies to the Chinese Room",
+   "b": "<p>Searle listed the main replies in his 1980 paper, and they remain the core of the debate. The systems reply says the person is only one part of a larger system. The whole room, rulebook included, might understand Chinese, even if no single part does. Searle answered that the person could memorise the rules and still understand nothing.</p><p>The robot reply says that a program is not enough. A robot with cameras and arms could connect symbols to the world, and so could understand. Searle replied that adding sensors still leaves the same manipulation of symbols. The brain simulator reply says that a program simulating the neurons of a Chinese speaker would understand. Searle's answer was that a simulation of a brain is not a brain.</p><p>These exchanges show that the debate turns on what understanding requires. Is it the right causal powers, the right organisation, or the right behaviour? Students should be able to set out at least two replies and say where they agree and disagree with Searle.</p>"
+  },
+  {
+   "tag": "Critique",
+   "h": "The hard problem: why is there experience at all?",
+   "b": "<p>In 1995 David Chalmers distinguished the \"easy\" and \"hard\" problems of consciousness. The easy problems concern functions, such as how the brain integrates information, controls behaviour and reports its states. They are difficult, but science can in principle explain them. The hard problem is why any of these processes is accompanied by experience at all.</p><p>Chalmers argued that explaining function would not explain experience. We could know everything about a system's processing and still ask why it feels like anything. This is why the hard problem matters for AI. A machine could perform every function we associate with a mind, and the question of whether it has experience would remain open.</p><p>Some critics reply that the hard problem may be a confusion, or that it assumes too much about what an explanation must look like. Others accept it and build theories of consciousness on that basis. Both sides agree that the problem is hard, even if they disagree about how to treat it.</p>"
+  },
+  {
+   "tag": "Indian angle",
+   "h": "Indian views of mind and self",
+   "b": "<p>Samkhya, one of the classical schools, is a dualism. It divides reality into <i>purusha</i>, pure consciousness, and <i>prakriti</i>, matter and nature. The mind belongs to prakriti as a product of nature. Consciousness is not made from matter. It belongs to purusha, which is not changed by the world, though it seems to be.</p><p>Nyaya treats the self, or <i>atman</i>, as a distinct substance from the body and from the mind. The mind, or <i>manas</i>, is an inner sense that connects the self to the other senses. Knowledge arises when the self, the senses and the mind work together. This picture makes room for a cognitive self that is not the body.</p><p>Carvaka, a materialist school, held that consciousness arises from the body, much as intoxicating power is said to arise from the ingredients of a drink. Later texts report this analogy, and many Indian thinkers rejected it. Comparing these views with Descartes, Searle and Chalmers shows that Indian philosophy has long debated the same questions.</p>"
+  },
+  {
+   "tag": "Go deeper",
+   "h": "Go deeper: what is it like to be a bat?",
+   "b": "<p>Thomas Nagel's 1974 essay \"What Is It Like to Be a Bat?\" asked a simple question with deep implications. A bat perceives the world through echolocation, sending out high-pitched sounds and reading the echoes. Nagel argued that we can describe this process in objective terms, yet we cannot know what the bat's experience is like from the inside.</p><p>Nagel's point was that consciousness has a subjective character. There is something it is like for the bat to be a bat, even though we cannot imagine it fully. Science can describe the brain, but a purely objective description may leave out the view from the inside. This is a challenge to any theory that tries to explain the mind by reducing it to physical facts alone.</p><p>The point applies to machines too. If a machine behaves like a conscious being, we may still ask whether there is something it is like to be that machine. Turing's test does not answer this. Students should use Nagel to explain why the hard problem is hard, and to see why functional tests may not settle questions about experience.</p>"
+  },
+  {
+   "tag": "Recap",
+   "h": "Recap: the main points",
+   "b": "<ul><li>Descartes (1641): mind and body are different substances, a view called dualism.</li><li>Nagel (1974): subjective experience may be missed by objective description.</li><li>Turing (1950): judge a machine by its behaviour in conversation.</li><li>Functionalism: mental states are defined by their causal role, not their material.</li><li>Searle (1980): syntax is not semantics, so running a program is not understanding.</li><li>The replies to the Chinese Room (systems, robot, brain simulator) keep the debate going.</li><li>Chalmers (1995): the hard problem asks why any processing comes with experience.</li><li>Samkhya, Nyaya and Carvaka gave their own answers about consciousness.</li></ul><p>Whether a machine could think depends on what thinking requires: behaviour, organisation, causal powers, or experience. The debate is open, and a clear answer starts by saying which of these matters most.</p>"
+  },
+  {
+   "tag": "Exam lens",
+   "cls": "exam",
+   "h": "How exam questions test it",
+   "b": "<p><b>Likely question 1.</b> \"Can a machine think? Discuss with reference to the Turing test.\"<br>Answer outline: Turing's imitation game; its focus on behaviour; the critics' point that conversation is not understanding; a balanced conclusion.</p><p><b>Likely question 2.</b> \"Discuss Searle's Chinese Room argument and the main replies to it.\"<br>Answer outline: the room and the rulebook; syntax and semantics; the systems, robot and brain simulator replies; Searle's answers; conclusion.</p><p><b>Likely question 3.</b> \"Why is the hard problem of consciousness hard? Comment.\"<br>Answer outline: easy and hard problems (Chalmers); Nagel's bat; the limits of functional explanation; the critics' reply; conclusion. Practise the outline in your own words, and time yourself so that it fits into a full answer.</p>"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Consider the following statements:\n1. Descartes argued that mind and body are two different kinds of substance.\n2. Searle argued that a program running on a computer is enough, by itself, to produce understanding.\nWhich of the statements given above is/are correct?",
+   "o": [
+    "2 only",
+    "1 only",
+    "1 and 2 only",
+    "Neither 1 nor 2"
+   ],
+   "a": 1,
+   "w": "1 is true: Descartes's dualism. 2 is false: Searle argued that running a program is not enough for understanding."
+  },
+  {
+   "q": "Consider the following statements:\n1. Turing's imitation game judges a machine by its behaviour in conversation.\n2. Functionalism says that mental states are defined by the stuff they are made of.\n3. Chalmers's hard problem asks why physical processes are accompanied by experience.\nWhich of the statements given above is/are correct?",
+   "o": [
+    "1 and 2 only",
+    "2 and 3 only",
+    "1 and 3 only",
+    "1, 2 and 3"
+   ],
+   "a": 2,
+   "w": "1 is true: Turing's test is about behaviour. 2 is false: functionalism defines states by their role, not their material. 3 is true: the hard problem."
+  },
+  {
+   "q": "Consider the following statements:\n1. Turing published \"Computing Machinery and Intelligence\" in 1950.\n2. Nagel's essay \"What Is It Like to Be a Bat?\" was published in 1984.\n3. Searle's Chinese Room argument was published in 1980.\nHow many of the statements given above are correct?",
+   "o": [
+    "Only one",
+    "Only two",
+    "All three",
+    "None"
+   ],
+   "a": 1,
+   "w": "1 is true: 1950. 2 is false: Nagel's essay is from 1974. 3 is true: Searle's paper is from 1980. Two are correct."
+  },
+  {
+   "q": "Consider the following statements:\nStatement-I: Searle claimed that a system could pass Turing's test without understanding Chinese.\nStatement-II: Searle held that syntax, the form of symbols, is not enough by itself to give meaning.\nWhich one of the following is correct in respect of the above statements?",
+   "o": [
+    "Statement-I is true but Statement-II is false",
+    "Statement-I is false but Statement-II is true",
+    "Both Statement-I and Statement-II are individually true but Statement-II is not the correct explanation of Statement-I",
+    "Both Statement-I and Statement-II are individually true and Statement-II is the correct explanation of Statement-I"
+   ],
+   "a": 3,
+   "w": "Both are true. Searle's point that syntax is not meaning explains why a system can produce correct replies without understanding, so Statement-II explains Statement-I."
+  },
+  {
+   "q": "Which one of the following is NOT one of the replies to the Chinese Room described in this lesson?",
+   "o": [
+    "The systems reply",
+    "The robot reply",
+    "The brain simulator reply",
+    "The reflection reply"
+   ],
+   "a": 3,
+   "w": "The systems, robot and brain simulator replies are described in this lesson. The reflection reply is not among them."
+  },
+  {
+   "q": "Which Indian school divides reality into purusha and prakriti?",
+   "o": [
+    "Carvaka",
+    "Samkhya",
+    "Nyaya",
+    "Mimamsa"
+   ],
+   "a": 1,
+   "w": "Samkhya divides reality into purusha, pure consciousness, and prakriti, matter and nature."
+  },
+  {
+   "q": "What is Searle's 1980 thought experiment called?",
+   "o": [
+    "Chinese Room",
+    "Imitation game",
+    "Echolocation test",
+    "Bat argument"
+   ],
+   "a": 0,
+   "w": "The Chinese Room is Searle's thought experiment. The imitation game is Turing's test, and the bat argument is Nagel's."
+  },
+  {
+   "q": "Who distinguished the easy and hard problems of consciousness?",
+   "o": [
+    "Thomas Nagel",
+    "Hilary Putnam",
+    "David Chalmers",
+    "Alan Turing"
+   ],
+   "a": 2,
+   "w": "David Chalmers made the distinction in 1995. Nagel wrote about the bat, Putnam developed functionalism and Turing proposed the test."
+  },
+  {
+   "q": "Which Indian school treats the self (atman) as a distinct substance from body and mind?",
+   "o": [
+    "Nyaya",
+    "Carvaka",
+    "Samkhya",
+    "Madhyamaka"
+   ],
+   "a": 0,
+   "w": "Nyaya treats the self as a distinct substance from the body and the mind. Carvaka holds that consciousness arises from the body, and Madhyamaka is a Buddhist school."
+  },
+  {
+   "q": "What question does Thomas Nagel ask in his 1974 essay?",
+   "o": [
+    "What is it like to be a bat?",
+    "Can machines think?",
+    "Is the mind a machine?",
+    "What is a language-game?"
+   ],
+   "a": 0,
+   "w": "Nagel asks what it is like to be a bat, to show that subjective experience may be missed by objective description."
+  }
+ ],
+ "sources": [
+  "Descartes, R. (1641). Meditations on First Philosophy.",
+  "Turing, A.M. (1950). Computing machinery and intelligence. Mind, 59.",
+  "Nagel, T. (1974). What is it like to be a bat? Philosophical Review, 83.",
+  "Searle, J. (1980). Minds, brains, and programs. Behavioral and Brain Sciences, 3.",
+  "Putnam, H. (1967). Psychological predicates. In Capitan and Merrill (eds.), Art, Mind and Religion.",
+  "Chalmers, D. (1995). Facing up to the problem of consciousness. Journal of Consciousness Studies, 2(3).",
+  "Ishvarakrishna. Samkhyakarika.",
+  "Gautama. Nyaya Sutras."
+ ],
+ "verified": "2026-12-11"
+}

@@ -1,0 +1,187 @@
+{
+ "id": "0-0-3",
+ "title": "Deduction, Induction and Abduction",
+ "emoji": "🔍",
+ "cards": [
+  {
+   "tag": "Why this matters",
+   "h": "Why do we reason in different ways?",
+   "b": "<p>A detective, a doctor and a judge all reason from evidence to conclusions. They do not always reason the same way. Some conclusions follow with certainty from the premises. Others are only probable. Knowing the difference tells you how much confidence an argument deserves.</p><p>This matters for judging scientific claims, policy forecasts and news stories. It also matters for exam answers, where the strength of a claim depends on the kind of reasoning behind it.</p>"
+  },
+  {
+   "tag": "Core idea",
+   "h": "Three kinds of inference",
+   "b": "<p>An inference is a move from what we know to a new belief. This lesson names three main kinds. <b>Deduction</b> moves from general rules to a conclusion that must be true if the premises are. <b>Induction</b> moves from many observed cases to a general rule that is probable, not certain. <b>Abduction</b> moves from an observed fact to the best explanation of it.</p>"
+  },
+  {
+   "tag": "Key idea",
+   "h": "Deduction: certainty within the rules",
+   "b": "<p>In deduction, if the premises are true and the argument is valid, the conclusion must be true. \"All birds have feathers. A sparrow is a bird. So a sparrow has feathers.\" The conclusion adds nothing beyond the premises, but it is certain.</p><p>Deduction is strong, but it can only be as good as its premises. It cannot tell us by itself whether the premises are true. It cannot discover new facts about the world without help from observation.</p>"
+  },
+  {
+   "tag": "Key idea",
+   "h": "Induction: from cases to rules",
+   "b": "<p>Induction moves from observed cases to a general claim. \"Every swan we have seen is white, so all swans are white.\" The conclusion can be false, even if every observation is true. A single black swan shows this.</p><p>Most scientific laws depend on induction, so it is powerful. But it always leaves room for doubt. Its conclusions go beyond the cases seen, and that gap is where errors can enter.</p>"
+  },
+  {
+   "tag": "Key idea",
+   "h": "Hume and the problem of induction",
+   "b": "<p>The Scottish philosopher David Hume, in his <i>Enquiry Concerning Human Understanding</i> (1748), asked a hard question. What justifies the belief that the future will resemble the past? Any answer that uses past experience seems to assume the very thing in question.</p><p>Hume concluded that our expectation of regularity comes from custom or habit of mind, not from anything that logic can prove. The problem has returned in many forms in later philosophy, and it is one reason why induction is debated.</p>"
+  },
+  {
+   "tag": "Key idea",
+   "h": "Abduction: inference to the best explanation",
+   "b": "<p>Abduction starts with a surprising fact and asks what would best explain it. A doctor uses it when choosing a diagnosis from symptoms. A police officer may use it when a broken window suggests a particular cause. The American philosopher Charles Sanders Peirce gave this kind of reasoning the name abduction.</p><p>The conclusion of abduction is a plausible guess. It must then be tested. A guess that survives tests becomes stronger, but it is never guaranteed.</p>"
+  },
+  {
+   "tag": "Debate",
+   "h": "Which kind of reasoning is best for science?",
+   "b": "<p>Some philosophers say deduction is the only true reasoning, since it is certain. Others say science runs mostly on induction and abduction, and that certainty is rare. Karl Popper argued that science advances through bold guesses that are tested and refuted, not by piling up confirming cases.</p><p>The debate is partly about what science aims for: certainty, or the best available explanation. Each side has a point, and the answer depends on the question being asked.</p>"
+  },
+  {
+   "tag": "Indian angle",
+   "h": "Nyaya's three kinds of inference",
+   "b": "<p>Nyaya, one of the six orthodox schools, treated inference (<i>anumana</i>) as a valid source of knowledge, alongside perception and testimony. It classed inference into three kinds. The first is <i>purvavat</i>, reasoning from cause to effect: seeing dark clouds, one infers rain. The second is <i>sheshavat</i>, reasoning from effect to cause: seeing a swollen river, one infers rain upstream.</p><p>The third is <i>samanyatodrishta</i>, based on the observed pattern of a common feature. Scholars differ on how best to read its examples, so it is worth studying the texts directly rather than relying on a single summary.</p>"
+  },
+  {
+   "tag": "In real life",
+   "h": "Try it: which kind of reasoning?",
+   "b": "<p>Take three everyday claims, such as \"this medicine always works\", \"my phone battery is low because I used the camera too much\" and \"the shop is closed because it is a holiday\". Ask which kind of reasoning each one uses. Most ordinary talk mixes the three.</p><p>The habit to build is this: notice when a claim is a general rule based on past cases. Such a rule can be wrong, and one contrary case may be enough to show it.</p>"
+  },
+  {
+   "tag": "Go deeper",
+   "h": "Go deeper: base rates and why probable is not certain",
+   "b": "<p>Induction gives probable conclusions, so it is natural to ask how probable. A useful idea here is the <b>base rate</b>, which is how common something is before any test is done. Suppose a disease is rare. Even a test that is accurate most of the time will give many false alarms, because there are so many healthy people. A positive result is then less telling than it sounds. Reasoning from evidence has to take the base rate into account.</p><p>This shows a general lesson about induction and abduction. Both are sensitive to what was assumed before the evidence came in. Abduction asks which explanation is best, but \"best\" depends on how common each explanation is and how well it fits the facts. A surprising fact can have a dull explanation that is much more likely than a dramatic one.</p><p>Logicians and scientists use the term probability for this kind of reasoning. Probability does not promise that a conclusion is true. It says how strongly the evidence supports it. A probable conclusion can still be wrong, and a certain one may only be as sure as its premises.</p><p>For exam purposes, the point is clear. When an answer uses induction, say how many cases are needed and what could overturn the conclusion. When it uses abduction, name the rival explanations. Examiners look for a sense of what would count against a claim.</p>"
+  },
+  {
+   "tag": "Recap",
+   "h": "Recap: the main points",
+   "b": "<ul><li>Deduction: if the premises are true and the argument is valid, the conclusion must be true.</li><li>Induction: from observed cases to a probable general rule. One contrary case can overturn it.</li><li>Hume (1748) asked what justifies expecting the future to resemble the past.</li><li>Abduction: from a fact to the best explanation, which must then be tested. Peirce named it.</li><li>Nyaya classed inference into three kinds: from cause to effect, from effect to cause, and from a common pattern.</li></ul><p>Certainty and probability are different. Know which one a claim is aiming for.</p>"
+  },
+  {
+   "tag": "Exam lens",
+   "h": "How exam questions test it",
+   "b": "<p><b>Likely question 1.</b> \"Distinguish between deduction and induction with examples.\"<br>Answer outline: define deduction and its certainty when the argument is valid; define induction and its probable conclusions; give one example of each; note that induction can be overturned by a single case.</p><p><b>Likely question 2.</b> \"Hume's problem of induction is a problem for science. Discuss.\"<br>Answer outline: state Hume's question and why past experience cannot answer it; explain how science relies on induction; give the reply that science works well in practice; conclude with the open status of the question.</p><p><b>Likely question 3.</b> \"Abduction is the method of the detective and the doctor. Comment.\"<br>Answer outline: define abduction as inference to the best explanation; give the detective and doctor examples; explain why the conclusion must be tested; discuss the risk of a plausible but wrong guess.</p>",
+   "cls": "exam"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Consider the following statements:\n1. In deduction, if the premises are true and the argument is valid, the conclusion must be true.\n2. In induction, the conclusion is certain whenever every observed case is true.\nWhich of the statements given above is/are correct?",
+   "o": [
+    "2 only",
+    "1 and 2 only",
+    "Neither 1 nor 2",
+    "1 only"
+   ],
+   "a": 3,
+   "w": "1 is true: this is the mark of a valid deduction. 2 is false: induction can give a false conclusion even when every observation is true."
+  },
+  {
+   "q": "Which philosopher asked what justifies expecting the future to resemble the past?",
+   "o": [
+    "Adam Smith",
+    "David Hume",
+    "John Locke",
+    "Jeremy Bentham"
+   ],
+   "a": 1,
+   "w": "David Hume asked what justifies this expectation, and found no proof in past experience."
+  },
+  {
+   "q": "Consider the following statements:\n1. Hume asked what justifies the belief that the future will resemble the past.\n2. Abduction moves from a general rule to a certain conclusion.\n3. Charles Sanders Peirce gave reasoning from a fact to its best explanation the name abduction.\nWhich of the statements given above is/are correct?",
+   "o": [
+    "1 and 3 only",
+    "1 and 2 only",
+    "2 and 3 only",
+    "1, 2 and 3"
+   ],
+   "a": 0,
+   "w": "1 is true: this is Hume's question. 2 is false: abduction gives a plausible guess that must be tested. 3 is true: this is Peirce's name for it."
+  },
+  {
+   "q": "What is the base rate in reasoning?",
+   "o": [
+    "The number of premises",
+    "The final conclusion",
+    "How common something is before a test is done",
+    "The name of a school of logic"
+   ],
+   "a": 2,
+   "w": "The base rate is how common a thing is before any test. It must be taken into account when reading a test result."
+  },
+  {
+   "q": "Consider the following statements:\n1. A black swan can disprove the claim that all swans are white.\n2. Deduction can discover new facts about the world without any help from observation.\n3. Abduction produces a guess that must still be tested.\nHow many of the statements given above are correct?",
+   "o": [
+    "Only one",
+    "Only two",
+    "All three",
+    "None"
+   ],
+   "a": 1,
+   "w": "1 is true: one black swan shows the general claim is false. 2 is false: deduction cannot discover facts about the world by itself. 3 is true. Two statements are correct."
+  },
+  {
+   "q": "Which Indian school classed inference (anumana) into three kinds?",
+   "o": [
+    "Charvaka",
+    "Jainism",
+    "Buddhism",
+    "Nyaya"
+   ],
+   "a": 3,
+   "w": "Nyaya, one of the six orthodox schools, classed inference into three kinds."
+  },
+  {
+   "q": "Consider the following statements:\nStatement-I: Induction can lead to a false conclusion even when every observation is true.\nStatement-II: An inductive conclusion is a general rule that goes beyond the cases observed.\nWhich one of the following is correct in respect of the above statements?",
+   "o": [
+    "Both Statement-I and Statement-II are individually true and Statement-II is the correct explanation of Statement-I",
+    "Both Statement-I and Statement-II are individually true but Statement-II is not the correct explanation of Statement-I",
+    "Statement-I is true but Statement-II is false",
+    "Statement-I is false but Statement-II is true"
+   ],
+   "a": 0,
+   "w": "Both are true. A general rule goes beyond the cases seen, so it can fail, which is why Statement-II explains Statement-I."
+  },
+  {
+   "q": "Which kind of reasoning starts from a surprising fact and asks what best explains it?",
+   "o": [
+    "Deduction",
+    "Induction",
+    "Abduction",
+    "Syllogism"
+   ],
+   "a": 2,
+   "w": "Abduction starts from a surprising fact and picks the best explanation, which is then tested."
+  },
+  {
+   "q": "Which one of the following is NOT one of the three kinds of reasoning named in this lesson?",
+   "o": [
+    "Deduction",
+    "Induction",
+    "Abduction",
+    "Analogy"
+   ],
+   "a": 3,
+   "w": "Deduction, induction and abduction are the three kinds named. Analogy is not one of them."
+  },
+  {
+   "q": "In a valid deductive argument, what must be true if the premises are true?",
+   "o": [
+    "The first premise",
+    "The conclusion",
+    "The example",
+    "The question"
+   ],
+   "a": 1,
+   "w": "In a valid deductive argument, the conclusion must be true whenever the premises are true."
+  }
+ ],
+ "sources": [
+  "Hume, D. (1748). An Enquiry Concerning Human Understanding.",
+  "Peirce, C. S. (1878). Deduction, Induction, and Hypothesis. Popular Science Monthly.",
+  "Popper, K. (1959). The Logic of Scientific Discovery. Hutchinson. (English edition of the 1934 German work.)",
+  "Gautama. Nyaya Sutras (dates debated); Vatsyayana, Nyaya Bhasya (commentary on the Sutras)."
+ ],
+ "verified": "2026-12-11"
+}
