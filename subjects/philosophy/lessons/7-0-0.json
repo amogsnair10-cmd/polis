@@ -1,0 +1,188 @@
+{
+ "id": "7-0-0",
+ "title": "Nyaya: Logic and Valid Knowledge",
+ "emoji": "🔎",
+ "cards": [
+  {
+   "tag": "Why this matters",
+   "h": "How do we know what we know?",
+   "b": "<p>Every day we rely on what we see, what we work out, what others tell us and what we compare with things we already know. But some of these sources are more reliable than others. A mirage looks like water. A rumour can be false. How can we separate solid knowledge from error?</p><p>The Nyaya school of Indian philosophy made this question its central concern. Its thinkers built a careful theory of knowledge and a detailed logic for arguments. They did this partly to help people reason well in debate, and partly because they believed that right knowledge is needed to reach liberation from suffering.</p><p>This lesson explains the four sources of valid knowledge that Nyaya recognised, and the method it used to test an argument.</p>"
+  },
+  {
+   "tag": "Core idea",
+   "h": "Four sources of valid knowledge",
+   "b": "<p>The Nyaya school is traditionally traced to the sage Gautama, whose <i>Nyaya Sutras</i> set out the system. The word <i>nyaya</i> means something like rule, method or right reasoning. The school taught that valid knowledge, called <b>pramana</b>, comes from four sources.</p><p>The four are perception (<i>pratyaksha</i>), inference (<i>anumana</i>), comparison (<i>upamana</i>) and testimony (<i>shabda</i>). Each one gives knowledge when it works properly. Nyaya thinkers also studied when these sources fail, and what makes a true belief reliable.</p><p>The diagram shows the four sources. The rest of the lesson takes them one at a time.</p><svg class=\"d\" viewBox=\"0 0 320 180\" role=\"img\" aria-label=\"Nyaya four sources of valid knowledge\"><rect x=\"10\" y=\"10\" width=\"140\" height=\"60\" rx=\"6\" fill=\"#dceaec\" stroke=\"#2f6f7a\"/><text x=\"80\" y=\"36\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1d2433\">Perception</text><text x=\"80\" y=\"56\" font-size=\"11\" text-anchor=\"middle\" fill=\"#5d6474\">pratyaksha</text><rect x=\"170\" y=\"10\" width=\"140\" height=\"60\" rx=\"6\" fill=\"#dceaec\" stroke=\"#2f6f7a\"/><text x=\"240\" y=\"36\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1d2433\">Inference</text><text x=\"240\" y=\"56\" font-size=\"11\" text-anchor=\"middle\" fill=\"#5d6474\">anumana</text><rect x=\"10\" y=\"90\" width=\"140\" height=\"60\" rx=\"6\" fill=\"#f1e4c6\" stroke=\"#a8792a\"/><text x=\"80\" y=\"116\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1d2433\">Comparison</text><text x=\"80\" y=\"136\" font-size=\"11\" text-anchor=\"middle\" fill=\"#5d6474\">upamana</text><rect x=\"170\" y=\"90\" width=\"140\" height=\"60\" rx=\"6\" fill=\"#f1e4c6\" stroke=\"#a8792a\"/><text x=\"240\" y=\"116\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1d2433\">Testimony</text><text x=\"240\" y=\"136\" font-size=\"11\" text-anchor=\"middle\" fill=\"#5d6474\">shabda</text><text x=\"160\" y=\"172\" font-size=\"11\" text-anchor=\"middle\" fill=\"#5d6474\">Four pramanas, or means of valid knowledge</text></svg>"
+  },
+  {
+   "tag": "Key idea",
+   "h": "Perception: contact that gives a clear result",
+   "b": "<p>Perception is knowledge that comes from contact between a sense and an object. When you see a red cup on the table, your eye and the cup make contact, and the result is direct knowledge. Nyaya defined perception carefully. It must be non-erroneous, meaning it is not mistaken, and definite, meaning the object is known clearly.</p><p>Nyaya also distinguished between ordinary perception and extraordinary perception, which can come through a special contact with the mind. This detail shows how Nyaya tried to explain the full range of human experience, not only everyday seeing.</p><p>The key point is that perception is the basis for the other sources. Inference, for example, needs something seen to start from.</p>"
+  },
+  {
+   "tag": "Key idea",
+   "h": "Inference and the five-part argument",
+   "b": "<p>Inference is knowledge of something hidden, based on a sign that we perceive. The classic example is a hill with smoke rising from it. We cannot see the fire, but the smoke tells us that fire is there.</p><p>Nyaya set out inference as a five-part argument. The first part is the <i>pratijna</i>, the claim: there is fire on the hill. The second is the <i>hetu</i>, the reason: because there is smoke. The third is the <i>udaharana</i>, a general rule with an example: whatever has smoke has fire, as in a kitchen hearth. The fourth is the <i>upanaya</i>, the application: this hill has smoke. The fifth is the <i>nigamana</i>, the conclusion: therefore, there is fire on the hill.</p><p>The five members show each step clearly, which made the argument useful in debate.</p>"
+  },
+  {
+   "tag": "Key idea",
+   "h": "Vyapti and the faults of reasoning",
+   "b": "<p>The heart of inference is <b>vyapti</b>, the invariable connection between the reason and the thing inferred. Smoke always goes with fire, so smoke is a good reason for fire. A reason without this link is faulty.</p><p>Nyaya named several faults, called <i>hetvabhasa</i>, or fallacious reasons. One is <i>savyabhichara</i>, the erratic reason, which does not hold in every case. Another is <i>viruddha</i>, the contradictory reason, which in fact proves the opposite of what is claimed. Nyaya thinkers used these names to show how an argument can seem sound and still fail.</p><p>The student who learns these faults learns to spot weak arguments before accepting them.</p>"
+  },
+  {
+   "tag": "Key idea",
+   "h": "Comparison and testimony",
+   "b": "<p>Comparison, or <i>upamana</i>, gives knowledge by likeness. The classic example is a traveller who has been told that a gavaya, a kind of wild ox, looks like a cow. In the forest, the traveller sees such an animal and recognises it as a gavaya. The knowledge comes from matching a description with the thing seen.</p><p>Testimony, or <i>shabda</i>, is knowledge from a reliable source, such as a trustworthy person or a sacred text. Nyaya accepted testimony but required that the speaker be reliable and that the words make sense. Without these conditions, testimony can mislead.</p><p>Together the four sources cover much of ordinary knowledge, from seeing things to learning from others.</p>"
+  },
+  {
+   "tag": "Debate",
+   "h": "Debate: the Buddhist challenge",
+   "b": "<p>Nyaya's theory of inference was challenged by Buddhist logicians. Dignaga, and later Dharmakirti, argued that a valid reason needs three conditions. The reason must be present in the case, it must go with the thing inferred in similar cases, and it must be absent where the thing is absent. These conditions were meant to tighten the logic.</p><p>Dharmakirti also argued that the link between reason and conclusion must rest on a real relation, such as identity or causation. Nyaya thinkers responded by refining their own account of vyapti and by defending the role of observation in establishing it.</p><p>The debate shows that Indian logic was a living field, with schools testing each other's rules over many centuries.</p>"
+  },
+  {
+   "tag": "Critique",
+   "h": "Critique: how do we know the link?",
+   "b": "<p>Nyaya's inference depends on knowing vyapti. But how do we learn that smoke always goes with fire? If we have seen many cases, we might still miss a counter-example. This is the same problem that David Hume raised for induction in Europe, and the Nyaya thinkers faced a version of it.</p><p>Nyaya's reply was to combine repeated observation with a kind of reasoning called <i>tarka</i>, which tests whether the link is consistent with what we know. The method is careful, but critics ask whether any finite number of cases can fully guarantee a universal connection.</p><p>The question is still useful. It shows what is at stake in every argument from observed signs to hidden facts.</p>"
+  },
+  {
+   "tag": "Indian angle",
+   "h": "Indian angle: five steps against Aristotle's three",
+   "b": "<p>Western logic, going back to Aristotle, built the syllogism with three parts: a major premise, a minor premise and a conclusion. A classic example is that all humans are mortal, Socrates is human, so Socrates is mortal. The form is compact and good for pure logic.</p><p>Nyaya's five-part argument is different in shape. It starts with the claim to be proved, gives the reason, and adds a general rule with an example. It then applies the rule to the case and draws the conclusion. The extra steps reflect the purpose of debate, where each member is a clear step for the listener.</p><p>The comparison is a loose one. Both systems aim at valid reasoning, but they serve different traditions of argument and teaching.</p>"
+  },
+  {
+   "tag": "Go deeper",
+   "h": "Go deeper: the sixteen categories and the goal of liberation",
+   "b": "<p>The opening sutra of the <i>Nyaya Sutras</i>, in its traditional reading, states that liberation comes from right knowledge of sixteen categories. These categories include the means of knowledge, the objects of knowledge, doubt, purpose, the example, the established conclusion, the members of the syllogism, and several kinds of debate and fallacy. The list shows that Nyaya saw logic and the study of reasoning as part of the path to freedom.</p><p>In Nyaya's view, suffering comes from false beliefs about the self and the world. Right knowledge removes these false beliefs. The sixteen categories give a map of the kinds of knowledge and argument that must be understood to reach that goal.</p><p>Later commentators, including Vatsyayana, wrote detailed explanations of the sutras. The theory of the self, the body and the senses was also developed in the school's metaphysics. Nyaya combined realism about the world with a theory of right knowledge.</p><p>Nyaya's emphasis on the link between knowledge and liberation makes it a useful contrast with Western ideas of logic, which often treat logic as a neutral tool. For a student, the key lesson is that Nyaya asks not only whether an argument is valid, but also what the argument does for the person who understands it.</p>"
+  },
+  {
+   "tag": "Recap",
+   "h": "Recap: the main points",
+   "b": "<ul><li>Nyaya recognises four pramanas: perception, inference, comparison and testimony.</li><li>Perception must be non-erroneous and definite.</li><li>Inference uses a five-part argument: claim, reason, example, application and conclusion.</li><li>Vyapti is the invariable link between reason and conclusion.</li><li>Faults of reasoning include the erratic reason and the contradictory reason.</li><li>Buddhist logicians challenged Nyaya's account of the link.</li><li>Right knowledge is part of the path to liberation.</li></ul><p>Nyaya is a careful theory of how we know, and how we can test what we claim to know.</p>"
+  },
+  {
+   "tag": "Exam lens",
+   "h": "How exam questions test it",
+   "b": "<p><b>Likely question 1.</b> \"Discuss the Nyaya theory of inference. How does it differ from the Aristotelian syllogism?\"<br>Answer outline: define anumana and vyapti; set out the five members; compare with Aristotle's three-part syllogism; add the point about fallacies.</p><p><b>Likely question 2.</b> \"Nyaya recognises four sources of valid knowledge. Critically examine.\"<br>Answer outline: explain perception, inference, comparison and testimony; use examples; raise the question of how the link in inference is known; conclude.</p><p><b>Likely question 3.</b> \"Is inductive inference reliable? Discuss with reference to Nyaya.\"<br>Answer outline: explain vyapti; state the problem of finite observation; give Nyaya's reply through tarka; compare with Hume.</p>",
+   "cls": "exam"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Consider the following statements:\n1. Nyaya accepts four sources of valid knowledge, including perception and inference.\n2. Nyaya rejects inference as a valid source of knowledge.\nWhich of the statements given above is/are correct?",
+   "o": [
+    "2 only",
+    "1 only",
+    "1 and 2 only",
+    "Neither 1 nor 2"
+   ],
+   "a": 1,
+   "w": "1 is true: the four pramanas include perception and inference. 2 is false: inference is one of them."
+  },
+  {
+   "q": "Consider the following statements:\n1. Upamana is knowledge through comparison, such as recognising a gavaya from a description of a cow-like animal.\n2. The Nyaya syllogism has five members.\n3. Vyapti means a reason that holds in only some cases.\nWhich of the statements given above is/are correct?",
+   "o": [
+    "2 and 3 only",
+    "1 and 3 only",
+    "1, 2 and 3",
+    "1 and 2 only"
+   ],
+   "a": 3,
+   "w": "1 is true: the gavaya example illustrates comparison. 2 is true: the five members are set out in the lesson. 3 is false: vyapti is an invariable connection, not a partial one."
+  },
+  {
+   "q": "Consider the following statements:\n1. The five-member Nyaya syllogism begins with the example.\n2. Savyabhichara is a fault in a reason that does not hold in every case.\n3. Nyaya holds that liberation comes from right knowledge of sixteen categories.\nHow many of the statements given above are correct?",
+   "o": [
+    "Only one",
+    "All three",
+    "Only two",
+    "None"
+   ],
+   "a": 2,
+   "w": "1 is false: it begins with the claim, the pratijna. 2 is true: the erratic reason. 3 is true: the opening sutra. Two are correct."
+  },
+  {
+   "q": "Consider the following statements:\nStatement-I: Nyaya's inference from smoke to fire depends on knowing the invariable link between smoke and fire.\nStatement-II: Nyaya recognises comparison as a separate source of valid knowledge.\nWhich one of the following is correct in respect of the above statements?",
+   "o": [
+    "Both Statement-I and Statement-II are individually true but Statement-II is not the correct explanation of Statement-I",
+    "Both Statement-I and Statement-II are individually true and Statement-II is the correct explanation of Statement-I",
+    "Statement-I is true but Statement-II is false",
+    "Statement-I is false but Statement-II is true"
+   ],
+   "a": 0,
+   "w": "Both are true. Statement-II is about the list of sources and does not explain why the link matters for inference."
+  },
+  {
+   "q": "Which one of the following is NOT one of the four pramanas of Nyaya?",
+   "o": [
+    "Perception",
+    "Memory",
+    "Inference",
+    "Testimony"
+   ],
+   "a": 1,
+   "w": "The four pramanas are perception, inference, comparison and testimony. Memory is not one of them."
+  },
+  {
+   "q": "How many pramanas does Nyaya accept?",
+   "o": [
+    "Two",
+    "Three",
+    "Four",
+    "Six"
+   ],
+   "a": 2,
+   "w": "Nyaya accepts four sources of valid knowledge: perception, inference, comparison and testimony."
+  },
+  {
+   "q": "What is the Nyaya term for the invariable connection between a reason and what it proves?",
+   "o": [
+    "Pramana",
+    "Hetvabhasa",
+    "Vyapti",
+    "Moksha"
+   ],
+   "a": 2,
+   "w": "Vyapti is the invariable connection that makes an inference sound."
+  },
+  {
+   "q": "Who is traditionally regarded as the founder of the Nyaya school?",
+   "o": [
+    "Kapila",
+    "Patanjali",
+    "Shankara",
+    "Gautama"
+   ],
+   "a": 3,
+   "w": "The Nyaya Sutras are traditionally attributed to the sage Gautama."
+  },
+  {
+   "q": "What is the Nyaya term for knowledge gained through reliable testimony?",
+   "o": [
+    "Shabda",
+    "Upamana",
+    "Pratyaksha",
+    "Anumana"
+   ],
+   "a": 0,
+   "w": "Shabda is the source of knowledge from testimony, when the speaker is reliable."
+  },
+  {
+   "q": "In the classic hill example, what is the conclusion?",
+   "o": [
+    "There is fire on the hill",
+    "There is smoke on the hill",
+    "The hill is cold",
+    "There is no fire anywhere"
+   ],
+   "a": 0,
+   "w": "The claim, or pratijna, is that there is fire on the hill, which is inferred from the smoke."
+  }
+ ],
+ "sources": [
+  "Gautama. Nyaya Sutras (traditional attribution; dating uncertain, roughly early centuries CE).",
+  "Vatsyayana. Nyaya Bhashya (commentary on the Nyaya Sutras; dating uncertain).",
+  "Dignaga and Dharmakirti. Buddhist logical works (fifth to seventh centuries CE).",
+  "Aristotle. Prior Analytics.",
+  "Hume, D. (1748). An Enquiry Concerning Human Understanding."
+ ],
+ "verified": "2026-12-11"
+}

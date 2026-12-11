@@ -1,0 +1,193 @@
+{
+ "id": "6-1-0",
+ "title": "Ontological and Cosmological Arguments for God",
+ "emoji": "🌌",
+ "cards": [
+  {
+   "tag": "Why this matters",
+   "h": "Can reason alone prove that God exists?",
+   "b": "<p>Many believers say that faith is enough. Many others want more. They ask whether a careful argument, using only reason, can show that God exists. This question sits at the heart of the philosophy of religion, and it has shaped debates in Europe, the Islamic world and India for many centuries.</p><p>This lesson covers two families of arguments. The <b>ontological argument</b> starts from the idea of God alone. The <b>cosmological argument</b> starts from the fact that something exists, and asks what caused it. Both have strong defenders and sharp critics.</p><p>Read each argument slowly. The key question is always the same: does the conclusion follow from the premises, and are the premises true?</p>"
+  },
+  {
+   "tag": "Core idea",
+   "h": "Anselm: the greatest being must exist",
+   "b": "<p>Anselm of Canterbury (1033 to 1109) gave the ontological argument in his <i>Proslogion</i>, written around 1077 to 1078. He defined God as \"that than which nothing greater can be thought.\" Even someone who says there is no God understands this phrase, so the idea of God exists in the mind.</p><p>Now compare two beings: one that exists only in the mind, and one that exists in the mind and in reality. The second is greater. So if God exists only in the mind, we can think of something greater than God, which is a contradiction. Therefore God must exist in reality.</p><p>The argument is short and clever. It tries to prove existence from the meaning of a concept alone.</p><svg class=\"d\" viewBox=\"0 0 320 190\" role=\"img\" aria-label=\"Anselm argument: greatest conceivable being, existence in mind, existence in reality\"><defs><marker id=\"an1\" markerWidth=\"8\" markerHeight=\"8\" refX=\"7\" refY=\"4\" orient=\"auto\"><path d=\"M0,0 L8,4 L0,8 z\" fill=\"#5d6474\"/></marker></defs><rect x=\"80\" y=\"6\" width=\"160\" height=\"34\" rx=\"6\" fill=\"#f1e4c6\" stroke=\"#a8792a\"/><text x=\"160\" y=\"28\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1d2433\">Greatest conceivable being</text><line x1=\"160\" y1=\"40\" x2=\"160\" y2=\"60\" stroke=\"#5d6474\" stroke-width=\"1.5\" marker-end=\"url(#an1)\"/><rect x=\"60\" y=\"60\" width=\"200\" height=\"34\" rx=\"6\" fill=\"#dceaec\" stroke=\"#2f6f7a\"/><text x=\"160\" y=\"82\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1d2433\">Exists in the mind only</text><line x1=\"160\" y1=\"94\" x2=\"160\" y2=\"114\" stroke=\"#5d6474\" stroke-width=\"1.5\" marker-end=\"url(#an1)\"/><rect x=\"40\" y=\"114\" width=\"240\" height=\"34\" rx=\"6\" fill=\"#f4dcd5\" stroke=\"#a3362a\"/><text x=\"160\" y=\"136\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1d2433\">A real one would be greater</text><text x=\"160\" y=\"172\" font-size=\"11\" text-anchor=\"middle\" fill=\"#5d6474\">So the greatest being must exist in reality</text></svg>"
+  },
+  {
+   "tag": "Key idea",
+   "h": "Gaunilo's lost island",
+   "b": "<p>A monk named Gaunilo replied in a short work called <i>On Behalf of the Fool</i>. He used the same method to prove something absurd. Imagine the most excellent of islands. We can think of it, so by Anselm's reasoning it must exist. Yet we know no such island is real.</p><p>Anselm answered that his argument applies only to a being than which nothing greater can be thought. An island is not like that, because we can always imagine a greater one. The reply shows how much rests on the exact definition of God.</p><p>The exchange is still a useful test. Critics ask whether any concept can carry existence into reality in this way.</p>"
+  },
+  {
+   "tag": "Key idea",
+   "h": "Descartes and Kant: is existence a perfection?",
+   "b": "<p>In the fifth of his <i>Meditations</i> (1641), René Descartes argued that existence belongs to the idea of a supremely perfect being. He compared this to a triangle: we cannot think of a triangle without its angles adding up to two right angles, and similarly we cannot think of God without existence.</p><p>Immanuel Kant, in the <i>Critique of Pure Reason</i> (1781), rejected this step. He argued that existence is not a real predicate, meaning it does not add a quality to a concept. His example was money. A hundred real coins in your pocket contain no more than a hundred coins you merely imagine. Existence does not make the coins richer in content.</p><p>On Kant's view, the ontological argument moves from a concept to an existence claim that the concept cannot deliver.</p>"
+  },
+  {
+   "tag": "Key idea",
+   "h": "Aquinas and the cosmological argument",
+   "b": "<p>Thomas Aquinas, writing in the <i>Summa Theologiae</i> between about 1265 and 1274, gave five ways to show that God exists. The first way starts from motion. Some things are moved, and whatever is moved is moved by something else. A chain of movers cannot go back forever, so there must be a first mover, which everyone calls God.</p><p>The third way starts from contingency. Things in the world might not have existed, so there must be something that exists necessarily, which is the source of the rest. Aquinas used the language of causes and effects, not of time alone. His argument does not say that the world had a first moment.</p><p>Aquinas's five ways are among the most influential cosmological arguments in Western thought.</p>"
+  },
+  {
+   "tag": "Key idea",
+   "h": "The Kalam argument: a universe with a beginning",
+   "b": "<p>A second cosmological argument has a different shape. It is often called the <b>Kalam</b> argument, from the Islamic theological tradition of <i>kalam</i>. Its premises are simple. Everything that begins to exist has a cause. The universe began to exist. So the universe has a cause.</p><p>Medieval Islamic thinkers, including al-Ghazali (about 1058 to 1111), defended the view that the world had a beginning. In the modern era, the philosopher William Lane Craig has given the argument a new form, supported by modern cosmology. The strength of this version depends on whether the universe really had a beginning.</p><p>Notice that this version aims at a cause of the universe, not necessarily a personal creator. Whether the cause must be God is a further step.</p>"
+  },
+  {
+   "tag": "Debate",
+   "h": "Debate: Hume, Russell and the regress",
+   "b": "<p>David Hume's <i>Dialogues Concerning Natural Religion</i>, published in 1779 after his death, gives the sceptical side. In the dialogues, the character Philo asks why the universe itself could not be the thing that needs no further cause. If a chain of causes must have a first member, why not the universe?</p><p>Bertrand Russell made a similar point in his 1927 lecture \"Why I Am Not a Christian\". He argued that if everything needs a cause, then God needs one too. If God does not need a cause, then the universe may not need one either. The argument seems to require a special exception.</p><p>Defenders reply that the first cause must be different in kind, because it is not itself caused. Critics ask why that difference justifies calling it God.</p>"
+  },
+  {
+   "tag": "Critique",
+   "h": "Critique: what the argument needs",
+   "b": "<p>The cosmological argument depends on a premise that infinite regress is impossible, or at least that an infinite chain of causes cannot explain the world. Many philosophers accept that premise. Others doubt it, and they ask why a chain without a beginning should be harder to accept than a first cause with no cause.</p><p>The ontological argument faces a different problem. Its critics, including Kant, argue that existence is not a quality that can be proved from a definition. If that is right, the argument can establish at most that a concept of God exists in thought.</p><p>Many philosophers today think neither argument settles the matter. They can still be useful. They show what a believer must assume, and where a critic must push back.</p>"
+  },
+  {
+   "tag": "Indian angle",
+   "h": "Indian angle: Nyaya proofs of a creator",
+   "b": "<p>Indian philosophy also argued for and against a creator God. The Nyaya school, in its later development, gave arguments for a single maker of the world. The most famous work is the <i>Nyayakusumanjali</i> by Udayana, written in the tenth century. Udayana argued that the world is an effect, and every effect needs an agent who produced it, much as a pot needs a potter.</p><p>This argument resembles the cosmological argument. It starts from effects in the world and infers a cause. The Nyaya route works from observed effects, not from the definition of God alone, so it is a different path from Anselm's.</p><p>Other Indian schools rejected a creator. Purva Mimamsa did not accept a creator God, and Buddhist and Carvaka thinkers rejected the claim as well, for different reasons.</p>"
+  },
+  {
+   "tag": "Go deeper",
+   "h": "Go deeper: the expanding universe and the question of a beginning",
+   "b": "<p>In 1929 the American astronomer Edwin Hubble published evidence that distant galaxies are moving away from us, and that the farther a galaxy is, the faster it moves. Later, physicists worked out what this implies. If the universe is expanding, then running time backwards suggests that it was once much denser and hotter. The model of the <b>Big Bang</b> grew from this idea.</p><p>The Kalam argument uses this kind of evidence. If the universe had a beginning, then it may need a cause. William Lane Craig argues that the expansion and the Big Bang support the premise that the universe began.</p><p>Critics raise several points. The physics describes the universe from a very early moment, but it does not clearly say what, if anything, came before. Some models suggest that time may not have a starting point, or that the universe may be part of a larger process. Whether a cause is needed depends partly on how these questions are answered.</p><p>The argument is therefore not finished. Its strength depends on evidence that scientists are still testing. A careful reader should ask which premise a given version relies on, and whether that premise is supported by the evidence now available.</p>"
+  },
+  {
+   "tag": "Recap",
+   "h": "Recap: the main points",
+   "b": "<ul><li>Anselm (around 1078): God is that than which nothing greater can be thought, so God must exist.</li><li>Gaunilo: the same method would prove a most excellent island, which is absurd.</li><li>Kant: existence is not a real predicate, so existence cannot be proved from a concept.</li><li>Aquinas (1265 to 1274): five ways, including the first mover.</li><li>The Kalam argument: the universe began, so it has a cause.</li><li>Hume and Russell: why should the universe or God be the exception to causal chains?</li><li>Udayana (tenth century): Nyaya argues from effects to a creator.</li></ul><p>These arguments remain central to debate. They show how careful reasoning can clarify what believers and critics must assume.</p>"
+  },
+  {
+   "tag": "Exam lens",
+   "h": "How exam questions test it",
+   "b": "<p><b>Likely question 1.</b> \"Critically examine the ontological argument for the existence of God.\"<br>Answer outline: state Anselm's definition and argument; give Gaunilo's island reply; use Kant's point that existence is not a real predicate; conclude on whether the argument proves existence.</p><p><b>Likely question 2.</b> \"The cosmological argument is only as strong as its premises. Discuss.\"<br>Answer outline: set out Aquinas's first way and the Kalam argument; ask whether infinite regress is impossible; use Hume's and Russell's objections; conclude.</p><p><b>Likely question 3.</b> \"Can reason alone establish the existence of a creator? Comment.\"<br>Answer outline: compare the ontological and cosmological arguments; add the Nyaya argument from effects; mention Mimamsa and Buddhist rejections; give a balanced view.</p>",
+   "cls": "exam"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Consider the following statements:\n1. Anselm defined God as that than which nothing greater can be thought.\n2. Gaunilo accepted Anselm's argument and used it to prove that the most excellent island exists.\nWhich of the statements given above is/are correct?",
+   "o": [
+    "2 only",
+    "1 only",
+    "1 and 2 only",
+    "Neither 1 nor 2"
+   ],
+   "a": 1,
+   "w": "1 is true: this is Anselm's definition. 2 is false: Gaunilo used the same method to show it gives an absurd result."
+  },
+  {
+   "q": "Consider the following statements:\n1. Kant argued that existence is a real predicate that adds a quality to a concept.\n2. Aquinas's first way argues from motion to a first mover.\n3. In Hume's Dialogues, Philo suggests that the universe itself might not need an external cause.\nWhich of the statements given above is/are correct?",
+   "o": [
+    "1 and 2 only",
+    "1 and 3 only",
+    "2 and 3 only",
+    "1, 2 and 3"
+   ],
+   "a": 2,
+   "w": "1 is false: Kant said existence is not a real predicate. 2 is true: the first way starts from motion. 3 is true: Philo raises the possibility that the universe is the necessary thing."
+  },
+  {
+   "q": "Consider the following pairs:\n1. Anselm: Proslogion, around 1077 to 1078\n2. Descartes: Meditations, 1641, with the triangle comparison\n3. Thomas Aquinas: the Kalam argument\nHow many pairs are correctly matched?",
+   "o": [
+    "Only two",
+    "Only one",
+    "All three",
+    "None"
+   ],
+   "a": 0,
+   "w": "Pairs 1 and 2 are correct. Pair 3 is wrong: the Kalam argument is associated with the Islamic kalam tradition and al-Ghazali, not with Aquinas's five ways. Two are correct."
+  },
+  {
+   "q": "Consider the following statements:\nStatement-I: Kant rejected the ontological argument because existence cannot be treated as a real predicate.\nStatement-II: Kant held that a hundred real coins contain more content than a hundred imagined coins.\nWhich one of the following is correct in respect of the above statements?",
+   "o": [
+    "Both Statement-I and Statement-II are individually true and Statement-II is the correct explanation of Statement-I",
+    "Both Statement-I and Statement-II are individually true but Statement-II is not the correct explanation of Statement-I",
+    "Statement-I is false but Statement-II is true",
+    "Statement-I is true but Statement-II is false"
+   ],
+   "a": 3,
+   "w": "Statement-I is true: Kant's objection is that existence is not a real predicate. Statement-II is false: Kant said the real coins contain no more content than the imagined ones."
+  },
+  {
+   "q": "Which one of the following is NOT a claim of Anselm's ontological argument?",
+   "o": [
+    "Existence is not a real predicate",
+    "God is that than which nothing greater can be thought",
+    "A being that exists in reality is greater than one that exists only in the mind",
+    "The greatest conceivable being must exist"
+   ],
+   "a": 0,
+   "w": "The other three are Anselm's claims. Existence is not a real predicate is Kant's objection, not Anselm's claim."
+  },
+  {
+   "q": "In which work did Anselm present the ontological argument?",
+   "o": [
+    "Summa Theologiae",
+    "Proslogion",
+    "Meditations",
+    "Critique of Pure Reason"
+   ],
+   "a": 1,
+   "w": "Anselm presented the argument in the Proslogion, written around 1077 to 1078."
+  },
+  {
+   "q": "Which philosopher argued that existence is not a real predicate?",
+   "o": [
+    "Descartes",
+    "Kant",
+    "Gaunilo",
+    "Hume"
+   ],
+   "a": 1,
+   "w": "Kant argued in the Critique of Pure Reason that existence does not add a real quality to a concept."
+  },
+  {
+   "q": "Which Indian thinker wrote the Nyayakusumanjali, with arguments for a creator?",
+   "o": [
+    "Shankara",
+    "Gautama",
+    "Udayana",
+    "Nagarjuna"
+   ],
+   "a": 2,
+   "w": "Udayana wrote the Nyayakusumanjali in the tenth century, arguing from effects to a maker."
+  },
+  {
+   "q": "Who gave the five ways to show that God exists in the Summa Theologiae?",
+   "o": [
+    "Anselm",
+    "Descartes",
+    "Aquinas",
+    "Hume"
+   ],
+   "a": 2,
+   "w": "Thomas Aquinas gave the five ways in the Summa Theologiae, written between about 1265 and 1274."
+  },
+  {
+   "q": "What did Gaunilo use as his example of a being that cannot be proved to exist?",
+   "o": [
+    "A most excellent island",
+    "A perfect triangle",
+    "A golden mountain",
+    "A rising sun"
+   ],
+   "a": 0,
+   "w": "Gaunilo used the most excellent of islands to show that the same method would prove an absurd result."
+  }
+ ],
+ "sources": [
+  "Anselm of Canterbury. Proslogion (c. 1077-1078).",
+  "Gaunilo. On Behalf of the Fool (Pro insipiente), 1080s.",
+  "Descartes, R. (1641). Meditations on First Philosophy, Meditation V.",
+  "Kant, I. (1781). Critique of Pure Reason.",
+  "Aquinas, T. Summa Theologiae (c. 1265-1274), Part I, question 2.",
+  "Hume, D. (1779). Dialogues Concerning Natural Religion.",
+  "Russell, B. (1927). Why I Am Not a Christian. Lecture; published 1957.",
+  "Udayana. Nyayakusumanjali (tenth century).",
+  "Hubble, E. (1929). A relation between distance and radial velocity among extra-galactic nebulae. Proceedings of the National Academy of Sciences.",
+  "Craig, W.L. and Sinclair, J.D. (2009). The Kalam cosmological argument. In The Blackwell Companion to Natural Theology."
+ ],
+ "verified": "2026-12-11"
+}

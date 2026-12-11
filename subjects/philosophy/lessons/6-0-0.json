@@ -1,0 +1,185 @@
+{
+ "id": "6-0-0",
+ "title": "Popper and Falsifiability",
+ "emoji": "🔬",
+ "cards": [
+  {
+   "tag": "Why this matters",
+   "h": "Is astrology a science? Is Freud?",
+   "b": "<p>Suppose a friend says their horoscope predicted a fight, and it came true. Is that good evidence that astrology works? Most people would say no, but few can say exactly why. Now suppose a scientist says a new theory predicts that a planet will appear in one place on a certain night. If the planet is not there, the theory is wrong. Why does the second claim feel different?</p><p>The question is old, but it matters today. Governments fund research, courts hear expert evidence, and people choose medicines based on claims about what science has shown. We need a way to separate science from claims that only sound scientific.</p><p>Karl Popper, an Austrian-born philosopher of science, gave one of the most influential answers in the twentieth century. His idea is simple: a theory is scientific when it can be tested and shown to be wrong.</p>"
+  },
+  {
+   "tag": "Core idea",
+   "h": "Popper's test: can the theory be refuted?",
+   "b": "<p>Popper called this the <b>demarcation problem</b>: how do we draw the line between science and non-science? His answer, first published in German in 1934 and in English as <i>The Logic of Scientific Discovery</i> in 1959, is <b>falsifiability</b>. A theory is scientific if some possible observation could show it to be false.</p><p>Take the claim \"All swans are white.\" One black swan refutes it. The claim forbids something, so it runs a real risk. A claim such as \"Some things happen for reasons we cannot see\" forbids nothing, so no observation could ever count against it.</p><p>The logic is simple. We cannot prove a general law true by checking more cases, but one clear counter-example can show it false.</p><svg class=\"d\" viewBox=\"0 0 320 200\" role=\"img\" aria-label=\"Popper cycle: bold theory, risky prediction, test that refutes or survives\"><defs><marker id=\"pa1\" markerWidth=\"8\" markerHeight=\"8\" refX=\"7\" refY=\"4\" orient=\"auto\"><path d=\"M0,0 L8,4 L0,8 z\" fill=\"#5d6474\"/></marker></defs><rect x=\"100\" y=\"6\" width=\"120\" height=\"34\" rx=\"6\" fill=\"#f1e4c6\" stroke=\"#a8792a\"/><text x=\"160\" y=\"28\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1d2433\">Bold theory</text><line x1=\"160\" y1=\"40\" x2=\"160\" y2=\"62\" stroke=\"#5d6474\" stroke-width=\"1.5\" marker-end=\"url(#pa1)\"/><rect x=\"100\" y=\"62\" width=\"120\" height=\"34\" rx=\"6\" fill=\"#dceaec\" stroke=\"#2f6f7a\"/><text x=\"160\" y=\"84\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1d2433\">Risky prediction</text><line x1=\"140\" y1=\"96\" x2=\"80\" y2=\"118\" stroke=\"#5d6474\" stroke-width=\"1.5\" marker-end=\"url(#pa1)\"/><line x1=\"180\" y1=\"96\" x2=\"240\" y2=\"118\" stroke=\"#5d6474\" stroke-width=\"1.5\" marker-end=\"url(#pa1)\"/><rect x=\"8\" y=\"118\" width=\"130\" height=\"58\" rx=\"6\" fill=\"#dceaec\" stroke=\"#2f6f7a\"/><text x=\"73\" y=\"142\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1d2433\">Test agrees</text><text x=\"73\" y=\"162\" font-size=\"11\" text-anchor=\"middle\" fill=\"#5d6474\">Survives for now</text><rect x=\"182\" y=\"118\" width=\"130\" height=\"58\" rx=\"6\" fill=\"#f4dcd5\" stroke=\"#a3362a\"/><text x=\"247\" y=\"142\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1d2433\">Test clashes</text><text x=\"247\" y=\"162\" font-size=\"11\" text-anchor=\"middle\" fill=\"#5d6474\">Refuted: change or drop</text></svg>"
+  },
+  {
+   "tag": "Key idea",
+   "h": "Popper's contrast: bold risks versus safe explanations",
+   "b": "<p>Around 1919, as a young man in Vienna, Popper was struck by a contrast. Einstein's general theory of relativity made a risky prediction. It said that starlight passing near the Sun would be bent by a certain amount. A clear test could show it false.</p><p>Popper said that the theories of Marx, Freud and Adler seemed to explain everything that happened. He recalled that Adler's theory could explain a man who saved a drowning child, and also a man who did not, and both looked like confirmations. A theory that fits every outcome, Popper argued, tells us nothing new. Its supporters find confirmations everywhere, and that is exactly the problem.</p><p>Popper did not say these theories were worthless or false. His claim was narrower: they did not meet the test of science as he defined it.</p>"
+  },
+  {
+   "tag": "Key idea",
+   "h": "Conjectures and refutations",
+   "b": "<p>Popper's picture of science is a cycle. Scientists make a bold conjecture, draw a clear prediction from it, and then try hard to refute it. If it survives, it is not proven. It has been <b>corroborated</b>, which means it has passed a severe test so far. If it fails, it must be changed or dropped.</p><p>This view reverses a common idea. Many people think science works by collecting facts and then building up to a general law. Popper argued that this step, which is called induction, has no sound logical basis. No amount of past observation proves that the next case will match. Science does not confirm its way to truth.</p><p>Popper collected many of his essays in <i>Conjectures and Refutations</i> (1963). What he admired in science was its willingness to be wrong. A good scientist looks for the cases that could break a theory, not the cases that fit it.</p>"
+  },
+  {
+   "tag": "Key idea",
+   "h": "The more a theory forbids, the better",
+   "b": "<p>Popper also held that a good theory says more, not less. A theory that rules out many possible outcomes is more informative, and so easier to refute. That is why a bold theory is valuable even if it may turn out false. A timid claim, such as \"it will rain somewhere, sometime\", is very hard to refute and almost empty.</p><p>Popper tried to make this precise with the ideas of <b>content</b> and <b>probability</b>. Content is what a claim tells us. Highly probable claims tend to say little, and bold claims say much. In his view the aim of science is to find theories with high content that survive severe tests, not to collect the safest possible statements.</p><p>A reader can apply this at once. When you meet a claim, ask what it rules out. If the answer is nothing, the claim is not yet science, however confident it sounds.</p>"
+  },
+  {
+   "tag": "Debate",
+   "h": "Debate: Duhem, Quine and Lakatos",
+   "b": "<p>A problem for Popper is that a test rarely checks a theory alone. Every experiment uses background assumptions about instruments, measurements and conditions. The French physicist and philosopher Pierre Duhem argued in 1906 that a failed prediction can be blamed on any of these assumptions. W.V.O. Quine made a similar point in 1951, arguing that single statements do not face experience alone.</p><p>So when a prediction fails, scientists can keep the theory and change an auxiliary assumption. Popper saw this as a loophole that must be closed by a rule against such rescues. Imre Lakatos, in the 1970s, took a middle path. He described <b>research programmes</b> with a hard core of central ideas, protected by a belt of auxiliary hypotheses. A programme is judged by whether it keeps predicting new facts, not by one failed test.</p><p>The debate is still open. Popper says we should be strict. Lakatos says we should judge whole programmes over time.</p>"
+  },
+  {
+   "tag": "Critique",
+   "h": "Critique: falsifiability is a rule, not the whole story",
+   "b": "<p>Popper's test is clear and useful, but it has limits. First, it is a rule about demarcation, not a full account of how scientists work. Most scientists spend their time on puzzles inside a settled framework. They do not try to refute their whole field every morning. Thomas Kuhn, whose work the next lesson covers, made this point sharply.</p><p>Second, some sound science is hard to test in one clean experiment. Historical sciences, such as the study of how a species evolved, depend on traces that cannot be repeated on demand. Judging them by a single refutable prediction may miss how they work.</p><p>Third, the rule can be applied rigidly in a way that does not match practice. A theory may be wrong in one part and still be useful. Many philosophers keep Popper's insight, that bold tests matter, while rejecting his strict rule.</p>"
+  },
+  {
+   "tag": "Indian angle",
+   "h": "Indian angle: Nyaya and the counter-example",
+   "b": "<p>Indian logic reached a similar idea long before Popper. The Nyaya school, whose logic is set out in the <i>Nyaya Sutras</i> attributed to Gautama, judged an inference by whether the reason goes with the conclusion in every case. This link is called <b>vyapti</b>, the invariable connection between the reason and what is inferred.</p><p>Nyaya thinkers named the faults that break this link. A reason that does not hold in every case is called <i>savyabhichara</i>, or erratic. The familiar example is: \"There is fire on the hill, because there is smoke.\" The inference works because smoke always goes with fire. One clear case of smoke without fire would break the rule, much as a counter-example does for Popper.</p><p>The difference matters too. Nyaya still hoped to establish vyapti through repeated observation and reasoning. Popper denied that induction can establish a general law at all.</p>"
+  },
+  {
+   "tag": "Go deeper",
+   "h": "Go deeper: the 1919 eclipse and a bold prediction",
+   "b": "<p>In 1915 Albert Einstein completed his general theory of relativity. One of its consequences was that gravity bends light. Light from a distant star that passes close to the Sun should appear slightly shifted. Newton's theory of gravity predicted a bending only about half as large. The two theories gave different answers, so the difference could be tested.</p><p>The test needed a total solar eclipse, when the sky near the Sun dims enough to see stars nearby. In May 1919 the British astronomer Arthur Eddington led teams to two places: Sobral in Brazil and the island of Príncipe, off the west coast of Africa. They photographed the star field during the eclipse and compared it with photographs taken at night.</p><p>The results, announced in November 1919, were broadly in line with Einstein's prediction. The episode was widely reported and made Einstein famous. For Popper it showed the value of a theory that risked failure. Einstein had said, in effect, that the stars would appear in shifted places, and this could be checked.</p><p>Later historians have debated how carefully the data were handled. Still, the case is a clear example of a risky prediction that could have failed.</p>"
+  },
+  {
+   "tag": "Recap",
+   "h": "Recap: the main points",
+   "b": "<ul><li>Popper's demarcation test: a theory is scientific if it can be refuted by some possible observation.</li><li>Bold theories that forbid a lot are valuable, even if they may be false.</li><li>No number of confirmations proves a general law. Surviving tests means corroboration.</li><li>Duhem and Quine: a test checks a theory together with background assumptions.</li><li>Lakatos: judge research programmes over time, not single failed tests.</li><li>Critics: falsifiability is a rule about demarcation, not a full account of science.</li></ul><p>Popper gave science a clear test. The test is hard to apply in a tidy way, but it still asks the right question: what would show this to be wrong?</p>"
+  },
+  {
+   "tag": "Exam lens",
+   "h": "How exam questions test it",
+   "b": "<p><b>Likely question 1.</b> \"Explain Karl Popper's criterion of demarcation. Is it an adequate account of science?\"<br>Answer outline: define falsifiability; give the swan example; contrast Einstein with Marx, Freud and Adler; then raise Duhem-Quine and the point that science is more than refutation.</p><p><b>Likely question 2.</b> \"Scientific theories develop through conjectures and refutations. Comment.\"<br>Answer outline: explain corroboration and the rejection of induction; use the 1919 eclipse as an example; add Lakatos on research programmes as a corrective.</p><p><b>Likely question 3.</b> \"Discuss the problem of induction in the philosophy of science.\"<br>Answer outline: state Popper's view that induction cannot prove a law; contrast the Nyaya view of vyapti; end with a balanced judgement on how science uses both bold tests and repeated observation.</p>",
+   "cls": "exam"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Consider the following statements:\n1. Popper held that a theory is scientific if some possible observation could show it to be false.\n2. Popper held that a large number of confirming observations proves a general law true.\nWhich of the statements given above is/are correct?",
+   "o": [
+    "2 only",
+    "1 only",
+    "1 and 2 only",
+    "Neither 1 nor 2"
+   ],
+   "a": 1,
+   "w": "1 is true: a theory counts as scientific if it can be refuted. 2 is false: Popper said no number of confirmations proves a general law."
+  },
+  {
+   "q": "Consider the following statements:\n1. Popper argued that the theories of Marx, Freud and Adler were not scientific, because no possible result seemed to count against them.\n2. Einstein's general theory of relativity was bold because it made a clear prediction about how starlight would bend near the Sun.\n3. According to Popper, a theory that survives severe tests is proven true.\nWhich of the statements given above is/are correct?",
+   "o": [
+    "1 and 2 only",
+    "2 and 3 only",
+    "1 and 3 only",
+    "1, 2 and 3"
+   ],
+   "a": 0,
+   "w": "1 is true: these theories fitted every outcome. 2 is true: Einstein's theory risked a clear test. 3 is false: a theory that survives tests is corroborated, not proven."
+  },
+  {
+   "q": "Consider the following pairs:\n1. Karl Popper: The Logic of Scientific Discovery (English edition, 1959)\n2. Arthur Eddington: tested Newton's theory of gravity with the 1919 eclipse\n3. Imre Lakatos: research programmes with a hard core and a protective belt\nHow many pairs are correctly matched?",
+   "o": [
+    "All three",
+    "Only two",
+    "None",
+    "Only one"
+   ],
+   "a": 1,
+   "w": "1 is correct: the English edition appeared in 1959. 2 is wrong: Eddington tested Einstein's theory, which predicted more bending than Newton's. 3 is correct. Two are correct."
+  },
+  {
+   "q": "Consider the following statements:\nStatement-I: Popper said a claim that forbids nothing cannot be refuted, so it is not scientific.\nStatement-II: Popper held that scientific theories can be proven true by enough confirming observations.\nWhich one of the following is correct in respect of the above statements?",
+   "o": [
+    "Both Statement-I and Statement-II are individually true and Statement-II is the correct explanation of Statement-I",
+    "Both Statement-I and Statement-II are individually true but Statement-II is not the correct explanation of Statement-I",
+    "Statement-I is true but Statement-II is false",
+    "Statement-I is false but Statement-II is true"
+   ],
+   "a": 2,
+   "w": "Statement-I is true: a claim that forbids nothing cannot be refuted. Statement-II is false: Popper denied that confirmations prove a general law."
+  },
+  {
+   "q": "Which one of the following is NOT a point that Popper made?",
+   "o": [
+    "Science advances through bold conjectures that are tested and refuted",
+    "A theory that survives severe tests is corroborated, not proven",
+    "Induction from enough cases can prove a universal law true",
+    "A theory that fits every outcome tells us very little"
+   ],
+   "a": 2,
+   "w": "The first, second and fourth are Popper's points. The third is not his: he held that induction cannot prove a universal law."
+  },
+  {
+   "q": "In which year did the English edition of Popper's The Logic of Scientific Discovery appear?",
+   "o": [
+    "1934",
+    "1959",
+    "1963",
+    "1919"
+   ],
+   "a": 1,
+   "w": "The English edition appeared in 1959. The German original was published in 1934."
+  },
+  {
+   "q": "Which natural event did Eddington use in 1919 to test Einstein's theory of gravity?",
+   "o": [
+    "A solar eclipse",
+    "A lunar eclipse",
+    "The return of a comet",
+    "A meteor shower"
+   ],
+   "a": 0,
+   "w": "Eddington photographed stars near the Sun during a solar eclipse in May 1919."
+  },
+  {
+   "q": "What did Popper say a bold scientific theory should do?",
+   "o": [
+    "Explain every possible outcome",
+    "Avoid all tests",
+    "Rely on many confirmations",
+    "Forbid some possible observations"
+   ],
+   "a": 3,
+   "w": "A bold theory rules out some outcomes. That risk is what makes it testable."
+  },
+  {
+   "q": "Which two places did Eddington's teams observe from in 1919?",
+   "o": [
+    "Greenland and Iceland",
+    "Chile and Peru",
+    "Sri Lanka and India",
+    "Sobral in Brazil and Principe off Africa"
+   ],
+   "a": 3,
+   "w": "The two teams observed from Sobral in Brazil and from the island of Principe, off the west coast of Africa."
+  },
+  {
+   "q": "What is the name Popper gave to the property a theory must have to count as scientific?",
+   "o": [
+    "Verifiability",
+    "Consensus",
+    "Falsifiability",
+    "Corroboration"
+   ],
+   "a": 2,
+   "w": "Popper called this property falsifiability: a theory must be open to being shown false."
+  }
+ ],
+ "sources": [
+  "Popper, K. (1959). The Logic of Scientific Discovery. Hutchinson. English edition of Logik der Forschung (1934).",
+  "Popper, K. (1963). Conjectures and Refutations. Routledge and Kegan Paul.",
+  "Duhem, P. (1906). La theorie physique. Paris.",
+  "Quine, W.V.O. (1951). Two dogmas of empiricism. Philosophical Review.",
+  "Lakatos, I. (1970). Falsification and the methodology of scientific research programmes. In Criticism and the Growth of Knowledge, ed. Lakatos and Musgrave.",
+  "Dyson, F.W., Eddington, A.S. and Davidson, C. (1920). A determination of the deflection of light by the Sun's gravitational field. Philosophical Transactions of the Royal Society A.",
+  "Gautama. Nyaya Sutras (traditional attribution; dating uncertain)."
+ ],
+ "verified": "2026-12-11"
+}

@@ -1,0 +1,185 @@
+{
+ "id": "6-0-1",
+ "title": "Kuhn and Paradigm Shifts",
+ "emoji": "🔄",
+ "cards": [
+  {
+   "tag": "Why this matters",
+   "h": "Does science move in small steps or in sudden jumps?",
+   "b": "<p>Many school textbooks show science as a steady climb. Each discovery adds one more brick, and the building grows taller. On this picture, old theories are simply improved, and the newest theory is the best one we have.</p><p>But history tells a messier story. Astronomers once used a system with Earth at the centre. Physicists once relied on a fluid called phlogiston to explain burning. These ideas were not just refined. They were dropped and replaced.</p><p>Thomas Kuhn, an American historian and philosopher of science, asked how such changes happen. His answer changed how many people think about science. It also began a long argument with Karl Popper, whose test was covered in the last lesson.</p>"
+  },
+  {
+   "tag": "Core idea",
+   "h": "Normal science and the paradigm",
+   "b": "<p>In <i>The Structure of Scientific Revolutions</i> (1962), Kuhn called the shared framework of a field a <b>paradigm</b>. A paradigm includes accepted examples of good work, common methods and a set of assumptions about what the world is like.</p><p>Most of the time scientists practise <b>normal science</b>. They work inside the paradigm and solve puzzles it defines. They do not usually ask whether the paradigm is true. Kuhn said that is how a field becomes productive.</p><p>Normal science, though, does not last forever. Puzzles that will not yield, and results the paradigm cannot explain, begin to build up. The diagram shows the cycle Kuhn described.</p><svg class=\"d\" viewBox=\"0 0 320 210\" role=\"img\" aria-label=\"Kuhn cycle: normal science, anomalies, crisis, revolution, new paradigm\"><defs><marker id=\"ka1\" markerWidth=\"8\" markerHeight=\"8\" refX=\"7\" refY=\"4\" orient=\"auto\"><path d=\"M0,0 L8,4 L0,8 z\" fill=\"#5d6474\"/></marker></defs><rect x=\"20\" y=\"8\" width=\"130\" height=\"36\" rx=\"6\" fill=\"#dceaec\" stroke=\"#2f6f7a\"/><text x=\"85\" y=\"30\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1d2433\">Normal science</text><rect x=\"170\" y=\"8\" width=\"130\" height=\"36\" rx=\"6\" fill=\"#f1e4c6\" stroke=\"#a8792a\"/><text x=\"235\" y=\"30\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1d2433\">Anomalies pile up</text><rect x=\"170\" y=\"90\" width=\"130\" height=\"36\" rx=\"6\" fill=\"#f4dcd5\" stroke=\"#a3362a\"/><text x=\"235\" y=\"112\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1d2433\">Crisis</text><rect x=\"20\" y=\"90\" width=\"130\" height=\"36\" rx=\"6\" fill=\"#f4dcd5\" stroke=\"#a3362a\"/><text x=\"85\" y=\"112\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1d2433\">Revolution</text><rect x=\"20\" y=\"164\" width=\"130\" height=\"36\" rx=\"6\" fill=\"#dceaec\" stroke=\"#2f6f7a\"/><text x=\"85\" y=\"186\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1d2433\">New paradigm</text><line x1=\"150\" y1=\"26\" x2=\"170\" y2=\"26\" stroke=\"#5d6474\" stroke-width=\"1.5\" marker-end=\"url(#ka1)\"/><line x1=\"235\" y1=\"44\" x2=\"235\" y2=\"90\" stroke=\"#5d6474\" stroke-width=\"1.5\" marker-end=\"url(#ka1)\"/><line x1=\"170\" y1=\"108\" x2=\"150\" y2=\"108\" stroke=\"#5d6474\" stroke-width=\"1.5\" marker-end=\"url(#ka1)\"/><line x1=\"85\" y1=\"126\" x2=\"85\" y2=\"164\" stroke=\"#5d6474\" stroke-width=\"1.5\" marker-end=\"url(#ka1)\"/><line x1=\"20\" y1=\"182\" x2=\"8\" y2=\"182\" stroke=\"none\"/><text x=\"160\" y=\"204\" font-size=\"11\" text-anchor=\"middle\" fill=\"#5d6474\">The new paradigm becomes the next normal science</text></svg>"
+  },
+  {
+   "tag": "Key idea",
+   "h": "Anomalies and crisis",
+   "b": "<p>An <b>anomaly</b> is a result that the paradigm cannot easily explain. At first scientists treat anomalies as their own failure, or as errors to be fixed later. Kuhn argued that they usually keep the paradigm and find a way to absorb the problem.</p><p>When anomalies multiply and the fixes start to look forced, the field enters a <b>crisis</b>. Scientists begin to doubt the framework and try new ideas. Kuhn's example is the move from the Ptolemaic system, with Earth at the centre, to the system of Copernicus, with the Sun at the centre. Astronomers had long added circles within circles to make the old system fit the planets. The growing strain of these fixes was part of what made change possible.</p><p>Kuhn did not say that one anomaly ends a paradigm. He said that scientists keep a framework as long as it still does useful work.</p>"
+  },
+  {
+   "tag": "Key idea",
+   "h": "Revolution as a switch in how we see",
+   "b": "<p>A <b>scientific revolution</b> is the change from one paradigm to another. Kuhn argued that it is not simply the addition of new facts. It is closer to a change in how the facts are seen. He compared it to a gestalt switch, the moment when an ambiguous drawing suddenly looks like a different picture, and the first picture can no longer be seen at once.</p><p>On this view, after a revolution the same observations are described in new terms. Scientists who accept the new paradigm are not just adding to the old one. They are working in a new way.</p><p>Kuhn's picture helps explain why a new theory often wins supporters slowly. Older scientists may keep the old framework, and younger ones may take up the new one. Acceptance is shaped by training, reputation and results, not only by a single decisive test.</p>"
+  },
+  {
+   "tag": "Key idea",
+   "h": "Incommensurability: hard to compare",
+   "b": "<p>Kuhn went further and suggested that old and new paradigms can be hard to compare directly. They may use concepts in different ways. The word \"mass\" in Newton's physics and in Einstein's physics does not always mean exactly the same thing. If the terms change, the two paradigms may not share a neutral standard for judging which one is better.</p><p>Kuhn called this <b>incommensurability</b>. It does not mean that the two cannot be compared at all. It means that the comparison cannot be made by a simple tally of agreed facts. Some of the standards that scientists use, such as accuracy, simplicity and fruitfulness, are also part of the debate.</p><p>Many readers find this the most controversial part of Kuhn's work, and the one most often misread. Kuhn himself later tried to clarify his claims.</p>"
+  },
+  {
+   "tag": "Debate",
+   "h": "Debate: Kuhn against Popper",
+   "b": "<p>Popper asked scientists to try to refute their theories. Kuhn observed that most scientists do not work that way. Within normal science, a failed experiment is usually blamed on the experimenter, the apparatus or the data before the theory is questioned. Kuhn saw this as a feature of healthy science, not a flaw.</p><p>Imre Lakatos tried a middle path. His research programmes, covered in the last lesson, allow scientists to protect a core of ideas for a long time. Paul Feyerabend, in <i>Against Method</i> (1975), went further. He argued that no single scientific method fits the history of successful science, and that the phrase \"anything goes\" captured the lesson.</p><p>The debate between these thinkers is about how science should work and how it does work. Kuhn's account is descriptive, based on history. Popper's account is normative, based on what science should do.</p>"
+  },
+  {
+   "tag": "Critique",
+   "h": "Critique: a slippery word and a social worry",
+   "b": "<p>A common complaint is that Kuhn used the word <i>paradigm</i> in too many ways. One critic, Margaret Masterman, counted more than twenty different senses in the book. A term that can mean a textbook example, a worldview or a method is hard to test, and it can be stretched to fit any case.</p><p>A second worry is that Kuhn's account seems to turn science into a matter of group agreement. If scientists cannot compare paradigms neutrally, critics ask, why should we think the new one is closer to the truth? Some readers took Kuhn to mean that all theories are equally valid. Kuhn rejected that reading and said he was not a relativist.</p><p>Even so, his book changed how historians read science. It asked us to look at how scientists actually work, not only at how their results are presented in textbooks.</p>"
+  },
+  {
+   "tag": "Indian angle",
+   "h": "Indian angle: when the language of logic changed",
+   "b": "<p>Indian logic offers a rough parallel to Kuhn's idea that a field can change its technical language. The classical Nyaya school, set out in the <i>Nyaya Sutras</i>, was refined by commentators over many centuries. From about the thirteenth century, the thinkers of Navya-Nyaya, the \"new logic\", built a much more precise technical language. They defined terms with great care, and their language shaped how later scholars argued.</p><p>This is a loose comparison, not a claim that Indian logicians thought like Kuhn. Kuhn was describing science in Europe and America, and the Navya-Nyaya thinkers were working within a religious and philosophical setting. The shared point is that a new vocabulary can change what counts as a good argument.</p><p>Readers interested in the Indian side can return to this idea when the Nyaya lesson in Part VIII appears.</p>"
+  },
+  {
+   "tag": "Go deeper",
+   "h": "Go deeper: Ptolemy, Copernicus and the cost of fixes",
+   "b": "<p>The Ptolemaic system was set out in the second century CE, in a work known as the <i>Almagest</i>. It placed Earth at the centre. The planets moved on small circles called epicycles, which were themselves centred on larger circles. The system used these devices to predict where the planets would appear in the sky, and it worked well enough for many centuries.</p><p>In 1543 Nicolaus Copernicus published <i>On the Revolutions of the Heavenly Spheres</i>. He placed the Sun near the centre. This did not make predictions much better at first. Copernicus still used circles and needed epicycles of his own. The new system was simpler in some ways, but it was not a clear win on accuracy when it appeared.</p><p>Kuhn used this case to show that a change of paradigm is not only about data. The meaning of motion, the place of Earth and the aims of astronomy were all in question. Scientists chose the new system for a mix of reasons, and the choice took time. Later, Kepler's elliptical orbits and Newton's physics gave the Copernican view its strongest support.</p>"
+  },
+  {
+   "tag": "Recap",
+   "h": "Recap: the main points",
+   "b": "<ul><li>A paradigm is a field's shared examples, methods and assumptions.</li><li>Normal science solves puzzles inside a paradigm.</li><li>Anomalies pile up. A crisis can lead to a revolution.</li><li>A revolution changes how the facts are seen, like a gestalt switch.</li><li>Old and new paradigms may lack a neutral standard for comparison.</li><li>Kuhn and Popper disagree about how science works and should work.</li></ul><p>Kuhn asks us to look at science as a human practice with a history. The lesson is not that science is arbitrary. It is that change is slower, more social and more interesting than a simple ladder of facts.</p>"
+  },
+  {
+   "tag": "Exam lens",
+   "h": "How exam questions test it",
+   "b": "<p><b>Likely question 1.</b> \"Explain Kuhn's concept of paradigm shift. How does it differ from Popper's falsificationism?\"<br>Answer outline: define paradigm and normal science; describe anomalies and crisis; contrast Kuhn's descriptive account with Popper's rule; end with the point that the two accounts answer different questions.</p><p><b>Likely question 2.</b> \"Is scientific progress cumulative? Discuss with reference to Kuhn.\"<br>Answer outline: present the cumulative view; set out Kuhn's claim of incommensurability; use the Ptolemy and Copernicus case; give a balanced verdict.</p><p><b>Likely question 3.</b> \"Scientific theories are chosen by social factors as much as by evidence. Comment.\"<br>Answer outline: explain Kuhn's view that training and reputation matter; raise the relativism worry; answer that evidence still constrains which paradigm wins.</p>",
+   "cls": "exam"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Consider the following statements:\n1. Kuhn said that most of the time scientists work inside a paradigm and solve the puzzles it defines.\n2. Kuhn argued that scientists give up a paradigm as soon as a single anomaly appears.\nWhich of the statements given above is/are correct?",
+   "o": [
+    "2 only",
+    "1 only",
+    "1 and 2 only",
+    "Neither 1 nor 2"
+   ],
+   "a": 1,
+   "w": "1 is true: this is normal science. 2 is false: Kuhn said one anomaly does not end a paradigm."
+  },
+  {
+   "q": "Consider the following statements:\n1. Kuhn's The Structure of Scientific Revolutions was published in 1962.\n2. Kuhn compared a paradigm shift to a gestalt switch.\n3. Kuhn held that old and new paradigms can always be compared by one neutral standard.\nWhich of the statements given above is/are correct?",
+   "o": [
+    "1 and 2 only",
+    "2 and 3 only",
+    "1 and 3 only",
+    "1, 2 and 3"
+   ],
+   "a": 0,
+   "w": "1 is true: the book appeared in 1962. 2 is true: the switch in how a picture is seen. 3 is false: Kuhn said old and new paradigms may lack a neutral standard."
+  },
+  {
+   "q": "Consider the following pairs:\n1. Thomas Kuhn: the paradigm shift, in The Structure of Scientific Revolutions (1962)\n2. Imre Lakatos: research programmes with a hard core and protective belt\n3. Karl Popper: The Structure of Scientific Revolutions (1962)\nHow many pairs are correctly matched?",
+   "o": [
+    "Only one",
+    "All three",
+    "Only two",
+    "None"
+   ],
+   "a": 2,
+   "w": "Pairs 1 and 2 are correct. Pair 3 is wrong: that book is Kuhn's, not Popper's. Two are correct."
+  },
+  {
+   "q": "Consider the following statements:\nStatement-I: Anomalies that build up can lead to a crisis in which a paradigm is replaced.\nStatement-II: Kuhn said a paradigm gives scientists shared examples and methods, which keeps normal science going.\nWhich one of the following is correct in respect of the above statements?",
+   "o": [
+    "Both Statement-I and Statement-II are individually true and Statement-II is the correct explanation of Statement-I",
+    "Both Statement-I and Statement-II are individually true but Statement-II is not the correct explanation of Statement-I",
+    "Statement-I is true but Statement-II is false",
+    "Statement-I is false but Statement-II is true"
+   ],
+   "a": 1,
+   "w": "Both are true. Statement-II explains why normal science runs, not why a paradigm is replaced, so it is not the explanation of Statement-I."
+  },
+  {
+   "q": "Which one of the following is NOT a feature of Kuhn's account of science?",
+   "o": [
+    "Normal science solves puzzles within an accepted paradigm",
+    "Anomalies can build up into a crisis",
+    "Scientists drop a theory after one failed test",
+    "Old and new paradigms may lack a neutral common standard"
+   ],
+   "a": 2,
+   "w": "The first, second and fourth are Kuhn's points. The third is not: he said scientists keep a paradigm after one anomaly."
+  },
+  {
+   "q": "What does Kuhn call the shared examples, methods and assumptions of a scientific field?",
+   "o": [
+    "Falsification",
+    "Paradigm",
+    "Induction",
+    "Corroboration"
+   ],
+   "a": 1,
+   "w": "Kuhn called this shared framework a paradigm."
+  },
+  {
+   "q": "In which book did Kuhn set out his account of scientific revolutions?",
+   "o": [
+    "The Logic of Scientific Discovery",
+    "Conjectures and Refutations",
+    "Against Method",
+    "The Structure of Scientific Revolutions"
+   ],
+   "a": 3,
+   "w": "Kuhn's book, published in 1962, is The Structure of Scientific Revolutions."
+  },
+  {
+   "q": "Which earlier system did Copernicus challenge by placing the Sun near the centre?",
+   "o": [
+    "Ptolemaic",
+    "Newtonian",
+    "Cartesian",
+    "Einsteinian"
+   ],
+   "a": 0,
+   "w": "The Ptolemaic system placed Earth at the centre of the heavens."
+  },
+  {
+   "q": "Which phrase did Paul Feyerabend use in Against Method (1975) to capture his view of method?",
+   "o": [
+    "Trust the data",
+    "Test every claim",
+    "Anything goes",
+    "Nothing is certain"
+   ],
+   "a": 2,
+   "w": "Feyerabend argued that no single scientific method fits the history of successful science, and used the phrase \"anything goes\"."
+  },
+  {
+   "q": "What is a shift from one paradigm to another called in Kuhn's account?",
+   "o": [
+    "A scientific revolution",
+    "A falsification",
+    "An induction",
+    "A verification"
+   ],
+   "a": 0,
+   "w": "Kuhn called the change from one paradigm to another a scientific revolution."
+  }
+ ],
+ "sources": [
+  "Kuhn, T.S. (1962). The Structure of Scientific Revolutions. University of Chicago Press.",
+  "Kuhn, T.S. (1970). Postscript to The Structure of Scientific Revolutions (2nd ed.). University of Chicago Press.",
+  "Masterman, M. (1970). The nature of a paradigm. In Criticism and the Growth of Knowledge, ed. Lakatos and Musgrave.",
+  "Feyerabend, P. (1975). Against Method. New Left Books.",
+  "Lakatos, I. (1970). Falsification and the methodology of scientific research programmes. In Criticism and the Growth of Knowledge.",
+  "Copernicus, N. (1543). De revolutionibus orbium coelestium. Nuremberg.",
+  "Ptolemy. Almagest (second century CE)."
+ ],
+ "verified": "2026-12-11"
+}
