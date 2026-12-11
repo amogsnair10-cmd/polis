@@ -21,7 +21,7 @@
   {
    "tag": "Key idea",
    "h": "Variation and genetics: quick facts",
-   "b": "<ul><li><b>Hardy-Weinberg (1908):</b> p squared + 2pq + q squared = 1; no change in gene frequency without evolutionary forces.</li><li><b>Chromosomal:</b> Down syndrome (trisomy 21), Klinefelter (47, XXY), Turner (45, X).</li><li><b>Blood groups:</b> ABO by Karl Landsteiner (1901); Rh in 1940.</li><li><b>Race:</b> Blumenbach's five varieties (1775); Guha's six Indian types (1935); the 1950 UNESCO statement said race is not a basis for ranking peoples.</li></ul><p>For an essay on race, state the biological view (clines, overlapping traits) and the social view (race as a social construct).</p>"
+   "b": "<ul><li><b>Hardy-Weinberg (1908):</b> p squared + 2pq + q squared = 1; no change in gene frequency without evolutionary forces.</li><li><b>Chromosomal:</b> Down syndrome (trisomy 21), Klinefelter (47, XXY), Turner (45, X).</li><li><b>Blood groups:</b> ABO by Karl Landsteiner (1901); Rh in 1940.</li><li><b>Race:</b> Blumenbach's four varieties (1775), later five (1795); Guha's six Indian types (1935); the 1950 UNESCO statement said race is not a basis for ranking peoples.</li></ul><p>For an essay on race, state the biological view (clines, overlapping traits) and the social view (race as a social construct).</p>"
   },
   {
    "tag": "Key idea",
@@ -113,13 +113,13 @@
   {
    "q": "Which one of the following is NOT a dating method named in the lesson?",
    "o": [
-    "Componential analysis",
+    "Ethnographic analogy",
     "Radiocarbon",
     "Dendrochronology",
     "Thermoluminescence"
    ],
    "a": 0,
-   "w": "The other three are dating methods."
+   "w": "Ethnographic analogy is a way of interpreting the past, not a dating method; the other three are dating methods."
   },
   {
    "q": "Who proposed the Three-Age system in 1836?",
@@ -170,8 +170,8 @@
    "o": [
     "Descent links a person to a parent",
     "Filiation links a person to a parent",
-    "Both are the same",
-    "Filiation is always matrilineal"
+    "Filiation builds corporate descent groups",
+    "Descent applies only to patrilineal societies"
    ],
    "a": 1,
    "w": "Fortes: filiation is the parent-child link; descent builds groups."

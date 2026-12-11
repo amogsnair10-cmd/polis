@@ -111,15 +111,15 @@
    "w": "Both true; the giving up explains the alliance."
   },
   {
-   "q": "Which one of the following is NOT a preferred marriage rule?",
+   "q": "Which one of the following is NOT a preferred marriage rule in the lesson?",
    "o": [
-    "Incest",
     "Cross-cousin marriage",
     "Levirate",
-    "Sororate"
+    "Sororate",
+    "Marriage with a parallel cousin in the Dravidian system"
    ],
-   "a": 0,
-   "w": "Incest is barred; the others are preferred marriages."
+   "a": 3,
+   "w": "Parallel cousins are treated like siblings there; the other three are preferred marriages."
   },
   {
    "q": "Who wrote Totem and Taboo in 1913?",

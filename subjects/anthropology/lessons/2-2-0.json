@@ -114,12 +114,12 @@
    "q": "Which one of the following is NOT a proximate determinant listed by Bongaarts?",
    "o": [
     "Proportion married",
-    "Per capita income",
+    "Level of female education",
     "Contraception",
     "Postpartum infecundability"
    ],
    "a": 1,
-   "w": "Income is a distal factor."
+   "w": "Education is a distal factor that works through the proximate determinants."
   },
   {
    "q": "What TFR did NFHS-5 (2019-21) report for India?",
@@ -135,10 +135,10 @@
   {
    "q": "Which religious group in North America averaged about 9 to 10 children, per Eaton and Mayer (1953)?",
    "o": [
-    "Amish",
-    "Quakers",
+    "Old Order Amish",
+    "Mennonites",
     "Hutterites",
-    "Mennonites"
+    "Doukhobors"
    ],
    "a": 2,
    "w": "Hutterites."
@@ -159,8 +159,8 @@
    "o": [
     "943",
     "933",
-    "1,010",
-    "985"
+    "951",
+    "927"
    ],
    "a": 0,
    "w": "943 females per 1,000 males."
@@ -170,8 +170,8 @@
    "o": [
     "Higher infant mortality",
     "Delayed ovulation",
-    "Earlier marriage",
-    "Rise in twin births"
+    "Earlier menarche",
+    "Earlier marriage"
    ],
    "a": 1,
    "w": "Frequent suckling delays ovulation."

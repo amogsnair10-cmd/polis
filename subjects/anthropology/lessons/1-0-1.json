@@ -106,7 +106,7 @@
    "w": "1 and 2 are correct. 3 is wrong: Mendel published pea experiments in 1865-66; the Origin is Darwin's."
   },
   {
-   "q": "Consider the following statements:\nStatement-I: Darwin's theory had a gap in explaining heredity.\nStatement-II: Mendel's work on discrete units of heredity was ignored until around 1900.\nWhich one of the following is correct in respect of the above statements?",
+   "q": "Consider the following statements:\nStatement-I: Darwin's theory had a gap in explaining heredity.\nStatement-II: Darwin's Origin of Species was published in 1859.\nWhich one of the following is correct in respect of the above statements?",
    "o": [
     "Both Statement-I and Statement-II are individually true and Statement-II is the correct explanation of Statement-I",
     "Statement-I is true but Statement-II is false",
@@ -114,7 +114,7 @@
     "Statement-I is false but Statement-II is true"
    ],
    "a": 2,
-   "w": "Both are individually true. II is not the explanation of I: Darwin lacked a heredity theory in 1859, and Mendel's work was ignored until about 1900."
+   "w": "Both are individually true. II is not the explanation of I: the Origin's date does not explain the heredity gap; Darwin lacked a theory of inheritance."
   },
   {
    "q": "Which one of the following is NOT a postulate of natural selection as listed?",
@@ -155,7 +155,7 @@
     "Pale forms",
     "Spotted forms",
     "Dark forms",
-    "Winged forms only"
+    "Larger-bodied forms"
    ],
    "a": 2,
    "w": "Dark moths were less visible to birds on dark trunks."

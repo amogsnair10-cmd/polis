@@ -125,12 +125,12 @@
    "q": "If q squared is 0.0001, what is the carrier frequency (2pq), roughly?",
    "o": [
     "About 2 per cent",
-    "About 0.01 per cent",
-    "About 10 per cent",
-    "About 25 per cent"
+    "About 1 per cent",
+    "About 0.02 per cent",
+    "About 4 per cent"
    ],
    "a": 0,
-   "w": "2 x 0.99 x 0.01 = 0.0198."
+   "w": "2pq = 2 x 0.99 x 0.01 = 0.0198, about 2 per cent. (1 per cent is q, not the carrier rate.)"
   },
   {
    "q": "Who proposed the neutral theory in 1968?",

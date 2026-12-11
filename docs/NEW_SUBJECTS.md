@@ -1,0 +1,30 @@
+# New subjects queue (resume here after any session reset)
+
+Owner picked: Polity, Economy, Sociology, Psychology, Philosophy, Economics for Curious People,
+Mythology and Comparative Religion, Geology, Brain and Mind. Work across sessions, using HAIKU writers.
+
+## How to resume (any new session)
+1. Run `node scripts/progress.js`. It prints, per subject, lessons written / planned. Continue the first unfinished one.
+2. For a subject with no `syllabus.json`: design it (parts, units, 3-6 lessons per unit), add to `subjects.json`, theme in
+   themes.js, SUBJPOSE (app.js), ACC + a SCENE (livehero.js), icon (icons.js). Anthropology (commit 8b37f6a) is the template.
+3. Writers: Haiku agents, 12-16 lessons each, brief = `docs/WRITER_BRIEF.md` + `docs/UPSC_QUIZ_BRIEF.md` (UPSC subjects)
+   or the plain 5+5 quiz mix (fun subjects). Include a "Go deeper" card (docs/DEEPEN_BRIEF.md). Job lists go in a scratchpad file.
+4. After writers: `node scripts/build.js` (must print ok), `node scripts/lint.js subjects/<id>`, then a fact-check pass
+   (checkers MUST web-search doubtful claims; Haiku/Sonnet from memory is not enough).
+5. Update the table below, commit, push (owner approves the push).
+
+## Queue (order = build order)
+| # | id | name | kind | syllabus | lessons written |
+|---|----|------|------|----------|-----------------|
+| 1 | sociology | Sociology | UPSC optional | todo | 0 |
+| 2 | polity | Indian Polity | UPSC GS-II | todo | 0 |
+| 3 | economy | Indian Economy | UPSC GS-III | todo | 0 |
+| 4 | psychology | Psychology | fun | todo | 0 |
+| 5 | philosophy | Philosophy | fun | todo | 0 |
+| 6 | econfun | Economics for Curious People | fun | todo | 0 |
+| 7 | mythology | Mythology and Comparative Religion | fun | todo | 0 |
+| 8 | geology | Geology and Earth Science | fun | todo | 0 |
+| 9 | brain | The Human Brain and Mind | fun | todo | 0 |
+
+## Done
+- anthropology (94 lessons, pushed 8b37f6a). Fact-check audit of it was in progress (6 checkers; batch 0 done from memory only).

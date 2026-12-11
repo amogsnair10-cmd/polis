@@ -21,7 +21,7 @@
   {
    "tag": "World",
    "h": "Mesolithic in the world",
-   "b": "<p>In the Near East, the <b>Natufian</b> culture (about 12,500 to 9,500 BCE) had permanent villages and harvested wild cereals with sickles, a preparation for farming. In northern Europe, the Maglemosian, Azilian and Ertebolle cultures used microliths, nets and boats. John Grahame Clark's excavation at Star Carr in Yorkshire (1949-51, published in 1954) revealed a camp with antler headdresses and a wooden platform.</p><p>Danish shell middens (kitchen middens) show that people exploited coasts for centuries.</p>"
+   "b": "<p>In the Near East, the <b>Natufian</b> culture (about 12,500 to 9,500 BCE) had permanent villages and harvested wild cereals with sickles, a preparation for farming. In Europe, the Maglemosian, Azilian (France and Spain) and Ertebolle cultures used microliths, nets and boats. John Grahame Clark's excavation at Star Carr in Yorkshire (1949-51, published in 1954) revealed a camp with antler headdresses and a wooden platform.</p><p>Danish shell middens (kitchen middens) show that people exploited coasts for centuries.</p>"
   },
   {
    "tag": "Indian sites",
@@ -144,7 +144,7 @@
     "Late Pleistocene only",
     "Early Holocene",
     "Late Holocene",
-    "Pliocene"
+    "Middle Pleistocene"
    ],
    "a": 1,
    "w": "Early Holocene."
@@ -163,12 +163,12 @@
   {
    "q": "Which Indian rock-shelter site has mainly Mesolithic paintings?",
    "o": [
-    "Hunsgi",
-    "Nevasa",
     "Bhimbetka",
-    "Attirampakkam"
+    "Edakkal",
+    "Hunsgi",
+    "Burzahom"
    ],
-   "a": 2,
+   "a": 0,
    "w": "Bhimbetka (partly)."
   }
  ],

@@ -41,7 +41,7 @@
   {
    "tag": "Indian angle",
    "h": "Indian studies",
-   "b": "<p>Morris Carstairs, a psychiatrist, wrote The Twice-Born (1957) on Rajput high-caste men in Rajasthan, describing child-rearing and its link to religious life. Sudhir Kakar's The Inner World (1978) described Indian childhood and personality with psychoanalytic ideas. Studies by S.C. Dube and others looked at socialisation in villages.</p><p>Indian examples used in answers include the training of children in tribal dormitories such as the Gond ghotul and the Muria youth house, where adolescents learn adult roles.</p>"
+   "b": "<p>Morris Carstairs, a psychiatrist, wrote The Twice-Born (1957) on Rajput high-caste men in Rajasthan, describing child-rearing and its link to religious life. Sudhir Kakar's The Inner World (1978) described Indian childhood and personality with psychoanalytic ideas. Studies by S.C. Dube and others looked at socialisation in villages.</p><p>Indian examples used in answers include the training of children in tribal dormitories such as the ghotul, the youth house of the Muria Gonds of Bastar, where adolescents learn adult roles.</p>"
   },
   {
    "tag": "Go deeper",
@@ -106,7 +106,7 @@
    "w": "It dates to 1946."
   },
   {
-   "q": "Consider the following pairs:\n1. Arapesh: gentle\n2. Mundugumor: aggressive\n3. Tchambuli: Plains Indian people\nHow many pairs are correctly matched?",
+   "q": "Consider the following pairs:\n1. Arapesh: gentle\n2. Mundugumor: aggressive\n3. Tchambuli: gentle and non-aggressive for both sexes\nHow many pairs are correctly matched?",
    "o": [
     "Only one",
     "Only two",
@@ -114,7 +114,7 @@
     "None"
    ],
    "a": 1,
-   "w": "1 and 2 are correct. 3 is wrong: Tchambuli were described by Mead as having reversed gender roles."
+   "w": "1 and 2 are correct. 3 is wrong: Mead described the Tchambuli as having reversed gender roles by Western standards."
   },
   {
    "q": "Consider the following statements:\nStatement-I: Malinowski argued that the Oedipus complex takes a different form among the Trobrianders.\nStatement-II: The Trobrianders are matrilineal and the authority figure is the mother's brother.\nWhich one of the following is correct in respect of the above statements?",
@@ -158,15 +158,15 @@
     "Gumsa"
    ],
    "a": 2,
-   "w": "The Gond ghotul is named."
+   "w": "The Muria ghotul is named."
   },
   {
-   "q": "Which American school of thought did culture and personality grow under?",
+   "q": "Which two influences shaped the culture and personality school in America?",
    "o": [
-    "Marxist theory",
-    "Boas and Freud's influence",
-    "Linguistic analysis",
-    "Cargo cults"
+    "Marx and Engels",
+    "Boas and Freud",
+    "Radcliffe-Brown and Durkheim",
+    "Elliot Smith and Perry"
    ],
    "a": 1,
    "w": "The school grew under Boas, with Freud's influence."

@@ -6,7 +6,7 @@
   {
    "tag": "Why this matters",
    "h": "The longest chapter of human history",
-   "b": "<p>The Palaeolithic or Old Stone Age covers over 99 per cent of human history. It runs from the first stone tools about 2.6 million years ago to the end of the Pleistocene about 11,700 years ago.</p><p>UPSC asks for the three phases with tool types, the Indian industries and sites, and the main debates. Learn the sequence with one or two sites per phase.</p>"
+   "b": "<p>The Palaeolithic or Old Stone Age covers over 99 per cent of human history. It runs from the first stone tools about 3.3 to 2.6 million years ago to the end of the Pleistocene about 11,700 years ago.</p><p>UPSC asks for the three phases with tool types, the Indian industries and sites, and the main debates. Learn the sequence with one or two sites per phase.</p>"
   },
   {
    "tag": "Core idea",
@@ -16,7 +16,7 @@
   {
    "tag": "Key idea",
    "h": "Lower Palaeolithic in the world",
-   "b": "<p>The oldest stone tools known are from Gona in Ethiopia, about 2.6 million years ago (the Oldowan). The name comes from Olduvai Gorge, studied by Louis and Mary Leakey; Mary Leakey's Olduvai Gorge volume (1971) set out the industry.</p><p>The Acheulian, named after Saint-Acheul in France, appears about 1.7 million years ago in Africa. Its signature is the bifacial handaxe. Hallam Movius (1948) proposed a line separating the handaxe zone in the west from chopper-chopping tools in the east, the <b>Movius line</b>. Later finds, including in China and India, have weakened the claim.</p>"
+   "b": "<p>The oldest known Oldowan tools are from Gona in Ethiopia, about 2.6 million years ago (older, pre-Oldowan tools of about 3.3 million years are reported from Lomekwi in Kenya). The name comes from Olduvai Gorge, studied by Louis and Mary Leakey; Mary Leakey's Olduvai Gorge volume (1971) set out the industry.</p><p>The Acheulian, named after Saint-Acheul in France, appears about 1.7 million years ago in Africa. Its signature is the bifacial handaxe. Hallam Movius (1948) proposed a line separating the handaxe zone in the west from chopper-chopping tools in the east, the <b>Movius line</b>. Later finds, including in China and India, have weakened the claim.</p>"
   },
   {
    "tag": "Indian Lower",
@@ -139,7 +139,7 @@
    "w": "Movius."
   },
   {
-   "q": "Which industry is the earliest stone tool tradition, about 2.6 million years ago?",
+   "q": "Which industry is the earliest widely recognised stone tool tradition, from about 2.6 million years ago?",
    "o": [
     "Acheulian",
     "Mousterian",
@@ -163,12 +163,12 @@
   {
    "q": "What is the main raw material of Palaeolithic tools found at Nevasa?",
    "o": [
-    "Copper",
-    "Bone and antler only",
+    "Obsidian from volcanic glass flows",
     "Fine-grained stone such as chert and jasper",
-    "Iron"
+    "Flint from chalk beds",
+    "Imported copper ore"
    ],
-   "a": 2,
+   "a": 1,
    "w": "Chert and jasper."
   }
  ],

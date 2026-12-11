@@ -124,9 +124,9 @@
   {
    "q": "Who assisted Edward Henry in developing the classification system?",
    "o": [
-    "Birbal Sahni and B.S. Guha",
-    "S.C. Roy and Elwin",
-    "Herschel and Faulds",
+    "Francis Galton and Alphonse Bertillon",
+    "Harold Cummins and Charles Midlo",
+    "William Herschel and Henry Faulds",
     "Azizul Haque and Hem Chandra Bose"
    ],
    "a": 3,
@@ -169,9 +169,9 @@
    "q": "Which dermatoglyphic sign is linked to Down syndrome?",
    "o": [
     "Increased atd angle",
-    "Decreased TFRC to zero",
-    "Only arches",
-    "Missing triradii"
+    "Reduced atd angle",
+    "Absence of all finger patterns",
+    "Excess of radial loops on every finger"
    ],
    "a": 0,
    "w": "Down syndrome shows an increased atd angle and a simian crease."

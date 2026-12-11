@@ -1,5 +1,9 @@
 # Light Bulb: status and next steps (as of 2026-11-12)
 
+## NEXT UP (read first)
+- **New subjects queue: `docs/NEW_SUBJECTS.md`** (Sociology, Polity, Economy, Psychology, Philosophy, Economics for Curious People, Mythology, Geology, Brain and Mind). Run `node scripts/progress.js` to see where it stands; use Haiku writers; resume the first unfinished subject.
+- Anthropology (12th subject) is live; its fact-check audit is described in the NEW_SUBJECTS.md Done list.
+
 ## PINNED DECISIONS (owner, 16 Nov)
 - **Quiz mix: of every 10 questions, exactly 5 are UPSC-style** (Consider-the-following statements, how-many-correct, match-the-pairs, Statement-I/II, NOT/odd-one-out; with deliberate hedge words may/can/only/all) **and 5 are plain direct questions.** Brief: `docs/UPSC_QUIZ_BRIEF.md`. Every question must be answerable from that lesson's own cards (audit running: docs/QUIZ_AUDIT_*.md).
 - **Generation must cost no Claude tokens where possible:** use a script in GitHub Actions calling the free Gemini key (secret `GEMINI_API_KEY`) with a verify pass, or deterministic fact-bank generators (`docs/ADAPTIVE_QUESTIONS_PLAN.md`). Use Haiku only for small checks. No older Claude models are offered here; Haiku is the cheapest tier.

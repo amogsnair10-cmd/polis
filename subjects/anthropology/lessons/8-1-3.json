@@ -106,15 +106,15 @@
    "w": "Both are true; the second explains the first."
   },
   {
-   "q": "Which one of the following is NOT a source of DNA named for profiling?",
+   "q": "Which one of the following is NOT a type of DNA marker named in the lesson?",
    "o": [
-    "Blood",
-    "Saliva",
-    "Tooth",
-    "Fingernail polish"
+    "Minisatellite (VNTR)",
+    "Short tandem repeat (STR)",
+    "Y-chromosome marker",
+    "Dermatoglyphic ridge count"
    ],
    "a": 3,
-   "w": "Nail polish is not listed; blood, saliva and tooth are."
+   "w": "A ridge count is a skin-pattern trait, not a DNA marker; the other three are DNA markers."
   },
   {
    "q": "Where is the Centre for DNA Fingerprinting and Diagnostics located?",
@@ -153,9 +153,9 @@
    "q": "Which bill of 2019 on DNA was later withdrawn?",
    "o": [
     "DNA Technology (Use and Application) Regulation Bill",
-    "Aadhaar Bill",
-    "Biological Diversity Bill",
-    "Forest Rights Bill"
+    "Genetic Information Privacy Bill",
+    "Human Genome Research Bill",
+    "Forensic Science Institutes Bill"
    ],
    "a": 0,
    "w": "It was withdrawn later."
