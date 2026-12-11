@@ -165,10 +165,10 @@
     "Roads",
     "Railways",
     "Inland waterways",
-    "Pipelines"
+    "Customs clearance"
    ],
    "a": 3,
-   "w": "Roads, rail, ports, waterways and airports are transport modes. Pipelines are not."
+   "w": "Roads, railways and inland waterways are transport modes. Customs clearance is a border procedure, not a mode of transport."
   },
   {
    "q": "Which body reviews projects under PM Gati Shakti?",

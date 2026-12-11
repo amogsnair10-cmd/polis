@@ -18,7 +18,7 @@ Mythology and Comparative Religion, Geology, Brain and Mind. Work across session
 |---|----|------|------|----------|-----------------|
 | 1 | sociology | Sociology | UPSC optional | done | 53/53 written and web fact-checked |
 | 2 | polity | Indian Polity | UPSC GS-II | done | 56/56 written and web fact-checked |
-| 3 | economy | Indian Economy | UPSC GS-III | todo | 0 |
+| 3 | economy | Indian Economy | UPSC GS-III | done and LIVE | 58/58 written and web fact-checked |
 | 4 | psychology | Psychology | fun | todo | 0 |
 | 5 | philosophy | Philosophy | fun | todo | 0 |
 | 6 | econfun | Economics for Curious People | fun | todo | 0 |

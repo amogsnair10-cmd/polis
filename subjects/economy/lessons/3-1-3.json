@@ -151,13 +151,13 @@
   {
    "q": "What is the solvency margin of an insurer?",
    "o": [
-    "The assets an insurer keeps to meet its claims",
+    "The buffer of assets above its liabilities, kept to meet claims",
     "The profit an insurer pays to shareholders",
     "The commission paid to agents",
     "The premium charged for a single policy"
    ],
    "a": 0,
-   "w": "Solvency means an insurer holds enough assets to meet its liabilities and claims."
+   "w": "Solvency margin is the excess of an insurer's assets over its liabilities, which gives it a buffer to meet claims."
   },
   {
    "q": "Which regulator oversees insurance products, including market-linked ones such as ULIPs?",
