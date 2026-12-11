@@ -1,0 +1,194 @@
+{
+ "id": "4-0-1",
+ "title": "Hume and the Problem of Induction",
+ "emoji": "🔁",
+ "cards": [
+  {
+   "tag": "Why this matters",
+   "h": "Why should tomorrow be like today?",
+   "b": "<p>Every day we act on a quiet assumption. The bread that filled us yesterday will fill us today. Water that quenched our thirst will do so again. The sun has risen every morning we can remember, so we expect it to rise tomorrow. These beliefs are so ordinary that we rarely ask why we hold them.</p><p>David Hume asked exactly that question. If we are honest, he argued, we cannot give a good reason for expecting the future to look like the past. This is the <b>problem of induction</b>. It matters for science, for everyday planning and for the basic idea that we know anything about the world beyond what we have seen.</p><p>This lesson explains Hume's argument, why it is hard to answer, and the responses that followed from Russell, Goodman and Popper. It also looks at an Indian parallel in the Nyaya school.</p>"
+  },
+  {
+   "tag": "Core idea",
+   "h": "Hume's life and two great books",
+   "b": "<p>David Hume was a Scottish philosopher, born in 1711 and died in 1776. His first major work, <i>A Treatise of Human Nature</i> (1739 and 1740), was poorly received at first. He later wrote a shorter and clearer version, <i>An Enquiry Concerning Human Understanding</i> (1748), which put his main ideas in a more accessible form.</p><p>Hume was a sceptic about many claims of reason. He was also a sharp observer of human psychology. He wanted to explain our beliefs by studying how the mind actually works, and he thought the science of human nature could be as careful as natural science.</p><p>The problem of induction appears in the <i>Enquiry</i>, and Hume's answer to it is one of the most discussed passages in philosophy.</p>"
+  },
+  {
+   "tag": "Core idea",
+   "h": "Relations of ideas and matters of fact",
+   "b": "<p>Hume divided the objects of human reason into two kinds. The first are <b>relations of ideas</b>. These include the truths of mathematics and logic. Their denial is a contradiction, and we can know them by reasoning alone, without checking the world. The second kind are <b>matters of fact</b>. These are claims about the world, such as that the sun will rise. Their denial is not a contradiction, and we know them only through experience.</p><p>This division is often called Hume's fork. Mathematics is certain but says nothing about existence. Experience tells us about existence but never gives certainty. Hume argued that most of our beliefs fall into the second group.</p><p>The fork sets up a trap. If matters of fact cannot be proved by reason, what justifies our belief in them?</p>"
+  },
+  {
+   "tag": "Key idea",
+   "h": "The problem of induction",
+   "b": "<p>Induction is reasoning from what we have observed to what we have not. We see bread nourish us many times, so we conclude it will nourish us next time. We see the sun rise each morning, so we expect it again tomorrow. This kind of reasoning is essential to science and to daily life.</p><p>Hume's question is simple. What justifies it? Reason cannot prove that the future will resemble the past, because we can imagine a world where it does not, and there is no contradiction in that. Experience cannot prove it either, because any experience that supports induction already assumes it. Using past experience to justify induction is circular.</p><p>So the problem is not that our expectations are wrong. It is that reason does not seem to give them any proof.</p>"
+  },
+  {
+   "tag": "Key idea",
+   "h": "Custom, habit and the bread",
+   "b": "<p>Hume's answer was that we expect the future because of <b>custom</b> or <b>habit</b>. The mind is built so that repeated experience creates a strong expectation. After seeing one thing follow another many times, we feel the next instance coming. This is a natural feature of the mind, not a result of reason.</p><p>Hume's example is bread. A person who has been fed by bread expects it to feed him again. That expectation is not the conclusion of an argument. It is a habit of the mind that we cannot easily give up, even though we cannot prove it is right.</p><p>Hume thought this is how practical life works, and we cannot live without it. But he insisted that custom is a psychological fact, not a rational guarantee.</p>"
+  },
+  {
+   "tag": "Key idea",
+   "h": "Causes: no necessary connection seen",
+   "b": "<p>Hume also argued that we never observe a necessary connection between cause and effect. We see one billiard ball strike another, and then the second ball moves. We see constant conjunction, one event after another, again and again. We do not see the power that makes the effect happen.</p><p>So the idea of necessary connection, he said, comes from the mind's habit of expecting one thing after another. When we feel a link between cause and effect, the feeling is in us, not simply in the balls. This makes causation a matter of custom as well.</p><p>This view is controversial. Critics say Hume's account of causes is too thin, and that science does find mechanisms. Still, the point is central to the problem of induction: the link we expect is not directly observed.</p>"
+  },
+  {
+   "tag": "Debate",
+   "h": "Russell's turkey",
+   "b": "<p>In <i>The Problems of Philosophy</i> (1912), Bertrand Russell told a story about a turkey. Every morning the farmer came and fed the turkey. The turkey's inductive reasoning told it that the farmer would feed it again tomorrow. Then came the day before Christmas, when the farmer came to kill it.</p><p>The story is a joke, but it makes Hume's point. Repeated observation can build a strong expectation and still fail. The turkey had no way to know that its past was not a reliable guide to its future.</p><p>Defenders of induction reply that the turkey's reasoning was not the best possible. Better inductive methods, which look for causes and check many kinds of evidence, can avoid the trap. Hume's problem may be harder than the turkey shows, because those better methods also rest on an assumption that the future will be like the past.</p>"
+  },
+  {
+   "tag": "Critique",
+   "h": "Goodman's new riddle: grue",
+   "b": "<p>In <i>Fact, Fiction, and Forecast</i> (1955), Nelson Goodman invented the word \"grue\". Something is grue if it is examined before a certain future time and found green, or examined after that time and found blue. Every emerald we have examined so far is green, so it is also grue, until the set time.</p><p>Goodman's point is that the evidence for \"all emeralds are green\" is just as good as the evidence for \"all emeralds are grue\". Both fit the past. Yet we confidently predict green emeralds, and we do not predict grue ones. Something other than the evidence must decide which patterns we project into the future.</p><p>This is the new riddle of induction. Hume asked why we should expect the future to resemble the past. Goodman asked which features of the past we should carry forward. The problem shifts from whether induction is justified to which patterns count as good patterns.</p>"
+  },
+  {
+   "tag": "Critique",
+   "h": "Popper: science without proof",
+   "b": "<p>Karl Popper's answer was to deny that science relies on induction at all. His book was first published in German in 1934 and appeared in English in 1959 as <i>The Logic of Scientific Discovery</i>. He argued that scientific theories cannot be proved by observations, but they can be refuted by them. A theory is scientific, he said, if it is <b>falsifiable</b>, meaning some possible observation could show it false.</p><p>On Popper's view, science moves forward through bold conjectures and attempts to refute them. A theory that survives serious tests is not proved true, but it is the best supported so far. This avoids Hume's problem, because it does not need an inductive principle to prove theories.</p><p>Critics reply that Popper's method still uses past observations to judge which theories have survived well, and that this seems inductive. Many scientists also think induction is part of everyday practice, even if it is not a proof. The debate between Popper and his critics is ongoing.</p>"
+  },
+  {
+   "tag": "Indian angle",
+   "h": "Nyaya and vyapti: an Indian version of the problem",
+   "b": "<p>Indian logicians faced a similar question. The Nyaya school explains inference in terms of <b>vyapti</b>, a fixed connection between a reason and what is inferred. For example, wherever there is smoke there is fire. How do we know that such a connection holds in all cases, including cases we have not seen?</p><p>In broad terms, Nyaya thinkers linked the grasp of vyapti to repeated observation together with the absence of counter-cases. Later Buddhist logicians, such as Dharmakirti, worked hard on the question. They tried to ground the connection in a real relation, such as cause and effect, or identity, rather than in simple repetition.</p><p>The comparison is useful but needs care. The Indian debates were about inference in argument, not about induction in science in the same way. Still, the question of how a general connection can be known from particular cases is one that Indian and European logicians both faced.</p>"
+  },
+  {
+   "tag": "Go deeper",
+   "h": "Go deeper: Hume's answer is not a proof",
+   "b": "<p>Hume did not think he had solved the problem of induction by proof. He thought reason could not solve it, and that our trust in experience is not something we can justify from the outside. In his <i>Treatise</i> he wrote that \"reason is, and ought only to be the slave of the passions\". Here \"passions\" means desires, feelings and habits, not just strong emotions. Hume's point is that reason cannot move us to act or to believe anything about the world without the help of our natural tendencies.</p><p>So Hume's answer is a kind of acceptance. We believe in induction because we cannot help it. Nature has made us this way. Hume admitted that the sceptic can raise doubts, but he thought those doubts do not stop us acting on induction. In daily life the doubts fade and the habit remains.</p><p>Critics find this unsatisfying. They ask whether a belief that rests only on habit can count as knowledge. Hume's reply is careful. He does not claim that induction is rationally proven. He claims that it is natural, and that a sensible person accepts it while knowing that it has no proof. Many later thinkers have taken that as the honest result. Others have tried to find more secure foundations. The choice between them remains a live question.</p>"
+  },
+  {
+   "tag": "Recap",
+   "h": "Recap: the main points",
+   "b": "<ul><li>Hume split reason into relations of ideas, which are certain, and matters of fact, which depend on experience.</li><li>The problem of induction: reason cannot justify expecting the future to resemble the past, and experience cannot justify it without circularity.</li><li>Hume's answer: custom or habit makes us expect. That is a fact about the mind, not a proof.</li><li>We never observe a necessary connection between cause and effect.</li><li>Russell's turkey, Goodman's grue and Popper's falsifiability each respond to the problem in different ways.</li><li>Nyaya's vyapti raises a similar issue in Indian logic.</li></ul><p>No one has a proof of induction that everyone accepts. Hume's question still sets the agenda for the philosophy of science.</p>"
+  },
+  {
+   "tag": "Exam lens",
+   "h": "How exam questions test it",
+   "b": "<p><b>Likely question 1.</b> \"Hume's problem of induction is insoluble. Discuss.\"<br>Answer outline: state the problem; show the circularity; explain custom and habit; set out Popper's and Goodman's responses; conclude on what a reasonable answer looks like.</p><p><b>Likely question 2.</b> \"Discuss Hume's fork. How does it shape his view of knowledge?\"<br>Answer outline: relations of ideas and matters of fact; why one is certain and the other is not; the consequences for science and belief.</p><p><b>Likely question 3.</b> \"Compare Hume's and Popper's responses to the problem of induction.\"<br>Answer outline: habit against falsification; what each gives up; the main criticisms of each; a balanced conclusion.</p>",
+   "cls": "exam"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Consider the following statements:\n1. Hume divided knowledge into relations of ideas and matters of fact.\n2. Hume argued that the belief that the future will resemble the past can be proved by reason alone.\nWhich of the statements given above is/are correct?",
+   "o": [
+    "2 only",
+    "1 and 2 only",
+    "1 only",
+    "Neither 1 nor 2"
+   ],
+   "a": 2,
+   "w": "1 is true: that is Hume's fork. 2 is false: any proof of this belief assumes the future resembles the past, so it is circular."
+  },
+  {
+   "q": "Consider the following statements:\n1. Hume said that reason cannot justify the belief that bread will keep nourishing us.\n2. Hume said that custom or habit explains why we expect the future to resemble the past.\n3. Hume said that we observe a necessary connection between cause and effect.\nWhich of the statements given above is/are correct?",
+   "o": [
+    "2 and 3 only",
+    "1 and 3 only",
+    "1 and 2 only",
+    "1, 2 and 3"
+   ],
+   "a": 2,
+   "w": "1 is true: reason cannot justify the bread belief. 2 is true: custom or habit. 3 is false: we never observe a necessary connection. Statements 1 and 2 are correct."
+  },
+  {
+   "q": "Consider the following statements:\n1. Russell's turkey shows that repeated observations can mislead.\n2. Goodman showed that induction is always safe once enough observations are made.\n3. Popper argued that science advances by trying to refute theories.\nHow many of the statements given above are correct?",
+   "o": [
+    "Only one",
+    "Only two",
+    "All three",
+    "None"
+   ],
+   "a": 1,
+   "w": "1 is true: the turkey is a story about misleading repetition. 2 is false: Goodman's grue shows that induction needs more than repeated evidence. 3 is true: falsifiability. Only two are correct."
+  },
+  {
+   "q": "Consider the following statements:\nStatement-I: Hume thought induction cannot be justified by reason.\nStatement-II: Any argument that induction is reliable assumes the very principle it is trying to justify.\nWhich one of the following is correct in respect of the above statements?",
+   "o": [
+    "Statement-I is false but Statement-II is true",
+    "Statement-I is true but Statement-II is false",
+    "Both Statement-I and Statement-II are individually true but Statement-II is not the correct explanation of Statement-I",
+    "Both Statement-I and Statement-II are individually true and Statement-II is the correct explanation of Statement-I"
+   ],
+   "a": 3,
+   "w": "Both are true. Statement-II explains why reason cannot justify induction: any argument for it presupposes it."
+  },
+  {
+   "q": "Which one of the following is NOT a claim of Hume's fork?",
+   "o": [
+    "Relations of ideas are known by reasoning alone",
+    "Denying a relation of ideas is a contradiction",
+    "Matters of fact depend on experience",
+    "Matters of fact are as certain as relations of ideas"
+   ],
+   "a": 3,
+   "w": "The first three are claims of the fork. The last is not: matters of fact are less certain, because their denial is not a contradiction."
+  },
+  {
+   "q": "In which year was Hume's Enquiry Concerning Human Understanding published?",
+   "o": [
+    "1689",
+    "1739",
+    "1748",
+    "1776"
+   ],
+   "a": 2,
+   "w": "The Enquiry was published in 1748. 1739 is the year of the first Treatise, and 1776 is the year Hume died."
+  },
+  {
+   "q": "What is the name of the problem of justifying the belief that the future will resemble the past?",
+   "o": [
+    "The problem of induction",
+    "The problem of evil",
+    "The problem of universals",
+    "The problem of the self"
+   ],
+   "a": 0,
+   "w": "The problem of induction is Hume's question about justifying expectations of the future. The other three are different problems."
+  },
+  {
+   "q": "What does Hume say makes us expect the sun to rise tomorrow?",
+   "o": [
+    "Divine revelation",
+    "Custom or habit",
+    "Pure reason",
+    "Innate ideas"
+   ],
+   "a": 1,
+   "w": "Hume says custom or habit makes the mind expect. Divine revelation, pure reason and innate ideas are not his explanation."
+  },
+  {
+   "q": "Which philosopher told the turkey story in The Problems of Philosophy (1912)?",
+   "o": [
+    "Bertrand Russell",
+    "Karl Popper",
+    "Nelson Goodman",
+    "Charles Peirce"
+   ],
+   "a": 0,
+   "w": "Bertrand Russell told the turkey story in The Problems of Philosophy (1912)."
+  },
+  {
+   "q": "Which 1955 concept by Nelson Goodman shows a problem with induction?",
+   "o": [
+    "Grue",
+    "Vyapti",
+    "Eudaimonia",
+    "Epoché"
+   ],
+   "a": 0,
+   "w": "Grue is Goodman's 1955 term. Vyapti is a Nyaya concept, while eudaimonia and epoché belong to other traditions."
+  }
+ ],
+ "sources": [
+  "Hume, D. (1739-40). A Treatise of Human Nature.",
+  "Hume, D. (1748). An Enquiry Concerning Human Understanding.",
+  "Russell, B. (1912). The Problems of Philosophy.",
+  "Goodman, N. (1955). Fact, Fiction, and Forecast.",
+  "Popper, K. (1934; English 1959). The Logic of Scientific Discovery.",
+  "Dharmakirti, Pramanavarttika (around the seventh century)."
+ ],
+ "verified": "2026-12-11"
+}
