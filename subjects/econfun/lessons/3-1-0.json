@@ -1,0 +1,188 @@
+{
+ "id": "3-1-0",
+ "title": "Externalities: Pollution and Taxes",
+ "emoji": "🌫️",
+ "cards": [
+  {
+   "tag": "Why this matters",
+   "h": "Who pays for the smoke you did not buy?",
+   "b": "<p>A factory makes cloth and sells it at a profit. The smoke from its chimney drifts over a nearby school, and the children breathe it. The factory's buyers pay for the cloth, but they do not pay for the smoke. The school bears a cost that is not in anyone's price.</p><p>Economists call this an <b>externality</b>: a cost or benefit of a deal that falls on people who are not part of it. Pollution is the best-known case. Externalities are not rare. They appear in traffic, farming, health and the use of shared water. This lesson explains why markets miss them and what economists have proposed to fix the problem."
+  },
+  {
+   "tag": "Core idea",
+   "h": "Negative and positive externalities",
+   "b": "<p>A <b>negative externality</b> imposes a cost on others, such as pollution, traffic jams or noise. A <b>positive externality</b> gives a benefit to others, such as the protection a vaccinated person gives to people around them, or the honey bees that help nearby farms. Since the people affected are not part of the deal, their interests do not shape the price.</p><p>The result is a mismatch. Too much of a good with a negative externality is produced. Too little of a good with a positive externality is produced. The market price reflects private cost and benefit, not the full social picture."
+  },
+  {
+   "tag": "Core idea",
+   "h": "The tax that matches the damage",
+   "b": "<p>In 1920 the British economist Arthur Cecil Pigou published <i>The Economics of Welfare</i>. He proposed that the government tax a polluter by the amount of damage it causes to others. The tax raises the firm's cost, so the firm cuts output or pollution until the cost of further cutting equals the tax. These are often called <b>Pigovian taxes</b>.</p><p>In principle, the tax makes the polluter pay the true social cost. It also raises revenue, which the government can use elsewhere. In practice, the difficulty is measuring the damage. A tax set too low does little, and one set too high can close good firms."
+  },
+  {
+   "tag": "Key idea",
+   "h": "Coase: bargaining and property rights",
+   "b": "<p>In 1960 the economist Ronald Coase published \"The Problem of Social Cost\" in the <i>Journal of Law and Economics</i>. He argued that the key problem is not simply that one party harms another. The problem is that rights are not clear. If the parties can bargain at low cost, they may reach a deal that cuts pollution, whichever party starts with the legal right.</p><p>Coase used examples such as a rancher whose cattle damage a farmer's crops. His point was that the efficient result depends on who gains and who loses, and that legal rules shape those outcomes. The label \"Coase theorem\" came later, and it summarises his argument rather than being his own formal rule."
+  },
+  {
+   "tag": "Key idea",
+   "h": "Cap and trade: the US acid rain programme",
+   "b": "<p>Under a <b>cap-and-trade</b> scheme, the government sets a total limit on pollution. It then issues permits, and firms that cut pollution cheaply can sell spare permits to firms for which cuts are costly. The total stays within the cap, and the market finds the cheapest places to cut.</p><p>The United States used this approach for sulphur dioxide, the gas behind acid rain. The Clean Air Act amendments of 1990 created a permit trading system for power plants. Many economists later pointed to it as a successful and relatively cheap example, although the results depend on the rules used and on the monitoring behind them."
+  },
+  {
+   "tag": "Myth",
+   "h": "Myth 1: the goal is zero pollution",
+   "b": "<p>It is tempting to think that the right amount of pollution is zero. Economists see it differently. Cutting pollution costs money, and the last units of cleanup can be very expensive. The sensible target is the level where the cost of one more cut equals the benefit of the cleaner air or water.</p><p>This does not excuse harm. It means that the damage has to be measured. Where the harm is severe, such as toxic chemicals, a zero or near-zero standard may be right. Where the harm is small, the cost of cutting it may be too high."
+  },
+  {
+   "tag": "Myth",
+   "h": "Myth 2: a pollution tax is just a fine",
+   "b": "<p>A fine punishes a breach of a rule. A pollution tax is a price for something that a firm may still do. Firms that pay the tax keep operating, and the tax changes how they weigh the cost of pollution against their other costs. This is why economists see taxes as a way to guide behaviour rather than to punish it.</p><p>The distinction matters in practice. A tax gives firms a reason to find cheaper cuts, and it leaves the choice to them. A rigid rule tells every firm the same thing, whether its cuts are cheap or expensive."
+  },
+  {
+   "tag": "Debate",
+   "h": "Taxes or permits: which is better?",
+   "b": "<p>Economists have long debated whether it is better to fix the price of pollution with a tax, or to fix the quantity with a permit scheme. A tax gives certainty about the price, but not about the total pollution. A cap gives certainty about the total, but not about the price. Martin Weitzman's 1974 paper \"Prices vs. Quantities\" made this trade-off precise. If firms' costs are uncertain, the choice matters.</p><p>Most economists agree that the best design depends on the pollutant and the risks. The debate is less about whether prices can help and more about which tool gives the right balance of certainty and flexibility."
+  },
+  {
+   "tag": "Indian angle",
+   "h": "India's own tools: PAT and carbon markets",
+   "b": "<p>India has used market-based tools for energy and emissions. The Perform, Achieve and Trade (PAT) scheme, run by the Bureau of Energy Efficiency, sets energy-saving targets for large industrial plants. Plants that beat their targets earn tradable certificates, which others can buy if they fall short.</p><p>In 2022 Parliament amended the Energy Conservation Act to allow a carbon market, and India has since been building a carbon credit trading scheme. The aim is to extend the logic of permits to more sectors. Debates continue on how strict the caps should be and how well monitoring will work. Air pollution in Indian cities is also a classic externality, from vehicles, burning crop residue and industrial smoke."
+  },
+  {
+   "tag": "Go deeper",
+   "h": "Go deeper: Pigou and Coase, and why the choice matters",
+   "b": "<p>Pigou and Coase are often set against each other. Pigou's answer is a tax, set by a regulator who measures the damage. Coase's answer is bargaining, which can work without a central planner if rights are clear and the parties can talk at low cost.</p><p>The difference is practical. Bargaining works well when the parties are few and easy to find. Picture a dispute between two neighbours over noise. But bargaining breaks down when many people are affected. A factory that harms a whole city cannot negotiate a deal with every resident. Transaction costs, such as the time and legal fees of bargaining, can also block a deal.</p><p>A tax, by contrast, does not need the parties to meet. It needs a reliable measure of the damage and a government willing to set the rate. Its weakness is that the regulator may get the number wrong. A tax set too low leaves pollution too high, and one set too high can close useful firms.</p><p>Many real policies mix the two ideas. Governments set standards, use taxes or permits, and allow courts and local bodies to resolve disputes. The lesson is not to pick one tool for all cases. It is to ask who is affected, how many they are, and how easily they can bargain or be measured."
+  },
+  {
+   "tag": "Recap",
+   "h": "Recap: the main points",
+   "b": "<ul><li>An externality is a cost or benefit that falls on people outside a deal.</li><li>Negative externalities lead to too much production; positive ones lead to too little.</li><li>Pigou (1920) proposed taxes equal to the damage.</li><li>Coase (1960) showed that bargaining can work when rights are clear and costs are low.</li><li>Cap and trade sets a limit and lets firms trade permits. The US acid rain programme is a well-known example.</li><li>The aim is not zero pollution, but the level where the cost of the last cut equals the benefit of cleaner air.</li></ul><p>Good policy starts by asking who pays and who benefits.</p>"
+  },
+  {
+   "tag": "Exam lens",
+   "h": "How exam questions test it",
+   "b": "<p><b>Likely question 1.</b> \"Explain the concept of externalities with examples. How does the market fail to correct them?\"<br>Answer outline: define positive and negative externalities; give examples; explain the gap between private and social cost; note that prices do not reflect the external effect.</p><p><b>Likely question 2.</b> \"Compare the Pigovian tax with the Coasean bargaining approach to externalities.\"<br>Answer outline: describe Pigou's tax; describe Coase's property rights and bargaining; note transaction costs and the number of parties; conclude that policy often combines both.</p><p><b>Likely question 3.</b> \"Discuss the role of tradable permits in controlling pollution. Give an Indian example.\"<br>Answer outline: explain cap and trade; explain why it lets the cheapest cuts happen first; give the US acid rain example; then PAT as an Indian example, with monitoring as a key challenge.</p>",
+   "cls": "exam"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Consider the following statements:\n1. A negative externality imposes a cost on people who are not part of a transaction.\n2. In Pigou's proposal, the tax on a polluter should be set equal to the firm's own production cost.\nWhich of the statements given above is/are correct?",
+   "o": [
+    "2 only",
+    "1 and 2 only",
+    "1 only",
+    "Neither 1 nor 2"
+   ],
+   "a": 2,
+   "w": "1 is true: the cost falls on outsiders. 2 is false: Pigou's tax is set equal to the damage caused to others, not the firm's production cost."
+  },
+  {
+   "q": "Consider the following statements:\n1. Coase argued that the efficient result depends on who gains and who loses, and that legal rules shape the outcome.\n2. A positive externality, such as honey bees helping nearby farms, leads to too much of the good being produced.\n3. The US sulphur dioxide programme used tradable permits under the Clean Air Act amendments of 1990.\nWhich of the statements given above is/are correct?",
+   "o": [
+    "1 and 3 only",
+    "2 and 3 only",
+    "1 and 2 only",
+    "1, 2 and 3"
+   ],
+   "a": 0,
+   "w": "1 is true: Coase stressed rights and who gains. 2 is false: positive externalities lead to too little of the good. 3 is true: the 1990 amendments created the permit system."
+  },
+  {
+   "q": "Consider the following statements:\n1. Cap and trade sets a limit on total pollution and lets firms trade permits.\n2. Economists agree that the right level of pollution is zero.\n3. In Coase's view, bargaining is harder to use when many people are affected.\nHow many of the statements given above are correct?",
+   "o": [
+    "All three",
+    "None",
+    "Only one",
+    "Only two"
+   ],
+   "a": 3,
+   "w": "1 is true: this is the cap-and-trade design. 2 is false: economists see the goal as the level where the last cut equals the benefit. 3 is true: bargaining breaks down with many parties. Two are correct."
+  },
+  {
+   "q": "Consider the following statements:\nStatement-I: A pollution tax gives certainty about the price of pollution, but not about the total amount.\nStatement-II: A cap gives certainty about the total amount of pollution, but not about its price.\nWhich one of the following is correct in respect of the above statements?",
+   "o": [
+    "Both Statement-I and Statement-II are individually true and Statement-II is the correct explanation of Statement-I",
+    "Both Statement-I and Statement-II are individually true but Statement-II is not the correct explanation of Statement-I",
+    "Statement-I is true but Statement-II is false",
+    "Statement-I is false but Statement-II is true"
+   ],
+   "a": 1,
+   "w": "Both are true. Each describes one side of the same trade-off, so neither explains the other."
+  },
+  {
+   "q": "Which one of the following is NOT a feature of a pollution tax, as described in this lesson?",
+   "o": [
+    "It is set equal to the damage caused",
+    "It gives firms a reason to look for cheaper cuts",
+    "It leaves the choice of how to cut to firms",
+    "It makes the polluter stop operating altogether"
+   ],
+   "a": 3,
+   "w": "The lesson says firms that pay the tax keep operating. The first three options describe the tax, not a way it differs from a fine."
+  },
+  {
+   "q": "What is an externality?",
+   "o": [
+    "A cost or benefit that falls on people outside a deal",
+    "A price set by a central bank",
+    "A profit made by a monopoly",
+    "A tax paid only by consumers"
+   ],
+   "a": 0,
+   "w": "An externality is a cost or benefit of a deal that falls on people who are not part of it."
+  },
+  {
+   "q": "Who proposed taxing a polluter by the amount of damage it causes?",
+   "o": [
+    "Ronald Coase",
+    "Arthur Cecil Pigou",
+    "Adam Smith",
+    "Alfred Marshall"
+   ],
+   "a": 1,
+   "w": "Arthur Cecil Pigou proposed taxing polluters by the damage they cause, in The Economics of Welfare (1920)."
+  },
+  {
+   "q": "In what year did Coase publish The Problem of Social Cost?",
+   "o": [
+    "1920",
+    "1990",
+    "1960",
+    "2023"
+   ],
+   "a": 2,
+   "w": "Coase published The Problem of Social Cost in 1960."
+  },
+  {
+   "q": "The 1990 Clean Air Act amendments created a permit trading system for which pollutant?",
+   "o": [
+    "Carbon monoxide",
+    "Sulphur dioxide",
+    "Lead paint",
+    "Plastic waste"
+   ],
+   "a": 1,
+   "w": "The permit system covered sulphur dioxide, the gas behind acid rain."
+  },
+  {
+   "q": "What is the main goal of a cap-and-trade system?",
+   "o": [
+    "To set a limit on total pollution and let firms trade permits",
+    "To ban all polluting firms",
+    "To set prices for every product",
+    "To pay firms for each ton they produce"
+   ],
+   "a": 0,
+   "w": "Cap and trade sets a total limit and lets firms trade permits to find the cheapest cuts."
+  }
+ ],
+ "sources": [
+  "Pigou, A. C. (1920). The Economics of Welfare. Macmillan.",
+  "Coase, R. H. (1960). The problem of social cost. Journal of Law and Economics.",
+  "Weitzman, M. L. (1974). Prices vs. quantities. Review of Economic Studies.",
+  "US Environmental Protection Agency, Acid Rain Program: overview and results.",
+  "Bureau of Energy Efficiency, Government of India: Perform, Achieve and Trade (PAT) scheme."
+ ],
+ "verified": "2026-12-11"
+}

@@ -1,0 +1,193 @@
+{
+ "id": "9-0-1",
+ "title": "Stablecoins and Central Bank Digital Currencies: Two Kinds of Digital Money",
+ "emoji": "💵",
+ "cards": [
+  {
+   "tag": "Why this matters",
+   "h": "Digital money that tries to stay still",
+   "b": "<p>Bitcoin's price can move by large amounts in a single week, which makes it a poor everyday money for many people. Two kinds of digital money try to fix this. One is the stablecoin, a private token that aims to stay at a fixed value, usually one US dollar. The other is the central bank digital currency, or CBDC, a digital form of money issued by a central bank.</p>\n<p>They sound similar, but they differ in who issues them, what backs them and what happens when things go wrong. Both are now serious policy questions for banks, regulators and governments, including India's central bank.</p>\n<p>This lesson explains both, and why each raises different risks.</p>"
+  },
+  {
+   "tag": "Core idea",
+   "h": "What a stablecoin promises",
+   "b": "<p>A stablecoin is a crypto token designed to be redeemed at a fixed value, most often one US dollar. The promise depends on what is behind it. Several of the largest stablecoins, such as USDT and USDC, say they hold cash and short-term government debt in reserve, and users can redeem coins through the issuer.</p>\n<p>Some stablecoins are backed by other crypto assets, with more value held than issued, to cover price swings. Others try to keep the peg through software rules with few or no reserves. These algorithmic designs are the most fragile.</p>\n<p>A stablecoin is not legal tender in most countries. It is a private promise, and its value depends on trust in whoever holds the reserves.</p>"
+  },
+  {
+   "tag": "Key idea",
+   "h": "Terra and the collapse of an algorithmic peg",
+   "b": "<p>In May 2022 the Terra network collapsed. Its stablecoin, TerraUSD, was designed to hold its dollar value through a link to a second token, LUNA. When TerraUSD fell below one dollar, holders could swap it for LUNA, which created new LUNA and pushed its price down. The more LUNA was created, the weaker the peg became.</p>\n<p>The spiral fed on itself. As confidence fell, holders rushed to exit, and the stablecoin lost its value. Billions of dollars of value were wiped out within days.</p>\n<p>The episode showed that a stablecoin with no solid reserves can fail as fast as a bank run, and that the design can turn a small shock into a large one.</p>"
+  },
+  {
+   "tag": "Key idea",
+   "h": "The peg is only as good as the reserves",
+   "b": "<p>A stablecoin's peg depends on its reserves and on the right to redeem. If users can redeem one coin for one dollar, traders will push the market price towards that value. If reserves are unclear or hard to access, the peg can break.</p>\n<p>In March 2023 the USDC stablecoin briefly lost its one dollar value. Its issuer had some money held at Silicon Valley Bank, which failed that month. Fear that the reserves might be stuck caused a sharp sell-off, and the coin recovered after US authorities moved to protect bank deposits.</p>\n<p>A stablecoin's safety depends on the bank and the reserve assets behind it, not just on the code or the marketing.</p>"
+  },
+  {
+   "tag": "Key study",
+   "h": "Money market funds and the broken buck of 2008",
+   "b": "<p>Stablecoins have a long-standing parallel in American finance: money market funds. These funds aim to keep the value of each share at one dollar. In September 2008 the Reserve Primary Fund, a large money market fund, held debt issued by Lehman Brothers. When Lehman failed, the fund's share price fell below one dollar. This is called \"breaking the buck\".</p>\n<p>The news triggered a run on other money market funds, and investors pulled out large sums within days. The US government stepped in with a temporary guarantee for money market fund shares to stop the run.</p>\n<p>The economist Gary Gorton has written about how runs can spread through the financial system. The idea is that anything that looks like cash can suffer a bank-style run when people doubt its backing.</p>"
+  },
+  {
+   "tag": "Key idea",
+   "h": "CBDC: digital money from the central bank",
+   "b": "<p>A central bank digital currency is a digital form of the central bank's own money. Unlike a stablecoin, it is a direct claim on the central bank, not on a private company. In a retail CBDC, ordinary people could hold it in a digital wallet. In a wholesale CBDC, it would be used between banks.</p>\n<p>Several countries have launched CBDCs. The Bahamas launched its Sand Dollar in 2020, and Nigeria launched its eNaira in 2021. China has run large trials of its digital yuan over several years.</p>\n<p>CBDCs aim to keep payments safe and cheap, and to reach people who lack bank accounts. They also raise questions about privacy, and about whether people might move savings out of banks into digital central bank money.</p>"
+  },
+  {
+   "tag": "Debate",
+   "h": "Should the central bank hold your account?",
+   "b": "<p>A retail CBDC would let a person hold money directly with the central bank. Supporters say this is safer than a private stablecoin, because the money is a claim on the state's central bank and cannot fail in the same way. It could also offer a public alternative to private payment firms.</p>\n<p>Critics raise concerns. If many people held CBDC, banks could lose deposits, which might reduce their lending. Privacy is another worry, because a central bank system could in principle track transactions. Designers can limit holdings and build privacy rules, but these choices are contested.</p>\n<p>The debate is still open. Many central banks are researching the design, and only a small number have launched a full retail version.</p>"
+  },
+  {
+   "tag": "Key idea",
+   "h": "Stablecoin rules: a new regulatory phase",
+   "b": "<p>After the 2022 collapses, regulators turned their attention to stablecoins. The European Union's MiCA regulation sets rules for stablecoin issuers, including reserve and disclosure requirements. Other countries are drafting similar rules. The common theme is that a token used like money should face rules like those for money-like products.</p>\n<p>Regulators worry about several risks: unclear reserves, runs, the use of stablecoins in payments and trading, and the danger that a large private token could weaken a central bank's control over money.</p>\n<p>Stablecoins can also be useful for cross-border payments and for traders who need a stable unit to move in and out of volatile assets.</p>"
+  },
+  {
+   "tag": "Indian angle",
+   "h": "India's e-rupee pilot",
+   "b": "<p>The Reserve Bank of India began pilots of its digital rupee, called the e-rupee, in late 2022. The first pilots covered wholesale transactions between banks, and a retail pilot followed for ordinary users. The RBI describes the e-rupee as a digital form of cash.</p>\n<p>India has also seen the rise of UPI, a fast payments system run by the National Payments Corporation of India. UPI shows how digital payments can reach many people without a crypto token. Some observers ask whether the e-rupee would overlap with UPI, and argue that a CBDC has to add something new to be worthwhile.</p>\n<p>The RBI has been cautious about private stablecoins, and has raised concerns about their risks to financial stability. Policy in this area has been changing, so check the RBI's latest statements.</p>"
+  },
+  {
+   "tag": "In real life",
+   "h": "How to check what backs a digital token",
+   "b": "<p>Before you use a stablecoin, look for the issuer's reserve report and the name of the company behind it. Check whether the coin can be redeemed for dollars, and how quickly. Check whether the reserves are held in cash and government debt, or in riskier assets.</p>\n<p>Be wary of tokens that promise high returns on a supposedly stable coin. Paying high returns usually means someone is taking more risk with your money.</p>\n<p>For everyday payments, bank accounts and UPI may be simpler to understand and better protected. Digital money can be useful, but it adds risks that cash and bank accounts do not carry.</p>"
+  },
+  {
+   "tag": "Go deeper",
+   "h": "Go deeper: Hayek's private money",
+   "b": "<p>In 1976 the economist Friedrich Hayek published <i>Denationalisation of Money</i>. He argued that governments should not have a monopoly on money. In his view, competing private currencies would be disciplined by the market. A currency that lost its value would be abandoned, and issuers would have strong reasons to keep their money stable.</p>\n<p>Hayek's proposal was controversial, and most central banks did not adopt it. But some of his ideas appear in today's debate over stablecoins. A stablecoin is a private money that competes with bank deposits and with government money. The open question is whether the market discipline Hayek described would work in practice, or whether the forces that drive bank runs would cut in too quickly.</p>\n<p>The historical record is mixed. Some private note-issuing systems in the nineteenth century worked well for long periods, while others failed in panics. Many economists have pointed to such episodes when arguing for a central bank that can lend in a crisis.</p>\n<p>The lesson is that a stable price is a design problem, not just a promise. A stablecoin's value depends on its reserves, its redemption rights and the trust of its users. Hayek's idea is worth knowing because it shows the old argument behind the new technology.</p>"
+  },
+  {
+   "tag": "Recap",
+   "h": "Recap: the main points",
+   "b": "<ul><li>A stablecoin is a private token that aims to stay at a fixed value, usually one US dollar.</li><li>Stablecoins are only as safe as their reserves, their redemption rights and their issuer's trustworthiness.</li><li>Terra's TerraUSD (2022) showed that an algorithmic peg can collapse quickly.</li><li>The 2008 broken buck in money market funds showed that money-like claims can face runs.</li><li>A CBDC is a digital form of central bank money, a direct claim on the central bank.</li><li>CBDCs raise questions about banks, privacy and who holds the data.</li><li>India's e-rupee is in pilot, and regulators in the EU and elsewhere are writing stablecoin rules.</li></ul>\n<p>Both forms of digital money promise to be simple and stable. Each needs a solid base to keep that promise.</p>"
+  },
+  {
+   "tag": "Exam lens",
+   "cls": "exam",
+   "h": "How exam questions test it",
+   "b": "<p><b>Likely question 1.</b> \"What is a stablecoin? Discuss the risks it poses to financial stability.\"<br>Answer outline: definition; types (fiat-backed, crypto-backed, algorithmic); runs; opaque reserves; the Terra and USDC episodes; the regulatory response.</p>\n<p><b>Likely question 2.</b> \"Distinguish between a stablecoin and a central bank digital currency.\"<br>Answer outline: the issuer; the nature of the claim; backing; who can hold it; the risks and benefits of each.</p>\n<p><b>Likely question 3.</b> \"A central bank digital currency could transform banking. Critically examine.\"<br>Answer outline: benefits for payments and inclusion; risks such as deposit loss and privacy; India's e-rupee pilot; design choices that matter.</p>"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Consider the following statements:\n1. A stablecoin is a crypto token designed to stay at a fixed value, usually one US dollar.\n2. A central bank digital currency is a private token issued by a technology company.\nWhich of the statements given above is/are correct?",
+   "o": [
+    "2 only",
+    "1 and 2 only",
+    "1 only",
+    "Neither 1 nor 2"
+   ],
+   "a": 2,
+   "w": "1 is true: stablecoins aim for a fixed value, usually one dollar. 2 is false: a CBDC is issued by the central bank, not a private firm."
+  },
+  {
+   "q": "Consider the following statements:\n1. TerraUSD collapsed in May 2022 after its link to LUNA failed to hold the peg.\n2. Money market funds in the United States were never affected by a run, even in 2008.\n3. Algorithmic stablecoins, which rely on software rules and few or no reserves, are generally the most fragile design.\nWhich of the statements given above is/are correct?",
+   "o": [
+    "2 and 3 only",
+    "1 and 2 only",
+    "1, 2 and 3",
+    "1 and 3 only"
+   ],
+   "a": 3,
+   "w": "1 is true: TerraUSD's peg through LUNA collapsed in May 2022. 2 is false: the Reserve Primary Fund broke the buck in 2008. 3 is true: these designs are generally the most fragile."
+  },
+  {
+   "q": "Consider the following statements:\n1. Stablecoins such as USDT and USDC are designed to stay at one US dollar.\n2. Silicon Valley Bank's failure in March 2023 had no effect on USDC's one dollar value.\n3. The Bahamas launched its Sand Dollar in 2020.\nHow many of the statements given above are correct?",
+   "o": [
+    "All three",
+    "None",
+    "Only one",
+    "Only two"
+   ],
+   "a": 3,
+   "w": "1 is true: both are dollar-linked stablecoins. 2 is false: USDC briefly lost its dollar value because of its reserves at that bank. 3 is true: the Sand Dollar launched in 2020. Two are correct."
+  },
+  {
+   "q": "Consider the following statements:\nStatement-I: USDC briefly fell below one US dollar in March 2023.\nStatement-II: Its issuer had money held at a bank that failed that month, which raised fears about the reserves.\nWhich one of the following is correct in respect of the above statements?",
+   "o": [
+    "Both Statement-I and Statement-II are individually true and Statement-II is the correct explanation of Statement-I",
+    "Both Statement-I and Statement-II are individually true but Statement-II is not the correct explanation of Statement-I",
+    "Statement-I is true but Statement-II is false",
+    "Statement-I is false but Statement-II is true"
+   ],
+   "a": 0,
+   "w": "Both are true. The bank failure is the reason that fears about the reserves caused the brief fall below one dollar."
+  },
+  {
+   "q": "Which one of the following is NOT a type of stablecoin?",
+   "o": [
+    "Fiat-backed by cash and short-term government debt",
+    "Backed by other crypto assets, with extra value held",
+    "Algorithmic, relying on software rules to hold the peg",
+    "Gold-backed token issued by a central bank"
+   ],
+   "a": 3,
+   "w": "The first three are the main designs covered here. A gold-backed token issued by a central bank is not one of them."
+  },
+  {
+   "q": "What does a 'peg' mean for a stablecoin?",
+   "o": [
+    "A fixed link to a value such as one US dollar",
+    "A tax on token trades",
+    "A bank's fixed interest rate",
+    "A type of mining reward"
+   ],
+   "a": 0,
+   "w": "A peg is a fixed link to a value, usually one US dollar."
+  },
+  {
+   "q": "Which country launched its Sand Dollar in 2020?",
+   "o": [
+    "Nigeria",
+    "China",
+    "The Bahamas",
+    "India"
+   ],
+   "a": 2,
+   "w": "The Bahamas launched the Sand Dollar in 2020."
+  },
+  {
+   "q": "Which institution is running pilots of India's e-rupee?",
+   "o": [
+    "The National Payments Corporation of India",
+    "The Reserve Bank of India",
+    "The Securities and Exchange Board of India",
+    "The income tax department"
+   ],
+   "a": 1,
+   "w": "The Reserve Bank of India began pilots of the e-rupee in late 2022."
+  },
+  {
+   "q": "In which year did the Terra network collapse?",
+   "o": [
+    "2008",
+    "2020",
+    "2022",
+    "2023"
+   ],
+   "a": 2,
+   "w": "The Terra network collapsed in May 2022."
+  },
+  {
+   "q": "Which European Union regulation sets rules for stablecoin issuers?",
+   "o": [
+    "GDPR",
+    "MiCA",
+    "PSD2",
+    "Basel III"
+   ],
+   "a": 1,
+   "w": "The EU's MiCA regulation sets rules for stablecoin issuers."
+  }
+ ],
+ "sources": [
+  "Hayek, F.A. (1976). Denationalisation of Money. Institute of Economic Affairs.",
+  "Gorton, G. (2010). Slapped by the Invisible Hand: The Panic of 2007. Oxford University Press.",
+  "European Union (2023). Regulation (EU) 2023/1114 on markets in crypto-assets (MiCA).",
+  "Reserve Bank of India, press releases and speeches on the e-rupee pilot (2022 onwards).",
+  "Bahamas Central Bank and Nigeria Central Bank, public launch announcements for the Sand Dollar (2020) and eNaira (2021)."
+ ],
+ "verified": "2026-12-11"
+}

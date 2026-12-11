@@ -1,0 +1,188 @@
+{
+ "id": "2-1-0",
+ "title": "Why Prices Rise: Inflation Basics",
+ "emoji": "🎈",
+ "cards": [
+  {
+   "tag": "Why this matters",
+   "h": "Why does the same money buy less each year?",
+   "b": "<p>Ask your grandparents what a rupee bought when they were young: a cup of tea, a bus ticket, a bag of rice. Prices have risen over decades, so a rupee buys less now. This steady loss of buying power is called <b>inflation</b>.</p><p>Not every price change is inflation. One item can rise because it became scarce while others fall. Inflation is about the general level of prices, and about a sustained rise, not a one-off jump.</p><p>This lesson explains what inflation is, how it is measured in India, what causes it and why economists and central banks treat it as a serious problem. It also gives a quick rule for estimating how fast money loses value."
+  },
+  {
+   "tag": "Core idea",
+   "h": "What inflation means",
+   "b": "<p><b>Inflation</b> is a sustained rise in the general price level. When people say \"prices are up\", they usually mean a broad basket of goods and services costs more than it did a year ago. Its opposite is <b>deflation</b>, a sustained fall in the general price level.</p><p>Statisticians track inflation with price indexes. In India the most watched measure is the <b>Consumer Price Index</b>, or CPI. It follows the prices of a basket of goods and services that households buy. The index is compiled by the Ministry of Statistics and Programme Implementation (MoSPI). The yearly rise in the index is the inflation rate.</p><p>A basket can mislead if a household's spending differs from the average. Still, it gives a clear picture of how the cost of living changes."
+  },
+  {
+   "tag": "Key idea",
+   "h": "More money, higher prices, over time",
+   "b": "<p>In his 1911 book <i>The Purchasing Power of Money</i>, the American economist Irving Fisher set out a simple identity. The total money spent in an economy equals the money supply times how often each rupee is used. That equals the price level times the volume of goods and services bought. Written with letters, MV = PQ.</p><p>If output (Q) and the speed at which money changes hands (V) do not change much, faster growth in the money supply (M) tends to push up the price level (P). That is the core of the <b>quantity theory of money</b>. It works best over long periods, when the economy is near its normal level of output.</p><p>The theory is a guide, not a precise forecast. In the short run, changes in spending habits, output and confidence can break the simple link."
+  },
+  {
+   "tag": "Key idea",
+   "h": "Two kinds of price push",
+   "b": "<p>Economists sort inflation into two broad types. <b>Demand-pull</b> inflation happens when spending grows faster than the economy can supply goods. Rising incomes, easy credit and high government spending all add to demand, and firms raise prices when they can sell everything.</p><p><b>Cost-push</b> inflation starts on the supply side. When the cost of inputs rises, firms pass on the extra cost. A sharp rise in oil prices is the classic example. The oil shock of 1973, when an oil embargo pushed up crude prices, drove up costs across many economies. Strong wage increases can also push costs up.</p><p>The two can mix. A rise in costs may start the process, and strong demand can keep it going. Telling them apart matters, because the policy responses differ."
+  },
+  {
+   "tag": "Key thinker",
+   "h": "Milton Friedman: a monetary phenomenon",
+   "b": "<p>In a 1963 lecture on inflation, Milton Friedman put his view in one famous line: inflation is \"always and everywhere a monetary phenomenon\". He meant that sustained inflation needs money growth that outpaces the economy.</p><p>His view was controversial when he first made it, because many economists focused on demand and wage pressures. Today most economists agree that persistent inflation needs money growth to be accommodating, though they still debate how much weight to give to supply shocks.</p><p>The idea links to the quantity theory. It also explains why central banks watch money and credit closely, not only the price index."
+  },
+  {
+   "tag": "Debate",
+   "h": "Is inflation always bad?",
+   "b": "<p>Most economists see high and unstable inflation as harmful. It erodes savings, makes planning harder and can lead to demands for wage and price controls. But some argue that a little inflation can help, by easing the adjustment of wages and reducing the real burden of debt in some cases.</p><p>There is also a debate about how much inflation is too little. Deflation can be harmful, because when prices fall, people delay spending and debts grow heavier in real terms. That is why many central banks aim for low but positive inflation, not zero.</p><p>The mainstream view is that a stable, moderate and predictable rate is the goal. The argument is about the level, not about whether prices should be kept fixed."
+  },
+  {
+   "tag": "Critique",
+   "h": "Who loses from inflation?",
+   "b": "<p>Inflation is not equally painful for everyone. People on fixed incomes, such as pensioners on a fixed pension, may find their money buys less each year. Savers who keep cash or low-interest deposits lose value when prices rise faster than their interest.</p><p>Borrowers can gain, because the real value of their debt falls. People whose wages rise quickly with prices may keep up. The losses fall most on people who cannot easily adjust, such as those with fixed pensions or small savings.</p><p>A simple rule helps estimate the damage. Divide 72 by the inflation rate to get roughly the number of years for prices to double. At 6 percent a year, prices double in about 12 years. At 3 percent, it takes about 24 years."
+  },
+  {
+   "tag": "Indian angle",
+   "h": "Food and the CPI",
+   "b": "<p>In India, food has a large weight in the CPI. Spikes in vegetables, pulses or cereals can push the headline inflation rate up quickly. Onions and tomatoes are famous examples. A bad monsoon or a supply disruption can make prices rise within weeks, even when other prices are stable.</p><p>The RBI's inflation target is 4 percent for CPI, with a band of 2 to 6 percent. The RBI watches food prices closely, but it cannot grow the crop. Its tools mainly affect demand and expectations, so it looks through some food shocks and focuses on whether inflation is spreading to other prices and wages.</p><p>For families, inflation can feel very different from the headline. Your food bill may rise faster than the official rate, or slower, depending on what you buy."
+  },
+  {
+   "tag": "In real life",
+   "h": "Track your own inflation",
+   "b": "<p>The headline inflation rate is an average. Your own inflation depends on what you buy. One way to see this is to list what you spend on each month, with prices now and a year ago. Use a simple basket: food, transport, rent, mobile data and fuel.</p><p>You will often find that some items rose much faster than others. Rent may have risen while electronics became cheaper. The mix matters. If you spend a large share on the items that rose most, your personal inflation will be higher.</p><p>Compare your result with the official CPI, which MoSPI publishes. The gap is useful. It shows how well the official basket matches your own life, and it can guide choices such as when to switch brands or buy in bulk."
+  },
+  {
+   "tag": "Go deeper",
+   "h": "Go deeper: the Phillips curve",
+   "b": "<p>In 1958 the New Zealand-born economist A.W. (Bill) Phillips published a study of wages and unemployment in the United Kingdom, using data from 1861 to 1957. He found that when unemployment was low, wages tended to rise faster. When unemployment was high, wage growth was slower.</p><p>Economists soon extended the idea to prices. If low unemployment means tight labour markets and strong demand, inflation may rise when unemployment is low. This inverse relationship became known as the Phillips curve. It suggested a trade-off: policymakers might accept a little more inflation to get lower unemployment.</p><p>The 1970s complicated the picture. Many countries had high inflation and high unemployment at the same time. Oil shocks and rising expectations showed that the simple trade-off could break down. Once people expected inflation, it could persist even when unemployment was high.</p><p>Modern economists use versions of the Phillips curve that include expectations. The core idea still matters: labour market slack and inflation expectations both affect prices. But the trade-off is not a fixed menu that policymakers can choose from at will.</p><p>The story shows how a pattern in data can be useful and still limited. Economics often advances when a clear pattern meets a period that the pattern cannot explain."
+  },
+  {
+   "tag": "Recap",
+   "h": "Recap: the main points",
+   "b": "<ul><li>Inflation is a sustained rise in the general price level, not a one-off jump in one price.</li><li>In India, inflation is tracked through the CPI, compiled by MoSPI.</li><li>Fisher (1911): money growth tends to push up prices when output and money speed are steady.</li><li>Demand-pull inflation comes from strong spending; cost-push comes from higher input costs, such as the 1973 oil shock.</li><li>Friedman (1963): inflation is always and everywhere a monetary phenomenon.</li><li>Fixed incomes and cash savings lose the most.</li><li>The Rule of 72 estimates how long prices take to double.</li></ul><p>Inflation is a steady erosion of money's value, and its causes and costs both matter."
+  },
+  {
+   "tag": "Exam lens",
+   "h": "How exam questions test it",
+   "b": "<p><b>Likely question 1.</b> \"Distinguish between demand-pull and cost-push inflation, with examples.\"<br>Answer outline: define each; give a demand example (rising incomes, easy credit) and a cost example (the 1973 oil shock); note that the two can mix and that the policy response differs.</p><p><b>Likely question 2.</b> \"Inflation is always and everywhere a monetary phenomenon. Critically examine.\"<br>Answer outline: state Friedman's claim and the quantity theory MV = PQ; accept the long-run link; argue that supply shocks and expectations matter in the short run; conclude with a balanced view.</p><p><b>Likely question 3.</b> \"Explain the Phillips curve. Why did the trade-off break down in the 1970s?\"<br>Answer outline: define the 1958 relationship; explain the trade-off; describe stagflation; discuss expectations and the role of oil shocks.</p>",
+   "cls": "exam"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Consider the following statements:\n1. Inflation means a sustained rise in the general price level, not just a rise in one price.\n2. Deflation is the same thing as inflation running slowly.\nWhich of the statements given above is/are correct?",
+   "o": [
+    "1 and 2 only",
+    "2 only",
+    "1 only",
+    "Neither 1 nor 2"
+   ],
+   "a": 2,
+   "w": "1 is true: inflation is a broad and sustained rise. 2 is false: deflation is a sustained fall in prices."
+  },
+  {
+   "q": "Consider the following statements:\n1. Cost-push inflation can come from higher input or wage costs.\n2. Demand-pull inflation happens only when supply grows faster than demand.\n3. The Rule of 72 gives a rough idea of how many years prices take to double at a given inflation rate.\nWhich of the statements given above is/are correct?",
+   "o": [
+    "2 and 3 only",
+    "1 and 3 only",
+    "1, 2 and 3",
+    "1 and 2 only"
+   ],
+   "a": 1,
+   "w": "1 is true: higher input and wage costs push prices up. 2 is false: demand-pull happens when demand outruns supply. 3 is true. Statements 1 and 3 are correct."
+  },
+  {
+   "q": "Consider the following statements:\n1. In the quantity theory, more money tends to mean higher prices, other things equal.\n2. Friedman said inflation is always a supply-side phenomenon.\n3. India's RBI target for CPI inflation is 2 percent.\nHow many of the statements given above are correct?",
+   "o": [
+    "Only two",
+    "All three",
+    "None",
+    "Only one"
+   ],
+   "a": 3,
+   "w": "1 is true, as a tendency. 2 is false: Friedman said inflation is always and everywhere a monetary phenomenon. 3 is false: the target is 4 percent. One is correct."
+  },
+  {
+   "q": "Consider the following statements:\nStatement-I: Inflation can erode the real value of savings kept in cash.\nStatement-II: Cash does not earn interest, so its purchasing power falls when prices rise.\nWhich one of the following is correct in respect of the above statements?",
+   "o": [
+    "Statement-I is true but Statement-II is false",
+    "Both Statement-I and Statement-II are individually true and Statement-II is the correct explanation of Statement-I",
+    "Statement-I is false but Statement-II is true",
+    "Both Statement-I and Statement-II are individually true but Statement-II is not the correct explanation of Statement-I"
+   ],
+   "a": 1,
+   "w": "Both are true. Statement-II explains Statement-I: cash that earns no return loses buying power as prices rise."
+  },
+  {
+   "q": "Which one of the following is NOT a cause of demand-pull inflation?",
+   "o": [
+    "Rising incomes and spending",
+    "Easy availability of credit",
+    "Higher government spending",
+    "A rise in the cost of imported oil"
+   ],
+   "a": 3,
+   "w": "The first three push demand up. A rise in oil costs is a cost-push cause, not a demand-pull one."
+  },
+  {
+   "q": "Which measure follows the prices of a basket of goods that households buy?",
+   "o": [
+    "Consumer Price Index",
+    "Stock market index",
+    "Foreign exchange rate",
+    "Bond yield"
+   ],
+   "a": 0,
+   "w": "India's Consumer Price Index follows the prices of a basket that households buy."
+  },
+  {
+   "q": "Which economist's 1911 book is titled The Purchasing Power of Money?",
+   "o": [
+    "Irving Fisher",
+    "John Maynard Keynes",
+    "A.W. Phillips",
+    "Adam Smith"
+   ],
+   "a": 0,
+   "w": "Irving Fisher set out MV = PQ in The Purchasing Power of Money (1911)."
+  },
+  {
+   "q": "Which economist studied the link between unemployment and wage growth in the UK in 1958?",
+   "o": [
+    "Irving Fisher",
+    "John Maynard Keynes",
+    "A.W. Phillips",
+    "Adam Smith"
+   ],
+   "a": 2,
+   "w": "A.W. Phillips published the study that led to the Phillips curve in 1958."
+  },
+  {
+   "q": "Which body compiles India's Consumer Price Index?",
+   "o": [
+    "Reserve Bank of India",
+    "Ministry of Statistics and Programme Implementation",
+    "Securities and Exchange Board of India",
+    "NITI Aayog"
+   ],
+   "a": 1,
+   "w": "MoSPI compiles the CPI."
+  },
+  {
+   "q": "The 1973 oil shock is a classic example of which type of inflation?",
+   "o": [
+    "Cost-push",
+    "Demand-pull",
+    "Deflation",
+    "Hyperinflation"
+   ],
+   "a": 0,
+   "w": "The 1973 oil shock raised costs across economies, which is cost-push inflation."
+  }
+ ],
+ "sources": [
+  "Fisher, I. (1911). The Purchasing Power of Money. Macmillan.",
+  "Friedman, M. (1963). Inflation: Causes and Consequences. Asia Publishing House (lecture text).",
+  "Phillips, A.W. (1958). The Relationship between Unemployment and the Rate of Change of Money Wage Rates in the United Kingdom, 1861-1957. Economica.",
+  "Ministry of Statistics and Programme Implementation (MoSPI), Consumer Price Index releases (mospi.gov.in).",
+  "Reserve Bank of India and Government of India, Monetary Policy Framework Agreement (February 2015), rbi.org.in."
+ ],
+ "verified": "2026-12-11"
+}

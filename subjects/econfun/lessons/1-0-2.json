@@ -1,0 +1,187 @@
+{
+ "id": "1-0-2",
+ "title": "Utility and Diminishing Returns",
+ "emoji": "🍵",
+ "cards": [
+  {
+   "tag": "Why this matters",
+   "h": "Why the first cup tastes best",
+   "b": "<p>The first cup of chai on a cold morning is delicious. The second is good. By the fourth, it may just be warm liquid. Why does the pleasure of the same drink fall as you keep drinking? Economists explain it with the idea of <b>utility</b>.</p><p>Utility is the satisfaction or benefit a person gets from a good. It is not a price, and it is not a bill. It is what a good does for you. Economists use the idea to explain why people buy what they buy and how much they choose to have.</p><p>This lesson shows how utility changes as you consume more, and how that change explains puzzles about prices.</p>"
+  },
+  {
+   "tag": "Core idea",
+   "h": "Total and marginal utility",
+   "b": "<p><b>Total utility</b> is all the satisfaction you get from a given amount of a good. <b>Marginal utility</b> is the extra satisfaction from one more unit. This is the same marginal idea from the lesson on marginal thinking.</p><p>The <b>law of diminishing marginal utility</b> says that, other things equal, each extra unit of a good gives less extra satisfaction than the unit before. The first chai brings a lot. The second brings less. The law describes the typical pattern as consumption rises.</p><p>The law does not say that total satisfaction falls. Total satisfaction can keep rising while each extra unit adds less than the one before.</p>"
+  },
+  {
+   "tag": "Key idea",
+   "h": "A table of cups",
+   "b": "<p>Imagine a person who drinks tea in a day. The first cup gives 10 units of satisfaction, the second 6, the third 3, and the fourth 1. Here marginal utility falls: 10, then 6, then 3, then 1. Total utility is the running sum: 10, 16, 19, 20.</p><p>Notice that total utility rises every time, even as marginal utility falls. After enough cups, the extra satisfaction may reach zero or become negative. At that point, drinking more would not help. This is one reason people stop when they feel full.</p><p>These numbers are an illustration, not measurements. The point is the shape: a falling pattern of extra satisfaction.</p>"
+  },
+  {
+   "tag": "Key idea",
+   "h": "The water and diamond puzzle, solved",
+   "b": "<p>Adam Smith asked in 1776 why water is cheap even though it is so useful. Marginal utility gives the answer. Water is plentiful, so the last litre people use gives very little extra satisfaction. Its marginal utility is low, and its price follows the value of the last unit.</p><p>Diamonds are rare. The last diamond a buyer gets gives more extra satisfaction, so its marginal utility is higher, and its price can be high even though its total usefulness is smaller than water's.</p><p>The point is that price follows marginal value, not total value. That is the key to the diamond-water puzzle.</p>"
+  },
+  {
+   "tag": "Key idea",
+   "h": "Gossen's early laws",
+   "b": "<p>In 1854 the German official Hermann Heinrich Gossen published a book on the laws of human exchange. He stated what is now called the law of diminishing marginal utility. Gossen also argued that a sensible person would spend money so that the last unit of satisfaction per rupee is the same across all goods. Economists now call this the equal marginal principle.</p><p>Gossen's book had little impact at first. Economists in the 1870s developed the same ideas more widely. Alfred Marshall's <i>Principles of Economics</i> (1890) placed the law of diminishing marginal utility at the heart of demand analysis.</p>"
+  },
+  {
+   "tag": "Debate",
+   "h": "Can satisfaction be measured?",
+   "b": "<p>Early economists thought utility could be measured as numbers, like the 10, 6, 3 and 1 in the example. This view is called cardinal utility. Others argued that people only need to rank their choices, saying which they prefer, without saying by how much. This is called ordinal utility.</p><p>Most modern economics uses the ranking approach, because numbers of satisfaction are hard to compare between people. Still, the idea of diminishing marginal utility survives in both approaches. It is useful even when the numbers are not exact.</p><p>Critics argue that some goods, such as collections, music or addictive habits, do not fit the simple pattern. Their marginal utility can rise for a while. Economists have to keep the law's conditions in view.</p>"
+  },
+  {
+   "tag": "Indian angle",
+   "h": "Roti, chai and the rupee",
+   "b": "<p>Think about the second roti at a family meal. For a hungry child it may bring real satisfaction. For someone who has eaten well, the same roti may add little. The same logic works for chai, sweets during festivals and mobile data packs.</p><p>A more debated idea uses the same logic for money. Some economists argue that an extra rupee may bring more extra satisfaction to a poor household than to a rich one, because the poor household has less. This idea is used in debates about welfare and taxes. It is contested, because people differ in their needs and tastes, and because comparing satisfaction across people is hard.</p><p>The careful point is that diminishing utility gives a reason to ask who gains most from a rupee, not only how many rupees are spent.</p>"
+  },
+  {
+   "tag": "In real life",
+   "h": "Try it: how many is enough?",
+   "b": "<p>Pick something you enjoy: a snack, a song you replay, or a game you play for fun. Notice how you feel after the first time, the second and the fifth. Write down a rough score for each. You may see the score fall with each repeat, even if the thing is still good.</p><p>Then ask: at what point does the next unit give me almost nothing? That is the place where extra consumption is no longer worth the extra cost, even if the item is cheap.</p><p>Many people find that the best pleasure comes from moderation. This is diminishing marginal utility in daily life, and it can help you enjoy things more.</p>"
+  },
+  {
+   "tag": "Critique",
+   "h": "Not every pleasure fades",
+   "b": "<p>The law of diminishing marginal utility is a strong pattern, but it is not universal. Some goods can have rising marginal utility for a time. A person learning a language may find each new word more rewarding, as skills build on each other. Collectors may want the next item more than the last, because the set gains meaning.</p><p>Social factors matter too. Enjoying a meal with friends may depend on who is there. The satisfaction of a shared activity does not always fall in a simple way as more units are consumed.</p><p>The law is best seen as a general guide for many everyday goods, not a rule for all human desire.</p>"
+  },
+  {
+   "tag": "Go deeper",
+   "h": "Go deeper: a German book that waited for its readers",
+   "b": "<p>Hermann Heinrich Gossen was a German official whose main work appeared in 1854. The book is usually known by its German title, <i>Entwicklung der Gesetze des menschlichen Verkehrs</i>, which roughly means the development of the laws of human exchange. It set out two laws that anticipate much of modern utility theory.</p><p>The first law is diminishing marginal utility. Gossen argued that each additional unit of a good gives less pleasure than the one before, until the person is satiated. The second law is about allocation. A person who wants the most satisfaction should spend money so that the last rupee gives the same satisfaction across all goods.</p><p>Gossen's book had little impact at first. The ideas were rediscovered in the 1870s, when economists working separately, including Jevons, Menger and Walras, put marginal utility at the centre of value theory.</p><p>Gossen's story is a reminder that good ideas can wait for their moment. His two laws are still taught as the foundation of consumer choice.</p>"
+  },
+  {
+   "tag": "Recap",
+   "h": "Recap: the main points",
+   "b": "<ul><li>Utility is the satisfaction a good gives.</li><li>Marginal utility is the extra satisfaction from one more unit.</li><li>Diminishing marginal utility: each extra unit usually adds less than the one before.</li><li>Total utility can keep rising while marginal utility falls.</li><li>Price follows marginal value, which resolves the diamond-water puzzle.</li><li>Gossen (1854) stated the law. Marshall (1890) placed it at the heart of demand analysis.</li></ul>"
+  },
+  {
+   "tag": "Exam lens",
+   "h": "How exam questions test it",
+   "b": "<p><b>Likely question 1.</b> \"Explain the law of diminishing marginal utility with an example.\"<br>Answer outline: define utility, marginal utility and total utility; state the law with other things equal; use a numerical example; note that total utility can still rise.</p><p><b>Likely question 2.</b> \"How does marginal utility help resolve the diamond-water paradox?\"<br>Answer outline: state Smith's puzzle (1776); explain that water is plentiful and has low marginal utility while diamonds are rare; conclude that price follows marginal value.</p><p><b>Likely question 3.</b> \"Discuss whether utility can be measured.\"<br>Answer outline: contrast cardinal and ordinal utility; mention Gossen (1854) and the 1870s; note that the law holds in both views; add the limits for some goods.</p>",
+   "cls": "exam"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Consider the following statements:\n1. Diminishing marginal utility means each extra unit gives less extra satisfaction, other things equal.\n2. Total utility always falls when marginal utility falls.\nWhich of the statements given above is/are correct?",
+   "o": [
+    "1 only",
+    "2 only",
+    "1 and 2 only",
+    "Neither 1 nor 2"
+   ],
+   "a": 0,
+   "w": "1 is true: that is the law. 2 is false: total utility can keep rising while marginal utility falls."
+  },
+  {
+   "q": "Consider the following statements:\n1. Water has high total usefulness but low marginal utility when it is plentiful.\n2. A rare diamond can have high marginal utility for the buyer.\n3. Marginal utility is the same for every unit of a good consumed.\nWhich of the statements given above is/are correct?",
+   "o": [
+    "1 and 3 only",
+    "1 and 2 only",
+    "2 and 3 only",
+    "1, 2 and 3"
+   ],
+   "a": 1,
+   "w": "1 is true: plenty means low marginal utility. 2 is true: a rare good gives more extra satisfaction. 3 is false: marginal utility usually falls with each unit."
+  },
+  {
+   "q": "Consider the following pairs:\n1. Hermann Gossen: laws of human exchange (1854)\n2. Jevons, Menger and Walras: the marginal revolution (1870s)\n3. Léon Walras: Principles of Economics (1890)\nHow many pairs are correctly matched?",
+   "o": [
+    "All three",
+    "Only one",
+    "None",
+    "Only two"
+   ],
+   "a": 3,
+   "w": "Pairs 1 and 2 are correct. Pair 3 is wrong: Marshall's Principles of Economics came out in 1890. Two are correct."
+  },
+  {
+   "q": "Consider the following statements:\nStatement-I: A person may stop eating after a few bites even though the first bites were very satisfying.\nStatement-II: Each extra unit usually brings less extra satisfaction than the unit before.\nWhich one of the following is correct in respect of the above statements?",
+   "o": [
+    "Statement-I is false but Statement-II is true",
+    "Both Statement-I and Statement-II are individually true but Statement-II is not the correct explanation of Statement-I",
+    "Both Statement-I and Statement-II are individually true and Statement-II is the correct explanation of Statement-I",
+    "Statement-I is true but Statement-II is false"
+   ],
+   "a": 2,
+   "w": "Both are true. Falling extra satisfaction is the reason the person stops, so Statement-II explains Statement-I."
+  },
+  {
+   "q": "Which one of the following is NOT a feature of the law of diminishing marginal utility?",
+   "o": [
+    "Each extra unit adds less satisfaction than the one before",
+    "Other things are assumed to stay the same",
+    "Total satisfaction can still rise as more units are consumed",
+    "Each extra unit always adds more satisfaction than the last"
+   ],
+   "a": 3,
+   "w": "The first three describe the law. The last reverses it."
+  },
+  {
+   "q": "What is utility in economics?",
+   "o": [
+    "Satisfaction gained from a good",
+    "The price of a good",
+    "The cost of a factory",
+    "A tax on income"
+   ],
+   "a": 0,
+   "w": "Utility is the satisfaction or benefit a person gets from a good."
+  },
+  {
+   "q": "What does marginal utility mean?",
+   "o": [
+    "The total satisfaction from all units",
+    "The satisfaction from the next unit",
+    "The price of the last unit",
+    "The profit of a firm"
+   ],
+   "a": 1,
+   "w": "Marginal utility is the extra satisfaction from the next unit."
+  },
+  {
+   "q": "Why is water cheap even though it is very useful?",
+   "o": [
+    "Water has no usefulness at all",
+    "Water is taxed heavily",
+    "Water has low marginal utility when it is plentiful",
+    "Diamonds are made of water"
+   ],
+   "a": 2,
+   "w": "Water is plentiful, so its marginal utility is low, and its price follows the value of the last unit."
+  },
+  {
+   "q": "Who stated the law of diminishing marginal utility in 1854?",
+   "o": [
+    "Karl Marx",
+    "Hermann Gossen",
+    "Adam Smith",
+    "Robert Giffen"
+   ],
+   "a": 1,
+   "w": "Hermann Gossen stated the law in his 1854 book."
+  },
+  {
+   "q": "Which of these is a good example of diminishing marginal utility?",
+   "o": [
+    "The first cup of chai gives no pleasure at all",
+    "Each extra hour of rest is always more enjoyable",
+    "Each extra cup of chai gives less pleasure than the one before",
+    "Each extra rupee makes you richer by the same amount"
+   ],
+   "a": 2,
+   "w": "Each extra cup giving less pleasure than the one before is the law in action."
+  }
+ ],
+ "sources": [
+  "Gossen, H.H. (1854). Entwicklung der Gesetze des menschlichen Verkehrs. Braunschweig.",
+  "Jevons, W.S. (1871). The Theory of Political Economy. London: Macmillan.",
+  "Smith, A. (1776). An Inquiry into the Nature and Causes of the Wealth of Nations. London.",
+  "Marshall, A. (1890). Principles of Economics. London: Macmillan."
+ ],
+ "verified": "2026-12-11"
+}

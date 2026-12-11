@@ -1,0 +1,193 @@
+{
+ "id": "8-1-2",
+ "title": "Central Banks as Lenders of Last Resort: Stopping Bank Panics",
+ "emoji": "🏦",
+ "cards": [
+  {
+   "tag": "Why this matters",
+   "h": "Why a bank can be sound and still fail",
+   "b": "<p>Imagine a bank with good loans, sensible owners and plenty of assets. One morning, rumours spread that it is in trouble. Customers rush to withdraw their money. The bank cannot turn its loans into cash fast enough, and it closes its doors. The bank was not bankrupt in the usual sense. It had run out of cash at the wrong moment.</p>\n<p>This is the core of a bank run, and it is why central banks act as lenders of last resort. Their job is to lend cash to banks in a panic, so that sound banks can survive the moment and the wider economy does not fall with them.</p>\n<p>This lesson looks at how the idea began, how it worked in 2008 and 2023, and how the Reserve Bank of India (RBI) uses similar tools.</p>"
+  },
+  {
+   "tag": "Core idea",
+   "h": "Liquidity is not the same as solvency",
+   "b": "<p>A bank is <b>solvent</b> when its assets are worth more than its debts. It is <b>liquid</b> when it has enough cash, or assets that can be turned into cash quickly, to meet withdrawals. A bank can be solvent but illiquid.</p>\n<p>Banks make money by borrowing short and lending long. Most deposits can be withdrawn at any time, but home loans and business loans take years to repay. This mismatch is normal and useful. It is also why a sudden rush of withdrawals can break a bank that is otherwise healthy.</p>\n<p>The lender of last resort steps in with cash against good collateral, so the bank can meet depositors and keep operating while its assets are sorted out.</p>"
+  },
+  {
+   "tag": "Key idea",
+   "h": "Bagehot's rule, written in 1873",
+   "b": "<p>In 1873 the British journalist Walter Bagehot published <i>Lombard Street</i>, a book about the money market in London. He argued that the Bank of England should act as lender of last resort in a panic. It should lend freely to solvent banks, at a high rate of interest, against good collateral.</p>\n<p>The high rate was meant to make borrowing a last resort, not a cheap default option, so that banks borrowed only when they really needed to. The rule is still a starting point for central banks, even though the details have changed.</p>\n<p>Bagehot's point was that the central bank should lend freely, but only to banks that were sound. It should not rescue banks that were bankrupt.</p>"
+  },
+  {
+   "tag": "Key idea",
+   "h": "Deposit insurance and the Great Depression",
+   "b": "<p>Bank runs were a serious problem in the United States in the early 1930s. Thousands of banks failed, and many were sound banks that lost depositors' trust. In 1933 the US created the Federal Deposit Insurance Corporation (FDIC), which insures bank deposits up to a set limit. The idea was simple: if depositors know their money is protected, they have less reason to rush to withdraw it.</p>\n<p>Deposit insurance and a lender of last resort work together. Insurance removes much of the reason to panic. The lender of last resort provides cash if a panic starts anyway.</p>\n<p>In India, the Deposit Insurance and Credit Guarantee Corporation (DICGC) insures bank deposits. The insured limit was raised to ₹5 lakh per depositor in 2020.</p>"
+  },
+  {
+   "tag": "Key study",
+   "h": "Bank runs as a problem of trust",
+   "b": "<p>In 1983 the economists Douglas Diamond and Philip Dybvig published a model of bank runs in the <i>Journal of Political Economy</i>. Their model showed that a bank can have two outcomes. If depositors trust the bank, they wait and the bank can pay everyone from its long-term investments. If depositors panic and all withdraw early, the bank may have to sell assets cheaply and fail. Both outcomes can happen to the same bank.</p>\n<p>The model suggested that deposit insurance can stop a panic from starting. Central banks also lend cash during a run, so that a bank does not have to sell good assets at fire-sale prices.</p>\n<p>In 2022 Diamond, Dybvig and Ben Bernanke shared the Nobel Prize in Economics for their work on banks and financial crises.</p>"
+  },
+  {
+   "tag": "Debate",
+   "h": "Bailouts and moral hazard",
+   "b": "<p>Lender of last resort support comes with a risk. If banks expect to be rescued, they may take bigger risks, since the gains are theirs and the losses may fall on someone else. Economists call this <b>moral hazard</b>.</p>\n<p>Critics argue that the rescue of large banks in 2008 encouraged risk-taking in the years before. Supporters reply that letting the financial system collapse would have hurt ordinary people far more. Both points can be true at once.</p>\n<p>A common principle is to rescue the bank but not its owners. Shareholders may lose their money, managers may be replaced, and the lending is kept short and against good collateral. Bagehot's rule is partly a way to limit moral hazard.</p>"
+  },
+  {
+   "tag": "Key idea",
+   "h": "2008: when speed mattered",
+   "b": "<p>In March 2008 the investment bank Bear Stearns was rescued through a deal with JPMorgan Chase, backed by the US Federal Reserve. In September 2008 the bank Lehman Brothers filed for bankruptcy, and the crisis spread quickly through money markets and global banks. The Fed and other central banks expanded emergency lending well beyond ordinary banks.</p>\n<p>The Lehman failure is often cited as a mistake, because it shook confidence across the financial system. Afterwards, central banks lent more widely and more quickly, and new rules required banks to hold more capital and more liquid assets.</p>\n<p>The lesson is that a lender of last resort must act early and in large enough amounts to calm a panic.</p>"
+  },
+  {
+   "tag": "Key idea",
+   "h": "Silicon Valley Bank in 2023",
+   "b": "<p>In March 2023 Silicon Valley Bank (SVB) in California collapsed within a few days. Many of its depositors were businesses, including technology start-ups, and many held balances above the insured limit. Interest rates had risen, so the value of the bank's long-term bonds had fallen. When depositors asked for their money, SVB had to sell bonds at a loss.</p>\n<p>Online banking made the run faster. US authorities guaranteed all deposits at SVB and at Signature Bank, which also failed that month. The Federal Reserve set up a new lending programme that let banks borrow against bonds at their face value.</p>\n<p>The episode shows that a run can move in hours, not weeks, and that a central bank's tools must be ready before the panic.</p>"
+  },
+  {
+   "tag": "Indian angle",
+   "h": "The RBI and Yes Bank in 2020",
+   "b": "<p>In India, the Reserve Bank of India is the lender of last resort for banks, using tools such as its repo facility and emergency liquidity support. The RBI Act was passed in 1934, and the RBI began work in 1935. The RBI also supervises banks, and the DICGC insures deposits.</p>\n<p>In March 2020 the RBI placed Yes Bank under a moratorium, which limited how much depositors could withdraw. A rescue group led by the State Bank of India then took a stake in the bank and brought in new capital. The episode showed the limits of the lender of last resort. Cash can calm a panic, but a bank with serious losses also needs new capital or new owners.</p>\n<p>For readers, the takeaway is that a bank's deposits are only as safe as the rules, insurance and supervision behind them.</p>"
+  },
+  {
+   "tag": "In real life",
+   "h": "Checking whether your bank is safe",
+   "b": "<p>Most people can protect themselves with a few habits. Keep your deposits within the insured limit at each bank, and make sure the bank is a licensed institution. Be cautious about chain messages and social media posts that claim a bank is about to fail, since rumours like these can start the panic that central banks try to stop.</p>\n<p>If you have more than the insured amount, spreading it across banks can reduce risk. Treat it as a practical measure, not a sign of distrust.</p>\n<p>In a real crisis, the first reliable signs usually come as official notices. Read the central bank's statements and your bank's own notices.</p>"
+  },
+  {
+   "tag": "Go deeper",
+   "h": "Go deeper: J.P. Morgan and the 1907 panic",
+   "b": "<p>In October 1907 a run hit the Knickerbocker Trust Company in New York. Depositors queued outside, and the trust failed. Other trust companies and banks came under pressure, and the money markets froze. The United States had no central bank at the time, so there was no quick public way to lend cash to banks.</p>\n<p>The financier J.P. Morgan stepped in. He gathered bankers in his library and asked them to pool funds to support institutions that were sound but under pressure. The US Treasury also placed public funds in the banks. The panic eased, but only because one private man had the standing and the network to organise a rescue.</p>\n<p>The episode convinced many policymakers that the US needed a central bank. Congress set up the National Monetary Commission, and the Federal Reserve Act was passed in 1913. The Fed was created to be the lender of last resort the US had lacked.</p>\n<p>The 1907 story shows the same problem as Bagehot's rule and the 2023 SVB case. A rescue depends on who can act quickly and credibly. It is hard to rely on a private banker to do this job every time, and a public institution with clear rules is more reliable. Ask who can lend in a panic, and how quickly, before the next one arrives.</p>"
+  },
+  {
+   "tag": "Recap",
+   "h": "Recap: the main points",
+   "b": "<ul><li>A bank can be solvent but still fail if it runs out of cash in a panic.</li><li>Bagehot (1873): lend freely in a panic, at a high rate, to sound banks, against good collateral.</li><li>Deposit insurance, such as the FDIC (1933) and India's DICGC, removes a reason to panic.</li><li>Diamond and Dybvig (1983): bank runs can hit healthy banks, and trust is the key.</li><li>Lehman (2008) and SVB (2023) show how fast panics can spread.</li><li>Lender-of-last-resort support creates moral hazard, so rules and conditions matter.</li><li>India's RBI uses similar tools, and the Yes Bank case shows the limits.</li></ul>\n<p>A central bank can calm a panic, but it cannot fix a bank with deep losses on its own.</p>"
+  },
+  {
+   "tag": "Exam lens",
+   "cls": "exam",
+   "h": "How exam questions test it",
+   "b": "<p><b>Likely question 1.</b> \"What is the role of a central bank as a lender of last resort? Discuss with examples.\"<br>Answer outline: define the role; liquidity versus solvency; Bagehot's rule; examples from 2008 and 2023; the limits, including moral hazard.</p>\n<p><b>Likely question 2.</b> \"Distinguish between the liquidity and solvency of a bank. Why does the distinction matter in a banking crisis?\"<br>Answer outline: definitions; maturity mismatch; bank runs; why a lender of last resort differs from a bailout.</p>\n<p><b>Likely question 3.</b> \"Deposit insurance can prevent bank runs but may encourage moral hazard. Comment.\"<br>Answer outline: how insurance removes the reason to panic; moral hazard; the role of coverage limits such as the Indian limit; supervision as a counterweight.</p>"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Consider the following statements:\n1. Bagehot argued that a lender of last resort should lend freely to solvent banks during a panic.\n2. A bank that is solvent can never face a run.\nWhich of the statements given above is/are correct?",
+   "o": [
+    "2 only",
+    "1 and 2 only",
+    "Neither 1 nor 2",
+    "1 only"
+   ],
+   "a": 3,
+   "w": "1 is true: Bagehot said to lend freely to sound banks at a high rate. 2 is false: a solvent bank can still face a run if it runs out of cash in a panic."
+  },
+  {
+   "q": "Consider the following statements:\n1. The FDIC was created in the United States in 1933 to insure bank deposits.\n2. Diamond and Dybvig argued that bank runs happen only to banks with weak assets.\n3. After Silicon Valley Bank failed in March 2023, the Federal Reserve set up a programme that let banks borrow against bonds at face value.\nWhich of the statements given above is/are correct?",
+   "o": [
+    "2 and 3 only",
+    "1 and 2 only",
+    "1 and 3 only",
+    "1, 2 and 3"
+   ],
+   "a": 2,
+   "w": "1 is true: the FDIC was created in 1933. 2 is false: their model shows that runs can hit banks with sound assets. 3 is true: banks could borrow against bonds at face value."
+  },
+  {
+   "q": "Consider the following statements:\n1. A bank is solvent when its assets are worth more than its debts.\n2. Bagehot argued that a lender of last resort should lend only at a low rate of interest.\n3. In March 2020 the RBI placed Yes Bank under a moratorium.\nHow many of the statements given above are correct?",
+   "o": [
+    "Only one",
+    "All three",
+    "Only two",
+    "None"
+   ],
+   "a": 2,
+   "w": "1 is true: solvency means assets exceed debts. 2 is false: Bagehot wanted a high rate. 3 is true: the moratorium came in March 2020. Two are correct."
+  },
+  {
+   "q": "Consider the following statements:\nStatement-I: A bank can fail in a run even when its assets are worth more than its debts.\nStatement-II: A bank can be solvent but illiquid, which means it lacks cash to meet sudden withdrawals.\nWhich one of the following is correct in respect of the above statements?",
+   "o": [
+    "Both Statement-I and Statement-II are individually true and Statement-II is the correct explanation of Statement-I",
+    "Both Statement-I and Statement-II are individually true but Statement-II is not the correct explanation of Statement-I",
+    "Statement-I is true but Statement-II is false",
+    "Statement-I is false but Statement-II is true"
+   ],
+   "a": 0,
+   "w": "Both are true. A bank that is solvent but illiquid cannot meet sudden withdrawals, which explains why it can fail in a run despite good assets."
+  },
+  {
+   "q": "Which one of the following is NOT a feature of Bagehot's rule?",
+   "o": [
+    "Lending freely in a panic",
+    "Lending to solvent banks",
+    "Charging a high rate of interest",
+    "Lending to banks that are already bankrupt"
+   ],
+   "a": 3,
+   "w": "The first three are features of Bagehot's rule. Bagehot said the lender should not rescue banks that were bankrupt."
+  },
+  {
+   "q": "Who wrote Lombard Street, published in 1873?",
+   "o": [
+    "Walter Bagehot",
+    "Douglas Diamond",
+    "Ben Bernanke",
+    "Philip Dybvig"
+   ],
+   "a": 0,
+   "w": "Walter Bagehot published Lombard Street in 1873."
+  },
+  {
+   "q": "In which year was the US Federal Deposit Insurance Corporation created?",
+   "o": [
+    "1907",
+    "1913",
+    "1933",
+    "2008"
+   ],
+   "a": 2,
+   "w": "The FDIC was created in 1933."
+  },
+  {
+   "q": "What is the deposit insurance limit per depositor in India, as raised in 2020?",
+   "o": [
+    "₹1 lakh",
+    "₹5 lakh",
+    "₹10 lakh",
+    "₹50 lakh"
+   ],
+   "a": 1,
+   "w": "The limit was raised to ₹5 lakh per depositor in 2020."
+  },
+  {
+   "q": "Which bank collapsed in March 2023 after many of its business depositors withdrew their money?",
+   "o": [
+    "Lehman Brothers",
+    "Bear Stearns",
+    "Yes Bank",
+    "Silicon Valley Bank"
+   ],
+   "a": 3,
+   "w": "Silicon Valley Bank collapsed in March 2023."
+  },
+  {
+   "q": "Which Indian bank did the RBI place under a moratorium in March 2020?",
+   "o": [
+    "Yes Bank",
+    "State Bank of India",
+    "Punjab National Bank",
+    "ICICI Bank"
+   ],
+   "a": 0,
+   "w": "The RBI placed Yes Bank under a moratorium in March 2020."
+  }
+ ],
+ "sources": [
+  "Bagehot, W. (1873). Lombard Street: A Description of the Money Market. Henry S. King.",
+  "Diamond, D. and Dybvig, P. (1983). Bank Runs, Deposit Insurance, and Liquidity. Journal of Political Economy.",
+  "Friedman, M. and Schwartz, A. (1963). A Monetary History of the United States, 1867-1960. Princeton University Press.",
+  "Nobel Prize Committee (2022). Press release: Prize in Economic Sciences, on banks and financial crises.",
+  "Reserve Bank of India Act, 1934; Deposit Insurance and Credit Guarantee Corporation, public information on deposit insurance limits."
+ ],
+ "verified": "2026-12-11"
+}

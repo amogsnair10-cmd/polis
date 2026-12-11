@@ -1,0 +1,191 @@
+{
+ "id": "1-1-0",
+ "title": "Costs, Firms and the Supply Curve",
+ "emoji": "🏭",
+ "cards": [
+  {
+   "tag": "Why this matters",
+   "h": "Why do farmers plant more when prices rise?",
+   "b": "<p>When the price of sugarcane or cotton rises, farmers often plant more of it next season. When the price of a product falls, a factory may cut its output or close a line. <b>Supply</b> is how much sellers are willing to offer at each price, and it decides what reaches shops and markets.</p><p>Supply is the other half of the market, next to demand. Prices depend on both. Economists ask what sellers do when the price moves, and why some firms can make more while others cannot.</p><p>This lesson looks at costs, firms and the supply curve. It shows how a firm's costs shape the amount it is willing to sell.</p>"
+  },
+  {
+   "tag": "Core idea",
+   "h": "The law of supply",
+   "b": "<p>The <b>law of supply</b> says that, other things equal, when the price of a good rises, sellers usually offer more of it. When the price falls, they usually offer less. The reason is simple: a higher price makes extra production more worthwhile.</p><p>On a graph, price goes on the vertical axis and quantity supplied on the horizontal axis. The <b>supply curve</b> slopes upward from left to right. Each point on it shows how much sellers would offer at that price.</p><svg class=\"d\" viewBox=\"0 0 320 220\" role=\"img\" aria-label=\"An upward-sloping supply curve with price on the vertical axis and quantity on the horizontal axis\"><defs><marker id=\"supArrow\" markerWidth=\"8\" markerHeight=\"8\" refX=\"6\" refY=\"3\" orient=\"auto\"><path d=\"M0,0 L6,3 L0,6 Z\" fill=\"#5d6474\"/></marker></defs><line x1=\"40\" y1=\"190\" x2=\"300\" y2=\"190\" stroke=\"#5d6474\" stroke-width=\"1.5\" marker-end=\"url(#supArrow)\"/><line x1=\"40\" y1=\"190\" x2=\"40\" y2=\"20\" stroke=\"#5d6474\" stroke-width=\"1.5\" marker-end=\"url(#supArrow)\"/><line x1=\"60\" y1=\"170\" x2=\"270\" y2=\"40\" stroke=\"#a8792a\" stroke-width=\"3\"/><text x=\"232\" y=\"30\" font-size=\"12\" fill=\"#1d2433\">Supply</text><text x=\"200\" y=\"208\" font-size=\"12\" fill=\"#5d6474\">Quantity</text><text x=\"10\" y=\"14\" font-size=\"12\" fill=\"#5d6474\">Price</text></svg><p>Like the demand curve, the supply curve depends on other things staying the same. A new technology, a rise in input costs or a change in weather can all shift it.</p>"
+  },
+  {
+   "tag": "Key idea",
+   "h": "Fixed costs and variable costs",
+   "b": "<p>A firm has two kinds of costs. <b>Fixed costs</b> do not change with output in the short run. Rent for a shop, insurance paid each year and the salary of a permanent manager are examples. They must be paid even if output is zero.</p><p><b>Variable costs</b> change as output changes. Raw materials used in each unit, electricity for each batch and wages for extra hours are examples. If output rises, variable costs rise with it.</p><p>Total cost is fixed cost plus variable cost. For decisions about the next unit, economists focus on what that unit adds to cost.</p>"
+  },
+  {
+   "tag": "Key idea",
+   "h": "Marginal cost and the supply curve",
+   "b": "<p><b>Marginal cost</b> is the extra cost of producing one more unit. In a simple model, a firm that wants profit will produce more as long as the price it gets covers the marginal cost of the next unit. Above a certain level, a firm's marginal cost curve is closely linked to its supply curve.</p><p>This explains why supply slopes upward. To produce more, a firm usually takes on costs that are higher per unit. Only a higher price makes those extra units worth making.</p><p>The idea is simple but powerful: the supply curve is built from the cost of each extra unit, not from the average cost of the whole business.</p>"
+  },
+  {
+   "tag": "Key idea",
+   "h": "Diminishing returns in the short run",
+   "b": "<p>Suppose a bakery has one oven, which is fixed in the short run. Adding bakers at first helps output a lot, because they can share the work. But as more bakers crowd the same oven, each extra baker adds less extra output. This is the law of <b>diminishing returns</b> to a variable input.</p><p>Diminishing returns make marginal cost rise. If each extra baker adds less bread, the cost of each extra loaf goes up. So the supply curve slopes up for two reasons: higher prices and rising costs of extra output.</p><p>Diminishing returns is not the same as diminishing marginal utility. One is about production, the other about consumer satisfaction. The two ideas are often confused.</p>"
+  },
+  {
+   "tag": "Key idea",
+   "h": "Market supply adds up",
+   "b": "<p>The supply curve for one firm shows its output at each price. The <b>market supply</b> curve is the sum of the supply of all firms in the market. At each price, you add the quantities that all sellers would offer.</p><p>This adding up matters for prices and policy. If many small farmers each grow a little more when prices rise, market supply can rise a lot, even if each farmer changes only a bit.</p><p>Market supply can also be pushed by entry and exit. New firms may join when profits are high, and some may leave when prices fall. Over longer periods, these moves shift the whole curve.</p>"
+  },
+  {
+   "tag": "Debate",
+   "h": "Do firms always maximise profit?",
+   "b": "<p>The simple supply model assumes that firms aim to maximise profit. Many economists accept this as a good first approximation. Others point out that managers may aim for growth, job security or a quiet life rather than maximum profit.</p><p>Herbert Simon argued in the 1950s that people and organisations often search for options that are good enough, rather than the best possible. He called this <b>satisficing</b>. If firms satisfice, their supply may respond to prices less sharply than the simple model predicts.</p><p>The debate is about how well the model fits real businesses. In many markets, competition pushes firms toward profit-focused behaviour, but the pressure is uneven.</p>"
+  },
+  {
+   "tag": "Indian angle",
+   "h": "Minimum support prices and farm supply",
+   "b": "<p>In India, the government announces minimum support prices, called MSPs, for many crops each season. An MSP is a price floor for certain crops. Farmers who sell at the official rate are protected if market prices fall. When MSPs rise, farmers may plant more of those crops, which is a supply response in line with the law of supply.</p><p>Costs matter too. Seed, fertiliser, power, irrigation and labour all add to the cost of each extra quintal of grain. If these costs rise, the same price may cover less of the extra output, and farmers may shift to other crops.</p><p>Markets, weather and policy all work together. The supply curve helps explain why a farmer's planting choice can change from one season to the next.</p>"
+  },
+  {
+   "tag": "In real life",
+   "h": "Try it: a lemonade stand",
+   "b": "<p>Imagine you run a small stall that sells lemonade. Your first hour uses your own juicer and table, so your fixed costs are already paid. Each extra cup uses lemons, sugar, ice and cups, which are variable costs. Your marginal cost is the cost of the next cup.</p><p>At first, each extra cup is cheap to make. As the crowd grows, you may need to make ice faster, rent a second juicer or hire a helper. The next cup then costs more. If the price you charge is higher than that cost, selling another cup is worth it. If not, you stop.</p><p>Try writing down your costs for one day. You will see the shape of marginal cost in your own small business.</p>"
+  },
+  {
+   "tag": "Critique",
+   "h": "The short run and the long run",
+   "b": "<p>The supply curve in this lesson is mostly a short-run picture, where at least one input is fixed. In the long run, a firm can change every input. It can build a larger factory, change its technology or enter a different market. These changes can shift supply by much more than the short-run curve suggests.</p><p>The simple model also misses quality. A firm may respond to a higher price by improving its product rather than selling more of the same product. A supply curve that counts only units can miss that change.</p><p>Models are useful when they match the question. For a few months ahead, the short-run curve is a useful guide. For years ahead, firms' choices and technologies matter more.</p>"
+  },
+  {
+   "tag": "Go deeper",
+   "h": "Go deeper: the land that would not yield more",
+   "b": "<p>In 1817 the British economist David Ricardo published <i>On the Principles of Political Economy and Taxation</i>. In it, he discussed what happens when a country farms more land of lower quality as its population grows. Each extra amount of labour applied to a fixed area of land adds less food than the last, because the land is limited.</p><p>Ricardo's point is an early version of the law of diminishing returns. It matters for supply because the cost of each extra unit of food rises as farmers move to poorer land or work the same land harder. Higher food prices then make it worth growing more, which is the supply response this lesson describes.</p><p>Thomas Malthus, in his 1798 <i>Essay on the Principle of Population</i>, worried that population might grow faster than the food supply. His warning drew on the same idea of limited land and rising costs.</p><p>Modern firms face the same logic in a different form. A factory with fixed machines can add workers, but each extra worker may add less output, so the cost of each extra unit rises. The short-run supply curve is built on this pattern.</p>"
+  },
+  {
+   "tag": "Recap",
+   "h": "Recap: the main points",
+   "b": "<ul><li>The law of supply: a higher price usually means more is offered, other things equal.</li><li>Fixed costs stay the same in the short run. Variable costs rise with output.</li><li>Marginal cost, the cost of one more unit, sits behind the supply curve.</li><li>Diminishing returns make each extra unit of output cost more.</li><li>Market supply is the sum of the supply of all firms.</li><li>Real firms may satisfice, and in the long run supply can shift by much more.</li></ul>"
+  },
+  {
+   "tag": "Exam lens",
+   "h": "How exam questions test it",
+   "b": "<p><b>Likely question 1.</b> \"Explain the law of supply and why the supply curve slopes upward.\"<br>Answer outline: state the law; explain rising marginal cost; mention diminishing returns; note that a higher price makes extra output worthwhile; add a brief note on shifts of the curve.</p><p><b>Likely question 2.</b> \"Distinguish between fixed and variable costs. How do they affect a firm's supply decision?\"<br>Answer outline: define both with examples; explain that the next unit's marginal cost matters; link supply to price covering marginal cost.</p><p><b>Likely question 3.</b> \"Discuss the role of minimum support prices in influencing farm supply in India.\"<br>Answer outline: define MSP as a price floor; explain the supply response; mention costs and market conditions; add a balanced view on the limits of the policy.</p>",
+   "cls": "exam"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Consider the following statements:\n1. The law of supply says higher prices usually lead sellers to offer more, other things equal.\n2. The law of supply says higher prices usually lead sellers to offer less.\nWhich of the statements given above is/are correct?",
+   "o": [
+    "2 only",
+    "Neither 1 nor 2",
+    "1 only",
+    "1 and 2 only"
+   ],
+   "a": 2,
+   "w": "1 is true: a higher price usually means more is offered. 2 is false: it says the reverse."
+  },
+  {
+   "q": "Consider the following statements:\n1. Fixed costs do not change with output in the short run.\n2. Marginal cost is the extra cost of producing one more unit.\n3. Diminishing returns make marginal cost fall as output rises.\nWhich of the statements given above is/are correct?",
+   "o": [
+    "1 and 2 only",
+    "2 and 3 only",
+    "1 and 3 only",
+    "1, 2 and 3"
+   ],
+   "a": 0,
+   "w": "1 is true: rent and insurance do not change with output in the short run. 2 is true: that is the definition. 3 is false: diminishing returns make marginal cost rise."
+  },
+  {
+   "q": "Consider the following statements:\n1. Market supply is the sum of the supply of all firms in the market.\n2. Herbert Simon argued that managers always aim to maximise profit.\n3. Variable costs change as output changes.\nHow many of the statements given above are correct?",
+   "o": [
+    "Only one",
+    "All three",
+    "None",
+    "Only two"
+   ],
+   "a": 3,
+   "w": "1 is true: market supply adds up firms. 2 is false: Simon argued that firms often satisfice. 3 is true: variable costs rise with output. Two are correct."
+  },
+  {
+   "q": "Consider the following statements:\nStatement-I: A firm may produce more when the price of its product rises.\nStatement-II: A higher price makes extra units worth making, because it covers their marginal cost.\nWhich one of the following is correct in respect of the above statements?",
+   "o": [
+    "Both Statement-I and Statement-II are individually true but Statement-II is not the correct explanation of Statement-I",
+    "Both Statement-I and Statement-II are individually true and Statement-II is the correct explanation of Statement-I",
+    "Statement-I is true but Statement-II is false",
+    "Statement-I is false but Statement-II is true"
+   ],
+   "a": 1,
+   "w": "Both are true. A price that covers the marginal cost of extra units is the reason the firm produces more, so Statement-II explains Statement-I."
+  },
+  {
+   "q": "Which one of the following is NOT a fixed cost?",
+   "o": [
+    "Rent for shop or factory space",
+    "Insurance paid each year regardless of output",
+    "Raw materials used in each unit made",
+    "The salary of a permanent manager"
+   ],
+   "a": 2,
+   "w": "Rent, insurance and a permanent manager's salary are fixed costs. Raw materials used in each unit rise with output, so they are variable."
+  },
+  {
+   "q": "What is a supply curve?",
+   "o": [
+    "A line showing how much sellers offer at each price",
+    "A line showing buyers' incomes",
+    "A chart of tax rates",
+    "A table of exchange rates"
+   ],
+   "a": 0,
+   "w": "A supply curve shows how much sellers offer at each price."
+  },
+  {
+   "q": "What is marginal cost?",
+   "o": [
+    "The total cost of the whole business",
+    "The cost of one more unit of output",
+    "The cost of the owner's house",
+    "Only the fixed rent"
+   ],
+   "a": 1,
+   "w": "Marginal cost is the extra cost of producing one more unit."
+  },
+  {
+   "q": "Which of these is a variable cost?",
+   "o": [
+    "Rent for the year",
+    "Raw materials used in each unit",
+    "Insurance paid regardless of output",
+    "The salary of a permanent manager"
+   ],
+   "a": 1,
+   "w": "Raw materials used in each unit rise and fall with output, so they are variable costs."
+  },
+  {
+   "q": "Which economist published an 1817 book that discussed diminishing returns on land?",
+   "o": [
+    "Herbert Simon",
+    "Hermann Gossen",
+    "David Ricardo",
+    "Alfred Marshall"
+   ],
+   "a": 2,
+   "w": "David Ricardo discussed diminishing returns on land in his 1817 book."
+  },
+  {
+   "q": "What does a minimum support price (MSP) do for many Indian crops?",
+   "o": [
+    "Sets a price floor for certain crops",
+    "Sets the price of every good",
+    "Stops farmers from selling",
+    "Sets the rent for land"
+   ],
+   "a": 0,
+   "w": "An MSP is a price floor for certain crops set by the government."
+  }
+ ],
+ "sources": [
+  "Ricardo, D. (1817). On the Principles of Political Economy and Taxation. London: John Murray.",
+  "Malthus, T.R. (1798). An Essay on the Principle of Population. London.",
+  "Simon, H.A. (1955). A behavioral model of rational choice. Quarterly Journal of Economics."
+ ],
+ "verified": "2026-12-11"
+}

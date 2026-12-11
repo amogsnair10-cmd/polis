@@ -1,0 +1,193 @@
+{
+ "id": "2-0-2",
+ "title": "Central Banks and Interest Rates",
+ "emoji": "🏛️",
+ "cards": [
+  {
+   "tag": "Why this matters",
+   "h": "Why do newspapers wait for the RBI's rate decision?",
+   "b": "<p>Every few weeks the Reserve Bank of India announces whether it will change its key interest rate. Newspapers, banks and home buyers all pay attention. Why does one rate matter so much to a family planning a loan or a business planning a factory?</p><p>The central bank sets the price of money for the whole economy. It cannot control every interest rate, but its main rate is a starting point that flows into bank loans, bond yields and savings returns.</p><p>This lesson explains what a central bank does, how its policy rate works and why the effects take time to arrive. It also looks at why central banks are kept at arm's length from politics."
+  },
+  {
+   "tag": "Core idea",
+   "h": "The policy rate",
+   "b": "<p>A central bank's main tool is its <b>policy rate</b>. In India the key rate is the <b>repo rate</b>, the rate at which the RBI lends money to commercial banks against government securities. The <b>reverse repo rate</b> is the rate at which the RBI borrows from banks. Changes in these rates shift the cost of money across the banking system.</p><p>Since 2016, the RBI's policy rate decisions have been made by a six-member <b>Monetary Policy Committee</b>, or MPC. Three members come from the RBI and three are appointed by the government. The committee meets several times a year and announces its decision publicly.</p><p>Central banks do not set every interest rate. They influence short-term rates strongly, and longer rates less directly, through expectations and market reactions."
+  },
+  {
+   "tag": "Key idea",
+   "h": "How a rate change reaches you",
+   "b": "<p>Suppose the central bank raises the policy rate. Banks pay more to borrow from the central bank, so their own cost of funds rises. They pass some of that cost on by raising rates on home loans, car loans and business credit. Borrowers take fewer loans, and savers may earn a little more.</p><p>With less borrowing and spending, demand for goods and services cools. Firms have less reason to raise prices, and inflation tends to ease. This chain is called the <b>transmission of monetary policy</b>. Each link can be slow or weak.</p><p>The reverse works too. A rate cut makes borrowing cheaper, which can boost spending and investment. That can push prices up if demand grows faster than supply.</p><svg class=\"d\" viewBox=\"0 0 320 110\" role=\"img\" aria-label=\"How a rate rise cools inflation\"><defs><marker id=\"ar202\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M0 0L10 5L0 10z\" fill=\"#5d6474\"/></marker></defs><rect x=\"6\" y=\"30\" width=\"92\" height=\"50\" rx=\"6\" fill=\"#f4dcd5\" stroke=\"#a3362a\"/><text x=\"52\" y=\"52\" font-size=\"11\" text-anchor=\"middle\" fill=\"#1d2433\">Policy rate</text><text x=\"52\" y=\"68\" font-size=\"11\" text-anchor=\"middle\" fill=\"#1d2433\">goes up</text><line x1=\"100\" y1=\"55\" x2=\"112\" y2=\"55\" stroke=\"#5d6474\" stroke-width=\"1.5\" marker-end=\"url(#ar202)\"/><rect x=\"114\" y=\"30\" width=\"92\" height=\"50\" rx=\"6\" fill=\"#f1e4c6\" stroke=\"#a8792a\"/><text x=\"160\" y=\"52\" font-size=\"11\" text-anchor=\"middle\" fill=\"#1d2433\">Loans cost</text><text x=\"160\" y=\"68\" font-size=\"11\" text-anchor=\"middle\" fill=\"#1d2433\">more</text><line x1=\"208\" y1=\"55\" x2=\"220\" y2=\"55\" stroke=\"#5d6474\" stroke-width=\"1.5\" marker-end=\"url(#ar202)\"/><rect x=\"222\" y=\"30\" width=\"92\" height=\"50\" rx=\"6\" fill=\"#dceaec\" stroke=\"#2f6f7a\"/><text x=\"268\" y=\"52\" font-size=\"11\" text-anchor=\"middle\" fill=\"#1d2433\">Spending slows</text><text x=\"268\" y=\"68\" font-size=\"11\" text-anchor=\"middle\" fill=\"#1d2433\">prices ease</text></svg>"
+  },
+  {
+   "tag": "Key idea",
+   "h": "An inflation target",
+   "b": "<p>In 2015 the government and the RBI agreed on a framework of <b>flexible inflation targeting</b>. The target is 4 percent for consumer price inflation, with a tolerance band of 2 to 6 percent. The RBI's job is to keep inflation within that band while also supporting growth.</p><p>This does not mean hitting one number to the decimal place every month. It means keeping inflation within a range over time. Food prices, oil shocks and the monsoon can push inflation off target for a while, and the RBI looks through some of these shocks.</p><p>The target matters because people plan around it. If workers and firms expect inflation to stay near 4 percent, they set wages and prices with that in mind. A clear target makes the central bank's promise easier to believe."
+  },
+  {
+   "tag": "Key thinker",
+   "h": "Milton Friedman on lags",
+   "b": "<p>In 1961 the economist Milton Friedman published \"The Lag in Effect of Monetary Policy\". His point was that changes in money and interest rates affect the economy only after a delay, and that the delay varies. Monetary policy works, but its timing is hard to predict.</p><p>This is why central banks now look ahead. A rate decision today may only fully show up in inflation many months later. A central bank that waits for prices to rise before acting may act too late. A bank that reacts to every short-term shock may overshoot.</p><p>Friedman's insight is still used in central banking. It explains why policymakers talk about forecasts and expectations, not just current data."
+  },
+  {
+   "tag": "Key thinker",
+   "h": "Central banks through history",
+   "b": "<p>The Bank of England was founded in 1694 as a private bank, and it gradually took on the role of a central bank. The United States created the Federal Reserve in 1913 after a series of banking panics. The European Central Bank began work in 1998 and runs the euro. The RBI began operations in 1935 under the Reserve Bank of India Act, 1934.</p><p>Each institution grew in response to a problem. Early central banks often helped governments finance wars or managed the gold standard. Later, the focus shifted to stable prices and to the stability of the banking system.</p><p>Today most central banks have a clear objective, such as an inflation target, and are expected to explain their decisions. That public accountability is part of what gives them credibility."
+  },
+  {
+   "tag": "Debate",
+   "h": "Should central banks be independent?",
+   "b": "<p>Many economists argue that central banks should be independent of elected governments when setting interest rates. Politicians face elections and may want low rates before a vote. Independence lets the central bank focus on inflation over the long run.</p><p>Critics raise two points. First, an unelected body makes powerful decisions that affect everyone. Second, independence does not remove the need for accountability. Central banks must explain their actions and can be reviewed. Some argue that they should also weigh jobs and growth more directly.</p><p>Most agree on a middle path: independence in setting rates, combined with a clear mandate set by law, regular reporting and public explanation of decisions."
+  },
+  {
+   "tag": "Critique",
+   "h": "Rates have winners and losers",
+   "b": "<p>Interest rates shift money between groups. Borrowers gain when rates fall, and savers lose income. Savers gain when rates rise, and borrowers pay more. A household with a large floating-rate loan may feel a rate rise sharply, while a retired person living on fixed deposits may feel a rate cut.</p><p>Rates also affect asset prices. Lower rates can push up house and share prices, which helps owners but can make it harder for first-time buyers. Higher rates can slow construction and hiring.</p><p>Central banks cannot avoid these effects, because rates are their main tool. Their job is to weigh the overall effect on inflation and growth, not the gains of one group. That is why the trade-off remains a real debate."
+  },
+  {
+   "tag": "Indian angle",
+   "h": "The MPC and your home loan",
+   "b": "<p>Many Indian home loans are linked to an external benchmark, which is often the repo rate. When the MPC changes the repo rate, the interest on these floating-rate loans can change, usually at the next reset. This is one of the most direct links between the RBI's decisions and ordinary household budgets.</p><p>The MPC announces its decisions after each meeting, and the RBI publishes the statement and minutes. The current repo rate is on the RBI website. Check it there before relying on any figure, since rates change.</p><p>The policy rate is more than a number for bankers. It flows into EMIs, fixed deposit returns and business loans. Following the decisions helps you plan borrowing and saving."
+  },
+  {
+   "tag": "In real life",
+   "h": "Plan a loan around a rate cycle",
+   "b": "<p>Suppose you are choosing between a fixed-rate loan and a floating-rate loan. A fixed rate protects you if rates rise. A floating rate can fall if the central bank cuts. Neither is always better. The right choice depends on your income, your tolerance for risk and what you expect the rate cycle to do.</p><p>Look at the reasons behind a rate move. If the central bank raises rates to fight inflation, the rise may last until inflation eases. If it cuts rates to support a slowdown, the cut may be temporary. Reading the statement helps you see the direction, though no one can time rates perfectly.</p><p>Try this: note the date of the next policy decision and read the summary afterwards. Ask what the central bank says about inflation and growth. That habit makes news about rates easier to use."
+  },
+  {
+   "tag": "Go deeper",
+   "h": "Go deeper: the Volcker shock",
+   "b": "<p>The best-known case of a central bank raising rates to beat inflation comes from the United States in the late 1970s and early 1980s. Inflation had risen sharply through the 1970s, with oil shocks and a loose policy stance. Many people had come to expect high inflation, and wage and price setting reflected those expectations.</p><p>In October 1979 the Federal Reserve, under its chair Paul Volcker, changed its approach. It put more emphasis on controlling the growth of money and allowed interest rates to rise sharply. The federal funds rate reached close to 20 percent in 1980.</p><p>The result was a severe recession in the early 1980s. Unemployment rose to levels not seen since the Great Depression, and many firms and farmers struggled. Inflation fell substantially over the following years, and the Fed's credibility improved.</p><p>Economists still debate the cost and design of the shock. Some argue that the recession was the price of ending the expectation of inflation. Others think a more gradual approach might have cost less. The case is often studied as a lesson in how high rates can bring inflation down, but at a heavy cost to jobs.</p><p>For a curious reader, the Volcker episode shows why central banks take inflation seriously. Once people expect high inflation, bringing it down can require a painful period of tight money. Credibility is valuable because it lowers that cost."
+  },
+  {
+   "tag": "Recap",
+   "h": "Recap: the main points",
+   "b": "<ul><li>The RBI's repo rate is the rate at which it lends to banks; the reverse repo is the rate at which it borrows from them.</li><li>Since 2016 the six-member MPC sets India's policy rate.</li><li>A rate rise works through loan rates, spending and then prices, with lags.</li><li>India's inflation target is 4 percent, within a band of 2 to 6 percent.</li><li>Friedman (1961) showed that the effects of policy come with variable lags.</li><li>Central bank independence is widely supported, with accountability.</li><li>Volcker's high rates in 1980 broke inflation at a heavy cost to jobs.</li></ul><p>Rates are a powerful tool. Their effects are slow, uneven and a matter of trust."
+  },
+  {
+   "tag": "Exam lens",
+   "h": "How exam questions test it",
+   "b": "<p><b>Likely question 1.</b> \"Explain the transmission mechanism of monetary policy with reference to the RBI.\"<br>Answer outline: define the repo rate; trace the chain from bank funding costs to loan rates, spending and inflation; note lags and weak links.</p><p><b>Likely question 2.</b> \"Discuss the role of the Monetary Policy Committee and inflation targeting in India.\"<br>Answer outline: the 2015 framework and the 4 percent target with a 2 to 6 percent band; the MPC's six members; why expectations and credibility matter.</p><p><b>Likely question 3.</b> \"Monetary policy can curb inflation, but at a cost to growth. Comment.\"<br>Answer outline: the Volcker episode as evidence; the recession and job losses; the case for gradual action; the role of central bank credibility in lowering the cost.</p>",
+   "cls": "exam"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Consider the following statements:\n1. The repo rate is the rate at which the RBI lends money to commercial banks against government securities.\n2. The Monetary Policy Committee has a single member appointed by the government.\nWhich of the statements given above is/are correct?",
+   "o": [
+    "2 only",
+    "Neither 1 nor 2",
+    "1 only",
+    "1 and 2 only"
+   ],
+   "a": 2,
+   "w": "1 is true: that is the definition of the repo rate. 2 is false: the MPC has six members, three from the RBI and three appointed by the government."
+  },
+  {
+   "q": "Consider the following statements:\n1. Raising the policy rate usually makes borrowing more expensive for households and firms.\n2. The effect of a rate change on inflation is immediate and exact.\n3. Central banks influence short-term rates strongly, though not every rate in the economy.\nWhich of the statements given above is/are correct?",
+   "o": [
+    "2 and 3 only",
+    "1 and 3 only",
+    "1 and 2 only",
+    "1, 2 and 3"
+   ],
+   "a": 1,
+   "w": "1 is true: loan rates tend to rise. 2 is false: the effects arrive with lags that vary. 3 is true. Statements 1 and 3 are correct."
+  },
+  {
+   "q": "Consider the following pairs:\n1. Repo rate: the rate at which the RBI lends to banks\n2. Bank of England: founded in 1694\n3. Federal Reserve: founded in 1998\nHow many pairs are correctly matched?",
+   "o": [
+    "All three",
+    "None",
+    "Only one",
+    "Only two"
+   ],
+   "a": 3,
+   "w": "Pairs 1 and 2 are correct. Pair 3 is wrong: the Federal Reserve was created in 1913. 1998 is when the ECB began work. Two are correct."
+  },
+  {
+   "q": "Consider the following statements:\nStatement-I: Central banks often respond to high inflation by raising policy rates.\nStatement-II: Higher rates slow borrowing and spending, which eases price pressure.\nWhich one of the following is correct in respect of the above statements?",
+   "o": [
+    "Statement-I is false but Statement-II is true",
+    "Statement-I is true but Statement-II is false",
+    "Both Statement-I and Statement-II are individually true but Statement-II is not the correct explanation of Statement-I",
+    "Both Statement-I and Statement-II are individually true and Statement-II is the correct explanation of Statement-I"
+   ],
+   "a": 3,
+   "w": "Both are true. Statement-II explains Statement-I: slower spending is the channel through which higher rates ease inflation."
+  },
+  {
+   "q": "Which one of the following is NOT an effect a higher policy rate normally has?",
+   "o": [
+    "Makes new loans costlier",
+    "Slows spending on credit",
+    "Raises the rate of inflation directly",
+    "Encourages saving"
+   ],
+   "a": 2,
+   "w": "The first, second and fourth are normal effects. A higher rate is meant to ease inflation, not raise it directly."
+  },
+  {
+   "q": "What is the inflation target for India's consumer price inflation?",
+   "o": [
+    "2 percent",
+    "6 percent",
+    "8 percent",
+    "4 percent"
+   ],
+   "a": 3,
+   "w": "The RBI's target is 4 percent, within a band of 2 to 6 percent."
+  },
+  {
+   "q": "Which institution is the central bank of the United States?",
+   "o": [
+    "Federal Reserve",
+    "Treasury Department",
+    "World Bank",
+    "International Monetary Fund"
+   ],
+   "a": 0,
+   "w": "The Federal Reserve is the US central bank."
+  },
+  {
+   "q": "In which year was the Federal Reserve created?",
+   "o": [
+    "1694",
+    "1944",
+    "1913",
+    "1998"
+   ],
+   "a": 2,
+   "w": "The Federal Reserve was created in 1913."
+  },
+  {
+   "q": "What is the name of the rate at which the RBI borrows money from banks?",
+   "o": [
+    "Reverse repo rate",
+    "Bank rate",
+    "Cash reserve ratio",
+    "Statutory liquidity ratio"
+   ],
+   "a": 0,
+   "w": "The reverse repo rate is the rate at which the RBI borrows from banks."
+  },
+  {
+   "q": "Which Federal Reserve chair pushed interest rates close to 20 percent in 1980?",
+   "o": [
+    "Alan Greenspan",
+    "Paul Volcker",
+    "Ben Bernanke",
+    "Janet Yellen"
+   ],
+   "a": 1,
+   "w": "Paul Volcker led the Fed's high-rate policy that pushed the federal funds rate close to 20 percent in 1980."
+  }
+ ],
+ "sources": [
+  "Reserve Bank of India Act, 1934 (RBI began operations in 1935); RBI Act amendment (2016) for the Monetary Policy Committee.",
+  "Reserve Bank of India and Government of India, Monetary Policy Framework Agreement (February 2015), rbi.org.in.",
+  "Friedman, M. (1961). The Lag in Effect of Monetary Policy. Journal of Political Economy.",
+  "Bank of England and Federal Reserve history pages (1694 and 1913 founding dates).",
+  "Federal Reserve Bank of St. Louis, FRED data on the federal funds rate, 1979-1982."
+ ],
+ "verified": "2026-12-11"
+}

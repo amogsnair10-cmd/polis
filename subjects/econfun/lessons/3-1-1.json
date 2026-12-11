@@ -1,0 +1,194 @@
+{
+ "id": "3-1-1",
+ "title": "Public Goods and Free Riders",
+ "emoji": "🗼",
+ "cards": [
+  {
+   "tag": "Why this matters",
+   "h": "Who pays for the streetlight?",
+   "b": "<p>A streetlight shines on every house on the lane, whether or not each household has paid for it. A lighthouse guides every ship at sea, including ships whose owners never bought a ticket. Both are useful, and neither is easy to sell one customer at a time.</p><p>Economists call these <b>public goods</b>. They raise a puzzle. If people can enjoy a good without paying, why would anyone pay? And if few people pay, will the good be made at all? This lesson explains the problem of free riders, why it matters for defence, clean air and health, and how societies try to solve it."
+  },
+  {
+   "tag": "Core idea",
+   "h": "Two tests: can you exclude, and does one use reduce another?",
+   "b": "<p>Economists sort goods using two questions. Is the good <b>non-excludable</b>, meaning you cannot easily stop people from using it? Is it <b>non-rival</b>, meaning one person's use does not reduce what is left for others? A pure public good is both non-excludable and non-rival.</p><p>National defence and street lighting are the usual examples. A sandwich is excludable and rival, so it is a private good. A road that charges a toll but is not crowded is excludable but non-rival, so it is a club good. A shared fishing ground is rival but non-excludable, so it is a common resource."
+  },
+  {
+   "tag": "Core idea",
+   "h": "The free rider problem",
+   "b": "<p>A <b>free rider</b> enjoys a good without paying for it. If a public good is non-excludable, each person has a reason to wait for others to pay. The good may then be under-supplied, or not supplied at all, even when everyone would be better off if it existed.</p><p>The logic is simple. If my contribution is a small share of the cost, my decision will not change whether the good is provided. So it seems sensible to keep my money. If everyone thinks this way, the good is not provided. This is why private markets struggle to supply public goods without some form of collective action."
+  },
+  {
+   "tag": "Key idea",
+   "h": "Samuelson: the rule for public goods",
+   "b": "<p>In 1954 the economist Paul Samuelson published \"The Pure Theory of Public Expenditure\". He showed that a public good is efficient when the sum of what everyone is willing to pay equals its cost. Each person's benefit is added up across the group, not divided. This is different from a private good, where each buyer's purchase counts only for that buyer.</p><p>Samuelson's rule gives a target, but it does not say how to find each person's true willingness to pay. People have an incentive to understate what they value, hoping others will pay. That is the free rider problem in another form."
+  },
+  {
+   "tag": "Key idea",
+   "h": "Olson: why small groups do better",
+   "b": "<p>In 1965 the economist Mancur Olson published <i>The Logic of Collective Action</i>. He argued that large groups find it harder than small ones to act in their common interest. In a big group, each person's contribution is tiny, and each person's share of the benefit is also tiny. Few notice whether they are doing their part.</p><p>Small groups, by contrast, can often organise. Each member gets a bigger share of the benefit, and a failure to contribute is more visible. Olson also noted that groups may offer selective benefits, such as services only for members, to persuade people to join."
+  },
+  {
+   "tag": "Critique",
+   "h": "Ostrom: communities can manage shared resources",
+   "b": "<p>In 1968 the ecologist Garrett Hardin wrote \"The Tragedy of the Commons\" in the journal <i>Science</i>. He argued that shared pastures and fisheries would be overused, because each user gains from adding more animals or boats while the cost is shared. The essay was influential, and it often led to a call for either government control or private ownership.</p><p>Elinor Ostrom challenged this view. In her book <i>Governing the Commons</i> (1990), she studied communities that managed shared irrigation systems, forests and fisheries for many years. Many of them set their own rules about who could use the resource and how much. Ostrom won the Nobel Memorial Prize in Economic Sciences in 2009, in part for this work."
+  },
+  {
+   "tag": "Myth",
+   "h": "Myth 1: public goods must be run by government",
+   "b": "<p>Governments do supply many public goods, such as defence and public health. But public goods can also be provided by communities, clubs, charities or private firms that find a way to charge or to win voluntary support. The key question is whether a workable arrangement exists, not who owns the supplier.</p><p>Ostrom's work shows that rules, trust and monitoring can sustain shared resources without either government control or private ownership. The result is not guaranteed. Some arrangements fail, and some need outside help."
+  },
+  {
+   "tag": "Myth",
+   "h": "Myth 2: free riding is always selfish",
+   "b": "<p>Many people do contribute to public goods, even when they could free ride. Experiments in economics often find that people start by contributing, and then reduce their contributions over time as they see others doing less. Some respond to fairness, and others respond to rules that everyone follows.</p><p>This does not mean people are naive. It means that the behaviour depends on the setting. When contributions are visible and rules are clear, cooperation tends to last longer. When people feel others are cheating, contributions fall."
+  },
+  {
+   "tag": "Debate",
+   "h": "Who should provide public goods?",
+   "b": "<p>Supporters of government provision argue that large, indivisible goods such as defence and clean air are best funded through taxes, because compulsory payment solves the free rider problem. Critics say that governments can over-supply, can waste money, and can ignore local knowledge. They argue that community groups or private providers may do better in some cases.</p><p>Most economists accept that tax-funded provision suits some goods, and that local arrangements suit others. The useful question is which institution has the information and incentives to supply a given good well."
+  },
+  {
+   "tag": "Indian angle",
+   "h": "Clean air, groundwater and sanitation in India",
+   "b": "<p>Clean air is a public good. Delhi's winter smog affects everyone in the city, whether or not they can afford an air purifier. Controlling it needs rules on vehicles, industry and crop burning that no single household can enforce alone.</p><p>India is one of the largest users of groundwater in the world. Many aquifers are shared among farmers and villages, which makes them a common resource. Sanitation shows a mix of public and private goods. The Swachh Bharat Mission, launched in 2014, aimed to build toilets and change behaviour across the country. Its success depends on maintenance and shared habits, not just on construction, which is a typical public good problem."
+  },
+  {
+   "tag": "Go deeper",
+   "h": "Go deeper: Olson's group size and selective benefits",
+   "b": "<p>Mancur Olson's book gives a sharp answer to a puzzle. If a large group shares a goal, such as lower taxes or cleaner rivers, why do so few people join the effort? His answer is that the benefit to each member is too small to justify the cost of acting alone, unless the group can give extra rewards.</p><p>Olson distinguished between two kinds of benefits. A collective benefit goes to everyone in the group, whether or not they helped. A selective benefit goes only to members who join or pay. Trade unions, professional bodies and farmers' associations often offer selective benefits, such as insurance, legal help or discounts, which give people a private reason to join.</p><p>The same logic explains why small, tightly knit groups often succeed. A few members can see each other's effort, and each member's share of the benefit is larger. Pressure to contribute is also stronger, since failing to do one's part is noticed.</p><p>Olson's ideas have been debated. Some groups act without selective benefits, and some members give for reasons of identity or belief. Still, his point is useful. Public goods depend on the size of the group, the visibility of effort, and whether the benefits can be shared without sharing the cost."
+  },
+  {
+   "tag": "Recap",
+   "h": "Recap: the main points",
+   "b": "<ul><li>A pure public good is non-excludable and non-rival.</li><li>Free riders enjoy a good without paying, so private supply can fall short.</li><li>Samuelson (1954) gave the efficiency rule: add up what everyone is willing to pay.</li><li>Olson (1965) argued that small groups find collective action easier.</li><li>Hardin (1968) described the tragedy of the commons; Ostrom (1990) showed that communities can manage shared resources.</li><li>Governments, communities and firms can each supply public goods, depending on the case.</li></ul><p>Ask who benefits, who pays, and who can be stopped from using the good.</p>"
+  },
+  {
+   "tag": "Exam lens",
+   "h": "How exam questions test it",
+   "b": "<p><b>Likely question 1.</b> \"What are public goods? Why does the market fail to provide them adequately?\"<br>Answer outline: define non-rivalry and non-excludability; give defence and street lighting; explain free riding; conclude that the market under-supplies these goods.</p><p><b>Likely question 2.</b> \"Elinor Ostrom showed that the tragedy of the commons is not inevitable. Discuss.\"<br>Answer outline: state Hardin's argument; describe Ostrom's studies of communities; list rules, monitoring and trust; note the limits of her findings.</p><p><b>Likely question 3.</b> \"Distinguish between public, private, club and common-pool goods, with examples.\"<br>Answer outline: use the two tests; give one example per type; note that the classification affects who provides the good.</p>",
+   "cls": "exam"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Consider the following statements:\n1. A pure public good is non-excludable and non-rival.\n2. Free riding makes it easier for a public good to be supplied privately.\nWhich of the statements given above is/are correct?",
+   "o": [
+    "1 only",
+    "2 only",
+    "1 and 2 only",
+    "Neither 1 nor 2"
+   ],
+   "a": 0,
+   "w": "1 is true: both tests are met. 2 is false: free riding makes private supply harder."
+  },
+  {
+   "q": "Consider the following statements:\n1. Samuelson's rule adds up what everyone is willing to pay for a public good.\n2. A club good, such as a toll road that is not crowded, is non-rival.\n3. Olson argued that large groups find it easier than small groups to act in their common interest.\nWhich of the statements given above is/are correct?",
+   "o": [
+    "1 and 3 only",
+    "2 and 3 only",
+    "1 and 2 only",
+    "1, 2 and 3"
+   ],
+   "a": 2,
+   "w": "1 is true: the sum of willingness to pay. 2 is true: a club good is excludable but non-rival. 3 is false: Olson argued that large groups find collective action harder."
+  },
+  {
+   "q": "Consider the following statements:\n1. Hardin's 1968 essay argued that shared pastures would be overused.\n2. Ostrom's 1990 book argued that communities can never manage shared resources.\n3. Ostrom won the Nobel Memorial Prize in Economic Sciences in 2009.\nHow many of the statements given above are correct?",
+   "o": [
+    "All three",
+    "None",
+    "Only one",
+    "Only two"
+   ],
+   "a": 3,
+   "w": "1 is true: Hardin predicted overuse. 2 is false: Ostrom showed that some communities manage shared resources well. 3 is true: she won in 2009. Two are correct."
+  },
+  {
+   "q": "Consider the following statements:\nStatement-I: Free riding can leave a public good under-supplied.\nStatement-II: Each person's contribution is too small to change whether the good is provided.\nWhich one of the following is correct in respect of the above statements?",
+   "o": [
+    "Both Statement-I and Statement-II are individually true and Statement-II is the correct explanation of Statement-I",
+    "Both Statement-I and Statement-II are individually true but Statement-II is not the correct explanation of Statement-I",
+    "Statement-I is true but Statement-II is false",
+    "Statement-I is false but Statement-II is true"
+   ],
+   "a": 0,
+   "w": "Both are true. A small share of the cost gives each person a reason to free ride, which explains under-supply."
+  },
+  {
+   "q": "Which one of the following is NOT a pure public good, as named in this lesson?",
+   "o": [
+    "National defence",
+    "Street lighting",
+    "A toll road that is not crowded",
+    "Clean air"
+   ],
+   "a": 2,
+   "w": "The lesson gives a toll road that is not crowded as a club good: excludable but non-rival."
+  },
+  {
+   "q": "What is a free rider?",
+   "o": [
+    "Someone who pays for a good in advance",
+    "Someone who enjoys a good without paying for it",
+    "A government officer who sells public goods",
+    "A firm that sells goods at a loss"
+   ],
+   "a": 1,
+   "w": "A free rider enjoys a good without paying for it."
+  },
+  {
+   "q": "What does non-rival mean?",
+   "o": [
+    "One person's use does not reduce what is left for others",
+    "Only one person can ever use the good",
+    "The good can be sold only to rivals",
+    "The good is free of cost"
+   ],
+   "a": 0,
+   "w": "Non-rival means one person's use does not reduce what is left for others."
+  },
+  {
+   "q": "Who won the 2009 Nobel Memorial Prize in Economic Sciences for work on shared resources?",
+   "o": [
+    "Garrett Hardin",
+    "Mancur Olson",
+    "Paul Samuelson",
+    "Elinor Ostrom"
+   ],
+   "a": 3,
+   "w": "Elinor Ostrom won the 2009 prize, in part for her work on the commons."
+  },
+  {
+   "q": "In what year did Mancur Olson publish The Logic of Collective Action?",
+   "o": [
+    "1954",
+    "1968",
+    "1965",
+    "1990"
+   ],
+   "a": 2,
+   "w": "Olson published The Logic of Collective Action in 1965."
+  },
+  {
+   "q": "What is the name of India's 2014 national mission on toilets?",
+   "o": [
+    "Swachh Bharat Mission",
+    "Jan Aushadhi Scheme",
+    "PAT scheme",
+    "Digital India"
+   ],
+   "a": 1,
+   "w": "The Swachh Bharat Mission was launched in 2014."
+  }
+ ],
+ "sources": [
+  "Samuelson, P. A. (1954). The pure theory of public expenditure. Review of Economics and Statistics.",
+  "Olson, M. (1965). The Logic of Collective Action. Harvard University Press.",
+  "Hardin, G. (1968). The tragedy of the commons. Science.",
+  "Ostrom, E. (1990). Governing the Commons: The Evolution of Institutions for Collective Action. Cambridge University Press.",
+  "Nobel Prize, Economic Sciences, 2009 (Ostrom and Williamson).",
+  "Swachh Bharat Mission, Government of India (launched 2 October 2014)."
+ ],
+ "verified": "2026-12-11"
+}

@@ -1,0 +1,192 @@
+{
+ "id": "4-0-0",
+ "title": "Nash Equilibrium Explained",
+ "emoji": "🧩",
+ "cards": [
+  {
+   "tag": "Why this matters",
+   "h": "Why do drivers keep to one side of the road?",
+   "b": "<p>Almost everyone who drives in India keeps to the left. Almost everyone in France keeps to the right. Neither rule is obviously better. What matters is that everyone follows the same rule, because a driver who switches sides alone is quickly in trouble.</p><p>Game theory studies situations like this, where each person's best choice depends on what others do. The most important idea in the field is the <b>Nash equilibrium</b>, a state in which no one can do better by changing course alone. This lesson explains the idea, shows where it works well, and notes where it falls short."
+  },
+  {
+   "tag": "Core idea",
+   "h": "The definition: no gain from moving alone",
+   "b": "<p>A <b>strategy</b> is a plan of action. A <b>payoff</b> is what a player gets from the combination of strategies chosen by everyone. A set of strategies is a Nash equilibrium when no player can gain by changing their own strategy, while everyone else keeps theirs.</p><p>The idea is about stability, not about fairness or efficiency. A Nash equilibrium is a point where nobody wants to move alone. It is not necessarily the best outcome for the group, and some equilibria are much worse than others."
+  },
+  {
+   "tag": "Core idea",
+   "h": "A simple coordination game: the road",
+   "b": "<p>Imagine two drivers approaching each other on a narrow road. If both choose left, or both choose right, they pass safely. If one chooses left and the other right, they crash. Each driver's best move is to match the other. Two outcomes are equilibria: both left and both right.</p><p>Both are stable. Once everyone agrees, no one gains by switching. The game does not say which side will win. History, habit and law decide that. This is why conventions matter: they pick one equilibrium among many."
+  },
+  {
+   "tag": "Key idea",
+   "h": "Von Neumann and Morgenstern: the foundation",
+   "b": "<p>In 1944 the mathematician John von Neumann and the economist Oskar Morgenstern published <i>Theory of Games and Economic Behavior</i>. They set out a formal theory of strategic choice. Their work focused mainly on zero-sum games, where one player's gain is exactly the other's loss.</p><p>Their theory was important, but it did not handle many common situations, such as bargaining where both sides can gain. The next step came from John Nash, who asked what happens when players do not cooperate and each acts alone."
+  },
+  {
+   "tag": "Key idea",
+   "h": "John Nash: the 1950 insight",
+   "b": "<p>In 1950 the mathematician John Nash, then a doctoral student at Princeton, published a short paper on equilibrium points in games with several players. His 1951 paper on non-cooperative games extended the idea. He showed that a game with a finite number of players and strategies always has at least one equilibrium, once mixed strategies are allowed.</p><p>Nash shared the 1994 Nobel Memorial Prize in Economic Sciences with John Harsanyi and Reinhard Selten. The prize recognised their work on equilibrium in non-cooperative games. The concept is now used in economics, biology, political science and computing."
+  },
+  {
+   "tag": "Key idea",
+   "h": "Mixed strategies: when guessing is the best play",
+   "b": "<p>Some games have no equilibrium in pure strategies, where each player picks one move. Take matching pennies. One player wins if the coins match, and the other wins if they do not. No fixed choice is stable, because the other player can always switch to beat it.</p><p>The equilibrium here is a <b>mixed strategy</b>: each player chooses heads or tails at random, with a set probability. In matching pennies, each player picks heads half the time. Once both do this, neither can gain by changing the mix. Mixed strategies can look odd, but they describe situations in sport and security, where being predictable is costly."
+  },
+  {
+   "tag": "Critique",
+   "h": "Myth 1: Nash equilibrium is the best outcome",
+   "b": "<p>A Nash equilibrium is stable, but it is not always the best outcome for the group. In the prisoner's dilemma, which appears later in this course, the equilibrium is worse for both players than cooperation would be. Nash equilibrium tells you where a game is likely to settle, not that the settling point is good.</p><p>Economists use the term <b>efficient</b> for outcomes where no one can be made better off without making someone else worse off. A Nash equilibrium can be inefficient, and it can be efficient. The concept alone does not decide which."
+  },
+  {
+   "tag": "Myth",
+   "h": "Myth 2: people always play the equilibrium",
+   "b": "<p>The theory assumes players are rational and that each can work out what others will do. Real people make mistakes, learn slowly, or follow habits. Experiments often show behaviour that moves towards equilibrium over repeated play, but not always straight away.</p><p>Equilibrium is therefore a useful prediction, not a guarantee. It works best where a game is repeated, the rules are clear, and players can observe the outcome of earlier rounds."
+  },
+  {
+   "tag": "Debate",
+   "h": "Does the theory predict or explain?",
+   "b": "<p>Some scholars see Nash equilibrium as a prediction of what rational players will do. Others see it as a description of a stable pattern that people reach through learning and imitation. The difference matters when a game has several equilibria, because the theory alone cannot say which one will be chosen.</p><p>Many economists accept that both views are useful. The practical lesson is to check whether a game has more than one equilibrium, and to ask what would lead players to one rather than another."
+  },
+  {
+   "tag": "Indian angle",
+   "h": "Left, right and the Indian road",
+   "b": "<p>India drives on the left, like the United Kingdom and Japan. The habit traces back to British rule and has lasted since. Once a convention is set, every driver gains from following it, and changing it would require a huge coordinated switch.</p><p>Coordination games appear in other places too: standard railway gauges, common charger plugs and mobile phone formats. In each case, the benefit of matching others is larger than the benefit of choosing something different. Governments often step in to set a standard, because the market can get stuck in a poor equilibrium."
+  },
+  {
+   "tag": "Go deeper",
+   "h": "Go deeper: finding equilibria step by step",
+   "b": "<p>A simple way to find equilibria is to ask, for each player, what they would do if the other player's move were fixed. Then look for combinations where both are giving their best reply at the same time.</p><p>Take a made-up game between two firms deciding whether to advertise. Each firm gains customers by advertising when its rival stays quiet. If both advertise, they split the market and pay for the adverts, so each earns less than if both had stayed quiet. Mark each firm's best reply. If the rival stays quiet, advertise. If the rival advertises, advertise too, since staying quiet would lose customers. Where both replies match, both advertise, and neither can do better by switching alone. That is a Nash equilibrium, even though both would be better off if both stayed quiet.</p><p>The method is sometimes called marking best replies. It is quick for small games with two players and a few strategies. For bigger games it becomes harder, and economists use computers.</p><p>Notice what the method does not say. It does not say that both firms are happy. It says only that neither has an incentive to change alone. A stable point can still be a costly one for both."
+  },
+  {
+   "tag": "Recap",
+   "h": "Recap: the main points",
+   "b": "<ul><li>A Nash equilibrium: no player gains by changing their own strategy alone.</li><li>It is about stability, not about being the best outcome.</li><li>Coordination games, such as driving on the left, can have several equilibria.</li><li>Von Neumann and Morgenstern (1944) founded the field. Nash (1950) extended it to games with many players.</li><li>Some games have equilibria only in mixed strategies, such as matching pennies.</li><li>Real players may learn slowly or make mistakes.</li></ul><p>Use Nash equilibrium to find where a game may settle, then ask whether that place is good for the players.</p>"
+  },
+  {
+   "tag": "Exam lens",
+   "h": "How exam questions test it",
+   "b": "<p><b>Likely question 1.</b> \"Explain Nash equilibrium with an example. Is it always efficient?\"<br>Answer outline: define the concept with a clear example such as a coordination game; explain that no one gains by changing alone; note that an equilibrium can be inefficient, as in the prisoner's dilemma.</p><p><b>Likely question 2.</b> \"Distinguish between pure and mixed strategies. When is a mixed strategy used?\"<br>Answer outline: define a pure strategy as one fixed choice; define a mixed strategy as a random choice with probabilities; use matching pennies; note where predictability is costly.</p><p><b>Likely question 3.</b> \"Discuss the contribution of John Nash to game theory.\"<br>Answer outline: describe the 1950 and 1951 papers; explain the existence result; mention the 1994 Nobel prize; note the wide uses of the concept.</p>",
+   "cls": "exam"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Consider the following statements:\n1. In a Nash equilibrium, no player can gain by changing their own strategy while others keep theirs.\n2. A Nash equilibrium is always the best outcome for all players.\nWhich of the statements given above is/are correct?",
+   "o": [
+    "2 only",
+    "1 only",
+    "1 and 2 only",
+    "Neither 1 nor 2"
+   ],
+   "a": 1,
+   "w": "1 is true: that is the definition. 2 is false: the prisoner's dilemma shows an equilibrium can be worse for everyone than cooperation."
+  },
+  {
+   "q": "Consider the following statements:\n1. Matching pennies has an equilibrium in which each player picks heads or tails with equal probability.\n2. The road game has only one equilibrium, with both drivers choosing left.\n3. Von Neumann and Morgenstern's 1944 book focused mainly on zero-sum games.\nWhich of the statements given above is/are correct?",
+   "o": [
+    "1 and 2 only",
+    "2 and 3 only",
+    "1, 2 and 3",
+    "1 and 3 only"
+   ],
+   "a": 3,
+   "w": "1 is true: each mixes 50-50. 2 is false: both left and both right are equilibria. 3 is true: their work focused on zero-sum games."
+  },
+  {
+   "q": "Consider the following statements:\n1. Nash shared the 1994 Nobel prize with Harsanyi and Selten.\n2. Matching pennies has a pure-strategy equilibrium.\n3. Two drivers who both keep to the left form a Nash equilibrium.\nHow many of the statements given above are correct?",
+   "o": [
+    "All three",
+    "Only one",
+    "Only two",
+    "None"
+   ],
+   "a": 2,
+   "w": "1 is true: the 1994 prize. 2 is false: matching pennies has only a mixed equilibrium. 3 is true: both left is an equilibrium. Two are correct."
+  },
+  {
+   "q": "Consider the following statements:\nStatement-I: In a driving convention, all drivers choosing the same side is a stable outcome.\nStatement-II: Once everyone agrees on a side, no driver gains by switching alone.\nWhich one of the following is correct in respect of the above statements?",
+   "o": [
+    "Both Statement-I and Statement-II are individually true and Statement-II is the correct explanation of Statement-I",
+    "Both Statement-I and Statement-II are individually true but Statement-II is not the correct explanation of Statement-I",
+    "Statement-I is true but Statement-II is false",
+    "Statement-I is false but Statement-II is true"
+   ],
+   "a": 0,
+   "w": "Both are true. The fact that no driver gains by switching alone is why the convention is stable."
+  },
+  {
+   "q": "Which one of the following is NOT a coordination example given in this lesson?",
+   "o": [
+    "Driving on the same side of the road",
+    "Standard railway gauges",
+    "Common charger plugs",
+    "Matching pennies, where the two players want opposite results"
+   ],
+   "a": 3,
+   "w": "In coordination games, players gain by matching. In matching pennies, one player wins when the coins match and the other when they differ."
+  },
+  {
+   "q": "What is a strategy in game theory?",
+   "o": [
+    "A plan of action for a player",
+    "A payment made to the winner",
+    "The final score of a game",
+    "A rule set by a referee"
+   ],
+   "a": 0,
+   "w": "A strategy is a plan of action for a player."
+  },
+  {
+   "q": "What is a mixed strategy?",
+   "o": [
+    "Choosing one move every time",
+    "Choosing moves at random with set probabilities",
+    "Copying the other player's last move",
+    "Refusing to play"
+   ],
+   "a": 1,
+   "w": "A mixed strategy means choosing among moves at random, with set probabilities."
+  },
+  {
+   "q": "Which two people published Theory of Games and Economic Behavior in 1944?",
+   "o": [
+    "Adam Smith and David Ricardo",
+    "John Nash and John Harsanyi",
+    "Oskar Morgenstern and John von Neumann",
+    "Reinhard Selten and Joseph Stiglitz"
+   ],
+   "a": 2,
+   "w": "Von Neumann and Morgenstern published the book in 1944."
+  },
+  {
+   "q": "In which year did John Nash publish his paper on equilibrium points in games with several players?",
+   "o": [
+    "1944",
+    "1950",
+    "1994",
+    "2001"
+   ],
+   "a": 1,
+   "w": "Nash published the paper in 1950."
+  },
+  {
+   "q": "Which of these countries drives on the left, as this lesson notes?",
+   "o": [
+    "France",
+    "Germany",
+    "Japan",
+    "Spain"
+   ],
+   "a": 2,
+   "w": "The lesson says India drives on the left, like the United Kingdom and Japan."
+  }
+ ],
+ "sources": [
+  "von Neumann, J. and Morgenstern, O. (1944). Theory of Games and Economic Behavior. Princeton University Press.",
+  "Nash, J. F. (1950). Equilibrium points in n-person games. Proceedings of the National Academy of Sciences.",
+  "Nash, J. F. (1951). Non-cooperative games. Annals of Mathematics.",
+  "Nobel Prize, Economic Sciences, 1994 (Nash, Harsanyi and Selten)."
+ ],
+ "verified": "2026-12-11"
+}

@@ -1,0 +1,188 @@
+{
+ "id": "3-0-2",
+ "title": "Oligopoly and Cartels: The Case of OPEC",
+ "emoji": "🛢️",
+ "cards": [
+  {
+   "tag": "Why this matters",
+   "h": "Why do a few oil producers matter to your petrol price?",
+   "b": "<p>Petrol prices in India change often, and they respond to news from distant oil fields and meeting rooms. Only a small number of countries and companies control a large share of world crude oil output. When a handful of producers move together, prices can jump. When they fall out, prices can collapse.</p><p>Economists study this in <b>oligopoly</b>, a market with a few large sellers who watch each other closely. The best-known example is OPEC, the Organization of the Petroleum Exporting Countries. This lesson explains why oligopolies are hard to predict, what a cartel is, and why cartels often break down."
+  },
+  {
+   "tag": "Core idea",
+   "h": "Few sellers, watching each other",
+   "b": "<p>In an oligopoly, a few firms make most of the sales. Each firm's best choice depends on what the others do. If one firm cuts its price, rivals may follow, and every firm can end up with less profit. If one firm raises output, rivals may respond with more output too.</p><p>This interdependence is what makes oligopoly different. The model of perfect competition ignores it, and the monopoly model ignores rivals. The main tools for studying oligopoly come from game theory, which asks how rational players choose when their outcomes depend on each other."
+  },
+  {
+   "tag": "Core idea",
+   "h": "What a cartel is, and why it is tempting",
+   "b": "<p>A <b>cartel</b> is an agreement among sellers to fix prices or limit output. If every member sticks to the deal, the group earns something close to monopoly profit. Each member, however, has a reason to cheat: by producing a little more than its quota, it earns extra sales at a price the group has kept high.</p><p>If everyone cheats, the price falls and the cartel breaks down. The problem resembles the prisoner's dilemma that appears later in this course. The group would do better together, but each member gains by breaking the deal alone."
+  },
+  {
+   "tag": "Key idea",
+   "h": "Stigler: cheating must be detected",
+   "b": "<p>In 1964 the economist George Stigler published \"A Theory of Oligopoly\" in the <i>Journal of Political Economy</i>. He argued that a cartel depends on being able to detect cheating. If members can see each other's sales and prices, the group can punish a cheater quickly. If they cannot see, cheating is hard to catch and the agreement is weaker.</p><p>Stigler's point applies beyond oil. Cartels tend to be more stable when there are few members and sales are easy to watch. They tend to be less stable when there are many sellers and deals are hidden."
+  },
+  {
+   "tag": "Key idea",
+   "h": "OPEC: from 1960 to a wider group",
+   "b": "<p>OPEC was founded in Baghdad in 1960 by five oil exporters: Iran, Iraq, Kuwait, Saudi Arabia and Venezuela. Its members wanted more control over the prices and output of their oil. Over time the group grew to include other producers. In 2016 several non-OPEC countries, led by Russia, formed a wider arrangement often called OPEC+.</p><p>The best-known episode came in 1973. Arab oil exporters, several of them OPEC members, cut output and imposed an embargo on countries that backed Israel in the Yom Kippur War. Oil prices roughly quadrupled over the following months. The shock hit importers hard and changed how governments thought about energy."
+  },
+  {
+   "tag": "Myth",
+   "h": "Myth 1: OPEC sets the oil price",
+   "b": "<p>OPEC influences oil prices, but it cannot set them alone. Demand from China, India, the United States and Europe matters. So does output from producers outside the group, such as the United States, whose shale industry grew rapidly from the late 2000s. Weather, war, sanctions and stocks of unused oil also play a part.</p><p>A cartel can often move prices up for a time by cutting output. It cannot hold them at any level it likes for ever. When prices rise high enough, new supply appears and members have reasons to cheat."
+  },
+  {
+   "tag": "Myth",
+   "h": "Myth 2: cartels are always secret and illegal",
+   "b": "<p>Many countries treat secret price-fixing between rival firms as a crime, and competition authorities regularly fine companies for it. In India, the Competition Commission has penalised cartel behaviour in several industries. Some cartels, however, are open agreements between states, which makes the legal question more complicated.</p><p>The distinction matters. A secret deal among rivals and a public agreement among producing countries are different things, even though both aim to limit supply. Economists study both, and the legal rules differ from country to country."
+  },
+  {
+   "tag": "Debate",
+   "h": "Who gains when producers cooperate?",
+   "b": "<p>When an oil cartel raises prices, producers gain and consumers lose. Some economists argue that this transfer is the whole story. Others point out that high prices can encourage saving, fuel-efficient cars and new supply, which in turn can weaken the cartel.</p><p>Governments in oil-importing countries have responded in different ways. Some built strategic reserves, some pushed for alternative fuels, and others sought trade deals. The debate is partly about whether an oil shock is a supply problem, a demand problem, or a policy failure."
+  },
+  {
+   "tag": "Indian angle",
+   "h": "India buys most of its oil from abroad",
+   "b": "<p>India imports most of the crude oil it uses, well over 80 per cent in recent years. That makes its fuel prices and inflation sensitive to decisions made by oil exporters. India has no direct power over OPEC's output, but it can reduce its exposure through supply deals, strategic reserves and more use of other energy sources.</p><p>India moved to daily revision of petrol and diesel prices in June 2017, so the link between world crude prices and the pump price is more direct than before. Competition in some other sectors has also been policed by the Competition Commission of India, which has penalised cartels."
+  },
+  {
+   "tag": "Go deeper",
+   "h": "Go deeper: the 1986 price collapse and the problem of cheating",
+   "b": "<p>The cartel's weakness shows clearly in the mid-1980s. In the early 1980s OPEC members tried to hold up prices by setting output quotas. Producers outside the group expanded, and demand fell as countries used less oil. Saudi Arabia had cut its own output for years to defend prices, and eventually it stopped doing so.</p><p>In 1985 and 1986 Saudi Arabia increased output sharply to win back market share. Oil prices collapsed in 1986, falling by more than half within months. The episode is a textbook case of how a cartel can break down. When one major member stops holding back, others may follow, and the price war that results hurts all sellers for a time.</p><p>It also shows why detection matters, as Stigler argued. Members who cheat on quotas can be hard to spot when output is reported with delays and when many producers are involved.</p><p>The 1986 collapse is a reminder that oligopoly outcomes depend on expectations, not just on the rules. A cartel can survive only while its members expect each other to keep their promises. For a cartel, trust is a kind of capital, and it can be lost in a single season."
+  },
+  {
+   "tag": "Recap",
+   "h": "Recap: the main points",
+   "b": "<ul><li>Oligopoly: a few large sellers who react to each other.</li><li>A cartel is an agreement to fix prices or limit output.</li><li>Each member gains by cheating, so cartels are fragile.</li><li>Stigler (1964): cartels need the ability to detect cheating.</li><li>OPEC was founded in 1960. The 1973 embargo roughly quadrupled prices.</li><li>OPEC does not set prices alone. Demand and outside supply matter.</li><li>India imports most of its oil, so it feels these shocks directly.</li></ul><p>Think of OPEC as a cartel that sometimes works, not one that always decides the price.</p>"
+  },
+  {
+   "tag": "Exam lens",
+   "h": "How exam questions test it",
+   "b": "<p><b>Likely question 1.</b> \"Why are cartels unstable? Illustrate with OPEC.\"<br>Answer outline: explain the incentive to cheat; describe the role of detection and punishment; use the 1986 price collapse; conclude that cartels last when members expect compliance.</p><p><b>Likely question 2.</b> \"Explain the features of oligopoly and mutual interdependence.\"<br>Answer outline: define oligopoly; list its features, such as few sellers and interdependence; explain how rivals react; mention game theory.</p><p><b>Likely question 3.</b> \"Discuss the role of OPEC in determining crude oil prices.\"<br>Answer outline: describe the 1973 embargo; list outside factors such as shale output and demand; conclude that OPEC influences but does not fully set prices.</p>",
+   "cls": "exam"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Consider the following statements:\n1. In an oligopoly, each firm's best choice depends on what its rivals do.\n2. A cartel is stable because each member has a reason to keep the agreement.\nWhich of the statements given above is/are correct?",
+   "o": [
+    "2 only",
+    "1 and 2 only",
+    "1 only",
+    "Neither 1 nor 2"
+   ],
+   "a": 2,
+   "w": "1 is true: firms in an oligopoly react to each other. 2 is false: each member has a reason to cheat, which is why cartels are fragile."
+  },
+  {
+   "q": "Consider the following statements:\n1. OPEC was founded in 1960 in Baghdad.\n2. Cartels are most stable when there are many sellers with hidden deals.\n3. Stigler argued that cartels need a way to detect cheating.\nWhich of the statements given above is/are correct?",
+   "o": [
+    "1 and 3 only",
+    "2 and 3 only",
+    "1 and 2 only",
+    "1, 2 and 3"
+   ],
+   "a": 0,
+   "w": "1 is true: OPEC was founded in Baghdad in 1960. 2 is false: cartels are least stable when there are many sellers with hidden deals. 3 is true: Stigler stressed detection."
+  },
+  {
+   "q": "Consider the following statements:\n1. In 2016, Russia led a wider arrangement with several non-OPEC countries.\n2. OPEC alone can set the oil price at any level it likes.\n3. The Competition Commission of India has penalised cartel behaviour in several industries.\nHow many of the statements given above are correct?",
+   "o": [
+    "All three",
+    "Only one",
+    "None",
+    "Only two"
+   ],
+   "a": 3,
+   "w": "1 is true: the 2016 arrangement was led by Russia. 2 is false: OPEC cannot set prices alone. 3 is true: the Commission has penalised cartels. Two are correct."
+  },
+  {
+   "q": "Consider the following statements:\nStatement-I: Stigler argued that cartels depend on the ability to detect cheating.\nStatement-II: Cartels are unstable because members can gain by cheating on the agreement.\nWhich one of the following is correct in respect of the above statements?",
+   "o": [
+    "Both Statement-I and Statement-II are individually true and Statement-II is the correct explanation of Statement-I",
+    "Both Statement-I and Statement-II are individually true but Statement-II is not the correct explanation of Statement-I",
+    "Statement-I is true but Statement-II is false",
+    "Statement-I is false but Statement-II is true"
+   ],
+   "a": 1,
+   "w": "Both are true. Each is a separate point about cartels, and neither explains the other."
+  },
+  {
+   "q": "Which one of the following is NOT a factor that the lesson names as moving oil prices?",
+   "o": [
+    "Demand from China and India",
+    "Shale output in the United States",
+    "War and sanctions",
+    "OPEC's founding in Baghdad in 1960"
+   ],
+   "a": 3,
+   "w": "The lesson names demand from large importers, output from outside the group such as US shale, and war, sanctions and unused stocks. The founding date is history, not a price factor."
+  },
+  {
+   "q": "Where was OPEC founded in 1960?",
+   "o": [
+    "Riyadh",
+    "Baghdad",
+    "Tehran",
+    "Caracas"
+   ],
+   "a": 1,
+   "w": "OPEC was founded in Baghdad in 1960."
+  },
+  {
+   "q": "What is a cartel?",
+   "o": [
+    "An agreement among sellers to fix prices or limit output",
+    "A market with one seller and no entry",
+    "A regulator that sets electricity tariffs",
+    "A firm that lowers prices to win customers"
+   ],
+   "a": 0,
+   "w": "A cartel is an agreement among sellers to fix prices or limit output."
+  },
+  {
+   "q": "Roughly how did oil prices change after the 1973 embargo?",
+   "o": [
+    "They stayed the same",
+    "They fell by half",
+    "They roughly quadrupled",
+    "They doubled exactly"
+   ],
+   "a": 2,
+   "w": "The lesson says oil prices roughly quadrupled over the following months."
+  },
+  {
+   "q": "Whose shale industry, growing from the late 2000s, added output outside OPEC?",
+   "o": [
+    "Brazil",
+    "The United States",
+    "Nigeria",
+    "Norway"
+   ],
+   "a": 1,
+   "w": "The lesson names the United States, whose shale industry grew rapidly from the late 2000s."
+  },
+  {
+   "q": "What did George Stigler's 1964 article argue a cartel depends on?",
+   "o": [
+    "A government licence",
+    "A single factory",
+    "Ability to detect cheating",
+    "Free entry for new firms"
+   ],
+   "a": 2,
+   "w": "Stigler argued that a cartel depends on being able to detect cheating."
+  }
+ ],
+ "sources": [
+  "Stigler, G. J. (1964). A theory of oligopoly. Journal of Political Economy.",
+  "Yergin, D. (1991). The Prize: The Epic Quest for Oil, Money and Power. Simon and Schuster.",
+  "OPEC and non-OPEC Declaration of Cooperation (December 2016).",
+  "Competition Commission of India, cartel orders and public statements (various years).",
+  "Ministry of Petroleum and Natural Gas, India: daily fuel price revision from June 2017."
+ ],
+ "verified": "2026-12-11"
+}

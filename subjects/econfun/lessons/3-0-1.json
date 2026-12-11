@@ -1,0 +1,189 @@
+{
+ "id": "3-0-1",
+ "title": "Monopoly and Natural Monopolies",
+ "emoji": "🔌",
+ "cards": [
+  {
+   "tag": "Why this matters",
+   "h": "Why is there only one company in your water pipe?",
+   "b": "<p>Your tap water probably comes from one supplier. Your electricity may come from one distribution company in your area. You can choose your phone network, but you usually cannot choose the company that owns the pipes or power lines under your street. These are cases where a market has one seller.</p><p>Economists call this a <b>monopoly</b>. Some monopolies are created by patents or government licences. Others arise because one firm can serve the whole market more cheaply than several could. Each kind raises different questions. This lesson explains how a monopoly sets prices, when a single firm may be the cheapest option, and what governments do about it."
+  },
+  {
+   "tag": "Core idea",
+   "h": "How a monopolist chooses its price",
+   "b": "<p>A monopoly is a market with one seller and no close substitutes. The firm faces the whole market demand curve. To sell more, it must lower its price, and that lower price applies to every unit it sells. So the extra revenue from one more unit is smaller than its price.</p><p>A monopolist sets output where the extra revenue from one more unit equals the extra cost of making it. It then charges the price buyers will pay for that output. The price is higher than the cost of making one more unit, and output is lower than it would be under perfect competition. The value lost to buyers who would have bought at a fair price is called <b>deadweight loss</b>."
+  },
+  {
+   "tag": "Core idea",
+   "h": "Natural monopoly: one firm is cheaper",
+   "b": "<p>A <b>natural monopoly</b> exists when one firm can supply the whole market at a lower cost than two or more firms could. This happens when fixed costs are very high and the average cost of each unit falls as output grows. Laying water pipes, power lines or rail tracks is costly. Once the network exists, adding one more customer costs little.</p><p>Two firms digging up the same street would waste money. That is why many places let one network operate, but regulate it. The standard choices are a price cap, a rule that limits profit, public ownership, or a franchise won through a bidding contest. Each choice trades off efficiency against the risk of poor service."
+  },
+  {
+   "tag": "Key idea",
+   "h": "Cournot: the first mathematical look at monopoly",
+   "b": "<p>In 1838 the French mathematician and economist Antoine Augustin Cournot published <i>Researches into the Mathematical Principles of the Theory of Wealth</i>. He studied how a single seller picks output and price, and how two sellers would split a market. His work came long before the modern textbook models of monopoly.</p><p>Cournot showed that a monopolist restricts output to keep the price high. The idea sounds simple, but it was new when he wrote it. It gave economists a precise way to measure what a seller gains from restricting supply."
+  },
+  {
+   "tag": "Key idea",
+   "h": "Schumpeter: monopoly can drive innovation",
+   "b": "<p>In 1942 the Austrian economist Joseph Schumpeter published <i>Capitalism, Socialism and Democracy</i>. He argued that large firms with market power can invest more in research than small firms, because they have profits to fund it. He called the process of new products replacing old ones <b>creative destruction</b>.</p><p>On this view, a monopoly can be temporary and useful. A firm that wins a monopoly with a better product may lose it to the next innovator. Schumpeter's view does not say that all monopolies are good. It says that the case against monopoly depends on whether the power lasts and whether it leads to new products."
+  },
+  {
+   "tag": "Myth",
+   "h": "Myth 1: a monopoly always means high prices",
+   "b": "<p>A monopoly can keep prices high if no one can enter the market. The threat of entry, however, can keep prices lower than the simple monopoly model predicts. Economists call a market with easy entry <b>contestable</b>. A monopolist in a contestable market may hold prices down to keep rivals away.</p><p>The size of the monopolist's power also depends on its substitutes. A bus company may be the only bus company on a route, but people can still walk, cycle or take taxis. The question is always how much power the seller really has."
+  },
+  {
+   "tag": "Myth",
+   "h": "Myth 2: natural monopolies must be run by the state",
+   "b": "<p>Governments often run natural monopolies, but they do not have to. Some are private companies under regulation. Others are public enterprises. Some are run by private firms under long contracts, with the state setting the rules and the terms.</p><p>In 1968 the economist Harold Demsetz argued that the state need not run a utility to control it. He proposed auctioning the right to run a network to the bidder who offers the best terms. The idea is that competition for the market can replace competition in the market."
+  },
+  {
+   "tag": "Debate",
+   "h": "Are patents a good kind of monopoly?",
+   "b": "<p>A patent gives an inventor a temporary monopoly on a new product or process. In exchange, the invention is made public. Supporters say the temporary monopoly rewards research that would not happen otherwise. Critics say patents raise prices for medicines and other products, and they can block follow-on innovation.</p><p>Most economists agree that the balance depends on the product and the length of the patent. The debate is not whether monopoly power has costs, but whether the benefits in a specific case are big enough to justify them."
+  },
+  {
+   "tag": "Indian angle",
+   "h": "Power, rail and phones in India",
+   "b": "<p>Electricity distribution in India is largely a regulated monopoly. Under the Electricity Act, 2003, each state has an electricity regulatory commission that sets tariffs and oversees distribution companies. Indian Railways runs most passenger and freight rail services, with few competitors on its tracks.</p><p>The Competition Act, 2002 created the Competition Commission of India, which polices abuse of market power and anti-competitive agreements. In telecom, the entry of Reliance Jio in 2016 pushed down data prices sharply, a reminder that a new entrant can challenge a dominant firm. Policymakers still debate how far to rely on entry and how far on rules."
+  },
+  {
+   "tag": "Go deeper",
+   "h": "Go deeper: why marginal cost pricing fails for natural monopolies",
+   "b": "<p>Economists like to set price equal to marginal cost, because that is where society gains the most from the last unit. For a natural monopoly, this rule creates a problem. Average cost falls as output grows, so marginal cost sits below average cost. A firm that charged only marginal cost would lose money once fixed costs are counted.</p><p>The firm cannot survive on that basis, so a regulator must allow prices above marginal cost to cover fixed costs. The question is how to spread the extra charge. One answer, known as Ramsey pricing after the economist Frank Ramsey, is to charge higher margins to buyers whose demand is least sensitive to price. This keeps the loss from pricing away from the efficient level as small as possible, while letting the firm cover its costs.</p><p>In practice, regulators also use price caps, cost reviews and subsidies. Each tool has costs. A cap can encourage a firm to cut investment if it expects a tight review. A subsidy eases finances but needs public funds.</p><p>The key lesson is that a natural monopoly poses a real trade-off, not a simple choice between markets and the state."
+  },
+  {
+   "tag": "Recap",
+   "h": "Recap: the main points",
+   "b": "<ul><li>A monopoly has one seller and no close substitutes.</li><li>A monopolist sets price above marginal cost, so output is lower and some value is lost.</li><li>A natural monopoly exists when one network is cheaper than several.</li><li>Cournot (1838) and Schumpeter (1942) gave two different views of monopoly.</li><li>Contestable markets and better substitutes can limit monopoly power.</li><li>Regulation, public ownership and franchises are the main tools for natural monopolies.</li></ul><p>Monopoly is not simply good or bad. The test is whether the power is limited, and whether the market gains from the arrangement.</p>"
+  },
+  {
+   "tag": "Exam lens",
+   "h": "How exam questions test it",
+   "b": "<p><b>Likely question 1.</b> \"Why is the price under monopoly higher than under perfect competition?\"<br>Answer outline: the monopolist faces the market demand curve; marginal revenue is below price; output is set where marginal revenue equals marginal cost; price is read from the demand curve.</p><p><b>Likely question 2.</b> \"What is a natural monopoly? Discuss the regulatory options.\"<br>Answer outline: define it by high fixed costs and falling average costs; give water, power and rail examples; discuss price caps, profit limits, public ownership and franchise bidding; note the trade-offs.</p><p><b>Likely question 3.</b> \"Monopoly is always harmful to society. Critically examine.\"<br>Answer outline: give the deadweight loss case; present Schumpeter's case for innovation; add contestability and substitutes; conclude that the answer depends on the market.</p>",
+   "cls": "exam"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Consider the following statements:\n1. A monopolist sets output where marginal revenue equals marginal cost.\n2. In the long run, a monopolist's price equals its marginal cost.\nWhich of the statements given above is/are correct?",
+   "o": [
+    "2 only",
+    "1 and 2 only",
+    "1 only",
+    "Neither 1 nor 2"
+   ],
+   "a": 2,
+   "w": "1 is true: output is set where extra revenue equals extra cost. 2 is false: the price is higher than the cost of one more unit."
+  },
+  {
+   "q": "Consider the following statements:\n1. A natural monopoly arises when one firm can supply the whole market more cheaply than several firms could.\n2. Schumpeter argued that monopoly can never support research and innovation.\n3. Demsetz argued that the state need not run a utility in order to control it.\nWhich of the statements given above is/are correct?",
+   "o": [
+    "2 and 3 only",
+    "1, 2 and 3",
+    "1 and 2 only",
+    "1 and 3 only"
+   ],
+   "a": 3,
+   "w": "1 is true: this is the definition of a natural monopoly. 2 is false: Schumpeter argued that monopoly power can fund innovation. 3 is true: Demsetz proposed franchise bidding instead of state operation."
+  },
+  {
+   "q": "Consider the following statements:\n1. Cournot's 1838 book studied how a single seller chooses output and price.\n2. A contestable market is one where new entry is easy, which can limit a monopolist's power.\n3. A patent gives the inventor a permanent monopoly.\nHow many of the statements given above are correct?",
+   "o": [
+    "All three",
+    "Only one",
+    "Only two",
+    "None"
+   ],
+   "a": 2,
+   "w": "1 is true: Cournot studied a single seller. 2 is true: easy entry limits monopoly power. 3 is false: a patent gives only a temporary monopoly. Two are correct."
+  },
+  {
+   "q": "Consider the following statements:\nStatement-I: A natural monopoly can supply the market at a lower cost than two firms could.\nStatement-II: In a natural monopoly, the average cost of each unit falls as output grows.\nWhich one of the following is correct in respect of the above statements?",
+   "o": [
+    "Both Statement-I and Statement-II are individually true and Statement-II is the correct explanation of Statement-I",
+    "Both Statement-I and Statement-II are individually true but Statement-II is not the correct explanation of Statement-I",
+    "Statement-I is true but Statement-II is false",
+    "Statement-I is false but Statement-II is true"
+   ],
+   "a": 0,
+   "w": "Both are true. Falling average cost is the reason one firm can supply the market more cheaply, so Statement-II explains Statement-I."
+  },
+  {
+   "q": "Which one of the following is NOT a regulatory tool for a natural monopoly, as described in this lesson?",
+   "o": [
+    "A price cap",
+    "A franchise won through bidding",
+    "A rule that limits profit",
+    "A patent granted to the firm"
+   ],
+   "a": 3,
+   "w": "The lesson names price caps, profit-limiting rules, public ownership and franchise bidding. A patent is a grant of monopoly rights, not a way to regulate a network."
+  },
+  {
+   "q": "What is a monopoly?",
+   "o": [
+    "A market with many sellers of identical goods",
+    "A market with one seller and no close substitutes",
+    "A market where the government sets all prices",
+    "A market with two sellers who agree on prices"
+   ],
+   "a": 1,
+   "w": "A monopoly has one seller and no close substitutes."
+  },
+  {
+   "q": "What is deadweight loss?",
+   "o": [
+    "The profit a monopolist keeps",
+    "A tax paid to the regulator",
+    "The value lost when trade that would benefit both sides does not happen",
+    "The fixed cost of a network"
+   ],
+   "a": 2,
+   "w": "Deadweight loss is the value lost when trades that would have helped both sides do not take place."
+  },
+  {
+   "q": "Which economist wrote about creative destruction in 1942?",
+   "o": [
+    "Antoine Cournot",
+    "Harold Demsetz",
+    "Frank Ramsey",
+    "Joseph Schumpeter"
+   ],
+   "a": 3,
+   "w": "Joseph Schumpeter used the term creative destruction in Capitalism, Socialism and Democracy (1942)."
+  },
+  {
+   "q": "What does the term contestable market describe?",
+   "o": [
+    "A market where entry is easy, which limits a monopolist's power",
+    "A market where the government holds a licence",
+    "A market with only identical products",
+    "A market where patents last forever"
+   ],
+   "a": 0,
+   "w": "A contestable market has easy entry. The threat of entry can restrain a monopolist."
+  },
+  {
+   "q": "Which Act created the Competition Commission of India?",
+   "o": [
+    "Electricity Act, 2003",
+    "Competition Act, 2002",
+    "Companies Act, 2013",
+    "Patents Act, 1970"
+   ],
+   "a": 1,
+   "w": "The Competition Act, 2002 created the Competition Commission of India."
+  }
+ ],
+ "sources": [
+  "Cournot, A. A. (1838). Recherches sur les principes mathematiques de la theorie des richesses.",
+  "Schumpeter, J. A. (1942). Capitalism, Socialism and Democracy. Harper and Brothers.",
+  "Demsetz, H. (1968). Why regulate utilities? Journal of Law and Economics.",
+  "Ramsey, F. P. (1927). A contribution to the theory of taxation. Economic Journal.",
+  "Baumol, W., Panzar, J. and Willig, R. (1982). Contestable Markets and the Theory of Industry Structure. Harcourt Brace Jovanovich.",
+  "The Electricity Act, 2003 (India); The Competition Act, 2002 (India)."
+ ],
+ "verified": "2026-12-11"
+}

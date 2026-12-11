@@ -1,0 +1,186 @@
+{
+ "id": "6-0-1",
+ "title": "Tariffs, Quotas and Who Pays",
+ "emoji": "🧾",
+ "cards": [
+  {
+   "tag": "Why this matters",
+   "h": "Who really pays when imports get taxed?",
+   "b": "<p>Politicians often say a tax on foreign goods will make other countries pay. Is that true? A <b>tariff</b> is a tax on goods that cross a border. It looks like a fee on the foreign seller. In practice, the answer depends on who ends up paying the extra money.</p>\n<p>Think about a foreign phone charger or a bottle of imported olive oil. If the government adds a duty at the port, the shop adds it to the price. You then pay more at the till. This lesson follows that money and looks at the other tool countries use to limit imports.</p>"
+  },
+  {
+   "tag": "Core idea",
+   "h": "Tariffs and quotas: two ways to block imports",
+   "b": "<p>A <b>tariff</b> is a tax on an imported good. A <b>quota</b> is a cap on how many units may come in. Both make foreign goods less competitive, so local makers can sell more.</p>\n<ul><li>A tariff raises the price of the import, and the government collects the duty.</li><li>A quota fixes the quantity, and the price rises until supply matches the cap.</li></ul>\n<p>Both tools protect domestic producers. Both also make the same good more expensive for buyers. The main difference is who collects the extra money.</p>"
+  },
+  {
+   "tag": "Key idea",
+   "h": "Where the extra money goes",
+   "b": "<p>With a tariff, the extra money goes to the government as duty. With a quota, the extra money can go to whoever holds the right to import. Economists call this gap a <b>quota rent</b>.</p>\n<p>Imagine a country caps imported sugar at a set amount. Traders who hold import licences can buy sugar abroad cheaply and sell it at the higher local price. Their profit is the quota rent.</p>\n<p>If the government auctions the licences, it can capture that money itself. So a quota is not always worse for the government. It depends on how the licences are handed out.</p>"
+  },
+  {
+   "tag": "Key idea",
+   "h": "The small-country case",
+   "b": "<p>Who pays depends a lot on the size of the country. A <b>small</b> importer cannot move world prices much. Suppose a foreign seller asks Rs 100 for a machine part. A 20% tariff does not make that seller cut the price.</p>\n<svg class=\"d\" viewBox=\"0 0 320 100\"><rect x=\"8\" y=\"20\" width=\"92\" height=\"60\" rx=\"8\" fill=\"#dceaec\" stroke=\"#2f6f7a\"/><text x=\"54\" y=\"46\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1d2433\">Foreign seller</text><text x=\"54\" y=\"66\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1d2433\">Rs 100</text><line x1=\"102\" y1=\"50\" x2=\"116\" y2=\"50\" stroke=\"#5d6474\" stroke-width=\"2\"/><rect x=\"116\" y=\"20\" width=\"92\" height=\"60\" rx=\"8\" fill=\"#f4dcd5\" stroke=\"#a3362a\"/><text x=\"162\" y=\"46\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1d2433\">Shop price</text><text x=\"162\" y=\"66\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1d2433\">Rs 120</text><line x1=\"210\" y1=\"50\" x2=\"224\" y2=\"50\" stroke=\"#5d6474\" stroke-width=\"2\"/><rect x=\"224\" y=\"20\" width=\"88\" height=\"60\" rx=\"8\" fill=\"#f1e4c6\" stroke=\"#a8792a\"/><text x=\"268\" y=\"46\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1d2433\">Duty</text><text x=\"268\" y=\"66\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1d2433\">Rs 20</text></svg>\n<p>So the buyer pays about Rs 120 at the shop. The buyer carries almost all of the tariff. The foreign seller keeps the same price, and the government keeps the duty.</p>\n<p>A <b>large</b> importer is different. Its demand can be big enough to push the foreign price down a little. Then the foreign seller shares some of the cost. The more a country can move world prices, the more of a tariff it can push onto foreigners.</p>"
+  },
+  {
+   "tag": "Key idea",
+   "h": "The cost nobody collects: deadweight loss",
+   "b": "<p>When a tariff or quota cuts trade, some deals that would have helped both sides no longer happen. Economists call the lost value <b>deadweight loss</b>.</p>\n<ul><li>Buyers lose the goods they would have bought at the world price.</li><li>Local producers gain, but only by selling at higher prices.</li><li>The government gains duty, but buyers lose more than producers and the government gain together.</li></ul>\n<p>Overall the country ends up poorer than it would be under free trade. The gap between what buyers lose and what others gain is the deadweight loss. Nobody collects it.</p>"
+  },
+  {
+   "tag": "Debate",
+   "h": "Should young industries be protected?",
+   "b": "<p>The oldest argument for tariffs is the <b>infant industry</b> case. The German economist Friedrich List made it in <i>The National System of Political Economy</i> (1841). A new industry may need a few years of shelter before it can compete with mature rivals abroad.</p>\n<p>Governments also cite defence needs, such as keeping a supply of a vital good at home.</p>\n<p>Critics reply that protection often lasts far longer than the infancy it was meant for. A firm safe behind a wall has little reason to cut costs. Many economists accept the idea in principle but doubt that governments will switch protection off on time.</p>"
+  },
+  {
+   "tag": "Critique",
+   "h": "Protecting one job can cost others",
+   "b": "<p>A tariff on imported steel helps steel makers. But car makers, pipe makers and builders buy steel too. Their costs rise, and they may sell fewer cars or buildings.</p>\n<p>The same logic applies to any tariff or quota on an input. A policy that saves jobs in one sector can destroy jobs in sectors that use its output. The overall effect on employment can be much smaller than the headline suggests.</p>"
+  },
+  {
+   "tag": "Indian angle",
+   "h": "India before and after 1991",
+   "b": "<p>Before 1991, India used very high import duties and a system of import licences. Many goods could be imported only with a licence, which worked like a quota. The aim was to protect local industry and save foreign exchange.</p>\n<p>The 1991 reforms cut tariffs and began removing licences. Many quantitative restrictions on imports were lifted in the years that followed. Import duties are still used today, for example to protect some farm goods and to support domestic manufacturing.</p>"
+  },
+  {
+   "tag": "In real life",
+   "h": "Try it: follow one imported item",
+   "b": "<p>Pick one imported item in your home. It might be a phone, a car part or a bottle of foreign wine. Ask three questions.</p>\n<ol><li>If the item were taxed, would its price rise at the shop?</li><li>Who would gain: local makers, the government or licence holders?</li><li>Who would lose: buyers, other businesses or foreign sellers?</li></ol>\n<p>Writing the answers down makes the lesson stick. In many cases the buyer pays more, and a local producer gains a little.</p>"
+  },
+  {
+   "tag": "Go deeper",
+   "h": "Go deeper: the textile quotas that ended in 2005",
+   "b": "<p>For much of the late 20th century, rich countries limited imports of clothes and textiles from poorer exporters. The main system was the Multi-Fibre Arrangement. It set quotas country by country, so exporters could sell only a fixed amount to each market.</p>\n<p>Quotas like these create quota rents. An exporter holding a licence could sell at the higher price the cap created. The rent went to the exporting firm or its government, not to the importing country's treasury. This is one reason many economists saw quotas as a worse tool than tariffs.</p>\n<p>The arrangement was phased out under the World Trade Organization's Agreement on Textiles and Clothing. Quotas on textiles and clothing ended on 1 January 2005. Trade then grew fast in some exporters, and some production moved to them. In importing countries, many local textile jobs were lost. Economists disagree on how much of that loss came from the end of quotas and how much from other forces.</p>\n<p>The lesson for curious readers is simple. A quota can work like a tariff, but who gets the money depends on the rules. When you hear that a country has put a cap on imports, ask who holds the licences and where the extra money goes.</p>"
+  },
+  {
+   "tag": "Recap",
+   "h": "Recap: the main points",
+   "b": "<ul><li>A tariff is a tax on imports. A quota is a cap on quantity.</li><li>Both raise prices at home and protect local producers.</li><li>In a small country, buyers usually pay most of a tariff.</li><li>With a quota, the extra money goes to licence holders unless the government auctions the licences.</li><li>Protection creates a deadweight loss that nobody collects.</li></ul>"
+  },
+  {
+   "tag": "Exam lens",
+   "h": "How exam questions test it",
+   "cls": "exam",
+   "b": "<p>UPSC questions on trade protection ask you to weigh protection against efficiency. A typical prompt is: <i>\"Discuss the case for and against using tariffs to protect domestic industry.\"</i> Another asks how a quota differs from a tariff in its effect on government revenue.</p>\n<div class=\"box\"><h4>Answer structure</h4><ol><li>Define a tariff and a quota in one line each.</li><li>Explain who pays: buyers, sellers and government, with a short example.</li><li>Give the case for protection: infant industry, jobs, defence needs.</li><li>Give the case against: higher prices, deadweight loss, retaliation risk.</li><li>Conclude with a balanced view, such as limited protection with a clear end date.</li></ol></div>"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Consider the following statements:\n1. A tariff raises the domestic price of an imported good, while a quota caps how many units can come in.\n2. In a small importing country, foreign sellers usually pay most of a tariff.\nWhich of the statements given above is/are correct?",
+   "o": [
+    "1 only",
+    "2 only",
+    "1 and 2 only",
+    "Neither 1 nor 2"
+   ],
+   "a": 0,
+   "w": "1 is true: a tariff is a tax that raises the price, and a quota is a cap on quantity. 2 is false: in a small country, buyers carry most of a tariff because world prices do not move."
+  },
+  {
+   "q": "Consider the following statements:\n1. Under a quota, the government always collects the extra money.\n2. Under a tariff, the government collects duty on imports.\n3. Protection creates a deadweight loss that no group gains.\nWhich of the statements given above is/are correct?",
+   "o": [
+    "1 and 2 only",
+    "2 and 3 only",
+    "1 and 3 only",
+    "1, 2 and 3"
+   ],
+   "a": 1,
+   "w": "1 is false: under a quota the extra money can go to licence holders, so 'always' is wrong. 2 is true: the duty goes to government. 3 is true: deadweight loss is value that no one collects."
+  },
+  {
+   "q": "Consider the following pairs:\n1. Tariff: a tax on imported goods\n2. Quota: a tax on imported goods\n3. Deadweight loss: value that no group gains\nHow many pairs are correctly matched?",
+   "o": [
+    "Only one",
+    "All three",
+    "Only two",
+    "None"
+   ],
+   "a": 2,
+   "w": "1 is correct: a tariff is a tax on imports. 2 is wrong: a quota is a cap on quantity, not a tax. 3 is correct: deadweight loss is value nobody collects. Two pairs are correct."
+  },
+  {
+   "q": "Consider the following statements:\nStatement-I: A tariff usually raises the price that buyers pay in a small importing country.\nStatement-II: The tariff is added on top of a fixed world price, so buyers carry most of it.\nWhich one of the following is correct in respect of the above statements?",
+   "o": [
+    "Both Statement-I and Statement-II are individually true but Statement-II is not the correct explanation of Statement-I",
+    "Statement-I is true but Statement-II is false",
+    "Statement-I is false but Statement-II is true",
+    "Both Statement-I and Statement-II are individually true and Statement-II is the correct explanation of Statement-I"
+   ],
+   "a": 3,
+   "w": "Both statements are true. Statement-II gives the reason for Statement-I: the duty is added on top of a world price that does not move, so buyers pay more."
+  },
+  {
+   "q": "Which one of the following is NOT a reason often given for protecting a domestic industry?",
+   "o": [
+    "Helping a young industry grow",
+    "Protecting jobs in a key sector",
+    "Lowering prices for all buyers in the short run",
+    "Meeting defence needs for a vital good"
+   ],
+   "a": 2,
+   "w": "The other three are reasons given for protection. Protection raises prices for buyers, so lower prices for all buyers is not a reason."
+  },
+  {
+   "q": "What is a quota?",
+   "o": [
+    "A tax on imported goods",
+    "A cap on how many units may be imported",
+    "A subsidy paid to foreign sellers",
+    "A tax on exported goods"
+   ],
+   "a": 1,
+   "w": "A quota fixes the quantity that can come in. It is not a tax."
+  },
+  {
+   "q": "Under a quota, who keeps the extra money from the higher price if the government does not auction the licences?",
+   "o": [
+    "Holders of the import licences",
+    "Foreign sellers, always",
+    "Every citizen equally",
+    "The central bank"
+   ],
+   "a": 0,
+   "w": "Licence holders earn the quota rent when the government does not capture it."
+  },
+  {
+   "q": "What is the name for value that is lost to everyone when trade is restricted?",
+   "o": [
+    "Quota rent",
+    "Terms of trade",
+    "Export surplus",
+    "Deadweight loss"
+   ],
+   "a": 3,
+   "w": "Deadweight loss is value that no group collects."
+  },
+  {
+   "q": "Friedrich List is linked to which argument for tariffs?",
+   "o": [
+    "Trade diversion",
+    "Quota rent",
+    "The infant industry case",
+    "Deadweight loss"
+   ],
+   "a": 2,
+   "w": "List argued that new industries need temporary shelter, which is the infant industry case."
+  },
+  {
+   "q": "In a small importing country, who usually bears most of a tariff's cost?",
+   "o": [
+    "Foreign sellers",
+    "Foreign governments",
+    "The World Bank",
+    "Domestic buyers"
+   ],
+   "a": 3,
+   "w": "The buyer pays the higher shop price, because the world price does not fall."
+  }
+ ],
+ "sources": [
+  "List, F. (1841). Das nationale System der politischen Ökonomie. Stuttgart and Tübingen: Cotta.",
+  "Bhagwati, J. (1988). Protectionism. Cambridge, MA: MIT Press.",
+  "World Trade Organization (1994). Agreement on Textiles and Clothing, Uruguay Round. Marrakesh."
+ ],
+ "verified": "2026-12-11"
+}

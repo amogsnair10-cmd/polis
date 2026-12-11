@@ -1,0 +1,188 @@
+{
+ "id": "1-1-2",
+ "title": "Prices as Signals",
+ "emoji": "🏷️",
+ "cards": [
+  {
+   "tag": "Why this matters",
+   "h": "Why does a price rise after a flood?",
+   "b": "<p>After a flood ruins a vegetable crop, the price of tomatoes in the market goes up within days. Nobody sends a letter to every buyer saying, 'Use fewer tomatoes.' Yet many buyers do buy less, and some farmers in other districts rush to bring their produce to market.</p><p>How does the message travel so fast? The answer is the <b>price</b>. A price is a short signal. It carries information about how scarce something is and how much people want it.</p><p>This lesson asks how prices act as signals, why they are so useful, and when they can send the wrong message. The idea is simple, but it has been argued over for a long time, especially on the question of who should set prices."
+  },
+  {
+   "tag": "Core idea",
+   "h": "A price is a short message",
+   "b": "<p>When demand for a good is higher than supply, buyers compete and sellers can ask for more. The price rises. When supply is higher than demand, sellers must cut prices to sell. The price falls. The price settles where the amount buyers want matches the amount sellers offer. Economists call this the <b>equilibrium price</b>.</p><p>A price rise tells two groups at once. Buyers learn that the good is scarce, so they can use less or look for a cheaper option. Sellers learn that the good is worth more, so they can produce or bring more to market. Neither needs to know why the scarcity exists.</p><p>This is why prices matter. One number carries information that would otherwise need a central office to collect."
+  },
+  {
+   "tag": "Key thinker",
+   "h": "Hayek: knowledge is spread out",
+   "b": "<p>In 1945 the economist Friedrich Hayek published \"The Use of Knowledge in Society\" in the <i>American Economic Review</i>. His problem was simple. The knowledge needed to run an economy is spread across millions of people. A factory manager knows her machines, a shopkeeper knows his customers, and a farmer knows his soil. No single planner can gather all of it.</p><p>Hayek argued that prices solve this problem. They pack local knowledge into one number that everyone can use. A rising price tells distant people where help is needed, without anyone having to explain why.</p><p>The essay became one of the most cited arguments for markets. Its strength is that it explains coordination without central command. Its limit is that it does not say whether the result is fair."
+  },
+  {
+   "tag": "Key idea",
+   "h": "The invisible hand works through prices",
+   "b": "<p>Adam Smith used the phrase \"invisible hand\" in <i>The Wealth of Nations</i> (1776). He meant that a person pursuing their own gain can, through markets, end up serving others. A baker does not bake bread out of kindness. He bakes it because people pay for it, and the price and the profit guide him.</p><p>Prices make this work. When a price rises, the profit from making more is higher, so more is made. When a price falls, the profit falls, and some producers switch to other goods. The price acts like a steering wheel that nobody holds alone.</p><p>Notice that the hand does not work through good intentions. It works through the incentives that prices create. That is why economists focus on incentives, not only on motives."
+  },
+  {
+   "tag": "Key idea",
+   "h": "Price controls switch the signal off",
+   "b": "<p>Sometimes governments set a maximum price below the market level, to keep a good affordable. This is called a <b>price ceiling</b>. The result can be a shortage. At the lower price, buyers want more than sellers will supply, so queues, waiting lists or hidden deals appear.</p><p>The signal is switched off. Sellers have a weaker reason to produce or repair, and buyers get no sign that the good is scarce. Rent control is the classic example. Many economists argue that strict rent ceilings can reduce the supply and upkeep of rental housing over time, although the details depend on how the policy is designed.</p><p>A <b>price floor</b> does the reverse. A minimum price above the market level can create a surplus, with goods left unsold. The core lesson is the same: a price that does not match supply and demand sends the wrong message."
+  },
+  {
+   "tag": "Debate",
+   "h": "Do prices always send the right message?",
+   "b": "<p>Prices can leave out real costs. Take a factory that pollutes a river. Its price does not include the harm to fishing families downstream. Economists call that harm an <b>external cost</b>. Because the cost is missing, the price sends a weaker signal than it should, and too much of the good is made.</p><p>Other problems come from incomplete information. A buyer who cannot judge quality may pay for the wrong good, and sellers may take advantage. In some markets there are few sellers, so one firm can set prices that do not reflect real scarcity.</p><p>The debate is about whether these failures are small enough to ignore, or large enough to need rules, taxes or public provision. Most economists accept that prices are powerful signals, but not perfect ones."
+  },
+  {
+   "tag": "Critique",
+   "h": "A signal is not a fairness rule",
+   "b": "<p>Prices tell us how scarce a good is. They do not tell us whether the outcome is fair. When a flood raises the price of drinking water, the signal is clear: water is scarce. But a poor family may have to cut back on other needs to pay the higher price. The signal works, and the outcome is still painful.</p><p>This is why many people separate two questions. The first is how to use prices to allocate goods efficiently. The second is how to make sure everyone can afford the basics. Governments often answer the second with cash transfers or subsidies, not with price controls.</p><p>Critics of price-gouging laws argue that they discourage the supply that is needed most. Supporters argue that sharp price rises in an emergency can be unfair. Both groups accept that the price signal is real. They disagree about what to do with it."
+  },
+  {
+   "tag": "Indian angle",
+   "h": "Onions, petrol and the price signal",
+   "b": "<p>Onions show how strongly Indian households feel price signals. When a poor monsoon or a late harvest cuts supply, onion prices can rise sharply within weeks. Such spikes are often followed by government action, such as stock limits or export curbs. Those moves can calm prices, but they also change what farmers and traders expect next.</p><p>Fuel offers another example. Petrol prices were freed from direct government control in 2010, and diesel followed in 2014. After that, pump prices moved with international crude prices and the exchange rate, although taxes and policy also play a part. Supporters said prices now reflected the real cost of oil. Critics worried about household budgets.</p><p>The Indian lesson is that a price signal can be clear to traders and farmers, while the public feels it as a shock. Good policy usually tries to keep the signal and soften the pain."
+  },
+  {
+   "tag": "In real life",
+   "h": "Surge pricing on a rainy day",
+   "b": "<p>Ride-hailing apps often raise fares when many people want a cab at the same time, such as during heavy rain or after a concert. The companies call this <b>surge pricing</b>. The higher fare pulls more drivers onto the road and asks some riders to wait or choose another time.</p><p>Many riders dislike surge pricing, yet it is a clear example of the signal at work. The rain made cabs scarce. The higher price tells drivers to come out, and tells some riders to delay. The alternative is long waits for everyone.</p><p>You can test the idea yourself. Notice how train tickets are priced in peak season, or how hotel rates rise during a festival. Each price change is a message about scarcity. Ask what the message is telling you, and who else is hearing it."
+  },
+  {
+   "tag": "Go deeper",
+   "h": "Go deeper: the socialist calculation debate",
+   "b": "<p>In the 1920s and 1930s, economists argued over whether an economy could work without market prices. The debate matters here. If prices are the best way to carry information, then a planner without prices would struggle.</p><p>Ludwig von Mises opened the argument in 1920 with the essay \"Economic Calculation in the Socialist Commonwealth\". He argued that without market prices for capital goods and inputs, a planner could not judge which methods of production were rational. Without prices there is no common way to compare costs and values across the economy.</p><p>Oskar Lange replied in 1936 and 1937. He proposed a model in which a planning board would set prices by trial and error, with managers following rules, so that a planned economy could imitate market prices. Hayek pressed the other side. He stressed the knowledge that prices gather from millions of people, not only the arithmetic of prices.</p><p>The debate is not fully settled, and it mixes economics with politics. What it shows is that prices are more than tags. They gather and pass on knowledge. Many economists accept that, even if they disagree about how far markets should reach."
+  },
+  {
+   "tag": "Recap",
+   "h": "Recap: the main points",
+   "b": "<ul><li>A price is a short signal: it rises when a good is scarce and falls when it is plentiful.</li><li>Hayek (1945): the knowledge needed for an economy is spread out, and prices carry it.</li><li>Smith's invisible hand works through the incentives that prices create.</li><li>Price ceilings can switch the signal off and cause shortages.</li><li>Prices miss costs such as pollution, which economists call external costs.</li><li>A clear price signal is not the same as a fair outcome.</li><li>In India, petrol was freed in 2010 and diesel in 2014.</li></ul><p>Prices are signals first. Whether their outcomes are fair is a separate question."
+  },
+  {
+   "tag": "Exam lens",
+   "h": "How exam questions test it",
+   "b": "<p><b>Likely question 1.</b> \"Prices are signals as well as tags. Discuss.\"<br>Answer outline: explain how scarcity moves prices; show how buyers and sellers respond; use Hayek's dispersed knowledge; note external costs and fairness as limits.</p><p><b>Likely question 2.</b> \"Explain Hayek's argument on the use of knowledge in society.\"<br>Answer outline: knowledge is local and dispersed; no planner can gather it all; prices compress it into one number; conclude with the limits of the argument.</p><p><b>Likely question 3.</b> \"Price controls defeat their own purpose. Comment.\"<br>Answer outline: a ceiling below the market price creates shortages; it weakens the reason to produce; give the rent control example; offer alternatives such as subsidies or cash transfers.</p>",
+   "cls": "exam"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Consider the following statements:\n1. When demand rises faster than supply, the market price tends to rise.\n2. Hayek argued that prices work mainly because a central planner collects all the information.\nWhich of the statements given above is/are correct?",
+   "o": [
+    "2 only",
+    "1 only",
+    "1 and 2 only",
+    "Neither 1 nor 2"
+   ],
+   "a": 1,
+   "w": "1 is true: scarcity pushes prices up. 2 is false: Hayek argued the opposite, that knowledge is spread out and prices carry it."
+  },
+  {
+   "q": "Consider the following statements:\n1. Price ceilings set below the market level can create shortages.\n2. Hayek argued that knowledge is spread across many people.\n3. A higher price always means that supply has permanently fallen.\nWhich of the statements given above is/are correct?",
+   "o": [
+    "1 and 2 only",
+    "2 and 3 only",
+    "1 and 3 only",
+    "1, 2 and 3"
+   ],
+   "a": 0,
+   "w": "1 is true: buyers want more than sellers supply. 2 is true: local knowledge is spread out. 3 is false: a higher price can reflect a temporary rise in demand."
+  },
+  {
+   "q": "Consider the following pairs:\n1. Adam Smith: The Wealth of Nations (1776)\n2. Ludwig von Mises: Economic Calculation in the Socialist Commonwealth (1920)\n3. Friedrich Hayek: The Use of Knowledge in Society (1931)\nHow many pairs are correctly matched?",
+   "o": [
+    "All three",
+    "Only two",
+    "None",
+    "Only one"
+   ],
+   "a": 1,
+   "w": "Pairs 1 and 2 are correct. Pair 3 is wrong: Hayek's essay was published in 1945. Two are correct."
+  },
+  {
+   "q": "Consider the following statements:\nStatement-I: Strict price ceilings always increase the supply of the good.\nStatement-II: A price ceiling reduces the incentive for sellers to produce.\nWhich one of the following is correct in respect of the above statements?",
+   "o": [
+    "Both Statement-I and Statement-II are individually true and Statement-II is the correct explanation of Statement-I",
+    "Both Statement-I and Statement-II are individually true but Statement-II is not the correct explanation of Statement-I",
+    "Statement-I is true but Statement-II is false",
+    "Statement-I is false but Statement-II is true"
+   ],
+   "a": 3,
+   "w": "Statement-I is false: price ceilings tend to reduce supply, not always increase it. Statement-II is true: a lower price weakens the reason to produce."
+  },
+  {
+   "q": "Which one of the following is NOT a way in which prices act as signals in a market?",
+   "o": [
+    "Buyers use less when prices rise",
+    "Sellers produce more when prices rise",
+    "Prices always settle questions of fairness",
+    "Prices carry information from many people at once"
+   ],
+   "a": 2,
+   "w": "The first, third and fourth are signal roles. Prices do not settle fairness, which the lesson treats as a separate question."
+  },
+  {
+   "q": "When demand rises faster than supply, what usually happens to the market price?",
+   "o": [
+    "It falls",
+    "It stays fixed by law",
+    "It rises",
+    "It becomes zero"
+   ],
+   "a": 2,
+   "w": "Scarcity pushes the price up."
+  },
+  {
+   "q": "Which phrase did Adam Smith use for self-interest guiding markets?",
+   "o": [
+    "invisible hand",
+    "golden rule",
+    "iron law",
+    "hidden tax"
+   ],
+   "a": 0,
+   "w": "Smith used the phrase invisible hand in The Wealth of Nations."
+  },
+  {
+   "q": "Which fuel had its prices freed from direct government control in 2010?",
+   "o": [
+    "Kerosene",
+    "Petrol",
+    "Coal",
+    "Cooking gas"
+   ],
+   "a": 1,
+   "w": "Petrol prices were freed in 2010; diesel followed in 2014."
+  },
+  {
+   "q": "What is the name for a harm that a price does not include, such as river pollution?",
+   "o": [
+    "Opportunity cost",
+    "Fixed cost",
+    "External cost",
+    "Sunk cost"
+   ],
+   "a": 2,
+   "w": "A factory's river pollution is an external cost that its price leaves out."
+  },
+  {
+   "q": "In which year did Hayek publish 'The Use of Knowledge in Society'?",
+   "o": [
+    "1776",
+    "1920",
+    "1963",
+    "1945"
+   ],
+   "a": 3,
+   "w": "Hayek's essay appeared in 1945."
+  }
+ ],
+ "sources": [
+  "Hayek, F.A. (1945). The Use of Knowledge in Society. American Economic Review.",
+  "Smith, A. (1776). An Inquiry into the Nature and Causes of the Wealth of Nations.",
+  "Mises, L. von (1920). Economic Calculation in the Socialist Commonwealth.",
+  "Lange, O. (1936-1937). On the Economic Theory of Socialism. Review of Economic Studies.",
+  "Government of India, petroleum price decontrol announcements (petrol, 2010; diesel, 2014)."
+ ],
+ "verified": "2026-12-11"
+}

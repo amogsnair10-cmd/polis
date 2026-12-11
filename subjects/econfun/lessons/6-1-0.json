@@ -1,0 +1,186 @@
+{
+ "id": "6-1-0",
+ "title": "Supply Chains and Outsourcing",
+ "emoji": "📦",
+ "cards": [
+  {
+   "tag": "Why this matters",
+   "h": "Where was your phone really made?",
+   "b": "<p>Look at the back of a phone or a pair of sports shoes. It may say \"Designed in\" one country and \"Assembled in\" another. Few products are made entirely in one place today.</p>\n<p>A <b>supply chain</b> is the whole path a product takes, from raw material to parts, assembly, shipping and the shop shelf. Understanding it explains why one factory fire or port strike can empty shelves far away.</p>"
+  },
+  {
+   "tag": "Core idea",
+   "h": "Outsourcing, offshoring and the global chain",
+   "b": "<p><b>Outsourcing</b> means paying another firm to do a task, such as payroll or software support. <b>Offshoring</b> means doing the task in another country. The two often go together, but they are not the same.</p>\n<svg class=\"d\" viewBox=\"0 0 320 90\"><rect x=\"6\" y=\"30\" width=\"70\" height=\"40\" rx=\"8\" fill=\"#dceaec\" stroke=\"#2f6f7a\"/><text x=\"41\" y=\"55\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1d2433\">Materials</text><line x1=\"78\" y1=\"50\" x2=\"90\" y2=\"50\" stroke=\"#5d6474\" stroke-width=\"2\"/><rect x=\"90\" y=\"30\" width=\"70\" height=\"40\" rx=\"8\" fill=\"#dceaec\" stroke=\"#2f6f7a\"/><text x=\"125\" y=\"55\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1d2433\">Parts</text><line x1=\"162\" y1=\"50\" x2=\"174\" y2=\"50\" stroke=\"#5d6474\" stroke-width=\"2\"/><rect x=\"174\" y=\"30\" width=\"70\" height=\"40\" rx=\"8\" fill=\"#f1e4c6\" stroke=\"#a8792a\"/><text x=\"209\" y=\"55\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1d2433\">Assembly</text><line x1=\"246\" y1=\"50\" x2=\"258\" y2=\"50\" stroke=\"#5d6474\" stroke-width=\"2\"/><rect x=\"258\" y=\"30\" width=\"56\" height=\"40\" rx=\"8\" fill=\"#f4dcd5\" stroke=\"#a3362a\"/><text x=\"286\" y=\"55\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1d2433\">Shop</text></svg>\n<p>A firm may keep design and marketing at home and send production abroad. Each stage goes where it can be done most cheaply or with the right skills. Economists call this a <b>global value chain</b>. Each country adds part of the value.</p>"
+  },
+  {
+   "tag": "Key idea",
+   "h": "Why firms split up production",
+   "b": "<p>In 1937 the economist Ronald Coase asked a simple question. If markets work so well, why do firms exist at all? His answer was that using the market has costs: finding suppliers, writing contracts and checking quality. A firm is worth having when it saves those costs.</p>\n<p>Outsourcing follows the same logic from the other side. A firm may decide that a supplier can do a task more cheaply than its own staff. Then the firm's boundary moves. It keeps the core work and buys the rest.</p>"
+  },
+  {
+   "tag": "Key idea",
+   "h": "Lean stock and the bullwhip effect",
+   "b": "<p>Modern chains try to hold little stock. Parts arrive just in time, so warehouses cost less. The risk is that a small change in customer demand grows as it moves back up the chain.</p>\n<p>Suppose shops order a little more than they sell. Distributors order more again to be safe. Factories then order even more from suppliers. The swings get bigger at each step. Supply chain researchers call this the <b>bullwhip effect</b>.</p>"
+  },
+  {
+   "tag": "Key study",
+   "h": "The 2020-21 chip shortage",
+   "b": "<p>In 2020 and 2021, car makers around the world cut output because they could not get computer chips. Demand for electronics had jumped during the pandemic, and chip makers had little spare capacity. When one link broke, the chain stopped.</p>\n<p>The shortage showed how much modern products depend on a few specialised firms. It also showed that a firm which saves money by holding no spare stock can lose sales when a shock hits. Economists still debate how far chains should be shortened or made more local.</p>"
+  },
+  {
+   "tag": "Debate",
+   "h": "Resilience: how much safety is worth paying for?",
+   "b": "<p>After the shortages, many governments and firms talked about <b>resilience</b>. Some want to move key production closer to home. Others want to spread production across several countries, so that no single failure stops everything.</p>\n<p>Critics point out that moving production is costly. Local plants may be more expensive to run, and the cost usually falls on buyers. The debate is really about how much safety is worth paying for.</p>"
+  },
+  {
+   "tag": "Critique",
+   "h": "Who gets left out of the chain?",
+   "b": "<p>Global chains bring jobs to many countries. But the work is often at the lower end of the value. Assembly usually earns less than design, branding and retail. The firm that owns the brand often captures a larger share of the price.</p>\n<p>Workers in supplier factories can face low wages, long hours and little bargaining power. Better rules on working conditions have spread in some industries, but enforcement remains uneven.</p>"
+  },
+  {
+   "tag": "Indian angle",
+   "h": "India's place in the chain",
+   "b": "<p>India has long been a major exporter of IT and business services. Software teams and call centres in Indian cities serve clients abroad. This is outsourcing in its classic form.</p>\n<p>In manufacturing, India has tried to climb the chain. Schemes such as the Production Linked Incentive (PLI) pay companies extra for additional output in areas such as mobile phones. The aim is to bring more assembly and parts making home. Whether it works depends on suppliers, skills and costs, and the results are still being debated.</p>"
+  },
+  {
+   "tag": "In real life",
+   "h": "Try it: map one product",
+   "b": "<p>Pick something you own, such as a cotton shirt or a kitchen appliance. Write down each stage you can think of: growing or mining the raw material, processing, making parts, assembling, shipping and selling.</p>\n<p>Then mark each stage with a country where you can find out. The \"Made in\" label usually shows only the country of final processing. Most products have many more stages than the label shows.</p>"
+  },
+  {
+   "tag": "Go deeper",
+   "h": "Go deeper: why one failure spreads",
+   "b": "<p>A chain is only as strong as its most fragile link. Floods in Thailand in 2011 disrupted the production of hard disk drives. Many factories that made drives were hit at once, and prices of drives rose around the world. Computer makers that relied on one or two suppliers for a part had few quick options.</p>\n<p>Firms manage this risk in a few ways. They can hold some spare stock, which costs money. They can use two or more suppliers for key parts, which costs more per unit. They can keep some production close to home. Each choice trades cost against safety.</p>\n<p>The hard part is that the cheapest chain is often the most fragile one. When every firm picks the lowest cost supplier, few spare links remain. A single shock can then travel far. Economists sometimes compare this to a crowded road with no detour. It is efficient on a normal day, and it jams badly when something blocks it.</p>\n<p>For a curious reader, the lesson is to ask how many suppliers stand behind the things you use every day, and how many of them are interchangeable.</p>"
+  },
+  {
+   "tag": "Recap",
+   "h": "Recap: the main points",
+   "b": "<ul><li>A supply chain is the full path from raw material to shop.</li><li>Outsourcing pays another firm for a task. Offshoring does the task abroad.</li><li>Firms exist when they save the costs of using the market (Coase, 1937).</li><li>Lean stock can create the bullwhip effect.</li><li>The 2020-21 chip shortage showed how one missing part can stop many factories.</li></ul>"
+  },
+  {
+   "tag": "Exam lens",
+   "h": "How exam questions test it",
+   "cls": "exam",
+   "b": "<p>UPSC asks about globalisation and supply chains as part of economy and trade. A typical prompt is: <i>\"Global supply chains make economies more efficient but also more fragile. Discuss.\"</i></p>\n<div class=\"box\"><h4>Answer structure</h4><ol><li>Define a supply chain and a global value chain.</li><li>Show the efficiency gains: lower costs, specialisation, lean stock.</li><li>Show the fragility: single suppliers, bullwhip effect, the 2020-21 chip shortage.</li><li>Add the India angle: IT outsourcing and PLI-linked manufacturing.</li><li>Conclude with resilience: some redundancy, paid for by buyers or firms.</li></ol></div>"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Consider the following statements:\n1. Outsourcing means paying another firm to do a task, while offshoring means doing the task in another country.\n2. The bullwhip effect means that customer demand stays steady as it moves up the chain.\nWhich of the statements given above is/are correct?",
+   "o": [
+    "2 only",
+    "1 and 2 only",
+    "1 only",
+    "Neither 1 nor 2"
+   ],
+   "a": 2,
+   "w": "1 is true: the two terms have these meanings. 2 is false: the bullwhip effect means small demand changes grow as they move back up the chain."
+  },
+  {
+   "q": "Consider the following statements:\n1. Global value chains split production so that each country adds part of the value.\n2. Firms in a just-in-time system hold large stocks to keep warehouse costs low.\n3. Ronald Coase argued that using the market has costs, which can explain why firms exist.\nWhich of the statements given above is/are correct?",
+   "o": [
+    "1 and 3 only",
+    "1 and 2 only",
+    "2 and 3 only",
+    "1, 2 and 3"
+   ],
+   "a": 0,
+   "w": "1 is true: production is split across countries, each adding value. 2 is false: lean systems hold little stock, which is why warehouses cost less. 3 is true: Coase's point was about the costs of using markets."
+  },
+  {
+   "q": "Consider the following pairs:\n1. Chip shortage: 2020-21, car output cut in many countries\n2. Thai floods of 2011: hard disk drive production disrupted\n3. Bullwhip effect: Ronald Coase, 1937\nHow many pairs are correctly matched?",
+   "o": [
+    "Only one",
+    "Only two",
+    "All three",
+    "None"
+   ],
+   "a": 1,
+   "w": "1 is correct: car makers cut output in 2020-21 for lack of chips. 2 is correct: the 2011 floods disrupted drive production. 3 is wrong: Coase's 1937 work is about why firms exist, not the bullwhip effect. Two pairs are correct."
+  },
+  {
+   "q": "Consider the following statements:\nStatement-I: Firms sometimes buy a task from a supplier instead of doing it in-house.\nStatement-II: Using the market has costs, such as finding suppliers and checking quality, so a firm buys in tasks when a supplier can do them more cheaply.\nWhich one of the following is correct in respect of the above statements?",
+   "o": [
+    "Both Statement-I and Statement-II are individually true but Statement-II is not the correct explanation of Statement-I",
+    "Statement-I is true but Statement-II is false",
+    "Statement-I is false but Statement-II is true",
+    "Both Statement-I and Statement-II are individually true and Statement-II is the correct explanation of Statement-I"
+   ],
+   "a": 3,
+   "w": "Both statements are true. Statement-II explains Statement-I: a firm buys in a task when the supplier's cost, including the cost of using the market, is lower."
+  },
+  {
+   "q": "Which one of the following is NOT a feature of modern supply chains?",
+   "o": [
+    "Parts arrive just in time",
+    "Firms never hold any stock at all",
+    "Products may be designed in one country and assembled in another",
+    "Small demand changes can grow as they move back up the chain"
+   ],
+   "a": 1,
+   "w": "The other three are features the lesson describes. Lean chains hold little stock, not none at all, so 'never' is wrong."
+  },
+  {
+   "q": "What is a supply chain?",
+   "o": [
+    "A list of a company's shareholders",
+    "A chain of bank loans",
+    "A tax on imports",
+    "The full path a product takes from raw material to shop"
+   ],
+   "a": 3,
+   "w": "A supply chain covers every stage, from raw material to the shelf."
+  },
+  {
+   "q": "What does outsourcing mean?",
+   "o": [
+    "Paying another firm to do a task",
+    "Doing a task in another country",
+    "Selling shares abroad",
+    "Building a new factory at home"
+   ],
+   "a": 0,
+   "w": "Outsourcing means paying another firm for a task. Doing it abroad is offshoring."
+  },
+  {
+   "q": "Which economist asked in 1937 why firms exist at all?",
+   "o": [
+    "Jacob Viner",
+    "Friedrich List",
+    "Ronald Coase",
+    "Milton Friedman"
+   ],
+   "a": 2,
+   "w": "Coase's 1937 question was why firms exist if markets work so well."
+  },
+  {
+   "q": "What was a main reason for the 2020-21 cuts in car output?",
+   "o": [
+    "A fall in steel prices",
+    "A shortage of computer chips",
+    "A rise in local bank rates",
+    "A ban on car exports"
+   ],
+   "a": 1,
+   "w": "Car makers cut output because they could not get computer chips."
+  },
+  {
+   "q": "What is the bullwhip effect?",
+   "o": [
+    "Small changes in demand grow as they move back up the chain",
+    "Prices fall steadily along the chain",
+    "Every stage holds the same stock",
+    "Workers are paid more at each stage"
+   ],
+   "a": 0,
+   "w": "The bullwhip effect is the growth of demand swings as orders move back up the chain."
+  }
+ ],
+ "sources": [
+  "Coase, R.H. (1937). The Nature of the Firm. Economica.",
+  "Lee, H.L., Padmanabhan, V. and Whang, S. (1997). The Bullwhip Effect in Supply Chains. Sloan Management Review.",
+  "Gereffi, G., Humphrey, J. and Sturgeon, T. (2005). The governance of global value chains. Review of International Political Economy."
+ ],
+ "verified": "2026-12-11"
+}

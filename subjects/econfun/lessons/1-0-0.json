@@ -1,0 +1,186 @@
+{
+ "id": "1-0-0",
+ "title": "The Law of Demand and Elasticity",
+ "emoji": "📉",
+ "cards": [
+  {
+   "tag": "Why this matters",
+   "h": "Why a price change can change everything",
+   "b": "<p>Think about onions. When onion prices jump in India, households cut back, restaurants change their menus, and news channels start to report on the rise. Now think about a luxury phone. A small price cut may send buyers rushing in. Why do different goods react so differently to price changes?</p><p>Economists study this through <b>demand</b>. Demand is how much of a good buyers want at each price, given their income and tastes. The shape of demand tells us how buyers respond when prices move, and that matters for families, firms and governments.</p><p>This lesson covers the law of demand, which describes the usual pattern, and elasticity, which measures how strong the response is.</p>"
+  },
+  {
+   "tag": "Core idea",
+   "h": "The law of demand",
+   "b": "<p>The <b>law of demand</b> says that, other things equal, when the price of a good rises, the quantity buyers want to buy usually falls. When the price falls, buyers usually want more. \"Other things equal\" means that income, tastes and the prices of other goods are held steady while we look at one price change.</p><p>On a graph, price goes on the vertical axis and quantity on the horizontal axis. The <b>demand curve</b> slopes downward from left to right. It maps how many units buyers want at each price.</p><p>The law is a pattern, not a rule of nature. But it holds across many goods and markets, and it is one of the most tested ideas in economics.</p>"
+  },
+  {
+   "tag": "Key idea",
+   "h": "Why buyers respond",
+   "b": "<p>Two forces explain the pattern. The first is the <b>substitution effect</b>. When a good gets dearer, buyers switch to a cheaper alternative. If tea rises sharply in price, some people shift to coffee or to a cheaper home brew.</p><p>The second is the <b>income effect</b>. A higher price cuts your real purchasing power. Even if you keep buying the same goods, your money goes less far. So you may buy less of many things, including the dearer good.</p><p>Both effects point the same way for most goods. That is why the demand curve usually slopes down.</p>"
+  },
+  {
+   "tag": "Key idea",
+   "h": "Elasticity: how strong is the response?",
+   "b": "<p><b>Elasticity of demand</b> measures how much the quantity demanded changes when the price changes. It is the percentage change in quantity divided by the percentage change in price. Economists usually ignore the minus sign and speak of size.</p><p>Imagine a price rise of 10 per cent makes buyers cut their purchases by 20 per cent. The elasticity is about 2, so demand is elastic. If the same 10 per cent rise cuts purchases by only 2 per cent, the elasticity is about 0.2, so demand is inelastic.</p><p>Demand is elastic when the response is large compared with the price change, and inelastic when the response is small. When the elasticity is exactly 1, demand is called unit elastic.</p>"
+  },
+  {
+   "tag": "Key idea",
+   "h": "What makes demand elastic or not",
+   "b": "<p>Four things shape elasticity. First, close substitutes: if a good has many alternatives, buyers switch easily, so demand is more elastic. Second, necessity: things people must have, such as basic medicine, tend to have less elastic demand. Third, the share of income: a good that takes a large share of the budget tends to be more elastic than one that takes a small share, such as salt.</p><p>Fourth, time. Buyers often adjust more over time than in the short run. Petrol is a classic case. In the short run many people cannot change how they travel, so demand falls only a little. Over several years, people may buy more efficient cars or live closer to work, and the response grows.</p><p>Alfred Marshall popularised the idea of elasticity in his 1890 book, <i>Principles of Economics</i>.</p>"
+  },
+  {
+   "tag": "Debate",
+   "h": "Do higher prices always mean lower income for sellers?",
+   "b": "<p>The law of demand is strong, but sellers care about more than volume. Their income is price times quantity. If demand is elastic, a price cut raises quantity by a larger percentage than the price falls, so sales income rises. If demand is inelastic, a price cut lowers sales income.</p><p>This is why a firm facing inelastic demand may prefer a price rise, while a firm facing elastic demand may prefer to cut prices. Governments think about this too. A tax on a good with inelastic demand raises more revenue, but buyers bear more of it because they cannot easily avoid it.</p><p>The debate is about how far firms should push price rises on goods people need. Economists agree the trade-off exists. They disagree about how far public policy should intervene.</p>"
+  },
+  {
+   "tag": "Indian angle",
+   "h": "Petrol, onions and staples",
+   "b": "<p>Petrol is a useful Indian example. In the short run, many commuters cannot switch jobs or travel modes at once. So when petrol prices rise, the fall in purchases is often small. Over time, people may buy more fuel-efficient vehicles, use public transport or work from home, and demand becomes more responsive.</p><p>Onions and tomatoes show the other side. Their supply can change quickly with weather and harvests, so their prices can spike sharply. Buyers may cut back or switch to other vegetables, and the government may step in. Staples such as rice and wheat often respond less to price changes, because people need them every day and have few close substitutes.</p><p>The same price change matters more for a poor household, which spends a larger share of its income on food.</p>"
+  },
+  {
+   "tag": "In real life",
+   "h": "Try it: sort your shopping list",
+   "b": "<p>Take a shopping list from last month. For each item, ask: if the price rose by 10 per cent, would I cut back a lot, a little, or not at all? Write the answer next to each item. Use the four factors from the earlier card: substitutes, necessity, share of income and time.</p><p>You will probably find a pattern. Items with close alternatives and a large share of your budget tend to be elastic for you. Items you need every day are often inelastic.</p><p>Next time a price changes, you can predict roughly how you will respond. That is elasticity in your own life.</p>"
+  },
+  {
+   "tag": "Critique",
+   "h": "Are there exceptions?",
+   "b": "<p>The law of demand has exceptions. A <b>Veblen good</b> is one where people buy more at a higher price, because the high price signals status. The idea is named after the American economist Thorstein Veblen, who wrote about conspicuous consumption in <i>The Theory of the Leisure Class</i> in 1899. Luxury goods are sometimes given as examples.</p><p>A <b>Giffen good</b> is a rare case where a price rise leads to more purchases. It is linked to very poor households that spend most of their income on a staple food. The case is rare and debated, and many economists doubt that clear real-world examples exist.</p><p>These exceptions do not overturn the law. They show that the pattern depends on reasons such as status, income and what buyers can substitute.</p>"
+  },
+  {
+   "tag": "Go deeper",
+   "h": "Go deeper: the staple food that puzzled economists",
+   "b": "<p>In the 19th century the Scottish statistician and economist Robert Giffen is said to have noticed a puzzling pattern among poor households. When the price of a staple food rose, some families seemed to buy more of it, not less. The price rise squeezed their budgets so hard that they cut back on more expensive foods, and the staple became a larger part of what they ate.</p><p>Alfred Marshall discussed such a case in his 1890 <i>Principles of Economics</i>, describing a poor household living mainly on one staple. Accounts differ on which food was involved, and later writers have disputed how much real evidence exists. The term Giffen good is used for the idea today.</p><p>The story is a good test of economic reasoning. It shows that the law of demand is a strong pattern with conditions. For a Giffen good, the income effect must be strong enough to outweigh the substitution effect, which is a rare combination.</p><p>When you meet a claim that a price rise increased sales, ask what else changed, how big the income effect was, and whether the case is typical or unusual.</p>"
+  },
+  {
+   "tag": "Recap",
+   "h": "Recap: the main points",
+   "b": "<ul><li>The law of demand: other things equal, a higher price usually means a lower quantity demanded.</li><li>The substitution and income effects explain why the demand curve slopes down.</li><li>Elasticity measures how strongly quantity responds to price.</li><li>Elastic demand means a large response. Inelastic demand means a small one.</li><li>Substitutes, necessity, share of income and time shape elasticity.</li><li>Veblen and Giffen goods are rare or special exceptions.</li></ul>"
+  },
+  {
+   "tag": "Exam lens",
+   "h": "How exam questions test it",
+   "b": "<p><b>Likely question 1.</b> \"State the law of demand and explain its exceptions.\"<br>Answer outline: state the law with other things equal; explain substitution and income effects; describe Veblen goods (1899) and Giffen goods; conclude that exceptions are rare.</p><p><b>Likely question 2.</b> \"What is price elasticity of demand? List its determinants.\"<br>Answer outline: define it in words; explain elastic, inelastic and unit elastic; list substitutes, necessity, income share and time; give an example such as petrol.</p><p><b>Likely question 3.</b> \"Explain how elasticity affects a seller's total income.\"<br>Answer outline: total income equals price times quantity; a price cut raises income if demand is elastic and lowers it if demand is inelastic; add a note on taxes.</p>",
+   "cls": "exam"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Consider the following statements:\n1. The law of demand says quantity demanded usually falls when price rises, other things equal.\n2. A demand curve usually slopes upward from left to right.\nWhich of the statements given above is/are correct?",
+   "o": [
+    "2 only",
+    "1 only",
+    "1 and 2 only",
+    "Neither 1 nor 2"
+   ],
+   "a": 1,
+   "w": "1 is true: that is the law of demand. 2 is false: the demand curve usually slopes downward."
+  },
+  {
+   "q": "Consider the following statements:\n1. Demand is elastic when a price change brings a large change in quantity demanded.\n2. Necessities with few close substitutes tend to have inelastic demand.\n3. Demand for every good is always elastic in the long run.\nWhich of the statements given above is/are correct?",
+   "o": [
+    "1 and 2 only",
+    "2 and 3 only",
+    "1 and 3 only",
+    "1, 2 and 3"
+   ],
+   "a": 0,
+   "w": "1 is true: a large response means elastic demand. 2 is true: necessities with few substitutes respond less. 3 is false: 'always' is too strong."
+  },
+  {
+   "q": "Consider the following statements:\n1. Demand is more elastic when close substitutes are available.\n2. Petrol demand is perfectly elastic in the short run.\n3. A price cut always raises total income for a seller.\nHow many of the statements given above are correct?",
+   "o": [
+    "Only two",
+    "None",
+    "Only one",
+    "All three"
+   ],
+   "a": 2,
+   "w": "1 is true: substitutes make demand more elastic. 2 is false: petrol demand responds only a little in the short run. 3 is false: a price cut raises income only if demand is elastic."
+  },
+  {
+   "q": "Consider the following statements:\nStatement-I: Demand for salt is usually inelastic.\nStatement-II: A good that takes only a small share of the budget tends to have inelastic demand.\nWhich one of the following is correct in respect of the above statements?",
+   "o": [
+    "Both Statement-I and Statement-II are individually true and Statement-II is the correct explanation of Statement-I",
+    "Both Statement-I and Statement-II are individually true but Statement-II is not the correct explanation of Statement-I",
+    "Statement-I is true but Statement-II is false",
+    "Statement-I is false but Statement-II is true"
+   ],
+   "a": 0,
+   "w": "Both are true. Salt takes a small share of most budgets, which is why its demand is usually inelastic."
+  },
+  {
+   "q": "Which one of the following is NOT a factor that tends to make demand more elastic?",
+   "o": [
+    "Many close substitutes",
+    "A long time to adjust",
+    "A large share of the buyer's budget",
+    "An absolute necessity with no alternatives"
+   ],
+   "a": 3,
+   "w": "The first three make demand more elastic. An absolute necessity with no alternatives makes demand less elastic."
+  },
+  {
+   "q": "What does the law of demand say?",
+   "o": [
+    "Price falls when demand rises",
+    "Supply always equals demand",
+    "Quantity demanded falls when price rises",
+    "Demand never changes"
+   ],
+   "a": 2,
+   "w": "The law of demand says quantity demanded falls when price rises, other things equal."
+  },
+  {
+   "q": "If demand is elastic, what happens when price rises?",
+   "o": [
+    "Quantity demanded does not change",
+    "Price falls automatically",
+    "Supply disappears",
+    "Quantity demanded falls by a large amount"
+   ],
+   "a": 3,
+   "w": "With elastic demand, a price rise cuts the quantity demanded by a large amount."
+  },
+  {
+   "q": "Which economist popularised elasticity in his 1890 book?",
+   "o": [
+    "Karl Marx",
+    "Alfred Marshall",
+    "Milton Friedman",
+    "John Maynard Keynes"
+   ],
+   "a": 1,
+   "w": "Alfred Marshall popularised elasticity in his 1890 Principles of Economics."
+  },
+  {
+   "q": "What is a Veblen good?",
+   "o": [
+    "A good whose demand can rise with its price because of status",
+    "A good that is always cheap",
+    "A good sold only by the government",
+    "A good with no substitutes"
+   ],
+   "a": 0,
+   "w": "A Veblen good is one where demand can rise with price because a high price signals status."
+  },
+  {
+   "q": "Why does petrol demand fall only a little when prices rise, in the short run?",
+   "o": [
+    "Few people need to drive",
+    "Petrol is free to carry",
+    "People cannot change their travel habits quickly",
+    "Petrol has many close substitutes"
+   ],
+   "a": 2,
+   "w": "In the short run, people cannot change their travel habits quickly, so demand responds only a little."
+  }
+ ],
+ "sources": [
+  "Marshall, A. (1890). Principles of Economics. London: Macmillan.",
+  "Veblen, T. (1899). The Theory of the Leisure Class. New York: Macmillan.",
+  "Marshall, A. (1890). Principles of Economics, where the Giffen case is discussed. The evidence for it is disputed."
+ ],
+ "verified": "2026-12-11"
+}

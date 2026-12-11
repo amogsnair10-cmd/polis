@@ -1,0 +1,189 @@
+{
+ "id": "7-1-1",
+ "title": "Minimum Wage: Evidence and Debate",
+ "emoji": "⚖️",
+ "cards": [
+  {
+   "tag": "Why this matters",
+   "h": "Should the government set a floor under pay?",
+   "b": "<p>Few economic policies are argued over as much as the minimum wage. Supporters say it lifts low earners out of poverty and stops pay from falling too far. Critics say that if the floor is set too high, employers hire fewer people, and the least experienced workers lose out most.</p><p>Both claims sound plausible. That is why the evidence matters. Economists have spent decades testing what happens when wage floors rise, in different places and at different levels.</p><p>This lesson explains the simple theory, the famous study that challenged it, the critics who pushed back, and what the picture looks like in India and other countries.</p>"
+  },
+  {
+   "tag": "Core idea",
+   "h": "What a minimum wage does",
+   "b": "<p>A minimum wage is a legal floor on the pay an employer may offer. In a simple textbook market, a higher floor reduces the number of jobs. Employers want fewer workers at a higher price, and some people who want work at the new wage cannot find it.</p><p>The textbook model is useful, but it assumes that employers have no power to set wages. They must pay the going rate or lose workers to rivals. Many real labour markets are not like that, and the effects of a floor depend on how much power employers have.</p><div class=\"box\"><h4>The key question</h4><p>Does a higher floor lead employers to cut jobs, or does it lead them to accept lower profits, raise prices or hire more people? The answer depends on the market and on the size of the rise.</p></div>"
+  },
+  {
+   "tag": "Key study",
+   "h": "New Jersey, 1992: the fast-food test",
+   "b": "<p>In April 1992 New Jersey raised its minimum wage from $4.25 to $5.05 an hour. Just across the border in eastern Pennsylvania, the minimum stayed at $4.25. The economists David Card and Alan Krueger saw a natural experiment. They surveyed fast-food restaurants on both sides of the border before and after the change.</p><p>Their 1994 paper in the <i>American Economic Review</i> found no fall in fast-food employment in New Jersey. Employment may even have risen slightly compared with Pennsylvania. The result surprised many economists.</p><p>Card's later work on minimum wages and other labour questions helped earn him a share of the 2021 Nobel Prize in Economic Sciences. The other half went to Joshua Angrist and Guido Imbens for work on causal methods.</p>"
+  },
+  {
+   "tag": "Key idea",
+   "h": "Monopsony: when the employer sets the wage",
+   "b": "<p>Joan Robinson, a Cambridge economist, described the idea of <b>monopsony</b> in 1933. A monopsony is a market with one main buyer. In labour markets, that might be the largest employer in a small town, which can hire at a low wage because workers have few other options.</p><p>In a monopsony, the employer holds wages below what each worker adds to its output. A minimum wage set just above the market wage can then raise both pay and jobs, because the employer no longer gains by holding back hiring. This helps explain the New Jersey result.</p><p>The effect has limits. Once the floor rises above what workers add to the firm, the employer has reason to hire fewer people again.</p>"
+  },
+  {
+   "tag": "Key study",
+   "h": "The counter-evidence: payroll records",
+   "b": "<p>David Neumark and William Wascher, two economists who study minimum wages, challenged the New Jersey result. They used different data, mainly payroll records, and reported larger falls in employment after minimum wage rises. The largest effects, in their view, fell on teenagers and low-skilled workers.</p><p>The dispute was about data and method. Survey answers from managers can differ from payroll records. Choosing a different comparison area can change the result. Each side accused the other of weak evidence.</p><p>The debate taught a lasting lesson. Researchers now check results with several data sources and comparison groups, rather than trusting one study.</p>"
+  },
+  {
+   "tag": "Debate",
+   "h": "How much is too much?",
+   "b": "<p>Most economists now think that the effect depends on the level of the floor. A modest rise, set well below typical pay, seems to have small effects on jobs in many studies. A very large rise, especially in a poor region, may cost jobs. Economists still argue about where the line lies.</p><p>Other factors matter too. Employers can respond in several ways: cutting hours, raising prices, cutting training or slowing hiring. Each response spreads the cost differently across workers and customers. A phased rise, announced in advance, gives firms time to adjust.</p><p>This is a view, not a settled law. It is a good example of why the answer to a policy question is often \"it depends\", and why the details of a policy matter.</p>"
+  },
+  {
+   "tag": "Critique",
+   "h": "The limits of the evidence",
+   "b": "<p>Natural experiments are powerful, but they have limits. Most compare one region with a nearby one, so they show local effects. They often measure short-run effects, in the months or years after a change. They may miss effects on who gets hired, on automation decisions, or on prices across a whole country.</p><p>A study of fast-food restaurants also tells us about fast-food restaurants. Other sectors, such as domestic work or farming, may respond differently. And many low-wage workers are not in the jobs that surveys cover.</p><p>The honest conclusion is that minimum wages can raise pay for many workers, that large rises can reduce jobs in some places, and that the balance depends on local conditions and design.</p>"
+  },
+  {
+   "tag": "Indian angle",
+   "h": "India: a floor set by the centre and the states",
+   "b": "<p>India has long set minimum wages for many jobs, with different rates for different regions, skill levels and industries. The Code on Wages, 2019, brings the rules into one law. It provides for a national <b>floor wage</b> set by the central government. States may set minimum wages above that floor for their own areas.</p><p>The big challenge is not the law but enforcement. A large share of Indian workers are in informal jobs, where pay is often cash-based and records are weak. A minimum wage on paper may not reach the workers who need it most.</p><p>For a curious reader, the lesson is that a wage floor is only as strong as the inspection and records behind it. Details of the rules in force change over time, so check the current notified rates.</p>"
+  },
+  {
+   "tag": "Key idea",
+   "h": "Around the world",
+   "b": "<p>The United Kingdom introduced a National Minimum Wage in April 1999. Later it added a higher National Living Wage for workers aged 25 and over, starting in April 2016. In the United States the federal minimum has been $7.25 an hour since July 2009, but many states and cities set higher rates. Germany introduced a national minimum wage on 1 January 2015.</p><p>These countries use different designs. Some set one national rate. Others set different rates by age, region or sector. The right design depends on the labour market, the cost of living and how much inequality a country accepts.</p><p>Rates change often. Treat any figure here as a snapshot, and check the current rate before quoting it.</p>"
+  },
+  {
+   "tag": "Go deeper",
+   "h": "Go deeper: the difference-in-differences method",
+   "b": "<p>How do economists know that New Jersey's jobs changed because of the wage rise, and not because of something else? One common method is called <b>difference-in-differences</b>. It is simple to describe.</p><p>First, measure the change in the treated area: New Jersey, before and after the rise. Second, measure the change in the comparison area: eastern Pennsylvania, over the same months. Third, subtract the second change from the first. What is left is the estimate of the policy's effect.</p><p>The method works only if the two areas would have moved together without the policy. That is the key assumption. If New Jersey was already losing jobs faster than Pennsylvania before 1992, the method would mislead. Researchers test this by checking trends in earlier years.</p><p>The method is widely used beyond minimum wages. It helps answer questions about taxes, schools and health policies, wherever a change hits one group but not another. Its strength is that it compares like with like over time. Its weakness is that the comparison must be fair.</p>"
+  },
+  {
+   "tag": "Recap",
+   "h": "Recap: the main points",
+   "b": "<ul><li>A minimum wage is a legal floor on pay. The simple model predicts job losses.</li><li>Card and Krueger (1994) found no clear job loss in New Jersey fast-food restaurants.</li><li>Monopsony, described by Joan Robinson in 1933, explains why a floor can raise both pay and jobs.</li><li>Neumark and Wascher reported job losses using payroll data.</li><li>Effects depend on the level of the floor, local conditions and how employers respond.</li><li>India's Code on Wages, 2019 sets a central floor wage, and states may set higher rates.</li></ul><p>The safest view: modest rises have small job effects in many studies, large rises may cost jobs, and design and enforcement matter.</p>"
+  },
+  {
+   "tag": "Exam lens",
+   "cls": "exam",
+   "h": "How exam questions test it",
+   "b": "<p><b>Likely question 1.</b> \"Does a minimum wage always reduce employment? Discuss.\"<br>Answer outline: state the simple competitive model and its prediction of job losses; set out the New Jersey evidence and the counter-evidence; introduce monopsony as a reason the effect can differ; conclude that the level, local conditions and employer response decide the outcome.</p><p><b>Likely question 2.</b> \"Explain monopsony and its effect on wages and employment.\"<br>Answer outline: define a single buyer of labour; explain why wages are held below worker output; show how a floor set just above the market wage can raise pay and jobs; note the limit once the floor rises too high.</p><p><b>Likely question 3.</b> \"What is a natural experiment? Why did Card and Krueger use one?\"<br>Answer outline: define a natural experiment as a change that affects one group and not a comparable one; describe the New Jersey and Pennsylvania design; explain difference-in-differences; mention the key assumption of parallel trends.</p>"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Consider the following statements:\n1. New Jersey raised its minimum wage from $4.25 to $5.05 an hour in April 1992.\n2. Card and Krueger found that fast-food employment in New Jersey fell sharply after the rise.\nWhich of the statements given above is/are correct?",
+   "o": [
+    "1 and 2 only",
+    "2 only",
+    "1 only",
+    "Neither 1 nor 2"
+   ],
+   "a": 2,
+   "w": "1 is true: the rise from $4.25 to $5.05 happened in April 1992. 2 is false: Card and Krueger found no fall in New Jersey employment."
+  },
+  {
+   "q": "Consider the following statements:\n1. The Code on Wages, 2019 says the minimum wage can be set only by the central government, with no role for states.\n2. Card and Krueger compared fast-food restaurants in New Jersey with restaurants in eastern Pennsylvania.\n3. Neumark and Wascher's payroll-based work found no job losses from minimum wage rises.\nHow many of the statements given above are correct?",
+   "o": [
+    "All three",
+    "Only two",
+    "Only one",
+    "None"
+   ],
+   "a": 2,
+   "w": "1 is false: states may set rates above the central floor. 2 is true: the comparison was across the border. 3 is false: they reported job losses. Only one is correct."
+  },
+  {
+   "q": "Consider the following pairs:\n1. David Card and Alan Krueger: fast-food study of New Jersey and Pennsylvania (1994)\n2. Joan Robinson: the idea of monopsony (1933)\n3. United Kingdom: National Living Wage introduced in 1999\nHow many pairs are correctly matched?",
+   "o": [
+    "Only two",
+    "All three",
+    "None",
+    "Only one"
+   ],
+   "a": 0,
+   "w": "1 is correct: the study appeared in 1994. 2 is correct: Robinson described monopsony in 1933. 3 is wrong: the National Minimum Wage began in 1999, and the National Living Wage came in 2016. Two are correct."
+  },
+  {
+   "q": "Consider the following statements:\nStatement-I: In a market with one main employer, a minimum wage set above the market wage can raise employment as well as pay.\nStatement-II: A monopsony is a labour market where one buyer of labour can hold wages below what workers add.\nWhich one of the following is correct in respect of the above statements?",
+   "o": [
+    "Statement-I is false but Statement-II is true",
+    "Statement-I is true but Statement-II is false",
+    "Both Statement-I and Statement-II are individually true but Statement-II is not the correct explanation of Statement-I",
+    "Both Statement-I and Statement-II are individually true and Statement-II is the correct explanation of Statement-I"
+   ],
+   "a": 3,
+   "w": "Both are true. The monopsony idea explains why a floor can raise jobs as well as pay."
+  },
+  {
+   "q": "Which one of the following is NOT a reason to read minimum wage studies with care?",
+   "o": [
+    "Local studies may not show national effects",
+    "The studies were all carried out in India",
+    "The effects shown may be short-run only",
+    "Firms may cut hours or raise prices instead of cutting jobs"
+   ],
+   "a": 1,
+   "w": "The first, third and fourth are reasons to be careful. The studies discussed were of the US, UK and other countries, not India alone, so the second is not a reason."
+  },
+  {
+   "q": "What is the US federal minimum wage per hour, in place since July 2009?",
+   "o": [
+    "$7.25",
+    "$5.05",
+    "$15",
+    "$4.25"
+   ],
+   "a": 0,
+   "w": "The US federal minimum has been $7.25 an hour since July 2009, though many states and cities set higher rates."
+  },
+  {
+   "q": "In which year did the United Kingdom introduce its National Minimum Wage?",
+   "o": [
+    "1992",
+    "1999",
+    "2009",
+    "2016"
+   ],
+   "a": 1,
+   "w": "The UK National Minimum Wage began in April 1999. The National Living Wage, a higher rate, began in 2016."
+  },
+  {
+   "q": "In which year did David Card share the Nobel Prize in Economic Sciences?",
+   "o": [
+    "2016",
+    "2019",
+    "2021",
+    "2024"
+   ],
+   "a": 2,
+   "w": "Card shared the 2021 Nobel Prize in Economic Sciences, with Angrist and Imbens sharing the other half."
+  },
+  {
+   "q": "Under the Code on Wages, 2019, which authority sets the national floor wage?",
+   "o": [
+    "The central government",
+    "The Reserve Bank of India",
+    "The Supreme Court",
+    "Panchayats"
+   ],
+   "a": 0,
+   "w": "The Code provides for a national floor wage set by the central government. States may set higher rates."
+  },
+  {
+   "q": "What is the name of the method that compares the change in one area with the change in a similar nearby area, before and after a policy?",
+   "o": [
+    "Lorenz curve",
+    "Ceteris paribus test",
+    "Monopsony model",
+    "Difference-in-differences"
+   ],
+   "a": 3,
+   "w": "Difference-in-differences subtracts the change in the comparison area from the change in the treated area. It depends on the assumption that the two areas would have moved together."
+  }
+ ],
+ "sources": [
+  "Card, D. and Krueger, A.B. (1994). Minimum Wages and Employment: A Case Study of the Fast-Food Industry in New Jersey and Pennsylvania. American Economic Review.",
+  "Neumark, D. and Wascher, W. (2000). Minimum Wages and Employment: A Case Study of the Fast-Food Industry in New Jersey and Pennsylvania: Comment. American Economic Review.",
+  "Robinson, J. (1933). The Economics of Imperfect Competition. Macmillan.",
+  "Royal Swedish Academy of Sciences (2021). Prize in Economic Sciences 2021: press release and scientific background.",
+  "Code on Wages, 2019. Government of India.",
+  "UK Government. National Minimum Wage and National Living Wage: rates and history (as of the 2026 check)."
+ ],
+ "verified": "2026-12-11"
+}

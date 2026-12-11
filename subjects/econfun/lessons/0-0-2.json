@@ -1,0 +1,184 @@
+{
+ "id": "0-0-2",
+ "title": "Production Possibilities and Trade-offs",
+ "emoji": "⚙️",
+ "cards": [
+  {
+   "tag": "Why this matters",
+   "h": "You cannot have everything at full strength",
+   "b": "<p>A village has land, water and workers. It can grow wheat, cotton or a mix. If every acre goes to wheat, there is no cotton. If every acre goes to cotton, there is no wheat. Most real choices sit somewhere in between.</p><p>Countries face the same problem. A government with limited money and time can build more roads, more schools or more hospitals, but each choice uses resources that could have gone elsewhere. Economists use a simple picture to show this limit.</p><p>That picture is the production possibility frontier. It shows the most a society can produce, given its resources and its technology.</p>"
+  },
+  {
+   "tag": "Core idea",
+   "h": "The production possibility frontier",
+   "b": "<p>Take an economy that makes only two goods, say food and cloth. Plot food on one axis and cloth on the other. The <b>production possibility frontier</b> (PPF) is the curve that shows the largest combinations of the two goods the economy can make, using its resources efficiently.</p><p>Points on the curve are efficient. Points inside the curve mean some resources are idle or badly used. Points outside the curve cannot be reached with current resources and technology. A society can move along the curve, but it cannot jump beyond it without more resources or better methods.</p><svg class=\"d\" viewBox=\"0 0 320 230\" role=\"img\" aria-label=\"A curve bulging outward, with a point inside, a point on the curve and a point outside\"><defs><marker id=\"ppfArrow\" markerWidth=\"8\" markerHeight=\"8\" refX=\"6\" refY=\"3\" orient=\"auto\"><path d=\"M0,0 L6,3 L0,6 Z\" fill=\"#5d6474\"/></marker></defs><line x1=\"40\" y1=\"190\" x2=\"300\" y2=\"190\" stroke=\"#5d6474\" stroke-width=\"1.5\" marker-end=\"url(#ppfArrow)\"/><line x1=\"40\" y1=\"190\" x2=\"40\" y2=\"20\" stroke=\"#5d6474\" stroke-width=\"1.5\" marker-end=\"url(#ppfArrow)\"/><path d=\"M40,60 Q180,40 260,190\" fill=\"none\" stroke=\"#2f6f7a\" stroke-width=\"3\"/><circle cx=\"110\" cy=\"150\" r=\"5\" fill=\"#a3362a\"/><text x=\"122\" y=\"154\" font-size=\"12\" fill=\"#1d2433\">inside</text><circle cx=\"165\" cy=\"83\" r=\"5\" fill=\"#a8792a\"/><text x=\"176\" y=\"76\" font-size=\"12\" fill=\"#1d2433\">on the curve</text><circle cx=\"230\" cy=\"30\" r=\"5\" fill=\"#5d6474\"/><text x=\"200\" y=\"20\" font-size=\"12\" fill=\"#1d2433\">outside</text><text x=\"8\" y=\"26\" font-size=\"12\" fill=\"#5d6474\">Wheat</text><text x=\"236\" y=\"212\" font-size=\"12\" fill=\"#5d6474\">Cloth</text></svg><p>The curve bulges outward. The shape matters, and the next card explains why.</p>"
+  },
+  {
+   "tag": "Key idea",
+   "h": "Moving along the curve means a trade-off",
+   "b": "<p>Moving along the frontier means giving up some of one good to get more of the other. More cloth requires fewer units of food. The rate at which one good must be given up for the other is the opportunity cost. On the curve, the slope at each point gives that rate.</p><p>Why does the curve bulge? Resources are not equally suited to every task. The best farmland is used for food first. The best weavers and looms are used for cloth. As the economy pushes for more cloth, it must move land and workers that are less suited to cloth, so each extra unit of cloth costs more food. Economists call this <b>increasing opportunity cost</b>.</p>"
+  },
+  {
+   "tag": "Key idea",
+   "h": "Growth pushes the frontier outward",
+   "b": "<p>The frontier is not fixed forever. If the economy gets more resources, such as new workers, more machines or more land brought into use, the frontier can move outward. Better technology has the same effect. A faster way to plant or weave means more output from the same effort.</p><p>Better skills count too. A trained workforce can produce more of both goods from the same inputs. Economists treat these gains as growth. In the simple picture, growth is a shift of the whole curve, not a move along it.</p><p>Growth does not remove trade-offs for good. It widens the set of choices a society can make, and that is one reason growth is valued.</p>"
+  },
+  {
+   "tag": "Key idea",
+   "h": "A model, not a map",
+   "b": "<p>The frontier is a simple model. Real economies make thousands of goods, not two. Nobody measures a country's frontier exactly. The model is useful because it brings one idea into view: if resources are limited, more of one thing means less of another.</p><p>The phrase \"guns or butter\" is often used in debates about defence spending. It describes the same trade-off. A country that spends more on defence has less to spend on health or education, at least when its resources are already fully used. The phrase is a picture of the frontier in everyday words.</p>"
+  },
+  {
+   "tag": "Debate",
+   "h": "Are trade-offs always forced?",
+   "b": "<p>Some economists argue that trade-offs are not always forced. If a country uses its resources poorly, it may be inside the frontier. Then it can gain more of both goods without giving anything up. Reforms that cut waste, idle labour or needless red tape can move a society toward the curve.</p><p>Others argue that in the short run some trade-offs are hard to escape. Money spent on roads cannot also build schools. Still, growth can make the trade-off less harsh by enlarging the frontier over time.</p><p>The balanced view is that the frontier shows both the limit and the room for improvement. Inside the curve there is waste to fix. On the curve, the choice is real.</p>"
+  },
+  {
+   "tag": "Indian angle",
+   "h": "Food crops, cash crops and public money",
+   "b": "<p>Indian farmers often choose between food crops, such as rice and pulses, and cash crops, such as sugarcane or cotton. Both use land and water, so more of one usually means less of the other on the same field. Prices, water supply and government support shape where the balance falls.</p><p>At the national level, the government divides a limited budget between defence, health, education, roads and welfare. The frontier picture helps explain why budget debates are really debates about trade-offs. Adding resources, through growth or better public services, can widen what is possible for all of them.</p>"
+  },
+  {
+   "tag": "In real life",
+   "h": "Try it: draw your own frontier",
+   "b": "<p>Take two things you care about, for example study hours and paid work hours in a week. Imagine you have 40 hours to divide. Write down the combinations you could manage. Some combinations, like 30 hours of study and 10 of work, may be possible. Some, like 30 and 30, may be impossible.</p><p>Now ask: what would make the limit move? Better sleep, a faster way of studying, or a new skill could push it outward. Each step along the line is a trade-off. Each step inside the line is time wasted.</p><p>The exercise is simple, but it shows the logic of the frontier clearly.</p>"
+  },
+  {
+   "tag": "Critique",
+   "h": "The model leaves things out",
+   "b": "<p>The frontier has limits. It assumes two goods and fixed technology for a short period. It does not show who gets what, so a point far out on the curve can still be unfair. A country can be efficient yet have large inequality, and the model does not say which point is best.</p><p>The model also does not show how resources move between uses. Workers cannot always switch jobs, and land cannot always be turned into another crop. These frictions can make real trade-offs harsher than the smooth curve suggests.</p><p>The frontier is a starting point for thinking, not an answer. It tells you what is possible. Fairness and choice decide what is wanted.</p>"
+  },
+  {
+   "tag": "Go deeper",
+   "h": "Go deeper: why the curve bulges",
+   "b": "<p>The bulging shape of the frontier is one of the most useful ideas in basic economics. It is often called the law of increasing opportunity cost. The idea is simple: when you shift resources from one good to another, the first resources moved are the best suited to the new task. Each further move uses resources that fit the new task less well.</p><p>Picture a farm with fertile land and rocky land. If the farmer first uses the fertile land for wheat, the rocky land is left for something else. Later, if she wants more wheat, she must plant the rocky land, which yields less. The extra wheat now costs more of something else.</p><p>A straight line would be the case where every resource is equally good at both tasks. In the real world that rarely happens, so the curve bends. The bend is a sign of real differences between land, people and tools.</p><p>The idea also explains why economies specialise. They use each resource where it works best, until the gains from further specialisation are smaller than the cost of moving resources around.</p>"
+  },
+  {
+   "tag": "Recap",
+   "h": "Recap: the main points",
+   "b": "<ul><li>The production possibility frontier shows the largest mix of goods an economy can make with its resources and technology.</li><li>Points inside the curve mean idle or wasted resources. Points outside cannot yet be reached.</li><li>Moving along the curve means a trade-off, and the slope shows the opportunity cost.</li><li>The curve bulges out because resources are not equally suited to every task.</li><li>Growth or better technology shifts the frontier outward.</li><li>The model shows what is possible, not what is fair.</li></ul>"
+  },
+  {
+   "tag": "Exam lens",
+   "h": "How exam questions test it",
+   "b": "<p><b>Likely question 1.</b> \"Explain the production possibility frontier and why it is bowed outward.\"<br>Answer outline: define the frontier for two goods; explain efficient, inside and outside points; explain increasing opportunity cost; give an example.</p><p><b>Likely question 2.</b> \"What makes the production possibility frontier shift outward?\"<br>Answer outline: list more resources, better technology, improved skills and better institutions; distinguish a shift of the curve from a movement along it.</p><p><b>Likely question 3.</b> \"Scarcity forces trade-offs. Discuss with an example from a developing economy.\"<br>Answer outline: use the frontier; discuss food versus cash crops or public spending; explain that waste leaves an economy inside the frontier; conclude with growth and fairness.</p>",
+   "cls": "exam"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Consider the following statements:\n1. Points on the production possibility frontier show efficient use of available resources.\n2. Points outside the frontier can be reached with current resources and technology.\nWhich of the statements given above is/are correct?",
+   "o": [
+    "2 only",
+    "1 only",
+    "1 and 2 only",
+    "Neither 1 nor 2"
+   ],
+   "a": 1,
+   "w": "1 is true: points on the curve use all resources efficiently. 2 is false: points outside cannot be reached with current resources and technology."
+  },
+  {
+   "q": "Consider the following statements:\n1. The bulge of the curve shows increasing opportunity cost.\n2. Economic growth moves the frontier inward.\n3. Moving along the frontier means giving up some of one good to get more of the other.\nWhich of the statements given above is/are correct?",
+   "o": [
+    "1 and 3 only",
+    "1 and 2 only",
+    "2 and 3 only",
+    "1, 2 and 3"
+   ],
+   "a": 0,
+   "w": "1 is true: the bulge reflects rising opportunity cost. 2 is false: growth moves the frontier outward. 3 is true: that is the trade-off on the curve."
+  },
+  {
+   "q": "Consider the following statements:\n1. The slope of the frontier at a point shows the opportunity cost of one good in terms of the other.\n2. A point inside the frontier shows that resources are used as efficiently as possible.\n3. Better technology can shift the frontier outward.\nHow many of the statements given above are correct?",
+   "o": [
+    "Only one",
+    "All three",
+    "None",
+    "Only two"
+   ],
+   "a": 3,
+   "w": "1 is true: the slope gives the rate of trade-off. 2 is false: a point inside shows idle or wasted resources. 3 is true: better technology moves the curve out. Two are correct."
+  },
+  {
+   "q": "Consider the following statements:\nStatement-I: A point inside the production possibility frontier shows idle or wasted resources.\nStatement-II: Improvements in skills and technology allow an economy to produce more from the same inputs.\nWhich one of the following is correct in respect of the above statements?",
+   "o": [
+    "Both Statement-I and Statement-II are individually true and Statement-II is the correct explanation of Statement-I",
+    "Both Statement-I and Statement-II are individually true but Statement-II is not the correct explanation of Statement-I",
+    "Statement-I is true but Statement-II is false",
+    "Statement-I is false but Statement-II is true"
+   ],
+   "a": 1,
+   "w": "Both are true. Inside the curve means waste, while better skills and technology move the curve outward, so Statement-II does not explain Statement-I."
+  },
+  {
+   "q": "Which one of the following is NOT a reason why the production possibility frontier bulges outward?",
+   "o": [
+    "Resources are not equally suited to producing both goods",
+    "Opportunity cost rises as more of one good is made",
+    "Moving resources becomes harder as output of one good grows",
+    "Every resource is equally good at making any good"
+   ],
+   "a": 3,
+   "w": "The first three explain the bulge. The last describes a straight line, which would happen only if resources were equally suited to both goods."
+  },
+  {
+   "q": "What does a point inside the production possibility frontier show?",
+   "o": [
+    "Resources are being used efficiently",
+    "A good that cannot be produced at all",
+    "Trade has ended",
+    "Resources are idle or not fully used"
+   ],
+   "a": 3,
+   "w": "A point inside the frontier shows idle or not fully used resources."
+  },
+  {
+   "q": "What is the name of the curve that shows the largest mix of two goods an economy can make?",
+   "o": [
+    "Demand curve",
+    "Phillips curve",
+    "Production possibility frontier",
+    "Engel curve"
+   ],
+   "a": 2,
+   "w": "The production possibility frontier shows the largest mix of two goods an economy can make."
+  },
+  {
+   "q": "What usually moves the frontier outward?",
+   "o": [
+    "Higher interest rates",
+    "Fewer resources",
+    "Better technology and more skilled workers",
+    "A ban on trade"
+   ],
+   "a": 2,
+   "w": "Better technology and more skilled workers let an economy produce more from the same inputs."
+  },
+  {
+   "q": "What does the slope of the frontier tell you?",
+   "o": [
+    "The opportunity cost of one good in terms of the other",
+    "The price of each good",
+    "The size of the population",
+    "The rate of tax"
+   ],
+   "a": 0,
+   "w": "The slope shows the rate at which one good must be given up for the other."
+  },
+  {
+   "q": "Which of these is the best example of a trade-off along the frontier?",
+   "o": [
+    "Choosing more wheat and less cotton from the same land",
+    "Building a new road with no change in resources",
+    "Getting more of both goods at once without new resources",
+    "Doubling the population overnight"
+   ],
+   "a": 0,
+   "w": "Moving along the frontier means giving up one good for more of the other, as with wheat and cotton from the same land."
+  }
+ ],
+ "sources": [
+  "Standard principles of economics textbooks (production possibility frontier and increasing opportunity cost)."
+ ],
+ "verified": "2026-12-11"
+}

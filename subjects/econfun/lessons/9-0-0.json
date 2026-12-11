@@ -1,0 +1,194 @@
+{
+ "id": "9-0-0",
+ "title": "Bitcoin and Proof of Work: Money Made of Computing",
+ "emoji": "🪙",
+ "cards": [
+  {
+   "tag": "Why this matters",
+   "h": "Money that no bank issues",
+   "b": "<p>In 2008 a person or group using the name Satoshi Nakamoto published a short paper that proposed a form of digital money with no central bank and no bank in the middle. The network went live in January 2009. Since then, bitcoin has become the best-known cryptocurrency, and its price has swung widely.</p>\n<p>The idea looks simple at first. Money moves from person to person, and everyone shares a record of who paid whom. The hard part is trust. If no one is in charge, how do you stop someone from spending the same coin twice? Bitcoin's answer is proof of work.</p>\n<p>This lesson explains that answer in plain terms, then looks at what it costs, what it achieves and what it does not.</p>"
+  },
+  {
+   "tag": "Core idea",
+   "h": "The double-spending problem",
+   "b": "<p>Digital files are easy to copy. If you send a digital coin, the seller needs proof that the coin has not already been spent somewhere else. This is the <b>double-spending problem</b>. A bank solves it by keeping one central ledger of balances.</p>\n<p>Bitcoin replaces the bank with a shared ledger, called the blockchain, that is copied across many computers. New transactions are gathered into blocks. Each block links to the one before, so changing an old record means redoing all the work after it.</p>\n<p>The question is who gets to add the next block. Bitcoin's rule is that whoever solves a difficult puzzle first earns the right to add it. This is proof of work.</p>"
+  },
+  {
+   "tag": "Key idea",
+   "h": "Proof of work: hard to make, easy to check",
+   "b": "<p>Proof of work means that a computer must do real effort to produce a valid block. Miners repeatedly guess a number, called a nonce, and run the block data through a cryptographic function called SHA-256. The result must begin with a certain number of zeros. Only a tiny fraction of guesses succeed.</p>\n<p>The result is hard to find but easy to check. Anyone can verify a valid block with one calculation. The difficulty of the puzzle adjusts over time, so that blocks arrive about every ten minutes on average.</p>\n<p>When a miner succeeds, it receives newly created bitcoin and transaction fees. This reward pays for the computing power that keeps the network running.</p>"
+  },
+  {
+   "tag": "Key idea",
+   "h": "Why the cost matters",
+   "b": "<p>The security of proof of work comes from cost. To rewrite history, an attacker would need to redo the work for many blocks, faster than the honest network. That requires more computing power than the honest miners control, so an attack is expensive.</p>\n<p>In plain terms, cheating costs money, and that is the point. Honest work earns the reward, while a cheater must pay for computing power that earns nothing if the attack fails.</p>\n<p>The idea is older than bitcoin. In 1997 Adam Back proposed Hashcash, which used proof of work to make bulk email costly. The bitcoin design built on that idea.</p>"
+  },
+  {
+   "tag": "Key study",
+   "h": "Pricing via Processing: the 1992 idea",
+   "b": "<p>In 1992 the computer scientists Cynthia Dwork and Moni Naor proposed a way to fight junk email. Their paper, <i>Pricing via Processing</i>, suggested that senders should attach a small computing task to each message. A person sending a few emails would barely notice. A spammer sending millions would face a large bill in time and electricity.</p>\n<p>Making computation a kind of price is the core of proof of work. The idea does not prove that a message is wanted. It only makes mass sending expensive.</p>\n<p>Bitcoin combined this idea with a shared ledger and a reward, so that the computation keeps the ledger honest rather than blocking spam.</p>"
+  },
+  {
+   "tag": "Debate",
+   "h": "Is proof of work a waste?",
+   "b": "<p>Critics point out that bitcoin mining uses a large amount of electricity. Estimates vary widely, and they depend on the price of bitcoin and the efficiency of the machines. Some argue that the energy could be used for other things. Others say the waste is a feature, because it is what makes the system costly to attack.</p>\n<p>Supporters say some miners use cheap or otherwise unused energy. Critics reply that the search for cheap power can push miners to wherever electricity is cheapest, not cleanest.</p>\n<p>The honest answer is that the debate turns on values and on electricity figures that are hard to measure precisely. It is not about whether bitcoin uses energy. It does. It is about whether the cost buys something valuable.</p>"
+  },
+  {
+   "tag": "Key idea",
+   "h": "Ethereum changes the rule: proof of stake",
+   "b": "<p>Not every cryptocurrency uses proof of work. Ethereum, one of the largest networks by market value, moved from proof of work to proof of stake in September 2022, an event known as the Merge. In proof of stake, validators lock up their own coins as a deposit, and they are chosen to add blocks partly according to their stake.</p>\n<p>The aim is to use far less electricity. If a validator cheats, part of the deposit can be destroyed. The security comes from the value at risk rather than from computer power.</p>\n<p>The change shows that proof of work is one design among others. It is not the only way to keep a shared ledger honest.</p>"
+  },
+  {
+   "tag": "Key idea",
+   "h": "Scarcity by design: 21 million coins",
+   "b": "<p>Bitcoin's supply is capped at 21 million coins. New coins are created as rewards for miners, and the reward is cut in half roughly every four years, after every 210,000 blocks. Halvings happened in 2012, 2016, 2020 and 2024. As the reward falls, new supply slows.</p>\n<p>The cap is part of the appeal. Many supporters see bitcoin as a store of value that a central bank cannot inflate. Critics say a fixed supply does not make a currency useful for everyday payments, and that a currency which is hoarded rather than spent is a poor medium of exchange.</p>\n<p>Both views are arguments, not facts. The cap itself is a rule written into the protocol.</p>"
+  },
+  {
+   "tag": "Indian angle",
+   "h": "Bitcoin in India: the legal path",
+   "b": "<p>In April 2018 the Reserve Bank of India told banks to stop dealing with crypto businesses. In March 2020 the Supreme Court of India struck down that circular as disproportionate. Crypto trading continued, but the activity remained largely unregulated.</p>\n<p>The Union Budget of 2022 introduced a 30 per cent tax on gains from virtual digital assets, and a 1 per cent tax deducted at source on transfers above a set amount. The government has discussed rules for crypto in papers and consultations. Rules in this area have changed and may change again, so check the current position before trading.</p>\n<p>The Indian debate also includes the RBI's own digital rupee, which is different from bitcoin. It is issued by the central bank and is a form of central bank money.</p>"
+  },
+  {
+   "tag": "In real life",
+   "h": "Reading a crypto headline with care",
+   "b": "<p>When you see a claim about bitcoin, ask a few questions. Is the claim about the price, or about the technology? Price moves are driven by demand and sentiment and can be sudden. Technology claims can be checked against the published design, such as the 21 million cap and the ten-minute target.</p>\n<p>Also ask who benefits from the story. Mining companies, exchanges and early holders may gain if prices rise. A headline about a record price is not evidence that bitcoin works well as everyday money.</p>\n<p>These questions do not tell you what to buy. They help you separate the design of a system from the hype around it.</p>"
+  },
+  {
+   "tag": "Go deeper",
+   "h": "Go deeper: the 51 per cent attack",
+   "b": "<p>Satoshi Nakamoto's 2008 paper included a short calculation about attacks. Suppose a dishonest person wants to reverse a payment. They must create an alternative chain that is longer than the honest chain. If they control more than half of the network's computing power, they can keep extending their own chain and eventually overtake it. This is often called a 51 per cent attack.</p>\n<p>The paper also showed that the chance of a successful attack falls quickly as the number of confirmed blocks grows. A merchant who waits for several confirmations is much safer than one who accepts a payment at once. In that sense the network becomes more secure over time, because each new block adds work on top of the old ones.</p>\n<p>In practice, the risk is about concentration. Mining power has moved between countries and into large pools over the years. A pool with a large share of the power could, in theory, threaten the network, even if no one has carried out such an attack. The network's design relies on pools behaving honestly and on public scrutiny.</p>\n<p>The lesson for readers is that bitcoin's security is an economic promise, not a legal one. It depends on the cost of attacking staying higher than the reward for attacking. Ask who controls the computing power, not only how the code works.</p>"
+  },
+  {
+   "tag": "Recap",
+   "h": "Recap: the main points",
+   "b": "<ul><li>Bitcoin (white paper 2008, network 2009) is digital money with no central bank.</li><li>The double-spending problem is handled by a shared ledger made of linked blocks.</li><li>Proof of work makes adding a block costly and checking it cheap.</li><li>Cost makes cheating expensive; Dwork and Naor (1992) and Hashcash (1997) came earlier.</li><li>Supply is capped at 21 million, and block rewards halve about every four years.</li><li>Ethereum moved to proof of stake in September 2022.</li><li>India taxes crypto gains, and the RBI is testing its own digital rupee, which is different.</li></ul>\n<p>Bitcoin is a clever answer to a hard question. It is not free, and it is not a guarantee.</p>"
+  },
+  {
+   "tag": "Exam lens",
+   "cls": "exam",
+   "h": "How exam questions test it",
+   "b": "<p><b>Likely question 1.</b> \"What is the double-spending problem? How does blockchain address it?\"<br>Answer outline: copying digital tokens; the role of a trusted third party; a shared ledger; linked blocks; proof of work as the rule for adding blocks.</p>\n<p><b>Likely question 2.</b> \"Explain proof of work. Discuss its merits and demerits as a consensus mechanism.\"<br>Answer outline: hard to produce, easy to check; cost as security; energy use; proof of stake as an alternative.</p>\n<p><b>Likely question 3.</b> \"Can cryptocurrencies like bitcoin function as money? Comment in the Indian context.\"<br>Answer outline: the functions of money (medium of exchange, unit of account, store of value); volatility and the fixed cap; the RBI's 2018 circular and the 2020 Supreme Court ruling; the 2022 tax; the contrast with the e-rupee.</p>"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Consider the following statements:\n1. In bitcoin's design, the miner who first solves a difficult puzzle earns the right to add the next block.\n2. The block reward for miners doubles roughly every four years.\nWhich of the statements given above is/are correct?",
+   "o": [
+    "1 and 2 only",
+    "2 only",
+    "1 only",
+    "Neither 1 nor 2"
+   ],
+   "a": 2,
+   "w": "1 is true: whoever solves the puzzle first adds the next block. 2 is false: the reward halves, not doubles, roughly every four years."
+  },
+  {
+   "q": "Consider the following statements:\n1. Proof of work makes a valid block hard to produce but easy to check.\n2. Ethereum still uses proof of work as its main method after September 2022.\n3. Dwork and Naor proposed a computing-based defence against junk email in 1992.\nWhich of the statements given above is/are correct?",
+   "o": [
+    "2 and 3 only",
+    "1 and 3 only",
+    "1 and 2 only",
+    "1, 2 and 3"
+   ],
+   "a": 1,
+   "w": "1 is true: a valid block is hard to produce and easy to check. 2 is false: Ethereum moved to proof of stake in September 2022. 3 is true: Dwork and Naor proposed this in 1992."
+  },
+  {
+   "q": "Consider the following statements:\n1. Adam Back proposed Hashcash in 1997.\n2. Bitcoin's supply is unlimited, so it can never run out of coins.\n3. In 2018 the RBI told banks to stop servicing crypto businesses.\nHow many of the statements given above are correct?",
+   "o": [
+    "All three",
+    "None",
+    "Only one",
+    "Only two"
+   ],
+   "a": 3,
+   "w": "1 is true: Back proposed Hashcash in 1997. 2 is false: supply is capped at 21 million. 3 is true: the RBI told banks to stop servicing crypto businesses in 2018. Two are correct."
+  },
+  {
+   "q": "Consider the following statements:\nStatement-I: Bitcoin's supply will never exceed 21 million coins.\nStatement-II: The protocol sets a fixed cap on the number of coins.\nWhich one of the following is correct in respect of the above statements?",
+   "o": [
+    "Statement-I is false but Statement-II is true",
+    "Statement-I is true but Statement-II is false",
+    "Both Statement-I and Statement-II are individually true but Statement-II is not the correct explanation of Statement-I",
+    "Both Statement-I and Statement-II are individually true and Statement-II is the correct explanation of Statement-I"
+   ],
+   "a": 3,
+   "w": "Both are true. The fixed cap written into the protocol is the reason the supply cannot exceed 21 million."
+  },
+  {
+   "q": "Which one of the following is NOT a step in how bitcoin adds a new block?",
+   "o": [
+    "A central bank approves the block before it is added",
+    "Miners guess numbers until a hash has enough leading zeros",
+    "Miners run each block through the SHA-256 function",
+    "The winning miner receives newly created bitcoin and fees"
+   ],
+   "a": 0,
+   "w": "The other three are steps in the mining process. Bitcoin has no central bank, so none approves the block."
+  },
+  {
+   "q": "How often does bitcoin's network aim to add a new block, on average?",
+   "o": [
+    "Every ten minutes",
+    "Every second",
+    "Once a day",
+    "Every hour"
+   ],
+   "a": 0,
+   "w": "The network aims for a block about every ten minutes on average."
+  },
+  {
+   "q": "What is the name of the shared record of bitcoin transactions?",
+   "o": [
+    "The blockchain",
+    "The vault",
+    "The bank ledger",
+    "The central register"
+   ],
+   "a": 0,
+   "w": "The shared record is called the blockchain, made of linked blocks."
+  },
+  {
+   "q": "Which problem does bitcoin's design solve that a copied digital coin would otherwise face?",
+   "o": [
+    "Inflation of rupees",
+    "Double spending",
+    "Bank holidays",
+    "Currency exchange"
+   ],
+   "a": 1,
+   "w": "Double spending is the problem of spending the same digital coin twice."
+  },
+  {
+   "q": "Which 2022 event moved Ethereum from proof of work to proof of stake?",
+   "o": [
+    "The Halving",
+    "The Fork",
+    "The Peg",
+    "The Merge"
+   ],
+   "a": 3,
+   "w": "The Merge, in September 2022, moved Ethereum to proof of stake."
+  },
+  {
+   "q": "What is India's tax rate on gains from virtual digital assets, introduced in the 2022 Budget?",
+   "o": [
+    "10 per cent",
+    "18 per cent",
+    "30 per cent",
+    "Zero"
+   ],
+   "a": 2,
+   "w": "The 2022 Budget set a 30 per cent tax on gains from virtual digital assets."
+  }
+ ],
+ "sources": [
+  "Nakamoto, S. (2008). Bitcoin: A Peer-to-Peer Electronic Cash System. Whitepaper.",
+  "Back, A. (2002). Hashcash: A Denial of Service Counter-Measure. Technical report.",
+  "Dwork, C. and Naor, M. (1992). Pricing via Processing, or, Combatting Junk Mail. CRYPTO '92.",
+  "Reserve Bank of India (2018). Circular on regulated entities dealing with virtual currencies.",
+  "Supreme Court of India (2020). Internet and Mobile Association of India v. Reserve Bank of India.",
+  "Ethereum Foundation (2022). Public documentation on The Merge."
+ ],
+ "verified": "2026-12-11"
+}

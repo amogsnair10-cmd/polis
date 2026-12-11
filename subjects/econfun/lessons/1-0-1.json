@@ -1,0 +1,186 @@
+{
+ "id": "1-0-1",
+ "title": "Consumer Surplus and Willingness to Pay",
+ "emoji": "🎟️",
+ "cards": [
+  {
+   "tag": "Why this matters",
+   "h": "What is a bargain worth?",
+   "b": "<p>You pay ₹50 for a cup of tea that you would gladly have paid ₹80 for. You did not have to pay the extra ₹30, and you still feel you got a good deal. Economists have a name for that extra value. It is called <b>consumer surplus</b>, and it helps explain how buyers gain from markets.</p><p>The idea touches many debates. How much do people gain from cheap or free services? How much does a price rise hurt buyers? Should a government measure its projects by what people would pay for them?</p><p>This lesson shows how economists measure the gap between what buyers are willing to pay and what they actually pay.</p>"
+  },
+  {
+   "tag": "Core idea",
+   "h": "Willingness to pay and the surplus",
+   "b": "<p><b>Willingness to pay</b> is the most a buyer would pay for one unit of a good. It is a private judgement. Two people may value the same cup of tea very differently.</p><p>For one purchase, <b>consumer surplus</b> is simple: willingness to pay minus the price paid. If the most you would pay is ₹80 and you pay ₹50, your surplus is ₹30. Across a whole market, consumer surplus is the total of these gaps for all buyers who buy.</p><p>A buyer who would not pay the price gets no surplus and does not buy. So the surplus comes only from purchases that actually happen.</p>"
+  },
+  {
+   "tag": "Key idea",
+   "h": "The demand curve as a ladder of willingness to pay",
+   "b": "<p>Imagine a market for tea with many buyers. Some would pay ₹100 for a cup, some ₹80, some ₹60, and some only ₹30. If the price is ₹50, the buyers who would pay ₹50 or more buy, and the rest stay out.</p><p>Plot the willingness to pay for each unit, from highest to lowest, and you get a downward-sloping curve. That curve is the demand curve. At any price, it shows the quantity buyers want, and its height shows how much the next buyer would pay.</p><p>On a graph, consumer surplus at a market price is the area above the price line and below the demand curve. In a simple case it looks like a triangle.</p>"
+  },
+  {
+   "tag": "Key idea",
+   "h": "The diamond-water puzzle",
+   "b": "<p>In 1776 Adam Smith noticed a puzzle in <i>The Wealth of Nations</i>. Water is extremely useful, yet it is cheap. Diamonds are far less necessary for life, yet they are expensive. How can price be so out of step with usefulness?</p><p>Smith's puzzle is an early version of a question that consumer surplus helps to frame. Water has a very high willingness to pay in total, because we cannot live without it, so buyers gain a large surplus from it. Diamonds may be less essential, so buyers gain less surplus from each one.</p><p>The full answer to the puzzle comes from the idea of marginal utility, which the next lesson takes up.</p>"
+  },
+  {
+   "tag": "Key idea",
+   "h": "The toll bridge that started it",
+   "b": "<p>In 1844 the French engineer Jules Dupuit wrote an essay on how to measure the usefulness of public works, such as roads and bridges. He used a toll bridge as his example. Some people would pay a high toll to cross, while others would pay only a small amount. Dupuit argued that the value of the bridge to users could be measured by the amounts they would be willing to pay.</p><p>Dupuit's idea was an early version of consumer surplus. Alfred Marshall helped popularise the term in his 1890 <i>Principles of Economics</i>, and the concept is now standard in the analysis of public projects.</p><p>The central point is that a useful good can give buyers value above what they pay, and that value can be counted.</p>"
+  },
+  {
+   "tag": "Key idea",
+   "h": "Price discrimination: capturing more of the gap",
+   "b": "<p><b>Price discrimination</b> means charging different buyers different prices for the same good or service. Sellers do it to capture some of the consumer surplus that would otherwise stay with buyers. Student discounts and senior citizen discounts are common examples. Airline fares that vary by booking time on the same route are another.</p><p>Price discrimination works when sellers can tell buyers apart, and when buyers cannot easily resell the product. A student discount works because students can show a card, and a student fare is hard to resell.</p><p>Price discrimination can help some buyers who would otherwise be priced out. But it also moves surplus from buyers to sellers, which is a reason for debate.</p>"
+  },
+  {
+   "tag": "Debate",
+   "h": "Is consumer surplus a real gain?",
+   "b": "<p>Consumer surplus is a useful measure, but it is an estimate. Willingness to pay is hard to observe, and people do not always know what they would pay. Surveys can give different answers from actual choices. Economists use the idea with care.</p><p>Critics also point out that willingness to pay depends on income. A rich buyer can often pay more, so a poor buyer may show less surplus even when a good matters a lot to them. Measures based on money may therefore understate the value of necessities for people with little income.</p><p>Supporters reply that surplus is a good way to compare choices when the same measure is used for all. The careful view is that it is a helpful signal, not a complete measure of well-being.</p>"
+  },
+  {
+   "tag": "Indian angle",
+   "h": "Free apps, cheap services and surplus",
+   "b": "<p>Many Indians use free digital services every day, such as maps, messaging, search and video. Their price is zero, but many users would be willing to pay something for them. The gap between what they would pay and what they actually pay, which is zero, is a consumer surplus.</p><p>Public services also create surplus. A subsidised railway ticket or a low-cost metro fare can leave riders with a gap between what they would pay and what they pay. Measuring that gap helps planners see who gains from a project, and how much.</p><p>Economists are still debating how to measure these gains precisely. But the idea shows why a free or cheap service can matter a great deal to people, even though it does not show up as revenue.</p>"
+  },
+  {
+   "tag": "Critique",
+   "h": "Who keeps the surplus?",
+   "b": "<p>When sellers charge a single price, the surplus is split between buyers and sellers in ways that depend on the market. When sellers can price discriminate, more of the surplus can move to them. A market can therefore be efficient in a narrow sense and still leave buyers with less.</p><p>Surplus is also a measure of gain, not of fairness. A large surplus for rich buyers does not mean a small surplus for poor buyers is unimportant. Consumer surplus cannot, on its own, decide whether a market outcome is just.</p><p>The concept is a tool for seeing gains and losses. It needs to be combined with judgements about fairness, need and who is affected.</p>"
+  },
+  {
+   "tag": "Go deeper",
+   "h": "Go deeper: a bridge, a toll and a 19th-century engineer",
+   "b": "<p>Jules Dupuit was a French engineer who worked on roads and bridges. His 1844 essay on measuring the usefulness of public works asked a hard question: how should a government decide whether a public project is worth building?</p><p>Dupuit used a toll bridge to make the point. If a bridge is free, the people who use it gain. Some would have paid a high toll to cross, and some would have paid only a little. Dupuit argued that the value of the bridge to users could be measured by adding up what they would be willing to pay, not only the tolls that were actually collected.</p><p>That idea was new and bold. It showed that the benefit of a public good could be larger than the money it brought in. It also raised the problem of charging for a bridge that costs little to use once it is built.</p><p>Later economists built on his work, and the idea is now a standard part of cost-benefit analysis. When a project's benefit is judged, the question is often how much people would pay for it, not just what the government collects.</p>"
+  },
+  {
+   "tag": "Recap",
+   "h": "Recap: the main points",
+   "b": "<ul><li>Willingness to pay is the most a buyer would pay for one unit.</li><li>Consumer surplus is willingness to pay minus the price paid, summed over buyers.</li><li>The demand curve is a ladder of willingness to pay.</li><li>Smith (1776) noticed the diamond-water puzzle. Marginal utility explains it later.</li><li>Dupuit (1844) measured the value of a toll bridge. Marshall (1890) helped popularise the term.</li><li>Price discrimination captures more surplus for sellers. Surplus is useful but a partial measure.</li></ul>"
+  },
+  {
+   "tag": "Exam lens",
+   "h": "How exam questions test it",
+   "b": "<p><b>Likely question 1.</b> \"Explain the concept of consumer surplus. How is it measured?\"<br>Answer outline: define willingness to pay and consumer surplus; give a one-purchase example; show the area under the demand curve and above the price; mention Dupuit and Marshall.</p><p><b>Likely question 2.</b> \"Discuss the limitations of consumer surplus as a measure of welfare.\"<br>Answer outline: note the difficulty of observing willingness to pay; mention how income shapes measured value; discuss fairness and distribution; conclude with its use as a comparison tool.</p><p><b>Likely question 3.</b> \"Explain price discrimination and its effect on consumer surplus.\"<br>Answer outline: define it; give student and senior discounts and airline fares; explain the conditions needed; show that surplus shifts to sellers; add a balanced view.</p>",
+   "cls": "exam"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Consider the following statements:\n1. Consumer surplus is the gap between what a buyer would pay and what the buyer actually pays.\n2. Consumer surplus is always paid as cash to consumers by sellers.\nWhich of the statements given above is/are correct?",
+   "o": [
+    "2 only",
+    "1 only",
+    "1 and 2 only",
+    "Neither 1 nor 2"
+   ],
+   "a": 1,
+   "w": "1 is true: that is the definition. 2 is false: consumer surplus is a gain on purchases, not a cash payment from sellers."
+  },
+  {
+   "q": "Consider the following statements:\n1. Adam Smith noted that water is very useful but cheap, while diamonds are expensive.\n2. Dupuit's 1844 toll-bridge essay fully resolved the diamond-water puzzle.\n3. Price discrimination can capture some of the consumer surplus that buyers would otherwise keep.\nWhich of the statements given above is/are correct?",
+   "o": [
+    "1 and 2 only",
+    "2 and 3 only",
+    "1 and 3 only",
+    "1, 2 and 3"
+   ],
+   "a": 2,
+   "w": "1 is true: Smith raised the puzzle. 2 is false: the full answer came from marginal utility, not from Dupuit's essay. 3 is true: price discrimination moves surplus to sellers."
+  },
+  {
+   "q": "Consider the following statements:\n1. Consumer surplus is shown as the area above the price and below the demand curve.\n2. A buyer who pays less than the most they would pay gains a surplus.\n3. Free digital services create no consumer surplus at all.\nHow many of the statements given above are correct?",
+   "o": [
+    "Only one",
+    "None",
+    "Only two",
+    "All three"
+   ],
+   "a": 2,
+   "w": "1 is true: that is the area on the graph. 2 is true: the gap is the surplus. 3 is false: free services can give buyers a large surplus. Two are correct."
+  },
+  {
+   "q": "Consider the following statements:\nStatement-I: A buyer may be happy to buy a product for less than the buyer would have paid.\nStatement-II: Consumer surplus is the gap between willingness to pay and the price paid.\nWhich one of the following is correct in respect of the above statements?",
+   "o": [
+    "Both Statement-I and Statement-II are individually true and Statement-II is the correct explanation of Statement-I",
+    "Both Statement-I and Statement-II are individually true but Statement-II is not the correct explanation of Statement-I",
+    "Statement-I is true but Statement-II is false",
+    "Statement-I is false but Statement-II is true"
+   ],
+   "a": 0,
+   "w": "Both are true. The gap between willingness to pay and price is the surplus that makes the buyer happy, so Statement-II explains Statement-I."
+  },
+  {
+   "q": "Which one of the following is NOT an example of price discrimination?",
+   "o": [
+    "Student discounts",
+    "Different airline fares on the same route depending on booking time",
+    "Senior citizen discounts",
+    "One fixed price charged to every buyer"
+   ],
+   "a": 3,
+   "w": "Student discounts, airline fares by booking time and senior discounts all charge buyers different prices. One fixed price for every buyer does not."
+  },
+  {
+   "q": "What is willingness to pay?",
+   "o": [
+    "The lowest price a seller accepts",
+    "The most a buyer would pay for something",
+    "The tax on a product",
+    "The price after a discount"
+   ],
+   "a": 1,
+   "w": "Willingness to pay is the most a buyer would pay for something."
+  },
+  {
+   "q": "How is consumer surplus worked out for one purchase?",
+   "o": [
+    "Price paid plus tax",
+    "Willingness to pay minus the price paid",
+    "Price paid divided by time",
+    "Demand plus supply"
+   ],
+   "a": 1,
+   "w": "Consumer surplus for one purchase is willingness to pay minus the price paid."
+  },
+  {
+   "q": "Which economist noticed the water-diamond puzzle in 1776?",
+   "o": [
+    "Adam Smith",
+    "Jules Dupuit",
+    "Alfred Marshall",
+    "Lionel Robbins"
+   ],
+   "a": 0,
+   "w": "Adam Smith noticed the water-diamond puzzle in The Wealth of Nations, published in 1776."
+  },
+  {
+   "q": "What does a demand curve show?",
+   "o": [
+    "The cost of making each unit",
+    "The rules of trade",
+    "How much buyers would pay for each additional unit",
+    "The profit of sellers"
+   ],
+   "a": 2,
+   "w": "The demand curve shows how much buyers would pay for each additional unit."
+  },
+  {
+   "q": "Which of these is a way that sellers can capture more of the surplus?",
+   "o": [
+    "Charge different prices to different buyers",
+    "Charge everyone the same at all times",
+    "Give goods away free to everyone",
+    "Stop selling altogether"
+   ],
+   "a": 0,
+   "w": "Price discrimination lets sellers charge different buyers different prices, capturing more surplus."
+  }
+ ],
+ "sources": [
+  "Smith, A. (1776). An Inquiry into the Nature and Causes of the Wealth of Nations. London.",
+  "Dupuit, J. (1844). Essay on the measurement of the utility of public works.",
+  "Marshall, A. (1890). Principles of Economics. London: Macmillan."
+ ],
+ "verified": "2026-12-11"
+}

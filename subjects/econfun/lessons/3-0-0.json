@@ -1,0 +1,188 @@
+{
+ "id": "3-0-0",
+ "title": "Perfect Competition and Its Myths",
+ "emoji": "🛒",
+ "cards": [
+  {
+   "tag": "Why this matters",
+   "h": "Why do the tomato sellers in one market all charge about the same?",
+   "b": "<p>Walk through a town vegetable market and you see many stalls selling tomatoes, onions and potatoes. The prices look close to each other. If one seller charged much more, buyers would simply walk to the next stall.</p><p>Economists use a model called <b>perfect competition</b> to explain this. It describes a market with very many sellers, where no single seller can move the price. The model is a useful starting point for thinking about prices, profit and waste.</p><p>But the model has a reputation problem. It is often described as the normal state of markets, when in fact it is a special case. This lesson explains what the model assumes and which myths about it are worth dropping.</p>"
+  },
+  {
+   "tag": "Core idea",
+   "h": "Four conditions for perfect competition",
+   "b": "<p>The model rests on four conditions:</p><ul><li><b>Many buyers and sellers.</b> Each one is too small to affect the market price.</li><li><b>Identical products.</b> A buyer sees no real difference between one seller's rice and another's.</li><li><b>Free entry and exit.</b> New firms can start easily, and firms can leave without heavy losses.</li><li><b>Perfect information.</b> Buyers and sellers know the prices on offer.</li></ul><p>Because of the first condition, each firm is a <b>price taker</b>. It must accept the market price. It can sell as much or as little as it likes at that price, but it cannot charge more.</p>"
+  },
+  {
+   "tag": "Core idea",
+   "h": "Why profits fade in the long run",
+   "b": "<p>Suppose a firm earns more than it needs to stay in business. This is a profit above normal. Other firms see the gain and enter the market. Supply rises, and the price falls. The process continues until the typical firm earns only a <b>normal profit</b>: enough to pay for its capital, its time and its risk, and no more.</p><p>A firm in this model sets output where price equals marginal cost, that is, the cost of making one more unit. This is the textbook picture of efficiency, and it is why economists value the model.</p><svg class=\"d\" viewBox=\"0 0 320 150\" role=\"img\" aria-label=\"Loop: profit attracts entry, entry lowers price, profit falls to normal\"><defs><marker id=\"ec1\" markerWidth=\"8\" markerHeight=\"8\" refX=\"7\" refY=\"4\" orient=\"auto\"><path d=\"M0,0 L8,4 L0,8 z\" fill=\"#5d6474\"/></marker></defs><rect x=\"10\" y=\"8\" width=\"130\" height=\"36\" rx=\"8\" fill=\"#f1e4c6\" stroke=\"#a8792a\"/><text x=\"75\" y=\"30\" text-anchor=\"middle\" font-size=\"12\" fill=\"#1d2433\">Profit above normal</text><rect x=\"180\" y=\"8\" width=\"130\" height=\"36\" rx=\"8\" fill=\"#dceaec\" stroke=\"#2f6f7a\"/><text x=\"245\" y=\"30\" text-anchor=\"middle\" font-size=\"12\" fill=\"#1d2433\">New firms enter</text><rect x=\"180\" y=\"106\" width=\"130\" height=\"36\" rx=\"8\" fill=\"#dceaec\" stroke=\"#2f6f7a\"/><text x=\"245\" y=\"128\" text-anchor=\"middle\" font-size=\"12\" fill=\"#1d2433\">Supply rises</text><rect x=\"10\" y=\"106\" width=\"130\" height=\"36\" rx=\"8\" fill=\"#f4dcd5\" stroke=\"#a3362a\"/><text x=\"75\" y=\"128\" text-anchor=\"middle\" font-size=\"12\" fill=\"#1d2433\">Price falls</text><line x1=\"140\" y1=\"26\" x2=\"178\" y2=\"26\" stroke=\"#5d6474\" stroke-width=\"1.5\" marker-end=\"url(#ec1)\"/><line x1=\"245\" y1=\"46\" x2=\"245\" y2=\"104\" stroke=\"#5d6474\" stroke-width=\"1.5\" marker-end=\"url(#ec1)\"/><line x1=\"178\" y1=\"124\" x2=\"142\" y2=\"124\" stroke=\"#5d6474\" stroke-width=\"1.5\" marker-end=\"url(#ec1)\"/><line x1=\"75\" y1=\"104\" x2=\"75\" y2=\"46\" stroke=\"#5d6474\" stroke-width=\"1.5\" marker-end=\"url(#ec1)\"/><text x=\"160\" y=\"72\" text-anchor=\"middle\" font-size=\"11\" fill=\"#5d6474\">Ends at normal profit</text></svg>"
+  },
+  {
+   "tag": "Key idea",
+   "h": "Adam Smith and the invisible hand",
+   "b": "<p>In 1776 the Scottish philosopher and economist Adam Smith published <i>The Wealth of Nations</i>. He argued that a person who pursues their own gain can end up serving society, as if guided by an <b>invisible hand</b>. His examples were everyday tradesmen, who serve customers because it pays them to do so.</p><p>Smith's point was about competition and self-interest working together. He did not claim that markets are always fair, or that every outcome is good. The phrase later became a slogan for the perfect competition model, but Smith used it as an image, not as a formal model.</p>"
+  },
+  {
+   "tag": "Key idea",
+   "h": "Marshall, Robinson and Chamberlin: from ideal to tool",
+   "b": "<p>In 1890 the British economist Alfred Marshall published <i>Principles of Economics</i>. He drew the supply and demand curves that students still learn, and he explained how a market settles on a price. His tools make the perfect competition model easy to use, even though it is an idealised picture.</p><p>In 1933 two economists published books that challenged the sharp split between perfect competition and monopoly. Joan Robinson wrote <i>The Economics of Imperfect Competition</i>, and Edward Chamberlin wrote <i>The Theory of Monopolistic Competition</i>. Both showed that most real firms sit somewhere between the two extremes."
+  },
+  {
+   "tag": "Myth",
+   "h": "Myth 1: real markets are perfectly competitive",
+   "b": "<p>Most real markets break at least one of the four conditions. Information is often uneven: a used car seller knows more than a buyer. Products differ by brand, location or service. Entry can be costly, as when a new airline needs planes and landing slots.</p><p>The model is a <b>benchmark</b>, not a description. It shows what a market would look like with no barriers, and it helps us see how far real markets are from that ideal. Treating it as a literal map of the economy leads to wrong predictions."
+  },
+  {
+   "tag": "Myth",
+   "h": "Myth 2: competitive firms always lose money",
+   "b": "<p>In the long-run model, firms earn a normal profit, not zero income. The word zero refers to <b>economic profit</b>, which counts the cost of the owner's own time and money. A shopkeeper who earns enough to cover their own wages and the cost of their shop has a normal profit, even if the accounts show a positive figure.</p><p>In the short run, competitive firms can make big profits or losses. A sudden rise in demand can lift prices and profits for a while. The model says those gains will not last if entry is easy."
+  },
+  {
+   "tag": "Debate",
+   "h": "Is competition always good?",
+   "b": "<p>The model suggests that competition leads to low prices and efficient output. Many economists accept this as a strong general lesson. Critics point to other effects. Firms in very competitive markets may cut corners on quality or safety to keep prices low. Some competition is also wasteful, when many firms each spend heavily on the same small gains.</p><p>Joan Robinson's 1933 book made a related point: the real question is not whether a market is competitive in the abstract, but how it actually behaves. Most economists agree that competition is valuable. They disagree about when it needs rules and when it can be trusted to work alone."
+  },
+  {
+   "tag": "Indian angle",
+   "h": "Mandis, phones and price gaps",
+   "b": "<p>India's agricultural markets, called <i>mandis</i>, are often regulated under state Agricultural Produce Market Committee (APMC) laws. In many places a small number of traders and commission agents dominate a single mandi, so competition can be thinner than the model suggests. Farmers can also lack good information about prices in other towns.</p><p>A well-known study by the economist Robert Jensen, published in 2007, looked at the fishing markets of coastal Kerala. Before mobile phones spread, fishermen often sold to whichever buyer was nearby, and prices varied widely between beaches. After phones arrived, fishermen could check prices before sailing. The study reported narrower price gaps and less wasted fish."
+  },
+  {
+   "tag": "Go deeper",
+   "h": "Go deeper: the Kerala fishing study in detail",
+   "b": "<p>Robert Jensen's 2007 paper on South Indian fisheries is a neat test of one of the model's conditions, perfect information. The fishermen in the study sold their catch on the beach, usually to a small number of local buyers. Because each fisherman had little idea what prices were like elsewhere, one beach could pay far less than the next.</p><p>When mobile phones reached the coast, fishermen could call ahead to find out where the best prices were, and decide where to land. The study reported that price dispersion, meaning the spread of prices across markets, fell after phones arrived. It also reported that fish waste fell, because fishermen were less likely to be left with unsold catch.</p><p>The lesson is that a small change in information can change how a market behaves. Perfect competition assumes that information is already perfect. Real markets need time, tools and trust before they get close to it.</p><p>Read this with care. It is one study of one industry in one region. Its estimates depend on the data and methods used. The honest conclusion is narrower: when buyers and sellers have better information, prices across places tend to move closer together."
+  },
+  {
+   "tag": "Recap",
+   "h": "Recap: the main points",
+   "b": "<ul><li>Perfect competition rests on many sellers, identical products, free entry and exit, and perfect information.</li><li>Each firm is a price taker.</li><li>In the long run, entry pushes profit down to a normal level.</li><li>Smith, Marshall, Robinson and Chamberlin shaped the model and its critics.</li><li>Real markets break the conditions. The model is a benchmark.</li><li>Information gaps matter, as the Kerala study shows.</li></ul><p>Use the model as a yardstick. Ask which conditions hold in the market you are studying, and which do not.</p>"
+  },
+  {
+   "tag": "Exam lens",
+   "h": "How exam questions test it",
+   "b": "<p><b>Likely question 1.</b> \"Explain the conditions of perfect competition and show why firms are price takers.\"<br>Answer outline: list the four conditions; explain that each firm is too small to affect price; show the horizontal demand curve for one firm.</p><p><b>Likely question 2.</b> \"Perfect competition is a benchmark, not a description of real markets. Comment.\"<br>Answer outline: list the conditions real markets break; explain why a model can still be useful; give one example, such as used cars or branded goods.</p><p><b>Likely question 3.</b> \"Why do firms in a competitive market earn only normal profit in the long run?\"<br>Answer outline: define normal and economic profit; describe entry; explain how supply rises and price falls.</p>",
+   "cls": "exam"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Consider the following statements:\n1. Each firm in perfect competition is a price taker.\n2. A firm in perfect competition can set a price above the market price if its product is better known.\nWhich of the statements given above is/are correct?",
+   "o": [
+    "2 only",
+    "1 only",
+    "1 and 2 only",
+    "Neither 1 nor 2"
+   ],
+   "a": 1,
+   "w": "1 is true: each firm must accept the market price. 2 is false: a price taker cannot charge above the market price. Brand awareness is not part of the model."
+  },
+  {
+   "q": "Consider the following statements:\n1. Perfect information is one of the conditions of perfect competition.\n2. Economic profit counts the cost of the owner's own time and money.\n3. Joan Robinson's 1933 book argued that perfect competition is the usual condition of real markets.\nHow many of the statements given above are correct?",
+   "o": [
+    "All three",
+    "Only one",
+    "None",
+    "Only two"
+   ],
+   "a": 3,
+   "w": "1 is true: perfect information is a condition. 2 is true: economic profit counts the owner's time and money. 3 is false: Robinson argued that most real firms sit between the extremes. Two are correct."
+  },
+  {
+   "q": "Consider the following pairs:\n1. Adam Smith: The Wealth of Nations (1776)\n2. Alfred Marshall: Principles of Economics (1890)\n3. Joan Robinson: The Theory of Monopolistic Competition (1933)\nHow many pairs are correctly matched?",
+   "o": [
+    "Only one",
+    "All three",
+    "Only two",
+    "None"
+   ],
+   "a": 2,
+   "w": "Pairs 1 and 2 are correct. Pair 3 is wrong: The Theory of Monopolistic Competition is Chamberlin's, and Robinson wrote The Economics of Imperfect Competition. Two are correct."
+  },
+  {
+   "q": "Consider the following statements:\nStatement-I: In the long run, firms in perfect competition earn only a normal profit.\nStatement-II: Entry by new firms raises supply and pushes the price down until profits fall to a normal level.\nWhich one of the following is correct in respect of the above statements?",
+   "o": [
+    "Both Statement-I and Statement-II are individually true and Statement-II is the correct explanation of Statement-I",
+    "Both Statement-I and Statement-II are individually true but Statement-II is not the correct explanation of Statement-I",
+    "Statement-I is true but Statement-II is false",
+    "Statement-I is false but Statement-II is true"
+   ],
+   "a": 0,
+   "w": "Both are true. Entry is the reason profits fall to a normal level, so Statement-II explains Statement-I."
+  },
+  {
+   "q": "Which one of the following is NOT one of the four conditions of perfect competition?",
+   "o": [
+    "Identical products",
+    "Free entry and exit",
+    "Perfect information",
+    "Heavy advertising to build brand loyalty"
+   ],
+   "a": 3,
+   "w": "The four conditions are many buyers and sellers, identical products, free entry and exit, and perfect information. Heavy advertising to build loyalty is a feature of differentiated markets."
+  },
+  {
+   "q": "What is a price taker?",
+   "o": [
+    "A firm that must accept the market price",
+    "A buyer who bargains hard for a discount",
+    "A firm that sets its own price freely",
+    "A government agency that fixes prices"
+   ],
+   "a": 0,
+   "w": "A price taker has no power to set the market price. It must accept it."
+  },
+  {
+   "q": "In the long-run model, what is a normal profit?",
+   "o": [
+    "The highest profit a firm can earn",
+    "A profit that the government taxes away",
+    "Enough to pay for capital, time and risk, and no more",
+    "A profit earned only by monopolies"
+   ],
+   "a": 2,
+   "w": "Normal profit covers the cost of capital, the owner's time and risk. Anything above it is competed away."
+  },
+  {
+   "q": "Which economist wrote The Wealth of Nations in 1776?",
+   "o": [
+    "Alfred Marshall",
+    "Adam Smith",
+    "Joan Robinson",
+    "Edward Chamberlin"
+   ],
+   "a": 1,
+   "w": "Adam Smith published The Wealth of Nations in 1776."
+  },
+  {
+   "q": "Robert Jensen's 2007 study of Kerala fishing markets linked which change to narrower price gaps?",
+   "o": [
+    "Mobile phones",
+    "Government price controls",
+    "Export bans",
+    "Larger fishing boats"
+   ],
+   "a": 0,
+   "w": "Fishermen who could call ahead to check prices saw narrower price gaps after phones arrived."
+  },
+  {
+   "q": "Why is perfect competition described as a benchmark?",
+   "o": [
+    "It describes every real market exactly",
+    "It was proved in a laboratory experiment",
+    "It shows an ideal market for comparing real markets",
+    "It applies only to monopolies"
+   ],
+   "a": 2,
+   "w": "A benchmark is a yardstick. The model shows an ideal market, and real markets can be compared with it."
+  }
+ ],
+ "sources": [
+  "Smith, A. (1776). An Inquiry into the Nature and Causes of the Wealth of Nations.",
+  "Marshall, A. (1890). Principles of Economics. Macmillan.",
+  "Robinson, J. (1933). The Economics of Imperfect Competition. Macmillan.",
+  "Chamberlin, E. (1933). The Theory of Monopolistic Competition. Harvard University Press.",
+  "Jensen, R. (2007). The digital provide: Information (technology), market performance, and welfare in the South Indian fisheries sector. Quarterly Journal of Economics."
+ ],
+ "verified": "2026-12-11"
+}

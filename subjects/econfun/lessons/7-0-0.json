@@ -1,0 +1,187 @@
+{
+ "id": "7-0-0",
+ "title": "Measuring Inequality: Gini and Lorenz Curves",
+ "emoji": "📏",
+ "cards": [
+  {
+   "tag": "Why this matters",
+   "h": "Is the economy getting fairer? You need a measure.",
+   "b": "<p>Everyone has heard that the rich are getting richer. But how would you check? Average income can rise even while most people are left behind, because a few very high incomes pull the average up.</p>\n<p>Economists use tools that look at the whole spread of incomes. Two of the most common are the <b>Lorenz curve</b> and the <b>Gini coefficient</b>. They turn a messy spread into a picture and a single number.</p>"
+  },
+  {
+   "tag": "Core idea",
+   "h": "The Lorenz curve",
+   "b": "<p>Max Lorenz, an American economist, drew this curve in 1905. Line up everyone from poorest to richest. Then plot the share of total income held by each group of people, starting from the bottom.</p>\n<svg class=\"d\" viewBox=\"0 0 240 200\"><rect x=\"30\" y=\"10\" width=\"180\" height=\"150\" fill=\"none\" stroke=\"#5d6474\"/><line x1=\"30\" y1=\"160\" x2=\"210\" y2=\"10\" stroke=\"#5d6474\" stroke-dasharray=\"4 3\"/><path d=\"M30 160 Q120 150 210 10\" fill=\"none\" stroke=\"#a8792a\" stroke-width=\"3\"/><text x=\"140\" y=\"112\" font-size=\"12\" fill=\"#a3362a\">Lorenz curve</text><text x=\"120\" y=\"190\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1d2433\">People, poorest to richest</text></svg>\n<p>If everyone earned the same, the curve would be the straight dashed diagonal, called the <b>line of equality</b>. The more unequal the income, the more the curve sags below that line.</p>"
+  },
+  {
+   "tag": "Key idea",
+   "h": "The Gini coefficient",
+   "b": "<p>Corrado Gini, an Italian statistician, proposed in 1912 a single number that sums up the Lorenz curve. It is the area between the line of equality and the Lorenz curve, divided by the whole area under the line of equality.</p>\n<ul><li><b>0</b> means perfect equality: everyone has the same income.</li><li><b>1</b> means perfect inequality: one person has everything.</li></ul>\n<p>Real countries fall between the two. A higher Gini means more inequality.</p>"
+  },
+  {
+   "tag": "Key idea",
+   "h": "Two Ginis can hide different stories",
+   "b": "<p>The Gini does not show where inequality sits. Two countries can have the same Gini but very different lives. In one, the middle may be squeezed. In another, the bottom may be poor while the top is moderate.</p>\n<p>Analysts often add other measures. One is the <b>Palma ratio</b>, which compares the share of income going to the richest 10% with the share going to the poorest 40%. Another is the share of income held by the top 1% or the top 10%. Each tells a different part of the story.</p>"
+  },
+  {
+   "tag": "Key study",
+   "h": "Kuznets and the inverted U (1955)",
+   "b": "<p>In 1955 Simon Kuznets, a Russian-born American economist, presented work suggesting that inequality may first rise and then fall as countries industrialise. Plotted against income, this gives an inverted U, called the <b>Kuznets curve</b>.</p>\n<p>His data were thin, and later research has tested the idea with mixed results. Kuznets himself urged caution about how far his evidence could go. The curve remains a useful starting point for debate, not a law.</p>"
+  },
+  {
+   "tag": "Debate",
+   "h": "Has wealth become more concentrated?",
+   "b": "<p>In <i>Capital in the Twenty-First Century</i> (2014), Thomas Piketty argued that returns on wealth often grow faster than the overall economy. If so, inherited wealth can concentrate over time. His book sparked a major debate.</p>\n<p>Critics questioned his data and his conclusions. Others accept that wealth is more concentrated than income. Part of the debate is about which measure to use: income, consumption or wealth.</p>"
+  },
+  {
+   "tag": "Critique",
+   "h": "The Gini depends on what you measure",
+   "b": "<p>A Gini can be computed for income, consumption or wealth. Each gives a different number, and figures from different surveys are not always comparable.</p>\n<p>Surveys can miss very rich households. Taxes and cash transfers change the final picture. A Gini before taxes can differ a lot from a Gini after taxes and benefits. So check what a figure measures before you compare countries.</p>"
+  },
+  {
+   "tag": "Indian angle",
+   "h": "Measuring inequality in India",
+   "b": "<p>Estimates of inequality in India have been debated for years. The main sources are household surveys, such as the consumption expenditure surveys run by the National Sample Survey Office. Estimates differ by survey, by year, and by whether they use income or spending.</p>\n<p>In many countries, consumption-based measures come out lower than income-based ones, partly because richer households save a larger share of their income. Experts differ on how to read these numbers. A good habit is to compare like with like: the same survey, the same year and the same measure.</p>"
+  },
+  {
+   "tag": "In real life",
+   "h": "Try it: draw your own Lorenz curve",
+   "b": "<p>Take five people you know, or five household incomes you can estimate: a student, a shopkeeper, a teacher, a driver and a business owner. Rank them from lowest to highest income.</p>\n<p>Write each person's share of the group's total income, then add the shares from the bottom. Plot the running totals on graph paper. Compare the curve with the straight line of equality. The bigger the gap, the more unequal your small group.</p>"
+  },
+  {
+   "tag": "Go deeper",
+   "h": "Go deeper: the same average, a different Gini",
+   "b": "<p>Here is a made-up example to show why the Gini matters as well as the average. Imagine two villages, each with an average monthly income of Rs 20,000.</p>\n<p>In village A, everyone earns Rs 20,000. Its Gini is 0. In village B, half the households earn Rs 5,000 and half earn Rs 35,000. The average is still Rs 20,000, but the spread is very different.</p>\n<p>To compute village B's Gini, compare every pair of households, including each household with itself. Pairs of unlike households differ by Rs 30,000, and the other pairs differ by nothing. Average those gaps over all the pairs, which gives Rs 15,000, then divide by twice the average income of Rs 20,000. The result is a Gini of 0.375. Village B is clearly more unequal, even though the average is identical.</p>\n<p>The lesson is that an average can hide a lot. Two places can share the same mean income and very different lives. A Gini or a Lorenz curve shows how the income is spread, which the average cannot. Always ask both questions: what is the average, and how is it spread around?</p>"
+  },
+  {
+   "tag": "Recap",
+   "h": "Recap: the main points",
+   "b": "<ul><li>The Lorenz curve plots the share of income held by each group, from poorest to richest.</li><li>The Gini coefficient sums up the curve as a single number from 0 to 1.</li><li>The same Gini can hide different spreads of income.</li><li>The Palma ratio compares the top 10% with the bottom 40%.</li><li>Gini figures depend on the survey, the year and whether income, spending or wealth is used.</li></ul>"
+  },
+  {
+   "tag": "Exam lens",
+   "h": "How exam questions test it",
+   "cls": "exam",
+   "b": "<p>UPSC often asks you to explain a measure and then test its limits. A typical prompt is: <i>\"Explain the Lorenz curve and the Gini coefficient. What are their limitations as measures of inequality?\"</i></p>\n<div class=\"box\"><h4>Answer structure</h4><ol><li>Define the Lorenz curve and the line of equality.</li><li>Explain the Gini as the area ratio, with its 0 and 1 limits.</li><li>Give the limits: no information on where inequality sits, survey and definition issues.</li><li>Mention complementary measures such as the Palma ratio and top shares.</li><li>Conclude that inequality needs several measures read together.</li></ol></div>"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Consider the following statements:\n1. In a Lorenz curve, a straight diagonal line shows perfect equality.\n2. A Gini coefficient of 1 means everyone has the same income.\nWhich of the statements given above is/are correct?",
+   "o": [
+    "2 only",
+    "1 and 2 only",
+    "Neither 1 nor 2",
+    "1 only"
+   ],
+   "a": 3,
+   "w": "1 is true: the diagonal is the line of equality. 2 is false: a Gini of 1 means one person has all the income."
+  },
+  {
+   "q": "Consider the following statements:\n1. Corrado Gini proposed the Gini coefficient in 1912.\n2. Simon Kuznets's 1955 work suggested that inequality always rises with growth.\n3. The Palma ratio compares the share of income going to the richest 10% with the share going to the poorest 40%.\nWhich of the statements given above is/are correct?",
+   "o": [
+    "1 and 2 only",
+    "2 and 3 only",
+    "1 and 3 only",
+    "1, 2 and 3"
+   ],
+   "a": 2,
+   "w": "1 is true: Gini proposed the measure in 1912. 2 is false: Kuznets suggested inequality may first rise and then fall. 3 is true: that is how the Palma ratio is built."
+  },
+  {
+   "q": "Consider the following pairs:\n1. Max Lorenz: the Lorenz curve (1905)\n2. Thomas Piketty: Capital in the Twenty-First Century (2014)\n3. Gini coefficient: the same value in every survey\nHow many pairs are correctly matched?",
+   "o": [
+    "Only two",
+    "Only one",
+    "All three",
+    "None"
+   ],
+   "a": 0,
+   "w": "1 is correct: Lorenz drew the curve in 1905. 2 is correct: Piketty's book appeared in 2014. 3 is wrong: Gini figures differ by survey, year and measure. Two pairs are correct."
+  },
+  {
+   "q": "Consider the following statements:\nStatement-I: Two countries can have the same Gini and still differ in how income is spread.\nStatement-II: The Gini does not show where in the distribution inequality sits.\nWhich one of the following is correct in respect of the above statements?",
+   "o": [
+    "Both Statement-I and Statement-II are individually true but Statement-II is not the correct explanation of Statement-I",
+    "Both Statement-I and Statement-II are individually true and Statement-II is the correct explanation of Statement-I",
+    "Statement-I is true but Statement-II is false",
+    "Statement-I is false but Statement-II is true"
+   ],
+   "a": 1,
+   "w": "Both statements are true. Statement-II explains Statement-I: a single Gini cannot show whether the gap sits at the top, the middle or the bottom."
+  },
+  {
+   "q": "Which one of the following is NOT a reason why Gini figures from different sources may differ?",
+   "o": [
+    "They measure income, consumption or wealth",
+    "Surveys can miss very rich households",
+    "The Gini always equals the average income",
+    "Taxes and benefits change the final picture"
+   ],
+   "a": 2,
+   "w": "The other three are reasons the lesson gives. A Gini is not the average income, so the last option is not a reason."
+  },
+  {
+   "q": "What is the line of equality in a Lorenz curve?",
+   "o": [
+    "A straight diagonal showing everyone with the same income",
+    "The average income of the country",
+    "The poverty line",
+    "The curve for wealth only"
+   ],
+   "a": 0,
+   "w": "The line of equality is the straight diagonal that shows perfect equality."
+  },
+  {
+   "q": "What does a Gini of 0 mean?",
+   "o": [
+    "Perfect inequality",
+    "Perfect equality",
+    "Average income is zero",
+    "Half of people are poor"
+   ],
+   "a": 1,
+   "w": "A Gini of 0 means everyone has the same income."
+  },
+  {
+   "q": "Which economist's 1955 work suggested that inequality may first rise and then fall as countries grow?",
+   "o": [
+    "Max Lorenz",
+    "Corrado Gini",
+    "Gabriel Palma",
+    "Simon Kuznets"
+   ],
+   "a": 3,
+   "w": "Kuznets's 1955 work led to the Kuznets curve, an inverted U."
+  },
+  {
+   "q": "What does the Palma ratio compare?",
+   "o": [
+    "Men's income with women's income",
+    "Urban wages with rural wages",
+    "The share of income going to the richest 10% and the poorest 40%",
+    "Rich countries with poor countries"
+   ],
+   "a": 2,
+   "w": "The Palma ratio compares the richest 10% with the poorest 40%."
+  },
+  {
+   "q": "What did Piketty argue in his 2014 book?",
+   "o": [
+    "Inequality always falls as economies grow",
+    "Returns on wealth can grow faster than the economy, so wealth may concentrate",
+    "Gini figures are the same in every survey",
+    "Wages should be set by the state"
+   ],
+   "a": 1,
+   "w": "Piketty argued that returns on wealth often outpace growth, which can concentrate wealth over time."
+  }
+ ],
+ "sources": [
+  "Lorenz, M.O. (1905). Methods of measuring the concentration of wealth. Publications of the American Statistical Association.",
+  "Gini, C. (1912). Variabilità e mutabilità. Bologna: Tipografia di Paolo Cuppini.",
+  "Kuznets, S. (1955). Economic Growth and Income Inequality. American Economic Review.",
+  "Piketty, T. (2014). Capital in the Twenty-First Century. Cambridge, MA: Harvard University Press."
+ ],
+ "verified": "2026-12-11"
+}

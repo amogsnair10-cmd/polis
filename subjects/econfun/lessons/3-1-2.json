@@ -1,0 +1,188 @@
+{
+ "id": "3-1-2",
+ "title": "Information Gaps and Used Cars",
+ "emoji": "🚗",
+ "cards": [
+  {
+   "tag": "Why this matters",
+   "h": "Why is a used car cheaper than it should be?",
+   "b": "<p>Buy a used car and you face questions the seller can answer better than you can. Has it been in a crash? Is the engine in good shape? Why is the owner selling it now? The seller knows more than the buyer, and that gap can change what the market offers.</p><p>Economists call this an <b>information gap</b>, or <b>asymmetric information</b>. It can make markets shrink, distort prices and leave good sellers unpaid. Its effects appear in used cars, insurance, hiring and many online sales. This lesson shows how the problem works, how markets respond, and why it counts as a source of market failure."
+  },
+  {
+   "tag": "Core idea",
+   "h": "Akerlof's lemons: when bad cars drive out good",
+   "b": "<p>In 1970 the economist George Akerlof published \"The Market for Lemons\" in the <i>Quarterly Journal of Economics</i>. His example was a used car market where buyers cannot tell good cars from bad ones, but sellers can. Buyers are willing to pay only the average price for a car of unknown quality.</p><p>At that average price, owners of good cars find the offer too low, so they keep their cars. Owners of bad cars are happy to sell. The average quality of cars on offer falls, buyers lower their offers again, and more good cars leave the market. In the extreme case the market for good cars disappears. This process is called <b>adverse selection</b>."
+  },
+  {
+   "tag": "Core idea",
+   "h": "Signals and screens: how markets respond",
+   "b": "<p>Markets can fight back. The party that knows more can <b>signal</b> quality. A seller can offer a warranty, a certified inspection or a reputation for honest sales. The party that knows less can <b>screen</b> for quality by asking questions, paying for an expert check or choosing a trusted dealer.</p><p>In 1973 Michael Spence published \"Job Market Signaling\" in the <i>Quarterly Journal of Economics</i>. He argued that education can act as a signal to employers about ability, even if it adds little to productivity. The same logic applies to warranties on cars: a seller who offers a long warranty is signalling confidence."
+  },
+  {
+   "tag": "Key idea",
+   "h": "The 2001 prize: Akerlof, Spence and Stiglitz",
+   "b": "<p>In 2001 the Nobel Memorial Prize in Economic Sciences went to George Akerlof, Michael Spence and Joseph Stiglitz for their analyses of markets with asymmetric information. Each showed that a gap in knowledge can change how markets work, and that the change is not always benign.</p><p>Stiglitz's work on screening, in insurance markets, showed that sellers can design contracts that let buyers reveal their own risk. The contracts sort customers without the seller needing to know each person's risk. The idea is now a standard part of the study of insurance and credit."
+  },
+  {
+   "tag": "Key idea",
+   "h": "Adverse selection in insurance and hiring",
+   "b": "<p>Adverse selection appears wherever the riskier party is more eager to buy or sell. People who expect to need health care may buy health insurance more eagerly than healthy people. Insurers respond with waiting periods, medical checks and higher premiums, which can push healthy customers away.</p><p>Employers face a similar problem when hiring. They cannot see every applicant's ability before they hire. Degrees, references, tests and trial periods are attempts to reduce the gap. Markets that work well tend to have strong ways of checking quality."
+  },
+  {
+   "tag": "Critique",
+   "h": "Myth 1: information gaps only hurt buyers",
+   "b": "<p>It is easy to assume that buyers always lose out. Sellers can also lose. In Akerlof's example, a seller of a good car may be unable to get a fair price, and may leave the market altogether. The loss falls on good sellers, who cannot prove their quality, as well as on buyers who worry about getting a lemon.</p><p>Buyers and sellers can share the cost of checking quality. A certified inspection costs money, but it can raise prices for good cars by more than it costs."
+  },
+  {
+   "tag": "Myth",
+   "h": "Myth 2: markets always fix the problem by themselves",
+   "b": "<p>Some markets solve information gaps well. Reputation, brands, warranties and online reviews all help. Other markets remain stuck. A used car buyer far from a trusted dealer may have few reliable signals. In some insurance and credit markets, the gap persists despite contracts and checks.</p><p>The honest answer is that markets sometimes fix the problem and sometimes do not. Where they do not, rules can help, such as disclosure requirements, inspections, lemon laws that give buyers refunds in some countries, and licensing of sellers."
+  },
+  {
+   "tag": "Debate",
+   "h": "Should governments force disclosure?",
+   "b": "<p>Supporters of disclosure rules argue that they reduce the information gap at low cost and protect buyers who cannot check quality themselves. Critics say that rules add costs, can be enforced badly, and may push small sellers out of the market. They also question whether buyers would read the information even if it were provided.</p><p>Most economists accept that some disclosure is useful, especially for products where safety or health are at stake. The debate is about how much, and how to design rules that do not stop trade."
+  },
+  {
+   "tag": "Indian angle",
+   "h": "Agmark grades and used goods in India",
+   "b": "<p>India has long used grading to reduce information gaps in farm produce. Under the Agricultural Produce (Grading and Marking) Act, 1937, the government sets grades for many agricultural goods, and products that meet them can carry the Agmark label. A buyer in a distant market can then trust a grade without seeing the produce.</p><p>Used vehicles and second-hand goods in India often lack that kind of label. Buyers rely on mechanics, reputation and personal networks. Online platforms have tried to fill the gap with listings, reviews and inspection services. Insurance faces the same problem, and rules on disclosure and waiting periods try to address it."
+  },
+  {
+   "tag": "Go deeper",
+   "h": "Go deeper: a numerical example of the lemons problem",
+   "b": "<p>Here is a simple made-up example to show how the logic works. Suppose a used car can be either good or bad. A good car is worth 6 lakh rupees to its owner and to a buyer who knows it is good. A bad car is worth 2 lakh rupees. Half the cars on the market are good and half are bad. Buyers cannot tell which is which, so each buyer is willing to pay only the average value: 4 lakh rupees.</p><p>Now consider a good car owner. They value the car at 6 lakh, so they will not sell for 4 lakh. Bad car owners, valuing their cars at 2 lakh, are happy to sell at 4 lakh. So the cars on offer are mostly bad ones. If buyers know this, they lower their offer, perhaps to 2 lakh. At that price, no good car owner will sell at all.</p><p>The numbers are invented, but the chain of reasoning is the one Akerlof described. When sellers know more than buyers, low-quality goods can push out high-quality goods. The market ends up smaller than it would be if quality were visible.</p><p>The example also shows why signals matter. If a seller could prove that their car was good, for example through an inspection, buyers would pay more for good cars, and trade could resume."
+  },
+  {
+   "tag": "Recap",
+   "h": "Recap: the main points",
+   "b": "<ul><li>An information gap exists when one side knows more about quality than the other.</li><li>Akerlof (1970): buyers who cannot judge quality pay average prices, so good goods may be pushed out.</li><li>The result is adverse selection. Markets may shrink or fail.</li><li>Signals such as warranties and certificates, and screens such as inspections, can help.</li><li>Spence (1973) showed that education can act as a signal. Akerlof, Spence and Stiglitz shared the 2001 Nobel prize.</li><li>Rules such as disclosure can help where markets do not fix the gap.</li></ul><p>Before you buy, ask what the seller knows that you do not.</p>"
+  },
+  {
+   "tag": "Exam lens",
+   "h": "How exam questions test it",
+   "b": "<p><b>Likely question 1.</b> \"Explain the market for lemons. What is adverse selection?\"<br>Answer outline: describe the used car market with unknown quality; explain average price and seller exit; define adverse selection; give a remedy such as signalling.</p><p><b>Likely question 2.</b> \"How do signalling and screening reduce information asymmetry?\"<br>Answer outline: define signalling and screening; give examples such as warranties, certificates, education and inspections; note that both cost money; conclude with the trade-off.</p><p><b>Likely question 3.</b> \"Information gaps are a source of market failure. Discuss with an Indian example.\"<br>Answer outline: explain adverse selection; use insurance or used goods; discuss Agmark as a fix; add the role of disclosure rules and their limits.</p>",
+   "cls": "exam"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Consider the following statements:\n1. In Akerlof's used car example, buyers can judge the quality of each car before buying.\n2. Akerlof's example shows that owners of good cars may leave the market.\nWhich of the statements given above is/are correct?",
+   "o": [
+    "1 only",
+    "1 and 2 only",
+    "2 only",
+    "Neither 1 nor 2"
+   ],
+   "a": 2,
+   "w": "1 is false: buyers cannot judge quality, which is the problem. 2 is true: owners of good cars may leave when the price is too low."
+  },
+  {
+   "q": "Consider the following statements:\n1. Spence argued that education can act as a signal to employers.\n2. A warranty is a way for a buyer to screen out bad sellers.\n3. Insurers use waiting periods and medical checks to respond to adverse selection.\nWhich of the statements given above is/are correct?",
+   "o": [
+    "1 and 3 only",
+    "2 and 3 only",
+    "1 and 2 only",
+    "1, 2 and 3"
+   ],
+   "a": 0,
+   "w": "1 is true: Spence's signalling idea. 2 is false: a warranty is a seller's signal, not a buyer's screen. 3 is true: waiting periods and medical checks respond to adverse selection."
+  },
+  {
+   "q": "Consider the following statements:\n1. Akerlof's paper was published in 1970.\n2. The 2001 Nobel prize went to Akerlof, Spence and Stiglitz.\n3. Adverse selection is fully solved by warranties in every market.\nHow many of the statements given above are correct?",
+   "o": [
+    "All three",
+    "None",
+    "Only one",
+    "Only two"
+   ],
+   "a": 3,
+   "w": "1 is true: the paper appeared in 1970. 2 is true: the 2001 prize. 3 is false: the lesson says markets sometimes fix the gap and sometimes do not. Two are correct."
+  },
+  {
+   "q": "Consider the following statements:\nStatement-I: In Akerlof's model, owners of good cars may leave the used car market.\nStatement-II: Buyers who cannot judge quality offer only the average price, which is too low for owners of good cars.\nWhich one of the following is correct in respect of the above statements?",
+   "o": [
+    "Both Statement-I and Statement-II are individually true and Statement-II is the correct explanation of Statement-I",
+    "Both Statement-I and Statement-II are individually true but Statement-II is not the correct explanation of Statement-I",
+    "Statement-I is true but Statement-II is false",
+    "Statement-I is false but Statement-II is true"
+   ],
+   "a": 0,
+   "w": "Both are true. The low average price is the reason owners of good cars leave, so Statement-II explains Statement-I."
+  },
+  {
+   "q": "Which one of the following is NOT a way a market can respond to an information gap, as described in this lesson?",
+   "o": [
+    "Offering a warranty",
+    "Paying for an expert inspection",
+    "Relying on a trusted dealer's reputation",
+    "Hiding the car's accident history from buyers"
+   ],
+   "a": 3,
+   "w": "The lesson names warranties, certificates, inspections and trusted sellers as responses. Hiding a car's history is the cause of the gap, not a response."
+  },
+  {
+   "q": "What is adverse selection?",
+   "o": [
+    "When good products are cheaper than bad ones",
+    "When bad sellers drive good sellers out because buyers cannot tell quality",
+    "When the government chooses the sellers",
+    "When buyers always know more than sellers"
+   ],
+   "a": 1,
+   "w": "Adverse selection happens when buyers cannot tell quality, so good sellers are pushed out."
+  },
+  {
+   "q": "What is a signal in this lesson?",
+   "o": [
+    "A government order",
+    "A fine for bad sellers",
+    "Something the better-informed party offers to show quality, such as a warranty",
+    "A price cut made by buyers"
+   ],
+   "a": 2,
+   "w": "A signal is something the better-informed party offers to show quality, such as a warranty."
+  },
+  {
+   "q": "Which economist wrote Job Market Signaling in 1973?",
+   "o": [
+    "George Akerlof",
+    "Michael Spence",
+    "Joseph Stiglitz",
+    "Ronald Coase"
+   ],
+   "a": 1,
+   "w": "Michael Spence wrote Job Market Signaling in 1973."
+  },
+  {
+   "q": "What does Agmark do?",
+   "o": [
+    "Grades agricultural produce, and approved goods can carry its label",
+    "Sets bank interest rates",
+    "Runs the national railways",
+    "Fixes prices for used cars"
+   ],
+   "a": 0,
+   "w": "Agmark grades agricultural produce, and products that meet the grades can carry the label."
+  },
+  {
+   "q": "In Akerlof's example, what do buyers offer when they cannot judge quality?",
+   "o": [
+    "The highest price in the market",
+    "Nothing at all",
+    "Only the average price for a car of unknown quality",
+    "The seller's asking price"
+   ],
+   "a": 2,
+   "w": "Buyers who cannot judge quality are willing to pay only the average price."
+  }
+ ],
+ "sources": [
+  "Akerlof, G. A. (1970). The market for lemons: Quality uncertainty and the market mechanism. Quarterly Journal of Economics.",
+  "Spence, M. (1973). Job market signaling. Quarterly Journal of Economics.",
+  "Rothschild, M. and Stiglitz, J. (1976). Equilibrium in competitive insurance markets. Quarterly Journal of Economics.",
+  "Agricultural Produce (Grading and Marking) Act, 1937 (India).",
+  "Nobel Prize, Economic Sciences, 2001 (Akerlof, Spence and Stiglitz)."
+ ],
+ "verified": "2026-12-11"
+}

@@ -1,0 +1,188 @@
+{
+ "id": "2-0-1",
+ "title": "Banks, Deposits and Credit Creation",
+ "emoji": "🏦",
+ "cards": [
+  {
+   "tag": "Why this matters",
+   "h": "Where does a bank loan come from?",
+   "b": "<p>When a bank lends you money, does it take that money from another customer's savings? Most people assume so. The surprising answer is that a bank loan can create new deposits. Money in the economy is not only notes printed by the central bank. A large share is bank deposits, and banks help create them.</p><p>This lesson explains how banks take deposits, keep reserves and make loans. It shows how a loan can create a deposit, why banks are vulnerable to runs, and how governments protect savers.</p><p>Your home loan, your savings account and the stability of your bank all depend on how this system works."
+  },
+  {
+   "tag": "Core idea",
+   "h": "What a bank does",
+   "b": "<p>A bank does two jobs. It takes deposits from people who want to save or keep money safe. It also lends to people and firms that want to borrow. Its profit comes from the gap between the interest it pays on deposits and the interest it earns on loans.</p><p>Banks do not keep every rupee in a vault. They keep a fraction as <b>reserves</b>, in cash and in balances with the central bank, and they lend most of the rest. This is called <b>fractional reserve banking</b>. It lets banks support many loans from a smaller base of cash.</p><p>The system works because depositors rarely all ask for their money on the same day. But it also creates risk, which later cards explain."
+  },
+  {
+   "tag": "Key idea",
+   "h": "A loan creates a deposit",
+   "b": "<p>Suppose Ravi borrows Rs 1,000 from a bank to buy a bicycle. The bank does not hand him notes from a vault. It credits his account with Rs 1,000. That is a new deposit. Total deposits in the system have risen by Rs 1,000, and no one's savings have fallen.</p><p>The bicycle seller deposits the money in her own bank. That bank now has new deposits, keeps part as reserves and lends the rest to someone else, who spends it. The cycle repeats, with each round smaller than the last.</p><p>Economists call this <b>credit creation</b>. Banks create money when they lend, and money is destroyed when loans are repaid.</p><svg class=\"d\" viewBox=\"0 0 320 110\" role=\"img\" aria-label=\"A loan creates a deposit\"><defs><marker id=\"ar201\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M0 0L10 5L0 10z\" fill=\"#5d6474\"/></marker></defs><rect x=\"6\" y=\"30\" width=\"92\" height=\"50\" rx=\"6\" fill=\"#f1e4c6\" stroke=\"#a8792a\"/><text x=\"52\" y=\"52\" font-size=\"11\" text-anchor=\"middle\" fill=\"#1d2433\">Bank makes</text><text x=\"52\" y=\"68\" font-size=\"11\" text-anchor=\"middle\" fill=\"#1d2433\">a loan</text><line x1=\"100\" y1=\"55\" x2=\"118\" y2=\"55\" stroke=\"#5d6474\" stroke-width=\"1.5\" marker-end=\"url(#ar201)\"/><rect x=\"120\" y=\"30\" width=\"92\" height=\"50\" rx=\"6\" fill=\"#dceaec\" stroke=\"#2f6f7a\"/><text x=\"166\" y=\"52\" font-size=\"11\" text-anchor=\"middle\" fill=\"#1d2433\">New deposit</text><text x=\"166\" y=\"68\" font-size=\"11\" text-anchor=\"middle\" fill=\"#1d2433\">in the system</text><line x1=\"214\" y1=\"55\" x2=\"232\" y2=\"55\" stroke=\"#5d6474\" stroke-width=\"1.5\" marker-end=\"url(#ar201)\"/><rect x=\"234\" y=\"30\" width=\"80\" height=\"50\" rx=\"6\" fill=\"#f4dcd5\" stroke=\"#a3362a\"/><text x=\"274\" y=\"52\" font-size=\"11\" text-anchor=\"middle\" fill=\"#1d2433\">Part kept</text><text x=\"274\" y=\"68\" font-size=\"11\" text-anchor=\"middle\" fill=\"#1d2433\">as reserve</text></svg>"
+  },
+  {
+   "tag": "Key idea",
+   "h": "Reserves, the CRR and the simple multiplier",
+   "b": "<p>Textbooks often show a simple <b>money multiplier</b>. If banks must keep 10 percent of deposits as reserves, then each rupee of reserves can support up to ten rupees of deposits. The formula is one divided by the reserve ratio. In this model, a rise in reserves can lead to a much larger rise in deposits.</p><p>The real world is messier. People keep some cash, banks often hold more than the minimum, and the central bank sets the rules. In India, the Reserve Bank of India sets a <b>cash reserve ratio</b>, or CRR, which is the share of deposits that banks must keep with the RBI.</p><p>So the multiplier is a helpful simplification, not an exact law. Its size depends on how much banks want to lend and how much people choose to hold as cash."
+  },
+  {
+   "tag": "Key thinker",
+   "h": "Bank of England (2014): most money is bank money",
+   "b": "<p>In 2014 the Bank of England published an article in its Quarterly Bulletin called \"Money creation in the modern economy\". It said that most money in the UK economy is created by commercial banks, as deposits, when they make loans. Lending itself creates deposits.</p><p>The article corrected the simple textbook story, in which savers deposit money and banks then lend it out. In practice, the link often runs the other way. A bank lends first, then finds the reserves and funding it needs through the wider system.</p><p>The article did not say banks can create unlimited money. Lending is limited by capital rules, by the riskiness of borrowers and by the central bank's control of interest rates."
+  },
+  {
+   "tag": "Debate",
+   "h": "Does the textbook story matter?",
+   "b": "<p>Some courses still teach that banks lend out deposits and that the multiplier decides how much money exists. Others argue that the 2014 Bank of England view is more accurate. The debate is not only academic. It shapes how people think about reserve requirements and bank regulation.</p><p>Both views agree on the basics. Banks take deposits, make loans, hold reserves and face limits. Both agree that the central bank can shape credit. They differ on which step comes first and how tightly reserves limit lending in practice.</p><p>A balanced reading is that reserves and capital are constraints, while the demand for loans and banks' willingness to lend matter a great deal. The amount of money depends on the choices of banks, borrowers and the central bank together."
+  },
+  {
+   "tag": "Critique",
+   "h": "A bank run",
+   "b": "<p>Banks lend long and borrow short. Loans may run for years, while deposits can be withdrawn at any time. This mismatch is useful, but it creates a weakness. If many depositors fear losses and rush to withdraw at once, even a healthy bank can run out of cash. This is a <b>bank run</b>.</p><p>Runs spread. Once people see others queuing, they join in. A run can force a bank to sell assets at low prices, which harms its finances and makes the run worse. The event becomes a self-fulfilling panic.</p><p>To protect small savers, many countries insure deposits. In India, the Deposit Insurance and Credit Guarantee Corporation (DICGC) insures bank deposits up to a set limit per depositor per bank. The limit was raised to Rs 5 lakh in 2020. Check the current limit on the RBI or DICGC website, since it can change."
+  },
+  {
+   "tag": "Indian angle",
+   "h": "PMC Bank and the 2019 restrictions",
+   "b": "<p>In September 2019 the RBI restricted withdrawals from the Punjab and Maharashtra Co-operative (PMC) Bank. Customers could take out only a limited sum at a time. Many depositors feared for their savings, and the case showed how quickly trust can be tested at a bank that is not large.</p><p>Co-operative banks differ from large commercial banks in ownership and regulation, which made the episode a lesson for many savers. Later reforms aimed to strengthen the supervision of co-operative banks.</p><p>The Indian lesson is that deposit insurance and supervision work together. Insurance protects the saver up to a limit. Supervision tries to stop the problem early. Savers can also spread money across banks and check a bank's health, not only its interest rate."
+  },
+  {
+   "tag": "In real life",
+   "h": "Silicon Valley Bank, 2023",
+   "b": "<p>In March 2023 Silicon Valley Bank (SVB), a large lender to technology firms in the United States, collapsed within days. Many of its depositors were businesses, and many held balances above insured limits. When news spread that the bank had losses on bonds it held, depositors tried to withdraw. Online banking made the run faster than older bank runs.</p><p>The episode showed that a run can happen even to a bank most people have never heard of, and that digital tools can speed up withdrawals. Authorities stepped in to protect depositors, and the event renewed debate about how banks manage interest rate risk.</p><p>For a saver, the practical lesson is to know what deposit insurance covers, and to avoid keeping all of your money in one place beyond the insured limit."
+  },
+  {
+   "tag": "Go deeper",
+   "h": "Go deeper: why bank runs happen",
+   "b": "<p>In 1983 the economists Douglas Diamond and Philip Dybvig published a model of bank runs in the <i>Journal of Political Economy</i>. Their paper, \"Bank Runs, Deposit Insurance, and Liquidity\", explained why banks can be fragile even when they are sound. It also showed how deposit insurance can prevent panic.</p><p>The model has a simple structure. Banks fund long-term loans, such as home loans or business investments, with short-term deposits that can be withdrawn at any time. The loans cannot be sold quickly without a loss. The bank has only part of its cash on hand, so it can meet early withdrawals, but not all of them at once.</p><p>Here is the twist. If depositors believe others will keep their money in the bank, they stay calm, and the bank is safe. If they believe others will rush to withdraw, they rush too, and the bank fails. Both outcomes are possible, and the second is driven by expectations as much as by the bank's loans.</p><p>Deposit insurance helps because it removes the reason to rush. If people know their savings are protected up to a limit, they have less motive to join a queue. The guarantee is a way to stop the panic from starting.</p><p>The model has limits. Real runs also involve losses on assets, weak supervision and fast digital transfers. Its core insight still holds: banking depends on confidence, and confidence can break quickly."
+  },
+  {
+   "tag": "Recap",
+   "h": "Recap: the main points",
+   "b": "<ul><li>Banks take deposits, keep reserves and lend most of the rest.</li><li>A loan credits the borrower's account, which creates a new deposit.</li><li>The simple money multiplier is a useful simplification, not an exact law.</li><li>The RBI sets a cash reserve ratio that banks must keep with it.</li><li>Bank runs can hit even sound banks, because depositors fear losses.</li><li>Deposit insurance, such as DICGC in India, protects savers up to a limit.</li><li>The PMC Bank restrictions (2019) and SVB (2023) show the risk in practice.</li></ul><p>Banks create money when they lend, and they depend on confidence to survive."
+  },
+  {
+   "tag": "Exam lens",
+   "h": "How exam questions test it",
+   "b": "<p><b>Likely question 1.</b> \"Explain how commercial banks create credit. What limits this process?\"<br>Answer outline: deposits and reserves; loans create deposits; cite the 2014 Bank of England article; limits are reserves (CRR), capital, demand for loans and central bank policy.</p><p><b>Likely question 2.</b> \"What is a bank run, and how does deposit insurance help? Comment with reference to India.\"<br>Answer outline: define the run and its self-fulfilling nature (Diamond and Dybvig); explain DICGC cover and its limit; add PMC Bank (2019) as an example.</p><p><b>Likely question 3.</b> \"The money multiplier is a useful tool but not an exact law. Discuss.\"<br>Answer outline: show the simple formula; list the real-world leaks (cash holding, excess reserves, CRR); conclude that lending demand and bank choices matter.</p>",
+   "cls": "exam"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Consider the following statements:\n1. When a bank makes a loan, it can create a new deposit in the banking system.\n2. Deposit insurance means that a bank can never lose money.\nWhich of the statements given above is/are correct?",
+   "o": [
+    "2 only",
+    "1 only",
+    "1 and 2 only",
+    "Neither 1 nor 2"
+   ],
+   "a": 1,
+   "w": "1 is true: a loan credits the borrower's account with a new deposit. 2 is false: insurance protects depositors up to a limit; it does not stop a bank losing money."
+  },
+  {
+   "q": "Consider the following statements:\n1. Fractional reserve banking means a bank keeps only part of its deposits as reserves.\n2. The Bank of England's 2014 article said most money is printed as notes by the central bank.\n3. DICGC insures bank deposits up to a set limit per depositor per bank.\nWhich of the statements given above is/are correct?",
+   "o": [
+    "1 and 2 only",
+    "2 and 3 only",
+    "1 and 3 only",
+    "1, 2 and 3"
+   ],
+   "a": 2,
+   "w": "1 is true. 2 is false: the article said most money is created as bank deposits when banks lend. 3 is true. Statements 1 and 3 are correct."
+  },
+  {
+   "q": "Consider the following statements:\n1. A bank run can hurt a bank that is financially sound.\n2. Credit creation means banks create money only when the government prints it.\n3. The textbook money multiplier gives an exact figure for money in real life.\nHow many of the statements given above are correct?",
+   "o": [
+    "Only two",
+    "Only one",
+    "All three",
+    "None"
+   ],
+   "a": 1,
+   "w": "1 is true: a run can hit a sound bank. 2 is false: banks create deposits when they lend. 3 is false: the multiplier is a simplification. One is correct."
+  },
+  {
+   "q": "Consider the following statements:\nStatement-I: Banks can face a sudden run even when their loans are sound.\nStatement-II: Depositors who fear losses may withdraw early, which can drain a bank's cash.\nWhich one of the following is correct in respect of the above statements?",
+   "o": [
+    "Statement-I is true but Statement-II is false",
+    "Both Statement-I and Statement-II are individually true but Statement-II is not the correct explanation of Statement-I",
+    "Both Statement-I and Statement-II are individually true and Statement-II is the correct explanation of Statement-I",
+    "Statement-I is false but Statement-II is true"
+   ],
+   "a": 2,
+   "w": "Both are true. Statement-II explains Statement-I: the rush to withdraw drains cash even when loans are sound."
+  },
+  {
+   "q": "Which one of the following is NOT a feature of fractional reserve banking?",
+   "o": [
+    "Banks keep part of deposits as reserves",
+    "Banks lend out most of their deposits",
+    "Loans can create new deposits",
+    "Banks keep all deposits as idle cash"
+   ],
+   "a": 3,
+   "w": "The first three are features. Keeping all deposits as idle cash would be a full reserve system, not fractional reserve banking."
+  },
+  {
+   "q": "What is a bank run?",
+   "o": [
+    "Sudden mass withdrawal by depositors",
+    "A bank merging with another bank",
+    "A government takeover of banks",
+    "One borrower failing to repay"
+   ],
+   "a": 0,
+   "w": "A bank run is a rush of depositors to withdraw at once."
+  },
+  {
+   "q": "What does the cash reserve ratio (CRR) mean?",
+   "o": [
+    "Share of deposits a bank must keep with the RBI",
+    "Interest a bank pays on savings",
+    "Tax on bank profits",
+    "Fee for opening an account"
+   ],
+   "a": 0,
+   "w": "The CRR is the share of deposits banks must keep with the RBI."
+  },
+  {
+   "q": "In which year did the RBI restrict withdrawals from PMC Bank?",
+   "o": [
+    "2008",
+    "2013",
+    "2019",
+    "2023"
+   ],
+   "a": 2,
+   "w": "The RBI restricted PMC Bank's withdrawals in September 2019."
+  },
+  {
+   "q": "Which US bank collapsed in March 2023 after a fast run?",
+   "o": [
+    "Lehman Brothers",
+    "Silicon Valley Bank",
+    "Bear Stearns",
+    "Washington Mutual"
+   ],
+   "a": 1,
+   "w": "Silicon Valley Bank collapsed in March 2023 after depositors rushed to withdraw."
+  },
+  {
+   "q": "Which Indian body insures bank deposits?",
+   "o": [
+    "SEBI",
+    "NABARD",
+    "IRDAI",
+    "DICGC"
+   ],
+   "a": 3,
+   "w": "The DICGC insures bank deposits up to a set limit per depositor per bank."
+  }
+ ],
+ "sources": [
+  "Bank of England (2014). 'Money creation in the modern economy', Quarterly Bulletin Q1 2014 (McLeay, Radia and Thomas).",
+  "Diamond, D. and Dybvig, P. (1983). Bank Runs, Deposit Insurance, and Liquidity. Journal of Political Economy.",
+  "Reserve Bank of India: cash reserve ratio, and press release on PMC Bank restrictions (September 2019), rbi.org.in.",
+  "Deposit Insurance and Credit Guarantee Corporation (DICGC), dicgc.org.in, for the current insured limit.",
+  "Silicon Valley Bank failure, March 2023: US regulator statements and press coverage."
+ ],
+ "verified": "2026-12-11"
+}
