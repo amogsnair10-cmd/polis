@@ -35,8 +35,8 @@
   },
   {
    "tag": "Debate",
-   "h": "Russell's turkey",
-   "b": "<p>In <i>The Problems of Philosophy</i> (1912), Bertrand Russell told a story about a turkey. Every morning the farmer came and fed the turkey. The turkey's inductive reasoning told it that the farmer would feed it again tomorrow. Then came the day before Christmas, when the farmer came to kill it.</p><p>The story is a joke, but it makes Hume's point. Repeated observation can build a strong expectation and still fail. The turkey had no way to know that its past was not a reliable guide to its future.</p><p>Defenders of induction reply that the turkey's reasoning was not the best possible. Better inductive methods, which look for causes and check many kinds of evidence, can avoid the trap. Hume's problem may be harder than the turkey shows, because those better methods also rest on an assumption that the future will be like the past.</p>"
+   "h": "Russell's chicken",
+   "b": "<p>In <i>The Problems of Philosophy</i> (1912), Bertrand Russell told a story about a chicken. Every morning the farmer came and fed the chicken. The chicken's inductive reasoning told it that the farmer would feed it again tomorrow. Then came the day the farmer came to kill it instead. Later retellings often use a turkey and a Christmas ending.</p><p>The story is a joke, but it makes Hume's point. Repeated observation can build a strong expectation and still fail. The chicken had no way to know that its past was not a reliable guide to its future.</p><p>Defenders of induction reply that the chicken's reasoning was not the best possible. Better inductive methods, which look for causes and check many kinds of evidence, can avoid the trap. Hume's problem may be harder than the chicken shows, because those better methods also rest on an assumption that the future will be like the past.</p>"
   },
   {
    "tag": "Critique",
@@ -61,7 +61,7 @@
   {
    "tag": "Recap",
    "h": "Recap: the main points",
-   "b": "<ul><li>Hume split reason into relations of ideas, which are certain, and matters of fact, which depend on experience.</li><li>The problem of induction: reason cannot justify expecting the future to resemble the past, and experience cannot justify it without circularity.</li><li>Hume's answer: custom or habit makes us expect. That is a fact about the mind, not a proof.</li><li>We never observe a necessary connection between cause and effect.</li><li>Russell's turkey, Goodman's grue and Popper's falsifiability each respond to the problem in different ways.</li><li>Nyaya's vyapti raises a similar issue in Indian logic.</li></ul><p>No one has a proof of induction that everyone accepts. Hume's question still sets the agenda for the philosophy of science.</p>"
+   "b": "<ul><li>Hume split reason into relations of ideas, which are certain, and matters of fact, which depend on experience.</li><li>The problem of induction: reason cannot justify expecting the future to resemble the past, and experience cannot justify it without circularity.</li><li>Hume's answer: custom or habit makes us expect. That is a fact about the mind, not a proof.</li><li>We never observe a necessary connection between cause and effect.</li><li>Russell's chicken, Goodman's grue and Popper's falsifiability each respond to the problem in different ways.</li><li>Nyaya's vyapti raises a similar issue in Indian logic.</li></ul><p>No one has a proof of induction that everyone accepts. Hume's question still sets the agenda for the philosophy of science.</p>"
   },
   {
    "tag": "Exam lens",
@@ -94,7 +94,7 @@
    "w": "1 is true: reason cannot justify the bread belief. 2 is true: custom or habit. 3 is false: we never observe a necessary connection. Statements 1 and 2 are correct."
   },
   {
-   "q": "Consider the following statements:\n1. Russell's turkey shows that repeated observations can mislead.\n2. Goodman showed that induction is always safe once enough observations are made.\n3. Popper argued that science advances by trying to refute theories.\nHow many of the statements given above are correct?",
+   "q": "Consider the following statements:\n1. Russell's chicken shows that repeated observations can mislead.\n2. Goodman showed that induction is always safe once enough observations are made.\n3. Popper argued that science advances by trying to refute theories.\nHow many of the statements given above are correct?",
    "o": [
     "Only one",
     "Only two",
@@ -102,7 +102,7 @@
     "None"
    ],
    "a": 1,
-   "w": "1 is true: the turkey is a story about misleading repetition. 2 is false: Goodman's grue shows that induction needs more than repeated evidence. 3 is true: falsifiability. Only two are correct."
+   "w": "1 is true: the chicken story is about misleading repetition. 2 is false: Goodman's grue shows that induction needs more than repeated evidence. 3 is true: falsifiability. Only two are correct."
   },
   {
    "q": "Consider the following statements:\nStatement-I: Hume thought induction cannot be justified by reason.\nStatement-II: Any argument that induction is reliable assumes the very principle it is trying to justify.\nWhich one of the following is correct in respect of the above statements?",
@@ -160,7 +160,7 @@
    "w": "Hume says custom or habit makes the mind expect. Divine revelation, pure reason and innate ideas are not his explanation."
   },
   {
-   "q": "Which philosopher told the turkey story in The Problems of Philosophy (1912)?",
+   "q": "Which philosopher told the chicken story in The Problems of Philosophy (1912)?",
    "o": [
     "Bertrand Russell",
     "Karl Popper",
@@ -168,7 +168,7 @@
     "Charles Peirce"
    ],
    "a": 0,
-   "w": "Bertrand Russell told the turkey story in The Problems of Philosophy (1912)."
+   "w": "Bertrand Russell told the chicken story in The Problems of Philosophy (1912)."
   },
   {
    "q": "Which 1955 concept by Nelson Goodman shows a problem with induction?",
