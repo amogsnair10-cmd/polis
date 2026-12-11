@@ -1,0 +1,189 @@
+{
+ "id": "8-1-0",
+ "title": "Bailouts and Moral Hazard",
+ "emoji": "🛟",
+ "cards": [
+  {
+   "tag": "Why this matters",
+   "h": "Who pays when a bank fails?",
+   "b": "<p>When a large bank gets into trouble, governments often step in with money or guarantees. The reason is simple. If a big bank collapses, ordinary savers can lose their money, other firms can fail, and fear can spread through the whole system.</p><p>But rescues have a cost. If firms expect to be saved, they may take bigger risks, because the losses fall on someone else. Economists call this the problem of <b>moral hazard</b>, and it sits at the heart of the bailout debate.</p><p>This lesson explains moral hazard, the idea of 'too big to fail', the rescues of 2008 and 2013, and the Indian case of Yes Bank.</p>"
+  },
+  {
+   "tag": "Core idea",
+   "h": "What moral hazard means",
+   "b": "<p>Moral hazard happens when someone is protected from the cost of their own risks, and so takes more risk than they otherwise would. The term comes from the study of insurance. A driver who is fully insured against damage may drive a little more carelessly than one who must pay the full cost of a crash.</p><p>Economists such as Kenneth Arrow wrote about this problem in the 1960s, when they studied insurance and health care. The insurer cannot always see what the insured person does, so the protection can change behaviour.</p><div class=\"box\"><h4>The simple test</h4><p>Ask who bears the loss if things go wrong. If the answer is someone other than the person taking the risk, moral hazard is likely to be present.</p></div>"
+  },
+  {
+   "tag": "Key idea",
+   "h": "Too big to fail",
+   "b": "<p>The phrase <b>too big to fail</b> describes a firm whose collapse would spread losses so widely that the government feels it must act. Its size is not the only factor. A firm can also be so tightly linked to other banks, markets and payment systems that its failure would hit many others.</p><p>The phrase has a hidden cost. If lenders believe a firm will be rescued, they lend to it more cheaply than its risks justify. That gives large firms an advantage over smaller ones, and it encourages them to grow and take more risk.</p><p>Governments know the problem. Their dilemma is that rescuing a firm can reward risk, but letting it fail can cause panic.</p>"
+  },
+  {
+   "tag": "Key study",
+   "h": "Bear Stearns, AIG and Lehman, 2008",
+   "b": "<p>In March 2008 the US investment bank Bear Stearns was rescued by JPMorgan Chase, with support from the Federal Reserve. The rescue suggested that large firms would be protected, and this may have encouraged more risk-taking in the following months.</p><p>In September 2008 the US government took control of the insurer AIG, which had large losses on financial contracts, with a large loan from the Federal Reserve. Days earlier, however, the government had let the investment bank Lehman Brothers file for bankruptcy. The mixed signals added to the uncertainty.</p><p>Critics said that the rescues were not consistent. Supporters said that each decision had to be made in the middle of a crisis, with incomplete information.</p>"
+  },
+  {
+   "tag": "Key idea",
+   "h": "Bail-in: making creditors pay",
+   "b": "<p>A <b>bail-in</b> makes the bank's own creditors and some depositors bear losses, instead of taxpayers. It is designed to reduce moral hazard, because investors who lend to a bank know they may lose money if it fails.</p><p>Cyprus provides a clear example. In 2013, as part of a rescue deal, the country required large depositors in its troubled banks to take heavy losses. Depositors with more than 100,000 euros faced large losses on their savings.</p><p>Bail-ins are hard to do well. Losing savings can cause panic, and people may move their money out before the rules take effect. For this reason many governments prefer to combine bail-ins with deposit protection for small savers.</p>"
+  },
+  {
+   "tag": "Debate",
+   "h": "Bailouts or bail-ins?",
+   "b": "<p>Supporters of bailouts say they stop contagion and protect ordinary savers. A rescue can keep credit flowing and stop a panic from spreading to other firms. Critics say bailouts are paid for by taxpayers, who did not take the risk, and that they reward the managers and shareholders who did.</p><p>Bail-ins place the cost on those who lent to the bank. They are fairer in principle, but they can spread fear if savers are worried about losing money. The right choice depends on the size of the bank, how many people depend on it, and how quickly the government can act.</p><p>After 2008, many countries, including the United States through the Dodd-Frank Act of 2010, set up tools for winding down large banks without a full taxpayer rescue. These tools aim to make failure possible without causing chaos.</p>"
+  },
+  {
+   "tag": "Key idea",
+   "h": "Deposit insurance and its trade-off",
+   "b": "<p><b>Deposit insurance</b> is a guarantee that a government or agency will pay depositors up to a set limit if a bank fails. It works like a fire alarm for the banking system. It stops people from rushing to withdraw their money, because they know they will be paid.</p><p>But the guarantee also has a cost. Depositors have less reason to watch how their bank is run, so the bank may take bigger risks. Regulators respond with capital requirements, supervision and limits on risky activity, so that the protection does not become a licence to gamble.</p><p>The trade-off is the heart of banking regulation. Too little protection invites panic. Too much invites risk-taking. Good policy tries to get the balance right.</p>"
+  },
+  {
+   "tag": "Indian angle",
+   "h": "India: Yes Bank and the limits of protection",
+   "b": "<p>In March 2020 the Reserve Bank of India placed Yes Bank under a moratorium. The moratorium limited how much depositors could withdraw, to protect the bank from a run while a rescue was arranged. A reconstruction scheme led by the State Bank of India then brought in new investors.</p><p>Depositors were protected up to a limit by the Deposit Insurance and Credit Guarantee Corporation, which covered up to 5 lakh rupees per depositor per bank as of 2020. Check the current limit, because it can change.</p><p>The case shows how regulators weigh the rights of depositors, the risk to the wider system and the cost to the public. It also shows that protection has limits: savings above the insured amount depend on the rescue and the bank's recovery.</p>"
+  },
+  {
+   "tag": "In real life",
+   "h": "Ask who gains and who pays",
+   "b": "<p>When you read about a bailout, ask three questions. Who would have lost money if the firm had failed? Who is paying for the rescue now? Will the firm and its managers face the consequences of their decisions? The answers show whether the rescue protects the public or mainly protects the firm.</p><p>Also ask what the rule will be next time. If everyone expects a rescue, the rule itself creates the risk. Clear rules for failure, even if painful, can reduce moral hazard in the long run.</p><p>These questions apply beyond banking. They fit any case where the government steps in to protect a company, an industry or a region.</p>"
+  },
+  {
+   "tag": "Go deeper",
+   "h": "Go deeper: Ireland's guarantee of 2008",
+   "b": "<p>In September 2008, as the banking crisis deepened, the Irish government chose to guarantee the deposits and debts of several large Irish-based banks. The aim was to stop a run on the banks and keep lending going. In the short run, it worked in the sense that depositors did not flee in a panic.</p><p>The guarantee was broad. It covered not only ordinary deposits but also much of the banks' borrowing from other investors. That meant the banks' own creditors were protected too, which removed much of the incentive for them to check the banks' risks. The guarantee also tied the government's finances to the banks' losses.</p><p>As the true size of the banks' losses became clear, the cost to the state grew very large. The government had to inject capital into several banks, and in November 2010 Ireland entered a financial assistance programme with the European Union and the International Monetary Fund.</p><p>The Irish case is a clear example of moral hazard in reverse. The guarantee protected creditors who had lent to the banks, and it made the public responsible for the losses. The lesson for policy makers is that broad guarantees can turn a banking problem into a sovereign problem.</p><p>Economists still discuss whether a narrower guarantee, or a bail-in of creditors, would have been better. The Irish case is often used in that debate, because its costs were visible and large.</p>"
+  },
+  {
+   "tag": "Recap",
+   "h": "Recap: the main points",
+   "b": "<ul><li>Moral hazard: protection from losses can encourage more risk-taking.</li><li>Too big to fail: large or linked firms may be rescued, which can reward risk.</li><li>Bear Stearns (March 2008) was rescued, and Lehman Brothers (September 2008) was allowed to fail.</li><li>Bail-ins make creditors and some depositors bear losses, as in Cyprus in 2013.</li><li>Deposit insurance stops runs but can weaken discipline, so regulators set rules.</li><li>Yes Bank (2020) showed how a moratorium and rescue work in India.</li></ul><p>The core question is not whether to protect the system, but how to protect it without rewarding the risks that caused the trouble.</p>"
+  },
+  {
+   "tag": "Exam lens",
+   "cls": "exam",
+   "h": "How exam questions test it",
+   "b": "<p><b>Likely question 1.</b> \"What is moral hazard? Explain with reference to bank bailouts.\"<br>Answer outline: define moral hazard with the insurance example; apply it to too-big-to-fail firms; cite the 2008 rescues; conclude with the trade-off between stability and discipline.</p><p><b>Likely question 2.</b> \"Compare bailouts and bail-ins as tools for dealing with failing banks.\"<br>Answer outline: describe how a bailout uses public money; describe a bail-in and the Cyprus example; discuss fairness, contagion and the risk of panic; mention Dodd-Frank tools; conclude with the factors that decide the right choice.</p><p><b>Likely question 3.</b> \"Does deposit insurance make banking safer? Discuss with reference to India.\"<br>Answer outline: explain how deposit insurance stops runs; explain the moral hazard it can create; describe the regulatory response; use the Yes Bank case and the DICGC limit; conclude that insurance works best with supervision.</p>"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Consider the following statements:\n1. Moral hazard describes how protection from losses can encourage more risk-taking.\n2. Cyprus in 2013 used a bailout paid entirely by taxpayers, with no losses for depositors.\nWhich of the statements given above is/are correct?",
+   "o": [
+    "2 only",
+    "1 and 2 only",
+    "1 only",
+    "Neither 1 nor 2"
+   ],
+   "a": 2,
+   "w": "1 is true: protection can change behaviour. 2 is false: Cyprus used a bail-in, and large depositors took heavy losses."
+  },
+  {
+   "q": "Consider the following statements:\n1. JPMorgan Chase bought Bear Stearns in March 2008, with support from the Federal Reserve.\n2. The US let AIG fail outright in September 2008, with no government aid.\n3. Deposit insurance stops bank runs and has no downside for bank risk-taking.\nHow many of the statements given above are correct?",
+   "o": [
+    "Only one",
+    "Only two",
+    "All three",
+    "None"
+   ],
+   "a": 0,
+   "w": "1 is true. 2 is false: the government took control of AIG with a large loan. 3 is false: deposit insurance can weaken discipline on risk-taking. Only one is correct."
+  },
+  {
+   "q": "Consider the following pairs:\n1. Too big to fail: a firm whose failure would spread losses widely\n2. Bail-in: creditors and some depositors share the losses when a bank fails\n3. Yes Bank: placed under an RBI moratorium in 2010\nHow many pairs are correctly matched?",
+   "o": [
+    "All three",
+    "Only two",
+    "None",
+    "Only one"
+   ],
+   "a": 1,
+   "w": "1 is correct: that is the meaning of too big to fail. 2 is correct: bail-ins make creditors bear losses. 3 is wrong: the moratorium on Yes Bank was in March 2020. Two are correct."
+  },
+  {
+   "q": "Consider the following statements:\nStatement-I: Governments often rescue large banks, even though the rescue may encourage risk-taking.\nStatement-II: Rescues can lead firms to expect protection, which is the moral hazard problem.\nWhich one of the following is correct in respect of the above statements?",
+   "o": [
+    "Both Statement-I and Statement-II are individually true and Statement-II is the correct explanation of Statement-I",
+    "Both Statement-I and Statement-II are individually true but Statement-II is not the correct explanation of Statement-I",
+    "Statement-I is true but Statement-II is false",
+    "Statement-I is false but Statement-II is true"
+   ],
+   "a": 0,
+   "w": "Both are true. The expectation of protection created by rescues is the moral hazard that explains why the rescue may encourage risk-taking."
+  },
+  {
+   "q": "Which one of the following is NOT a concern the lesson raises about bailouts?",
+   "o": [
+    "Moral hazard, where firms take more risk",
+    "Taxpayers may end up paying for losses",
+    "Protection may be uneven across firms and savers",
+    "Bailouts always make the economy grow faster in the long run"
+   ],
+   "a": 3,
+   "w": "The first three are concerns the lesson names. The last claim is absolute and not supported. The lesson does not say bailouts always help growth."
+  },
+  {
+   "q": "What is the name for the guarantee that pays depositors up to a set limit if a bank fails?",
+   "o": [
+    "Deposit insurance",
+    "Monopsony",
+    "Quantitative easing",
+    "Hyperinflation"
+   ],
+   "a": 0,
+   "w": "Deposit insurance is a guarantee that pays depositors up to a limit if a bank fails. It can stop runs but can weaken discipline."
+  },
+  {
+   "q": "As of 2020, what was the deposit insurance cover per depositor per bank in India, in lakh rupees?",
+   "o": [
+    "1 lakh",
+    "5 lakh",
+    "10 lakh",
+    "50 lakh"
+   ],
+   "a": 1,
+   "w": "The DICGC covered up to 5 lakh rupees per depositor per bank as of 2020. The limit can change, so check the current figure."
+  },
+  {
+   "q": "Which country's 2008 guarantee covered bank deposits and debts?",
+   "o": [
+    "Japan",
+    "Brazil",
+    "Canada",
+    "Ireland"
+   ],
+   "a": 3,
+   "w": "Ireland guaranteed the deposits and debts of several large Irish-based banks in September 2008."
+  },
+  {
+   "q": "In which year did the US government take control of the insurer AIG?",
+   "o": [
+    "2006",
+    "2008",
+    "2010",
+    "2012"
+   ],
+   "a": 1,
+   "w": "The US government took control of AIG in September 2008, with a large loan from the Federal Reserve."
+  },
+  {
+   "q": "Which 2010 US law set up tools for winding down large banks without a full taxpayer rescue?",
+   "o": [
+    "Glass-Steagall Act",
+    "Sarbanes-Oxley Act",
+    "Dodd-Frank Act",
+    "Social Security Act"
+   ],
+   "a": 2,
+   "w": "The Dodd-Frank Act of 2010 set up tools for winding down large failing banks, aiming to make failure possible without chaos."
+  }
+ ],
+ "sources": [
+  "Arrow, K.J. (1963). Uncertainty and the Welfare Economics of Medical Care. American Economic Review.",
+  "Dodd-Frank Wall Street Reform and Consumer Protection Act (2010), United States.",
+  "Government of Ireland, Department of Finance (September 2008). Guarantee to Irish-based banks.",
+  "Eurogroup statement on Cyprus (March 2013).",
+  "Reserve Bank of India: moratorium on Yes Bank (March 2020) and reconstruction scheme.",
+  "Deposit Insurance and Credit Guarantee Corporation (DICGC), India: deposit insurance limit (as of 2020; check the current limit)."
+ ],
+ "verified": "2026-12-11"
+}
