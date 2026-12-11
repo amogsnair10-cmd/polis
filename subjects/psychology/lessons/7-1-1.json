@@ -26,7 +26,7 @@
   {
    "tag": "Key study",
    "h": "The disease test problem",
-   "b": "<p>In 1978, Casscells, Schoenberger and Grayboys published a study in the <i>New England Journal of Medicine</i>. They gave doctors and medical staff a simple problem. A disease affects 1 person in 1,000. A test for it is 100 per cent accurate for people who have the disease, and it gives a false positive for 5 per cent of healthy people. A person tests positive. What is the chance that the person has the disease?</p><p>The correct answer is about 2 per cent. Out of 1,000 people, 1 has the disease and will test positive. About 50 of the 999 healthy people will also test positive. So among roughly 51 positive results, only one is a true case.</p><p>Many of the doctors gave an answer close to 95 per cent. They focused on the accuracy of the test and ignored the low base rate of the disease. This is called <b>base rate neglect</b>, and it is one of the most reliable errors in reasoning about risk.</p>"
+   "b": "<p>In 1978, Casscells, Schoenberger and Graboys published a study in the <i>New England Journal of Medicine</i>. They gave doctors and medical staff a simple problem. A disease affects 1 person in 1,000. A test for it is 100 per cent accurate for people who have the disease, and it gives a false positive for 5 per cent of healthy people. A person tests positive. What is the chance that the person has the disease?</p><p>The correct answer is about 2 per cent. Out of 1,000 people, 1 has the disease and will test positive. About 50 of the 999 healthy people will also test positive. So among roughly 51 positive results, only one is a true case.</p><p>Many of the doctors gave an answer close to 95 per cent. They focused on the accuracy of the test and ignored the low base rate of the disease. This is called <b>base rate neglect</b>, and it is one of the most reliable errors in reasoning about risk.</p>"
   },
   {
    "tag": "Key idea",
@@ -36,7 +36,7 @@
   {
    "tag": "Debate",
    "h": "Debate: why do we fear some risks more?",
-   "b": "<p>Risk judgements do not always follow the numbers. In the 1970s and 1980s, Paul Slovic and colleagues studied how ordinary people rank risks. They found that the most feared risks tended to be those that felt <b>dreaded</b>, such as nuclear accidents and chemical leaks, and those that were unknown or hard to control. Familiar and everyday risks, such as driving, were often rated as less dangerous than their actual death toll suggests.</p><p>Gerd Gigerenzer made a related point in a 2004 paper in <i>Psychological Science</i>. He estimated that in the year after the attacks of 11 September 2001, many Americans avoided flying and drove instead. He argued that the extra road travel led to a rise in road deaths, which he estimated at roughly 1,500 more than would otherwise have been expected.</p><p>The lesson is not that people are foolish. Dread, vividness and recent events shape the weight we give a risk, and that weight can be out of line with the numbers. Good decisions need both the feeling and the figures.</p>"
+   "b": "<p>Risk judgements do not always follow the numbers. In the 1970s and 1980s, Paul Slovic and colleagues studied how ordinary people rank risks. They found that the most feared risks tended to be those that felt <b>dreaded</b>, such as nuclear accidents and chemical leaks, and those that were unknown or hard to control. Familiar and everyday risks, such as driving, were often rated as less dangerous than their actual death toll suggests.</p><p>Gerd Gigerenzer made a related point in a 2004 paper in <i>Psychological Science</i>. He estimated that in the three months after the attacks of 11 September 2001, many Americans avoided flying and drove instead. He argued that the extra road travel led to a rise in road deaths, which he estimated at about 350 more than would otherwise have been expected. Later re-estimates of the same effect have been higher, and the size of the effect is disputed.</p><p>The lesson is not that people are foolish. Dread, vividness and recent events shape the weight we give a risk, and that weight can be out of line with the numbers. Good decisions need both the feeling and the figures.</p>"
   },
   {
    "tag": "Debate",
@@ -163,7 +163,7 @@
     "Road deaths fell because fewer people drove"
    ],
    "a": 0,
-   "w": "Many people avoided flying and drove instead. Gigerenzer estimated roughly 1,500 extra road deaths that year."
+   "w": "Many people avoided flying and drove instead. Gigerenzer estimated about 350 extra road deaths in the three months after the attacks."
   },
   {
    "q": "In the disease test problem, how common is the disease?",
@@ -186,7 +186,7 @@
   "Casscells, W., Schoenberger, A. and Graboys, T. B. (1978) 'Interpretation by Physicians of Clinical Laboratory Results', New England Journal of Medicine",
   "Gigerenzer, G. and Hoffrage, U. (1995) 'How to Improve Bayesian Reasoning Without Instruction: Frequency Formats', Psychological Review",
   "Slovic, P. (1987) 'Perception of Risk', Science",
-  "Gigerenzer, G. (2004) 'Dread Risk, September 11, and Fatal Traffic Accidents', Psychological Science"
+  "Gigerenzer, G. (2004) 'Dread Risk, September 11, and Fatal Traffic Accidents: An Example of the Ecological Fallacy?', Psychological Science"
  ],
  "verified": "2026-12-11"
 }

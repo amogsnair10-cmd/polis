@@ -26,7 +26,7 @@
   {
    "tag": "Key idea",
    "h": "The synapse: a gap and a messenger",
-   "b": "<p>The point where one neuron meets another is called the <b>synapse</b>. Charles Sherrington coined the term in 1897. The two cells usually do not touch. Between them is a tiny gap called the synaptic cleft.</p>\n<p>When the spike reaches the axon terminal, small packets called vesicles release <b>neurotransmitters</b> into the gap. These chemicals cross the cleft and bind to receptors on the next cell. A receptor works like a lock, and only certain messengers fit it.</p>\n<p>After the signal, the chemical is cleared in one of several ways. It may be broken down, or taken back into the sending cell. That process is called <b>reuptake</b>. Many drugs act by changing these steps, which is why they can alter mood or attention.</p>"
+   "b": "<p>The point where one neuron meets another is called the <b>synapse</b>. The term was popularised in 1897 by Charles Sherrington and Michael Foster's physiology textbook. The two cells usually do not touch. Between them is a tiny gap called the synaptic cleft.</p>\n<p>When the spike reaches the axon terminal, small packets called vesicles release <b>neurotransmitters</b> into the gap. These chemicals cross the cleft and bind to receptors on the next cell. A receptor works like a lock, and only certain messengers fit it.</p>\n<p>After the signal, the chemical is cleared in one of several ways. It may be broken down, or taken back into the sending cell. That process is called <b>reuptake</b>. Many drugs act by changing these steps, which is why they can alter mood or attention.</p>"
   },
   {
    "tag": "Key idea",
@@ -89,7 +89,7 @@
    "w": "1 is true: about minus 70 millivolts at rest. 2 is false: the action potential is all or none. 3 is true: sodium rushes in during the spike."
   },
   {
-   "q": "Consider the following statements:\n1. Santiago Ramón y Cajal and Camillo Golgi shared the 1906 Nobel Prize in Physiology or Medicine.\n2. Otto Loewi's frog heart experiment of 1921 suggested that chemicals carry signals across synapses.\n3. Charles Sherrington coined the word synapse in 1906.\nHow many of the statements given above are correct?",
+   "q": "Consider the following statements:\n1. Santiago Ramón y Cajal and Camillo Golgi shared the 1906 Nobel Prize in Physiology or Medicine.\n2. Otto Loewi's frog heart experiment of 1921 suggested that chemicals carry signals across synapses.\n3. Charles Sherrington first used the term synapse in 1906.\nHow many of the statements given above are correct?",
    "o": [
     "Only one",
     "All three",
@@ -97,7 +97,7 @@
     "None"
    ],
    "a": 2,
-   "w": "1 is true: the two shared the 1906 prize. 2 is true: Loewi's frog heart work. 3 is false: Sherrington coined synapse in 1897. Two are correct."
+   "w": "1 is true: the two shared the 1906 prize. 2 is true: Loewi's frog heart work. 3 is false: the term was already in print in 1897, in Foster and Sherrington's textbook. Two are correct."
   },
   {
    "q": "Consider the following statements:\nStatement-I: Myelinated axons conduct signals faster than unmyelinated ones.\nStatement-II: Myelin lets the signal jump between gaps called nodes of Ranvier instead of travelling along every part of the axon.\nWhich one of the following is correct in respect of the above statements?",

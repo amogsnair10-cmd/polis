@@ -16,7 +16,7 @@
   {
    "tag": "Core idea",
    "h": "Sensory memory lasts a blink",
-   "b": "<p>Sensory memory holds a large amount of raw input for a very short time. <b>Iconic memory</b> is the visual version, and it lasts well under a second. <b>Echoic memory</b> is the auditory version. It lasts longer, a few seconds, which is why you can often replay the last thing someone said to you.</p><p>In 1960 George Sperling flashed a grid of 12 letters, in three rows of four, for about 50 milliseconds. When people were asked to report all the letters, they could recall only about four or five. But when a tone told them which row to report, they could report almost any row correctly. The full picture had been briefly held, then faded within about a second.</p>"
+   "b": "<p>Sensory memory holds a large amount of raw input for a very short time. <b>Iconic memory</b> is the visual version, and it lasts well under a second. <b>Echoic memory</b> is the auditory version. It lasts longer, a few seconds, which is why you can often replay the last thing someone said to you.</p><p>In 1960 George Sperling flashed a grid of 12 letters, in three rows of four, for about 50 milliseconds. When people were asked to report all the letters, they could recall only about a third of the grid, roughly four letters. But when a tone told them which row to report, they could report almost any row correctly. The full picture had been briefly held, then faded within about a second.</p>"
   },
   {
    "tag": "Key thinker",
@@ -26,7 +26,7 @@
   {
    "tag": "Key thinker",
    "h": "How fast short-term memory fades",
-   "b": "<p>In 1959 Lloyd and Margaret Peterson tested how long a few letters stay in mind when rehearsal is blocked. People saw a set of three consonants, then counted backwards from a number. The counting stopped them repeating the letters. After a short delay, they were asked to recall the letters.</p><p>After about 18 seconds, people recalled only a small share of the letters. The study showed that short-term memory fades quickly unless we rehearse. It also showed that the decline is caused by time and interference from the counting, not only by how many items there are. This is why a phone number can vanish while you are looking for a pen.</p>"
+   "b": "<p>In 1959 Lloyd and Margaret Peterson tested how long a few letters stay in mind when rehearsal is blocked. People saw a set of three consonants, then counted backwards from a number. The counting stopped them repeating the letters. After a short delay, they were asked to recall the letters.</p><p>After about 18 seconds, people recalled only a small share of the letters. The study showed that short-term memory fades quickly unless we rehearse. The authors read the decline as the result of time passing without rehearsal, and later work argued that interference from other material also plays a part. Either way, it is not only a matter of how many items there are. This is why a phone number can vanish while you are looking for a pen.</p>"
   },
   {
    "tag": "Key thinker",
@@ -51,12 +51,12 @@
   {
    "tag": "Go deeper",
    "h": "Go deeper: Sperling's partial report design",
-   "b": "<p>Sperling used a tachistoscope, a device that showed the letters for a very brief time. In the full-report condition, a participant saw the grid, then wrote down as many letters as they could. Most people recalled four or five. In the partial-report condition, the grid vanished and a tone sounded straight after. A high tone meant report the top row, a medium tone the middle row, and a low tone the bottom row. Because the tone came after the grid had gone, people could not simply look at the letters again.</p><p>The partial report showed that people held nearly all the letters for a brief moment. Accuracy fell as the tone was delayed, which shows how quickly the trace fades. This is the best early evidence for a brief visual store, and it is still cited in textbooks.</p><p><b>Limitations.</b> Iconic memory is hard to study because it fades so fast. Tests rely on people's reports, and the results depend on the timing of the tone and the brightness of the display. The partial report shows how long the trace lasts, but it does not show what the brain does with it. The core result is robust, though the interpretation is still under discussion.</p>"
+   "b": "<p>Sperling used a tachistoscope, a device that showed the letters for a very brief time. In the full-report condition, a participant saw the grid, then wrote down as many letters as they could. Most people recalled about four letters. In the partial-report condition, the grid vanished and a tone sounded straight after. A high tone meant report the top row, a medium tone the middle row, and a low tone the bottom row. Because the tone came after the grid had gone, people could not simply look at the letters again.</p><p>The partial report showed that people held nearly all the letters for a brief moment. Accuracy fell as the tone was delayed, which shows how quickly the trace fades. This is the best early evidence for a brief visual store, and it is still cited in textbooks.</p><p><b>Limitations.</b> Iconic memory is hard to study because it fades so fast. Tests rely on people's reports, and the results depend on the timing of the tone and the brightness of the display. The partial report shows how long the trace lasts, but it does not show what the brain does with it. The core result is robust, though the interpretation is still under discussion.</p>"
   },
   {
    "tag": "Recap",
    "h": "Recap: the first stores",
-   "b": "<ul><li>Sensory memory holds raw input for a moment. Iconic (visual) memory lasts under a second, and echoic (auditory) memory lasts a few seconds.</li><li>Sperling (1960) showed that almost the whole grid was held briefly, but only about four or five letters could be reported in full.</li><li>Short-term memory holds a few items: about seven (Miller, 1956) or about four (Cowan, 2001).</li><li>Peterson and Peterson (1959): recall fades quickly without rehearsal.</li><li>Baddeley and Hitch (1974): working memory has a central executive and two systems for sound and images.</li><li>Craik and Lockhart (1972) argued that depth of processing matters more than separate stores.</li></ul><p>Rehearse, group, and think about meaning, and the early stores hold on much longer.</p>"
+   "b": "<ul><li>Sensory memory holds raw input for a moment. Iconic (visual) memory lasts under a second, and echoic (auditory) memory lasts a few seconds.</li><li>Sperling (1960) showed that almost the whole grid was held briefly, but only about four letters could be reported in full.</li><li>Short-term memory holds a few items: about seven (Miller, 1956) or about four (Cowan, 2001).</li><li>Peterson and Peterson (1959): recall fades quickly without rehearsal.</li><li>Baddeley and Hitch (1974): working memory has a central executive and two systems for sound and images.</li><li>Craik and Lockhart (1972) argued that depth of processing matters more than separate stores.</li></ul><p>Rehearse, group, and think about meaning, and the early stores hold on much longer.</p>"
   },
   {
    "tag": "Exam lens",
@@ -100,7 +100,7 @@
    "w": "1 is true: the Peterson study. 2 is false: Cowan suggested about four chunks. 3 is true: the central executive. Only two are correct."
   },
   {
-   "q": "Consider the following statements:\nStatement-I: Most people can recall all of a 12-letter grid after a brief flash.\nStatement-II: Sperling's full report recall was only about four or five letters, yet partial report showed that nearly all letters had been held briefly.\nWhich one of the following is correct in respect of the above statements?",
+   "q": "Consider the following statements:\nStatement-I: Most people can recall all of a 12-letter grid after a brief flash.\nStatement-II: Sperling's full report recall was only about four letters, yet partial report showed that nearly all letters had been held briefly.\nWhich one of the following is correct in respect of the above statements?",
    "o": [
     "Both Statement-I and Statement-II are individually true and Statement-II is the correct explanation of Statement-I",
     "Both Statement-I and Statement-II are individually true but Statement-II is not the correct explanation of Statement-I",
@@ -108,7 +108,7 @@
     "Statement-I is false but Statement-II is true"
    ],
    "a": 3,
-   "w": "Statement-I is false, because full report recall was about four or five letters. Statement-II is true, because partial report showed that nearly all letters were held briefly."
+   "w": "Statement-I is false, because full report recall was about four letters. Statement-II is true, because partial report showed that nearly all letters were held briefly."
   },
   {
    "q": "Which one of the following is NOT one of the parts of Baddeley and Hitch's working memory model named in the lesson?",

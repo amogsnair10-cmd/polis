@@ -36,7 +36,7 @@
   {
    "tag": "Debate",
    "h": "How strong is the effect?",
-   "b": "<p>The bystander effect is one of the most cited findings in social psychology, but it is not a law of nature. Later reviews have found that it varies a great deal. In a 2011 meta-analysis, Peter Fischer and colleagues found the effect across many studies, but it appeared strongest when the emergency was unclear and when bystanders had no clear cues about what to do.</p><p>Some researchers point out that many classic studies used students in labs, with staged emergencies. In real life, bystanders often do help. They help more when the victim is clearly in need, when one person is clearly able to act, or when someone feels personally responsible.</p><p>Groupthink has similar problems. Janis chose his cases after the disasters were known. That makes it hard to say whether the symptoms caused the failure, or only came along with it.</p>"
+   "b": "<p>The bystander effect is one of the most cited findings in social psychology, but it is not a law of nature. Later reviews have found that it varies a great deal. In a 2011 meta-analysis, Peter Fischer and colleagues found the effect in non-dangerous emergencies. In dangerous emergencies it was weaker or absent, and bystanders sometimes helped more when others were present.</p><p>Some researchers point out that many classic studies used students in labs, with staged emergencies. In real life, bystanders often do help. They help more when the victim is clearly in need, when one person is clearly able to act, or when someone feels personally responsible.</p><p>Groupthink has similar problems. Janis chose his cases after the disasters were known. That makes it hard to say whether the symptoms caused the failure, or only came along with it.</p>"
   },
   {
    "tag": "In real life",
@@ -56,7 +56,7 @@
   {
    "tag": "Exam lens",
    "h": "Likely questions and outlines",
-   "b": "<ol><li><b>What is groupthink? Explain with an example from Janis's case studies.</b> Outline: define it as harmony overriding testing of options. Name the symptoms. Use the Bay of Pigs (1961) and the adviser doubts that were not voiced.</li><li><b>Why does the bystander effect occur? Discuss with the Genovese case.</b> Outline: describe the 1964 report and the later questions about its details. Explain diffusion of responsibility and pluralistic ignorance. Add the 1968 smoke study as evidence. Mention that the smoke study used a staged room, so it shows a tendency, not a rule.</li><li><b>Are these effects reliable in real life?</b> Outline: the effects are real but situation-dependent. Give the Fischer et al. (2011) point about unclear emergencies, and the limits of lab studies and staged emergencies.</li></ol>",
+   "b": "<ol><li><b>What is groupthink? Explain with an example from Janis's case studies.</b> Outline: define it as harmony overriding testing of options. Name the symptoms. Use the Bay of Pigs (1961) and the adviser doubts that were not voiced.</li><li><b>Why does the bystander effect occur? Discuss with the Genovese case.</b> Outline: describe the 1964 report and the later questions about its details. Explain diffusion of responsibility and pluralistic ignorance. Add the 1968 smoke study as evidence. Mention that the smoke study used a staged room, so it shows a tendency, not a rule.</li><li><b>Are these effects reliable in real life?</b> Outline: the effects are real but situation-dependent. Give the Fischer et al. (2011) point that the effect is weaker or absent in dangerous emergencies, and the limits of lab studies and staged emergencies.</li></ol>",
    "cls": "exam"
   }
  ],
@@ -106,7 +106,7 @@
    "w": "Both are true. Statement-II gives the reason for Statement-I: diffusion of responsibility, which Latané and Darley proposed."
   },
   {
-   "q": "Consider the following statements:\nWhich one of the following is NOT one of the symptoms Janis listed for groupthink?",
+   "q": "Which one of the following is NOT one of the symptoms Janis listed for groupthink?",
    "o": [
     "Self-censorship",
     "Pressure on dissenters",
