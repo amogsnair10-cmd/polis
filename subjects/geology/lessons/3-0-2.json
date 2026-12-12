@@ -51,7 +51,7 @@
   {
    "tag": "Go deeper",
    "h": "Go deeper: Brunhes, Matuyama and the early doubts",
-   "b": "<p>The idea that Earth's field could reverse was once hard to accept. In 1906 the French physicist Bernard Brunhes reported that some volcanic rocks in France were magnetised opposite to the present field. Many researchers suspected that such rocks had changed by chemical or local effects, and this doubt slowed acceptance.</p><p>In 1929 the Japanese geophysicist Motonori Matuyama studied lava flows and found that many were magnetised in the reversed direction. Over the following decades, studies of dated lava sequences from around the world built the case for reversals. Today the reversal timescale is one of the main tools in geology.</p><p>The lesson from this history is that a surprising result needs many independent checks. Brunhes, Matuyama and later workers did not rely on one site. They compared sites, rock types and ages until the pattern could not be explained away.</p>"
+   "b": "<p>The idea that Earth's field could reverse was once hard to accept. In 1906 the French physicist Bernard Brunhes reported that some volcanic rocks in France were magnetised opposite to the present field. Many researchers suspected that such rocks had changed by chemical or local effects, and this doubt slowed acceptance.</p><p>In 1929 the Japanese geophysicist Motonori Matuyama studied lava flows and found that many were magnetised in the reversed direction. Over the following decades, studies of dated lava sequences from around the world built the case for reversals. Today the reversal timescale is one of the main tools in geology.</p><p>The lesson from this history is that a surprising result needs many independent checks. Brunhes, Matuyama and later workers did not rely on one site. They compared sites, rock types and ages until the pattern could not be explained away.</p><p>The reversal timescale is now calibrated with dated volcanic rocks and with ocean sediment records. These independent checks give confidence in the stripe ages. The work was done across many sites, so one flawed measurement could not decide the matter. This is why the stripes became such a clear test of the idea.</p>"
   },
   {
    "tag": "Recap",
@@ -155,7 +155,7 @@
    "w": "Vine and Matthews proposed in 1963 that the stripes are explained by seafloor spreading. Brunhes and Matuyama are linked to early reversal evidence."
   },
   {
-   "q": "Which magnetic mineral is named in the lesson as carrying the field record in lava?",
+   "q": "Which magnetic mineral in cooling lava locks in the direction of Earth's field?",
    "o": [
     "Magnetite",
     "Feldspar",
@@ -163,10 +163,10 @@
     "Quartz"
    ],
    "a": 0,
-   "w": "Magnetite is the magnetic mineral named in the lesson. Feldspar, calcite and quartz are not named as magnetic recorders."
+   "w": "Magnetite is the mineral that locks in the field direction. Feldspar, calcite and quartz do not record the field this way."
   },
   {
-   "q": "Which Indian rock formation is named in the lesson as carrying a magnetic record of India's drift?",
+   "q": "Which Indian lava formation has rocks that record their magnetic direction when they form?",
    "o": [
     "Siwalik hills",
     "Deccan Traps",
@@ -174,7 +174,7 @@
     "Gondwana coal"
    ],
    "a": 1,
-   "w": "The Deccan Traps and older Indian rocks record their magnetic direction when they form. The other options are not named as palaeomagnetic records in this lesson."
+   "w": "The Deccan Traps are the Indian lava formation whose rocks record their magnetic direction when they form. The other options do not carry this kind of record."
   }
  ],
  "sources": [

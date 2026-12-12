@@ -1,0 +1,188 @@
+{
+ "id": "2-0-0",
+ "title": "Magma, Lava and Crystallisation",
+ "emoji": "🌋",
+ "cards": [
+  {
+   "tag": "Why this matters",
+   "h": "Why rocks start as liquid",
+   "b": "<p>Every igneous rock began as melted rock. Deep under the surface, rock can get hot enough to melt. The liquid is called <b>magma</b>. When magma reaches the surface and erupts, it is called <b>lava</b>.</p><p>How magma cools decides what the rock looks like and which minerals it holds. Large crystals and glassy surfaces are both clues to a rock's history. A geologist reads them the way a historian reads old records.</p><p>For UPSC geography, this topic links volcanoes, plate boundaries and large lava fields such as the Deccan Traps.</p>"
+  },
+  {
+   "tag": "Core idea",
+   "h": "Magma is melted rock with gas in it",
+   "b": "<p>Magma is a mix of melted rock, crystals and dissolved gases. The main gases are water vapour and carbon dioxide, with some sulphur dioxide. Deep underground, high pressure keeps the gas dissolved.</p><p>As magma rises, the pressure falls and gas bubbles out. This is why a bottle of fizzy drink spurts when opened. In a volcano, escaping gas can drive explosive eruptions. Magma with little gas tends to produce quieter lava flows.</p><p>The amount of gas and the stickiness of the magma together decide the style of an eruption.</p>"
+  },
+  {
+   "tag": "Key idea",
+   "h": "Silica decides how runny lava is",
+   "b": "<p>Silica (silicon dioxide) forms the framework of most magma. The more silica it holds, the thicker, or more <b>viscous</b>, the magma becomes. Viscosity means resistance to flow. Think of honey compared with water.</p><p>Basaltic magma is low in silica and flows far and fast. Rhyolitic magma is high in silica and is thick. Thick magma traps gas, so rhyolitic eruptions are often explosive. Basaltic lava flows often spread across wide areas.</p><p>Basaltic lava usually erupts at very high temperatures, roughly 1,000 to 1,200 degrees Celsius. Rhyolitic lava is cooler and much stickier.</p>"
+  },
+  {
+   "tag": "Key idea",
+   "h": "Bowen's reaction series: minerals form in order",
+   "b": "<p>The American geologist Norman L. Bowen studied how minerals crystallise from cooling magma in the 1920s. His work was published in 1928 as <i>The Evolution of the Igneous Rocks</i>. It showed that minerals form in a set order as temperature falls.</p><p>Olivine and calcium-rich plagioclase feldspar form at high temperatures. Quartz forms last, at lower temperatures. Bowen described two branches. One branch changes from olivine to pyroxene, then amphibole, then biotite mica. The other changes steadily from calcium-rich to sodium-rich plagioclase.</p><p>Because early crystals can settle out, the leftover melt changes its chemistry. One magma can therefore produce several rock types.</p>"
+  },
+  {
+   "tag": "Key idea",
+   "h": "Crystal size shows how fast magma cooled",
+   "b": "<p>Crystals grow when atoms have time to arrange themselves in a regular pattern. Slow cooling gives large crystals. Fast cooling gives small crystals or glass, because the atoms have no time to line up.</p><p>Geologists use this rule to judge where a rock formed. Large crystals suggest slow cooling deep underground. Tiny crystals or a glassy texture suggest rapid cooling near the surface.</p><p>Some rocks show both. Large crystals sit in a fine background. This is a porphyritic texture. It shows that some crystals grew first, then the rest of the magma cooled quickly.</p>"
+  },
+  {
+   "tag": "Debate",
+   "h": "Where does magma come from, and how long does it wait?",
+   "b": "<p>Most magma forms when rock partly melts. Melting can happen in several ways. Heating can melt rock. A drop in pressure can also melt hot rock, as happens when hot mantle rock rises. Adding water lowers the melting point of many rocks, which matters at subduction zones, where one plate sinks under another.</p><p>The debate is about detail. How long does magma sit in a chamber before it erupts? Some studies suggest that large chambers can hold magma for thousands of years, while others see faster movement. Researchers test these ideas with the chemistry and ages of tiny crystals.</p><p>The careful view is that melting can happen in several ways, and the balance depends on the setting.</p>"
+  },
+  {
+   "tag": "Indian angle",
+   "h": "The Deccan Traps: a vast lava field",
+   "b": "<p>The Deccan Traps are among the largest lava fields on Earth. They cover much of western and central India, including parts of Maharashtra, Gujarat, Madhya Pradesh and Karnataka. Their rock is mostly basalt, built up over many flows.</p><p>The eruptions are dated to around 66 million years ago, near the end of the Cretaceous period. Many geologists link this volcanism to the Cretaceous-Paleogene mass extinction, although the size of its role is still debated.</p><p>Thick, widespread basalt of this kind is called a flood basalt. The Deccan flows shaped the rock base of the peninsula and help explain the black soils of the region.</p>"
+  },
+  {
+   "tag": "In the field",
+   "h": "Barren Island: India's active volcano",
+   "b": "<p>Barren Island in the Andaman Sea is often described as the only active volcano in India. It is a small, uninhabited island that has erupted in recent decades. It sits on the Andaman arc, where one plate dives beneath another.</p><p>Narcondam, another Andaman island, is volcanic too, but it is not considered active. The Andaman and Nicobar islands are a reminder that volcanism in India is not only in the old peninsula.</p><p>The mainland's famous volcanic rocks, such as the Deccan basalts, are far older. For a student, the key point is that the age of a volcanic rock tells you when it formed, not whether a volcano is active today.</p>"
+  },
+  {
+   "tag": "Picture it",
+   "h": "How a magma chamber feeds a volcano",
+   "b": "<p>Magma collects in a chamber below the surface, then rises through a narrow pipe called a conduit. It escapes at a vent. Lava flows out where the vent meets the surface. Magma that cools underground forms intrusive rock instead.</p><svg class=\"d\" viewBox=\"0 0 320 200\" role=\"img\" aria-label=\"Magma chamber feeding a volcano through a conduit\"><rect x=\"0\" y=\"150\" width=\"320\" height=\"50\" fill=\"#f1e4c6\"/><polygon points=\"100,150 160,50 220,150\" fill=\"#dceaec\" stroke=\"#2f6f7a\" stroke-width=\"2\"/><rect x=\"154\" y=\"50\" width=\"12\" height=\"100\" fill=\"#a3362a\"/><path d=\"M166 62 L210 150 L180 150 Z\" fill=\"#f4dcd5\" stroke=\"#a3362a\" stroke-width=\"2\"/><ellipse cx=\"160\" cy=\"182\" rx=\"70\" ry=\"16\" fill=\"#a3362a\"/><text x=\"236\" y=\"58\" font-size=\"12\" fill=\"#1d2433\">Vent</text><text x=\"226\" y=\"128\" font-size=\"12\" fill=\"#1d2433\">Lava flow</text><text x=\"236\" y=\"186\" font-size=\"11\" fill=\"#1d2433\">Magma chamber</text><text x=\"8\" y=\"168\" font-size=\"12\" fill=\"#1d2433\">Crust</text></svg>"
+  },
+  {
+   "tag": "Go deeper",
+   "h": "Go deeper: why one volcano is quiet and another explodes",
+   "b": "<p>Volcanoes do not all behave the same way. Hawaii's giant shield volcanoes, such as Mauna Loa and Kilauea, release basaltic lava that flows easily. Gas escapes from the runny magma before pressure builds up, so eruptions are usually quieter, with long lava flows.</p><p>Mount St Helens in the United States erupted explosively in May 1980. Its magma was thicker and richer in silica, so gas could not escape easily. Pressure built up until the north flank slid away and the blast followed. Mount Pinatubo in the Philippines had a large explosive eruption in June 1991, again driven by sticky, gas-rich magma.</p><p>Hawaii also sits over a hot spot, a long-lived plume of hot material rising from deep in the mantle. Hot spots explain why some volcanoes lie far from plate boundaries.</p><p>The Deccan Traps show that huge volumes of basalt can erupt without the explosive style of a single volcano. Their lava spread across a wide area over a long period. Geologists still debate how much of that activity was linked to a hot spot. For an answer, remember the three controls: silica content, gas content and how easily the magma reaches the surface.</p>"
+  },
+  {
+   "tag": "Recap",
+   "h": "Recap: the main points",
+   "b": "<ul><li>Magma is melted rock with dissolved gas. Lava is magma that has reached the surface.</li><li>Silica content controls viscosity. Basalt is runny; rhyolite is thick.</li><li>Bowen (1928): minerals crystallise in a set order as magma cools.</li><li>Crystal size records cooling speed. Porphyritic textures show two stages of cooling.</li><li>India: the Deccan Traps, about 66 million years old, are a flood basalt province.</li></ul><p>Keep the three controls in mind: silica, gas and cooling speed.</p>"
+  },
+  {
+   "tag": "Exam lens",
+   "cls": "exam",
+   "h": "How exam questions test it",
+   "b": "<p><b>Likely question 1.</b> \"Explain the factors that control the viscosity of magma and their effect on volcanic eruptions.\"<br>Answer outline: define viscosity; name silica content, temperature and gas as controls; compare basaltic and rhyolitic magma; link thick magma to explosive eruptions.</p><p><b>Likely question 2.</b> \"Discuss the Deccan Traps as a flood basalt province.\"<br>Answer outline: location and rock type; age around 66 million years and the Cretaceous link; the scale of flood basalt; the soils and groundwater of the region; the debate on causes.</p><p><b>Likely question 3.</b> \"Crystal size tells us how a rock cooled. Comment.\"<br>Answer outline: explain atom arrangement and cooling rate; give intrusive and extrusive examples; mention porphyritic texture; note the limits of texture as evidence.</p>"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Consider the following statements:\n1. Basaltic magma is high in silica and is therefore very viscous.\n2. Basaltic lava usually erupts at very high temperatures and flows over wide areas.\nWhich of the statements given above is/are correct?",
+   "o": [
+    "1 only",
+    "2 only",
+    "1 and 2 only",
+    "Neither 1 nor 2"
+   ],
+   "a": 1,
+   "w": "1 is false: basaltic magma is low in silica, so it is runny. 2 is true: basaltic lava erupts very hot and often spreads widely. Only 2 is correct."
+  },
+  {
+   "q": "Which term describes molten rock once it has reached the surface?",
+   "o": [
+    "Lava",
+    "Magma",
+    "Pumice",
+    "Silica"
+   ],
+   "a": 0,
+   "w": "Lava is magma that has erupted at the surface. Magma is still below ground."
+  },
+  {
+   "q": "Consider the following statements:\n1. Magma is melted rock that can hold dissolved gases.\n2. Lava is magma that has reached the surface.\n3. Slow cooling of magma produces tiny crystals or glass.\nWhich of the statements given above is/are correct?",
+   "o": [
+    "2 and 3 only",
+    "1, 2 and 3",
+    "1 and 2 only",
+    "1 and 3 only"
+   ],
+   "a": 2,
+   "w": "1 is true: magma holds dissolved gas. 2 is true: lava is magma at the surface. 3 is false: slow cooling gives large crystals, while tiny crystals or glass need rapid cooling."
+  },
+  {
+   "q": "Which substance forms the framework of most magma?",
+   "o": [
+    "Water vapour",
+    "Silica",
+    "Sulphur dioxide",
+    "Carbon dioxide"
+   ],
+   "a": 1,
+   "w": "Silica (silicon dioxide) forms the framework of most magma. The other three are dissolved gases."
+  },
+  {
+   "q": "Consider the following statements:\n1. Bowen's reaction series showed that minerals crystallise in a set order as magma cools.\n2. Quartz is one of the first minerals to form from cooling magma.\n3. Olivine forms at high temperature in the reaction series.\nHow many of the statements given above are correct?",
+   "o": [
+    "Only one",
+    "All three",
+    "Only two",
+    "None"
+   ],
+   "a": 2,
+   "w": "1 is true. 2 is false: quartz forms last, at lower temperatures. 3 is true. Only two are correct."
+  },
+  {
+   "q": "What did N. L. Bowen's 1928 work describe?",
+   "o": [
+    "A set order in which minerals crystallise",
+    "The age of the Deccan Traps",
+    "The speed of seismic waves",
+    "Plates moving apart"
+   ],
+   "a": 0,
+   "w": "Bowen's reaction series shows that minerals crystallise in a set order as magma cools."
+  },
+  {
+   "q": "Consider the following statements:\nStatement-I: Silica-rich magma tends to erupt more explosively than silica-poor magma.\nStatement-II: Silica-rich magma is thick and traps gas, so the gas cannot escape easily.\nWhich one of the following is correct in respect of the above statements?",
+   "o": [
+    "Both Statement-I and Statement-II are individually true and Statement-II is the correct explanation of Statement-I",
+    "Both Statement-I and Statement-II are individually true but Statement-II is not the correct explanation of Statement-I",
+    "Statement-I is true but Statement-II is false",
+    "Statement-I is false but Statement-II is true"
+   ],
+   "a": 0,
+   "w": "Both statements are true. Thick, silica-rich magma traps gas, which makes eruptions more explosive, so Statement-II explains Statement-I."
+  },
+  {
+   "q": "Roughly what temperature range does basaltic lava erupt at?",
+   "o": [
+    "About 600 to 700 degrees Celsius",
+    "About 1,000 to 1,200 degrees Celsius",
+    "About 100 to 200 degrees Celsius",
+    "About 300 to 400 degrees Celsius"
+   ],
+   "a": 1,
+   "w": "Basaltic lava usually erupts at very high temperatures, roughly 1,000 to 1,200 degrees Celsius."
+  },
+  {
+   "q": "Which one of the following is NOT a sign of slow cooling in igneous rock?",
+   "o": [
+    "Large crystals",
+    "Cooling deep underground",
+    "Atoms with time to line up in a regular pattern",
+    "A glassy texture"
+   ],
+   "a": 3,
+   "w": "Large crystals, deep cooling and time for atoms to line up all point to slow cooling. A glassy texture points to rapid cooling."
+  },
+  {
+   "q": "The Deccan Traps are mainly made of which rock?",
+   "o": [
+    "Granite",
+    "Marble",
+    "Basalt",
+    "Slate"
+   ],
+   "a": 2,
+   "w": "The Deccan Traps are mostly basalt, built up over many flows."
+  }
+ ],
+ "sources": [
+  "Bowen, N.L. (1928). The Evolution of the Igneous Rocks. Princeton University Press.",
+  "Winter, J.D. An Introduction to Igneous and Metamorphic Petrology. Prentice Hall.",
+  "Grotzinger, J. and Jordan, T. Understanding Earth. W.H. Freeman.",
+  "Krishnan, M.S. Geology of India and Burma.",
+  "Geological Survey of India, publications on the Deccan Traps and the Andaman volcanic arc."
+ ],
+ "verified": "2026-12-11"
+}

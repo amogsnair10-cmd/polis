@@ -56,7 +56,7 @@
   {
    "tag": "Go deeper",
    "h": "Go deeper: Reid, the 1906 quake and the rebound",
-   "b": "<p>After the 1906 San Francisco earthquake, a state commission was set up to study the event. Harry Fielding Reid led the analysis of the geodetic survey data. Surveyors had measured positions of survey points along the coast before and after the quake. Those measurements showed that the land on each side of the fault had shifted over a wide zone, not only at the rupture itself.</p><p>Reid concluded that the rock on both sides had been strained elastically for a long time before the slip. When the fault broke, the rock rebounded to a less strained position. He published this in a report on the earthquake, which described the mechanics in detail.</p><p>The lesson is one of method as well as theory. Reid used measurements taken before and after a single event to infer what had happened over years underground. Modern GPS does the same job, but with far more precision and far more stations. Elastic rebound is still tested that way today.</p>"
+   "b": "<p>After the 1906 San Francisco earthquake, a state commission was set up to study the event. Harry Fielding Reid led the analysis of the geodetic survey data. Surveyors had measured positions of survey points along the coast before and after the quake. Those measurements showed that the land on each side of the fault had shifted over a wide zone, not only at the rupture itself.</p><p>Reid concluded that the rock on both sides had been strained elastically for a long time before the slip. When the fault broke, the rock rebounded to a less strained position. He published this in a report on the earthquake, which described the mechanics in detail.</p><p>The lesson is one of method as well as theory. Reid used measurements taken before and after a single event to infer what had happened over years underground. Modern GPS does the same job, but with far more precision and far more stations. Elastic rebound is still tested that way today.</p><p>Reid's work also taught a practical lesson. The same method, measuring positions before and after a quake, is used today to study how strain builds before the next event. Geologists watch these long records to see where strain is locked and where it is slowly released.</p>"
   },
   {
    "tag": "Recap",
@@ -124,7 +124,7 @@
     "Strike-slip fault"
    ],
    "a": 1,
-   "w": "Normal, reverse and strike-slip faults are the types named in the lesson. The focus is where rupture starts, not a type of fault."
+   "w": "Normal, reverse and strike-slip faults are the three main types. The focus is where rupture starts, not a type of fault."
   },
   {
    "q": "Who proposed the elastic rebound theory after the 1906 San Francisco earthquake?",
@@ -149,7 +149,7 @@
    "w": "The focus, or hypocentre, is where rupture starts. The epicentre is the point on the surface directly above it."
   },
   {
-   "q": "Which fault is the strike-slip example given in the lesson?",
+   "q": "Which California fault is a famous strike-slip fault?",
    "o": [
     "Main Central Thrust",
     "San Andreas Fault",
@@ -157,7 +157,7 @@
     "Mid-Atlantic Ridge"
    ],
    "a": 1,
-   "w": "The San Andreas Fault in California is the strike-slip example given in the lesson."
+   "w": "The San Andreas Fault in California is a famous strike-slip fault."
   },
   {
    "q": "What does each whole step on the magnitude scale mean for energy?",
@@ -179,7 +179,7 @@
     "Chamoli earthquake"
    ],
    "a": 2,
-   "w": "The Koyna earthquake of 1967 in Maharashtra is the classic example of reservoir-induced seismicity. Latur (1993) and Bhuj (2001) are other Indian quakes named in the lesson, but they are not the reservoir example."
+   "w": "The Koyna earthquake of 1967 in Maharashtra is the classic example of reservoir-induced seismicity."
   }
  ],
  "sources": [
