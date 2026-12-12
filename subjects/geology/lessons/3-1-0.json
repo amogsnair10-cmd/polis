@@ -1,0 +1,181 @@
+{
+ "id": "3-1-0",
+ "title": "Divergent, Convergent and Transform Boundaries",
+ "emoji": "🌍",
+ "cards": [
+  {
+   "tag": "Why this matters",
+   "h": "Why plate edges matter",
+   "b": "<p>Most earthquakes, volcanoes and mountain ranges are not spread evenly across the planet. They cluster in long, narrow bands. Those bands mark the edges of tectonic plates, the large slabs that make up Earth's outer shell.</p><p>The plates move, usually a few centimetres a year, and they meet along boundaries. At each boundary, the plates can pull apart, push together or slide past one another. Each style creates different landforms and different kinds of earthquakes.</p><p>This lesson explains the three boundary types. It also shows how all three appear around India, from the Himalayas to the Indian Ocean. Knowing the type of boundary lets geologists judge, in broad terms, what hazards a region faces.</p>"
+  },
+  {
+   "tag": "Core idea",
+   "h": "Three ways plates meet",
+   "b": "<p>A plate boundary is classified by how its two plates move relative to each other. There are three basic types, and each one is linked to what happens to the crust.</p><ul><li><b>Divergent:</b> plates move apart, and new crust forms in the gap.</li><li><b>Convergent:</b> plates move together. One plate may sink beneath the other, or both may crumple and rise.</li><li><b>Transform:</b> plates slide sideways past each other. Crust is neither made nor destroyed.</li></ul><svg class=\"d\" viewBox=\"0 0 320 170\" role=\"img\" aria-label=\"Three plate boundary types: divergent, convergent and transform\"><defs><marker id=\"pb-a\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto\"><path d=\"M0,0 L10,5 L0,10 z\" fill=\"#1d2433\"/></marker></defs><rect x=\"8\" y=\"14\" width=\"100\" height=\"28\" rx=\"5\" fill=\"#f1e4c6\"/><text x=\"58\" y=\"33\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1d2433\">Divergent</text><line x1=\"156\" y1=\"28\" x2=\"124\" y2=\"28\" stroke=\"#1d2433\" stroke-width=\"2\" marker-end=\"url(#pb-a)\"/><line x1=\"164\" y1=\"28\" x2=\"196\" y2=\"28\" stroke=\"#1d2433\" stroke-width=\"2\" marker-end=\"url(#pb-a)\"/><text x=\"160\" y=\"50\" font-size=\"11\" text-anchor=\"middle\" fill=\"#5d6474\">new crust</text><rect x=\"8\" y=\"56\" width=\"100\" height=\"28\" rx=\"5\" fill=\"#dceaec\"/><text x=\"58\" y=\"75\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1d2433\">Convergent</text><line x1=\"124\" y1=\"70\" x2=\"156\" y2=\"70\" stroke=\"#1d2433\" stroke-width=\"2\" marker-end=\"url(#pb-a)\"/><line x1=\"196\" y1=\"70\" x2=\"164\" y2=\"70\" stroke=\"#1d2433\" stroke-width=\"2\" marker-end=\"url(#pb-a)\"/><text x=\"160\" y=\"94\" font-size=\"11\" text-anchor=\"middle\" fill=\"#5d6474\">plates meet</text><rect x=\"8\" y=\"116\" width=\"100\" height=\"28\" rx=\"5\" fill=\"#f4dcd5\"/><text x=\"58\" y=\"135\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1d2433\">Transform</text><line x1=\"160\" y1=\"116\" x2=\"160\" y2=\"144\" stroke=\"#a3362a\" stroke-width=\"2\" stroke-dasharray=\"4 3\"/><line x1=\"130\" y1=\"140\" x2=\"130\" y2=\"120\" stroke=\"#1d2433\" stroke-width=\"2\" marker-end=\"url(#pb-a)\"/><line x1=\"190\" y1=\"120\" x2=\"190\" y2=\"140\" stroke=\"#1d2433\" stroke-width=\"2\" marker-end=\"url(#pb-a)\"/><text x=\"160\" y=\"164\" font-size=\"11\" text-anchor=\"middle\" fill=\"#5d6474\">plates slide past</text></svg><p>The three types are the building blocks of plate tectonics. Most earthquakes happen along these boundaries. The type of boundary helps explain how deep and how strong the earthquakes are likely to be.</p>"
+  },
+  {
+   "tag": "Key idea",
+   "h": "Divergent: plates pull apart",
+   "b": "<p>At a <b>divergent boundary</b>, two plates move away from each other. Hot rock from the mantle rises into the gap. As it rises, the pressure drops, and part of the rock melts. The magma cools to form new oceanic crust. The earlier lesson on seafloor spreading explains that process in more detail, so this lesson covers only the boundary itself.</p><p>Along the ocean floor, divergent boundaries form long chains of volcanic ridges, called <b>mid-ocean ridges</b>. On land, the same pulling apart stretches the crust and forms <b>rift valleys</b>. The East African Rift is the best known land example, where the crust is slowly splitting.</p><p>Divergent boundaries usually produce shallow earthquakes of modest size. Plates usually separate by a few centimetres a year. That is slow by human standards, but over millions of years it opens an ocean.</p>"
+  },
+  {
+   "tag": "Key idea",
+   "h": "Convergent: plates collide",
+   "b": "<p>At a <b>convergent boundary</b>, two plates move toward each other. Something has to give. One plate may sink beneath the other, or both may crumple and rise. Geologists sort convergent boundaries into three pairs, depending on the type of crust on each side.</p><ul><li><b>Oceanic with oceanic.</b> One plate sinks and forms a deep trench and a chain of islands, called an island arc. The Aleutian and Mariana arcs are examples.</li><li><b>Oceanic with continental.</b> The denser oceanic plate sinks, and a volcanic mountain belt forms on the continent, as in the Andes. The next lesson covers this type in detail.</li><li><b>Continental with continental.</b> Continental crust is too light to sink far, so both plates crumple and thicken into mountains. The Himalayas are the example, and they have a lesson of their own.</li></ul><p>Many of the largest earthquakes and the highest mountains are linked to convergent boundaries. The type of crust on each side decides which landforms appear.</p>"
+  },
+  {
+   "tag": "Key idea",
+   "h": "Tuzo Wilson names a new kind of fault",
+   "b": "<p>In 1965 the Canadian geophysicist J. Tuzo Wilson published a paper in the journal <i>Nature</i>. He proposed a new class of fault, now called a <b>transform fault</b>, which links two offset segments of a mid-ocean ridge.</p><p>Wilson noticed that the ridge segments were offset. Between the two ridge ends, the two sides of the fault slide past each other. Outside that short section, both sides move in the same direction, so there is no slip. This means a transform fault is active only in the stretch between the ridge ends.</p><p>The idea fitted well with the view that the ocean floor moves as large plates. Wilson's paper is one of the classic sources on the subject, and it is listed below.</p>"
+  },
+  {
+   "tag": "Debate",
+   "h": "What drives the plates?",
+   "b": "<p>Scientists agree that plates move. They still argue about what drives them. Three forces are often discussed. <b>Slab pull</b> is the pull of a dense oceanic plate sinking at a subduction zone, which drags the rest of the plate along. <b>Ridge push</b> is the sideways push from high, hot ridges that slide down their flanks. <b>Mantle convection</b> is the slow circulation of hot rock deep below the plates.</p><p>Many researchers think slab pull is the strongest of these, because it acts most directly on the plates. Others argue that mantle flow matters more, and that ridge push is weaker than it looks. The debate is about how much each force contributes. It is not about whether plates move at all.</p>"
+  },
+  {
+   "tag": "Critique",
+   "h": "Real boundaries are messy",
+   "b": "<p>The three-way split is a useful model, but real boundaries are often wider and more complicated. Continental crust deforms over broad zones rather than along thin lines. Tibet, for example, is a high plateau with many faults spread across it. The western United States has a broad zone of stretching called the Basin and Range, which does not fit a neat divergent line.</p><p>Boundaries can also change over time. A boundary that was convergent may later become transform, and some faults link several types in one system. Geologists therefore map each boundary in detail rather than assign it to a box.</p><p>The three types are a starting point, not a complete answer. Students should treat them as a clear model that real places often bend.</p>"
+  },
+  {
+   "tag": "Indian angle",
+   "h": "India sits at all three types",
+   "b": "<p>India is a good place to see all three types. In the north, the Indian plate has collided with the Eurasian plate. This convergent collision of two continental plates raised the Himalayas and the Tibetan plateau. Estimates put the start of the collision at about 50 million years ago, although the exact timing is debated.</p><p>In the east, the Indian plate dives beneath the Burma and Sunda plates along the Andaman and Sumatra subduction zone. The Andaman and Nicobar Islands lie close to this convergent boundary. Within Myanmar, the Sagaing Fault is a large strike-slip fault. It is of the transform type and runs roughly north to south.</p><p>In the south and west, the Indian Ocean holds divergent ridges. The Carlsberg Ridge separates the Indian plate from the African plate in the north-west of the ocean. Further south, the Central Indian Ridge is another divergent boundary. Both ridges are still spreading today.</p>"
+  },
+  {
+   "tag": "Go deeper",
+   "h": "Go deeper: why India still pushes north",
+   "b": "<p>India's collision with Eurasia did not stop when the two continents first met. Satellite positioning, measured since the 1990s, shows that India is still moving north and pushing into Asia at a few centimetres a year. The Himalayas and the Tibetan plateau are still being shortened and thickened as a result.</p><p>The shortening is not spread evenly. Much of it is taken up by large thrust faults along the front of the Himalayas. The 2015 Gorkha earthquake in Nepal, of magnitude about 7.8, slipped along one of these shallow faults that dip beneath the mountains. It was a convergent-boundary event, even though both plates involved are continental.</p><p>Geologists still debate how the shortening is shared between thickening the crust and pushing material sideways. Some models have blocks of Tibet escaping eastward. Others favour crust that thickens under its own weight. Both ideas fit parts of the evidence.</p><p>The lesson for hazard work is that a convergent boundary can release large earthquakes even where neither plate is sinking. Hazard planners therefore treat the Himalaya as an active earthquake zone, not a finished mountain range.</p>"
+  },
+  {
+   "tag": "Recap",
+   "h": "Recap: the main points",
+   "b": "<ul><li>Divergent boundaries pull plates apart. New crust forms there, as at mid-ocean ridges.</li><li>Convergent boundaries push plates together. One plate may sink, or both may crumple into mountains.</li><li>Transform boundaries slide plates past each other. Crust is neither made nor destroyed.</li><li>Wilson's transform faults are active only between the ends of offset ridge segments.</li><li>India has all three types, from the Himalayas to the Carlsberg Ridge and the Sagaing Fault.</li></ul>"
+  },
+  {
+   "tag": "Exam lens",
+   "cls": "exam",
+   "h": "How exam questions test it",
+   "b": "<p><b>Likely question 1.</b> “Discuss the three types of plate boundary, with an example of each.”<br>Answer outline: divergent boundaries and mid-ocean ridges, with the East African Rift on land; convergent boundaries and their three pairs, with the Andes and the Himalayas; transform boundaries, with the San Andreas Fault.</p><p><b>Likely question 2.</b> “Examine the role of transform faults in plate tectonics.”<br>Answer outline: Wilson's 1965 idea; offset ridge segments; activity only between ridge ends; crust neither made nor destroyed; the San Andreas and the 1906 San Francisco earthquake.</p><p><b>Likely question 3.</b> “Discuss the tectonic setting of India and its neighbourhood.”<br>Answer outline: the Himalayan collision; the Andaman and Sumatra subduction zone; the Carlsberg and Central Indian ridges; the Sagaing Fault in Myanmar.</p>"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Consider the following statements:\n1. Transform faults that link two segments of a mid-ocean ridge slip only in the short section between the ridge ends.\n2. At a convergent boundary, the plates move apart and new crust forms.\nWhich of the statements given above is/are correct?",
+   "o": [
+    "1 and 2 only",
+    "Neither 1 nor 2",
+    "2 only",
+    "1 only"
+   ],
+   "a": 3,
+   "w": "1 is true: transform faults between offset ridge segments are active only between the ridge ends. 2 is false: at a convergent boundary the plates move together, not apart."
+  },
+  {
+   "q": "Consider the following statements:\n1. Continental crust is generally lighter than oceanic crust, so continental plates tend not to sink far when they collide.\n2. Ridge push is agreed by all scientists to be the main force that moves plates.\n3. Real plate boundaries can be wide zones of deformation, as in Tibet.\nWhich of the statements given above is/are correct?",
+   "o": [
+    "1 and 3 only",
+    "2 and 3 only",
+    "1 and 2 only",
+    "1, 2 and 3"
+   ],
+   "a": 0,
+   "w": "1 is true: continental crust is lighter, so it resists sinking. 2 is false: researchers still debate what drives the plates. 3 is true: Tibet shows that boundaries can be wide zones. Statements 1 and 3 are correct."
+  },
+  {
+   "q": "Consider the following statements:\n1. The Andaman and Nicobar Islands lie close to a subduction zone where the Indian plate dives beneath the Burma and Sunda plates.\n2. The Central Indian Ridge is a transform boundary.\n3. The Sagaing Fault in Myanmar is a transform-type boundary.\nHow many of the statements given above are correct?",
+   "o": [
+    "All three",
+    "None",
+    "Only two",
+    "Only one"
+   ],
+   "a": 2,
+   "w": "1 is true: the Indian plate subducts beneath the Burma and Sunda plates near the Andaman and Nicobar Islands. 2 is false: the Central Indian Ridge is a divergent boundary. 3 is true: the Sagaing Fault is of the transform type. Two are correct."
+  },
+  {
+   "q": "Consider the following statements:\nStatement-I: The three boundary types are distinguished by how the plates move relative to each other.\nStatement-II: Transform boundaries move plates toward each other, so crust is destroyed there.\nWhich one of the following is correct in respect of the above statements?",
+   "o": [
+    "Both Statement-I and Statement-II are individually true and Statement-II is the correct explanation of Statement-I",
+    "Statement-I is true but Statement-II is false",
+    "Both Statement-I and Statement-II are individually true but Statement-II is not the correct explanation of Statement-I",
+    "Statement-I is false but Statement-II is true"
+   ],
+   "a": 1,
+   "w": "Statement-I is true: the boundary type depends on plate motion. Statement-II is false: transform plates slide past each other, neither toward nor apart, and crust is neither made nor destroyed."
+  },
+  {
+   "q": "Which one of the following is NOT a feature of a convergent boundary?",
+   "o": [
+    "A deep trench and island arc made by one oceanic plate sinking",
+    "Mountains built where two continental plates crumple together",
+    "Crust neither made nor destroyed along a sliding fault",
+    "A volcanic belt above a sinking oceanic plate"
+   ],
+   "a": 2,
+   "w": "The first, second and fourth are convergent features. A sliding fault where crust is neither made nor destroyed is a transform boundary, so the third is the one that is not."
+  },
+  {
+   "q": "Which landforms mark divergent boundaries on the ocean floor?",
+   "o": [
+    "Trenches",
+    "Volcanic arcs",
+    "Accretionary wedges",
+    "Mid-ocean ridges"
+   ],
+   "a": 3,
+   "w": "Mid-ocean ridges are chains of volcanic ridges where plates pull apart. Trenches and accretionary wedges are convergent features, and volcanic arcs form above sinking plates."
+  },
+  {
+   "q": "Which mountain range was built by the collision of the Indian and Eurasian plates?",
+   "o": [
+    "Himalayas",
+    "Andes",
+    "Western Ghats",
+    "Alps"
+   ],
+   "a": 0,
+   "w": "The Himalayas formed when the Indian and Eurasian continental plates collided. The Andes formed above a sinking oceanic plate."
+  },
+  {
+   "q": "Which fault marks the boundary between the Pacific and North American plates?",
+   "o": [
+    "Sagaing Fault",
+    "San Andreas Fault",
+    "Carlsberg Ridge",
+    "Mariana Trench"
+   ],
+   "a": 1,
+   "w": "The San Andreas Fault is the boundary between the Pacific and North American plates. The Sagaing Fault is in Myanmar, and the Carlsberg Ridge and Mariana Trench are not faults."
+  },
+  {
+   "q": "Which ridge separates the Indian plate from the African plate?",
+   "o": [
+    "Central Indian Ridge",
+    "Mid-Atlantic Ridge",
+    "Carlsberg Ridge",
+    "East Pacific Rise"
+   ],
+   "a": 2,
+   "w": "The Carlsberg Ridge separates the Indian and African plates. The Central Indian Ridge lies further south, and the Mid-Atlantic and East Pacific ridges are elsewhere."
+  },
+  {
+   "q": "Which rift is the best known land example of a divergent boundary?",
+   "o": [
+    "East African Rift",
+    "Himalayan front",
+    "San Andreas Fault",
+    "Andes"
+   ],
+   "a": 0,
+   "w": "The East African Rift is the best known land example of a divergent boundary. The San Andreas is transform, the Himalayan front is convergent, and the Andes is a convergent arc."
+  }
+ ],
+ "sources": [
+  "Press, F. and Siever, R. (2001). Understanding Earth. 3rd edn. New York: W.H. Freeman.",
+  "Wilson, J.T. (1965). A new class of faults and their bearing on continental drift. Nature, 207, 343-347.",
+  "U.S. Geological Survey, public resources on plate tectonics and the San Andreas Fault (usgs.gov)."
+ ],
+ "verified": "2026-12-11"
+}
