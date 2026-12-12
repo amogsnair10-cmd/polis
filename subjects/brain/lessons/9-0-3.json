@@ -1,0 +1,195 @@
+{
+ "id": "9-0-3",
+ "title": "Neuromorphic Chips and the Limits of Analogy",
+ "emoji": "⚙️",
+ "cards": [
+  {
+   "tag": "Why this matters",
+   "h": "Twenty watts versus a data centre",
+   "b": "<p>The human brain runs on roughly 20 watts, about the power of a dim light bulb. It holds around 86 billion neurons and does a remarkable range of work with that power. Large AI systems, by contrast, can need enormous amounts of electricity for training and for everyday use.</p><p>This gap has led engineers to build <b>neuromorphic chips</b>, which borrow ideas from neurons and synapses. The promise is energy efficiency and new kinds of computing. The risk is confusing a useful engineering analogy with a copy of the brain. This lesson looks at both sides.</p>"
+  },
+  {
+   "tag": "Core idea",
+   "h": "Why conventional computers differ from brains",
+   "b": "<p>Most computers follow the <b>von Neumann architecture</b>, from a 1945 report by John von Neumann and colleagues. Memory and processing are separate, and data moves back and forth between them. That traffic is called the von Neumann bottleneck. Work is also organised around a global clock that sets the timing of every step.</p><p>Brains are different in several ways. Memory and processing are closely mixed, neurons communicate in brief spikes, and activity happens when events occur rather than on a fixed clock. Learning changes the connections in place. These features suggest a different style of hardware.</p>"
+  },
+  {
+   "tag": "Key idea",
+   "h": "Carver Mead and neuromorphic engineering",
+   "b": "<p>In the late 1980s and 1990s Carver Mead and colleagues began building analogue silicon circuits that mimicked parts of the nervous system. Mead is widely credited with coining the term <b>neuromorphic</b>, meaning brain-shaped. Along with Misha Mahowald, he built a silicon retina that responded to changes in light in a way similar to biological retinas.</p><p>Mead's central idea was that the physics of silicon could be used to model neural computation directly, rather than simulating it step by step in software. That idea still shapes the field, although today many neuromorphic systems are digital.</p>"
+  },
+  {
+   "tag": "Key study",
+   "h": "IBM's TrueNorth (2014)",
+   "b": "<p>In 2014 Paul Merolla and colleagues at IBM reported in <i>Science</i> a chip called TrueNorth. It contained about one million spiking neurons and 256 million synapses, and it used little power for its size. The chip was built from many small cores that communicate through a network of spikes.</p><p>The result was a major demonstration that spiking hardware can scale. It did not show that the chip could match a brain, however. Its neurons were far simpler than real ones, and the chip was built for particular tasks.</p>"
+  },
+  {
+   "tag": "Key idea",
+   "h": "Spikes, events and Intel's Loihi",
+   "b": "<p>A spiking neural network sends information as discrete spikes, and the timing of spikes can carry meaning. An event-driven chip does work only when a spike arrives, so idle parts of the circuit use very little power. This suits some sparse tasks, such as sensing changes in a scene.</p><p>Intel's Loihi, first reported in 2018, is a neuromorphic research chip that supports on-chip learning. Each chip holds over one hundred thousand neurons. Its importance lies in trying new learning rules in hardware, but its gains depend heavily on the task and on how the software is written.</p>"
+  },
+  {
+   "tag": "Key idea",
+   "h": "Memristors: a device that remembers",
+   "b": "<p>Leon Chua proposed the <b>memristor</b> in 1971 as a circuit element whose resistance depends on the history of the current that has flowed through it. Its resistance can be changed and then held, which makes it a possible model of a synapse whose strength changes with use.</p><p>Memristors have attracted wide interest, and prototypes have been built. Turning them into reliable, mass-produced components that work together in large systems is a much harder problem. The idea is promising, but it is not yet a settled technology for brain-like computing.</p>"
+  },
+  {
+   "tag": "Debate",
+   "h": "Where the analogy breaks down",
+   "b": "<p>A chip with a million artificial neurons is not a brain. A human brain has around 86 billion neurons, and each may connect to thousands of others. Estimates of the number of synapses run to the order of 100 trillion. Real neurons have branching dendrites that do their own computing, many chemical messengers, and support cells that help regulate them.</p><p>Most neuromorphic chips model a simple spiking unit. Researchers disagree about how much of the real detail matters for computation. Some argue that biological detail is essential for efficient learning. Others argue that the principle of event-driven computing is what counts. Both views keep the analogy useful, and both show its limits.</p>"
+  },
+  {
+   "tag": "Critique",
+   "h": "Energy claims need a fair baseline",
+   "b": "<p>Press releases about brain-like chips often report large energy savings. These figures usually compare a specific task on a specialised chip with a general-purpose processor doing the same task in a particular way. The comparison can be fair, but it can also hide trade-offs. The chip may need specialised software, may handle only some kinds of problems, or may lose accuracy.</p><p>Good evidence specifies the task, the benchmark, the accuracy, the energy measurement method and the baseline. Without these details, a headline number tells the reader very little.</p>"
+  },
+  {
+   "tag": "Indian angle",
+   "h": "India's chips, research and dependence",
+   "b": "<p>The India Semiconductor Mission was approved by the Union Cabinet in December 2021, with a large outlay to build a manufacturing ecosystem. Several chip and assembly projects have been announced since then. Progress depends on fabrication plants, design talent and supply chains, and these take years to build.</p><p>Research in neuromorphic and low-power computing is carried out at institutions such as the Indian Institute of Science and several Indian Institutes of Technology. The wider question for India is whether it will design and make chips, not only use them. Energy costs and the growing demand for computing also make efficiency a national concern.</p>"
+  },
+  {
+   "tag": "In real life",
+   "h": "Reading a brain-like chip headline",
+   "b": "<p>When a headline says a chip works like the brain, ask four questions. What task was tested? What was the baseline? Was the result published and checked by others? Does the chip work outside the lab, in real devices and with real data?</p><p>A device can be brain-inspired without being brain-like in any deep sense. Many useful advances in computing have come from simple principles, such as separating memory and processing or using events instead of a clock. Read the claim for what it is.</p>"
+  },
+  {
+   "tag": "Go deeper",
+   "h": "Go deeper: why analogies help and mislead",
+   "b": "<p>Analogies are powerful tools in science. The comparison between a neuron and a switch, or between a brain and a computer, helps people see a system's structure and suggests ideas to test. Mead's approach used the physics of silicon to reproduce neural function, which made the analogy concrete and testable.</p><p>Analogies also mislead when they are taken too literally. A transistor is not a neuron, and a neuron is not a weighted sum. Each comparison hides differences that may be important. For the brain, the differences include the role of timing, chemistry, development and the body's energy budget.</p><p>There is also a historical lesson. Early enthusiasm for brain-inspired machines often outran what was built. Expectations rose, results disappointed, and funding fell. Later, new methods and more data brought real progress, but the cycle taught researchers to separate the principle from the picture.</p><p>For students, a useful habit is to ask what an analogy explains and what it leaves out. The best use of a model is to make a specific prediction that can be tested, not to claim that the model is the thing itself.</p>"
+  },
+  {
+   "tag": "Recap",
+   "h": "Recap: the main points",
+   "b": "<ul><li>The brain runs on about 20 watts and holds around 86 billion neurons.</li><li>Conventional computers separate memory and processing, which creates a bottleneck.</li><li>Carver Mead helped found neuromorphic engineering and is credited with the term.</li><li>IBM's TrueNorth (2014) had about one million spiking neurons.</li><li>Event-driven spiking hardware can save energy on some tasks.</li><li>Energy claims need a fair baseline, and the analogy has clear limits.</li></ul><p>The main message: neuromorphic chips are a useful engineering idea, not a copy of the brain.</p>"
+  },
+  {
+   "tag": "Exam lens",
+   "cls": "exam",
+   "h": "How exam questions test it",
+   "b": "<p><b>Likely question 1.</b> \"Neuromorphic computing may offer an alternative to conventional architectures. Discuss.\"<br>Answer outline: the von Neumann bottleneck; spiking and event-driven designs; examples such as TrueNorth and Loihi; energy benefits on some tasks; limits in software, scale and accuracy.</p><p><b>Likely question 2.</b> \"Brain-inspired computing is more analogy than replica. Comment.\"<br>Answer outline: the neuron count and synapse estimates; the missing biological detail; Mead's engineering approach; the value of analogies and their limits.</p><p><b>Likely question 3.</b> \"India's semiconductor ambitions must go beyond assembly. Discuss.\"<br>Answer outline: the India Semiconductor Mission (2021); fabrication, design and skills; research in low-power computing; import dependence; energy efficiency as a national concern.</p>"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Consider the following statements:\n1. The human brain uses roughly 20 watts of power.\n2. Neuromorphic chips always use more energy than graphics processors.\nWhich of the statements given above is/are correct?",
+   "o": [
+    "1 only",
+    "2 only",
+    "1 and 2 only",
+    "Neither 1 nor 2"
+   ],
+   "a": 0,
+   "w": "1 is true: the brain runs on roughly 20 watts. 2 is false: energy use depends on the task, and event-driven chips can save energy on some tasks."
+  },
+  {
+   "q": "Roughly how many neurons does the human brain contain?",
+   "o": [
+    "About 86 thousand",
+    "About 86 million",
+    "About 86 billion",
+    "About 86 trillion"
+   ],
+   "a": 2,
+   "w": "Estimates put the human brain at around 86 billion neurons. The other figures are far too small or too large."
+  },
+  {
+   "q": "Consider the following statements:\n1. Carver Mead is widely credited with coining the term neuromorphic.\n2. IBM's TrueNorth chip, reported in 2014, had about one million spiking neurons.\n3. Carver Mead first described the memristor in the 1990s.\nWhich of the statements given above is/are correct?",
+   "o": [
+    "1 and 3 only",
+    "2 and 3 only",
+    "1, 2 and 3",
+    "1 and 2 only"
+   ],
+   "a": 3,
+   "w": "1 is true: Mead is credited with the term. 2 is true: TrueNorth had about one million neurons. 3 is false: Leon Chua proposed the memristor in 1971."
+  },
+  {
+   "q": "Consider the following pairs:\n1. Carver Mead: neuromorphic engineering\n2. IBM TrueNorth (2014): about one million spiking neurons\n3. Intel Loihi: about one billion neurons on a single chip\nHow many pairs are correctly matched?",
+   "o": [
+    "Only two",
+    "All three",
+    "Only one",
+    "None"
+   ],
+   "a": 0,
+   "w": "Pairs 1 and 2 are correct. Pair 3 is wrong: Loihi holds over one hundred thousand neurons per chip. Two are correct."
+  },
+  {
+   "q": "Consider the following statements:\nStatement-I: Neuromorphic chips may use less energy than conventional processors on some tasks.\nStatement-II: Spiking hardware does work mainly when events arrive, so idle parts of the circuit use little power.\nWhich one of the following is correct in respect of the above statements?",
+   "o": [
+    "Statement-I is true but Statement-II is false",
+    "Both Statement-I and Statement-II are individually true and Statement-II is the correct explanation of Statement-I",
+    "Both Statement-I and Statement-II are individually true but Statement-II is not the correct explanation of Statement-I",
+    "Statement-I is false but Statement-II is true"
+   ],
+   "a": 1,
+   "w": "Both are true. Event-driven operation is the reason that such chips can save energy on some tasks, so Statement-II explains Statement-I."
+  },
+  {
+   "q": "Which one of the following is NOT a feature of brains, in contrast with conventional computers?",
+   "o": [
+    "Memory and processing are closely mixed",
+    "Neurons communicate in brief spikes",
+    "Learning changes connections in place",
+    "A single global clock sets the timing of every neuron"
+   ],
+   "a": 3,
+   "w": "Brains lack a single global clock, which is one reason for the contrast. The other three are features the lesson links to brains and to spiking, event-driven designs."
+  },
+  {
+   "q": "Which device's resistance depends on the history of current that has flowed through it?",
+   "o": [
+    "Resistor",
+    "Capacitor",
+    "Memristor",
+    "Transistor"
+   ],
+   "a": 2,
+   "w": "A memristor's resistance depends on the history of the current through it. That makes it a possible model of a synapse, though it is not yet a settled technology."
+  },
+  {
+   "q": "What does the India Semiconductor Mission aim to build?",
+   "o": [
+    "A semiconductor manufacturing ecosystem",
+    "Nuclear reactors",
+    "A national railway network",
+    "A satellite constellation"
+   ],
+   "a": 0,
+   "w": "The India Semiconductor Mission, approved in December 2021, aims to build a semiconductor manufacturing ecosystem."
+  },
+  {
+   "q": "Which term describes the bottleneck caused by separating memory and processing in classic computers?",
+   "o": [
+    "Hebbian learning",
+    "Von Neumann bottleneck",
+    "Dropout",
+    "Cochlear coding"
+   ],
+   "a": 1,
+   "w": "The von Neumann bottleneck is the limit on data flow between separate memory and processor in conventional architecture."
+  },
+  {
+   "q": "Roughly how much power does the human brain use?",
+   "o": [
+    "About 2 watts",
+    "About 20 watts",
+    "About 200 watts",
+    "About 2 kilowatts"
+   ],
+   "a": 1,
+   "w": "The human brain runs on roughly 20 watts, about the power of a dim light bulb."
+  }
+ ],
+ "sources": [
+  "Mead, C. (1990). Neuromorphic electronic systems. Proceedings of the IEEE.",
+  "Mahowald, M. and Mead, C. (1991). The silicon retina. Scientific American.",
+  "Merolla, P.A. and colleagues (2014). A million spiking-neuron integrated circuit with a scalable communication network and interface. Science.",
+  "Davies, M. and colleagues (2018). Loihi: a neuromorphic manycore processor with on-chip learning. IEEE Micro.",
+  "Chua, L.O. (1971). Memristor: the missing circuit element. IEEE Transactions on Circuit Theory.",
+  "Azevedo, F.A.C. and colleagues (2009). Equal numbers of neuronal and nonneuronal cells make the human brain an isometrically scaled-up primate brain. Journal of Comparative Neurology.",
+  "Government of India (2021). Cabinet approval of the India Semiconductor Mission."
+ ],
+ "verified": "2026-12-11"
+}

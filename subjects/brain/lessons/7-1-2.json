@@ -1,0 +1,194 @@
+{
+ "id": "7-1-2",
+ "title": "Anaesthesia and Unconsciousness",
+ "emoji": "💤",
+ "cards": [
+  {
+   "tag": "Why this matters",
+   "h": "Millions of patients, one big question",
+   "b": "<p>Every year, many millions of operations are carried out under general anaesthesia. Patients lose consciousness, feel no pain during the procedure and usually wake with little memory of it. Anaesthesia is one of the most important safety achievements of modern medicine.</p><p>It also raises a deep question. What happens in the brain when consciousness switches off, and does it switch off in the same way as sleep or coma? Answering this helps doctors monitor patients. It also helps scientists test theories of consciousness, because anaesthesia can be controlled and reversed.</p>"
+  },
+  {
+   "tag": "Core idea",
+   "h": "Many drugs, several targets",
+   "b": "<p>General anaesthetics come in two main forms. Inhaled agents, such as sevoflurane, are breathed in. Intravenous agents, such as propofol, are injected. The drugs are chemically diverse and do not work through one shared mechanism.</p><p>Propofol is thought to work mainly by enhancing GABA-A receptors, which increase inhibition in the brain. Ketamine works differently: it blocks NMDA receptors, which are involved in excitatory signalling. Many inhaled agents also act on GABA-A receptors. This variety of targets is one reason scientists have not found a single switch for consciousness.</p>"
+  },
+  {
+   "tag": "Key idea",
+   "h": "1846: ether in Boston",
+   "b": "<p>In October 1846 William Morton gave a public demonstration in Boston in which a patient was put to sleep with ether for an operation. The patient felt no pain during the procedure. Henry Jacob Bigelow published an account in the <i>Boston Medical and Surgical Journal</i> that same year, which helped spread the news. Surgery changed quickly after that.</p><p>Before this, surgeons had relied on speed, restraint and other crude methods to get through an operation. The shift from pain as a fixed part of surgery to controlled unconsciousness is one of the largest changes in medical history.</p>"
+  },
+  {
+   "tag": "Key study",
+   "h": "Consciousness as a network, not a switch",
+   "b": "<p>In 2008 Michael Alkire, Anthony Hudetz and Giulio Tononi published a review in <i>Science</i> titled “Consciousness and anesthesia”. They argued that anaesthetics do not simply shut the cortex off. Instead, they disrupt how different parts of the brain communicate, especially connections between the thalamus and the cortex.</p><p>This view treats consciousness as depending on integrated activity across brain regions. If communication breaks down, experience may disappear even though many local processes continue. The idea is influential, but it is one interpretation of the evidence, and other researchers emphasise different mechanisms.</p>"
+  },
+  {
+   "tag": "Key idea",
+   "h": "Burst suppression: the EEG in deep anaesthesia",
+   "b": "<p>In deep anaesthesia, the EEG can show a pattern called <b>burst suppression</b>. The brain alternates between brief bursts of activity and quiet periods with little electrical activity. This pattern is a sign of heavy suppression, and it is used in some monitoring systems.</p><p>In a 2010 review in the <i>New England Journal of Medicine</i>, Emery Brown, Ralph Lydic and Nicholas Schiff compared general anaesthesia, natural sleep and coma. They showed that these states share some EEG features, but they also differ in important ways. A patient who looks asleep on the monitor is not necessarily in the same state as a person sleeping naturally.</p>"
+  },
+  {
+   "tag": "Key idea",
+   "h": "The workspace view of anaesthesia",
+   "b": "<p>In 2020 George Mashour and colleagues, including Stanislas Dehaene, published a review in <i>Neuron</i> that applies the global neuronal workspace idea to anaesthesia. On this view, anaesthetics block the brain's ability to broadcast information widely, especially between frontal and posterior areas. Local processing may continue, but it does not become globally available.</p><p>This explanation fits some results, such as the loss of widely spreading responses during deep anaesthesia. It is still a theory, and it does not explain every observation. Other researchers stress the role of local cortical activity, so the question is not closed.</p>"
+  },
+  {
+   "tag": "Debate",
+   "h": "Turning off, or turning down?",
+   "b": "<p>Anaesthesia can be seen as turning down arousal, the general level of alertness, or as breaking up the integration of information. These are different claims. Turning down arousal would predict that consciousness fades gradually. Breaking up integration would predict a sharper change, when information no longer spreads.</p><p>Evidence has been pulled both ways. Some experiments report a fairly sharp transition in responses, while others find gradual change. The results depend on how stimuli, measures and drug levels are chosen. The debate is productive, because it forces careful testing of each claim.</p>"
+  },
+  {
+   "tag": "Critique",
+   "h": "Awareness during surgery is rare, not zero",
+   "b": "<p>Some patients wake during surgery or remember parts of it. This is called awareness under general anaesthesia. It is rare, and most cases cause no lasting harm, but it can be distressing. Its causes include too little drug at key moments, certain patient conditions and some surgical settings.</p><p>EEG-based depth monitors, such as the bispectral index, or BIS, were developed to help guide dosing. They can reduce the risk of awareness in some settings, but they do not remove it. Doctors combine monitoring with clinical signs, and the choice of monitoring depends on the case. Claims that a single device guarantees no awareness go beyond the evidence.</p>"
+  },
+  {
+   "tag": "Myth check",
+   "h": "Myths: anaesthesia is just sleep, and pain disappears",
+   "b": "<div class=\"box\"><h4>General anaesthesia is the same as sleep</h4><p>Not quite. Anaesthesia and natural sleep share some EEG features, but they are different states, and the brain patterns differ in important ways.</p></div><div class=\"box\"><h4>Anaesthesia always removes pain</h4><p>Not always. Consciousness and pain relief are separate. Pain control during surgery often needs separate drugs, which is why anaesthetists use analgesics along with anaesthetics.</p></div><div class=\"box\"><h4>A switch turns the brain off</h4><p>The metaphor is misleading. Brain activity changes in patterns that depend on the dose, the drug and the person, rather than shutting down in one step.</p></div>"
+  },
+  {
+   "tag": "Indian angle",
+   "h": "Sushruta, wine and the long history of pain relief",
+   "b": "<p>The <i>Sushruta Samhita</i> is an ancient Sanskrit medical text that describes many surgical procedures. It mentions giving intoxicating drinks, such as wine, to patients to dull pain before surgery. The text's date is debated, and the exact details of its methods are not always clear, so claims about its precision should be cautious.</p><p>Modern anaesthesia in India has grown through hospitals, training programmes and trained anaesthetists. Many rural areas still have too few trained anaesthetists, and this gap affects surgical care. Safe anaesthesia depends on trained staff, monitoring and equipment, not only on the drug. The history is a reminder that the wish to control pain has a long past in India, and that modern safety depends on training.</p>"
+  },
+  {
+   "tag": "Go deeper",
+   "h": "Go deeper: slow changes and a test of consciousness",
+   "b": "<p>Anaesthesia is useful to scientists because the dose can be changed slowly and the drug can be reversed. Researchers can record brain responses at many levels of unconsciousness and see when those responses change. This gives a natural experiment that is hard to create in other ways.</p><p>One method, developed by a team led by Marcello Massimini, uses magnetic pulses to stimulate the cortex and records how the response spreads in the EEG. The complexity of that response, called the perturbational complexity index, is high when people are awake and low during deep sleep and some anaesthesia. The method has also been used in patients with disorders of consciousness. It is promising, but it relies on careful measurement and has not settled the debate.</p><p>The lesson for a reader is that anaesthesia gives researchers a controlled way to test ideas. It does not yet explain how consciousness returns when the drug wears off, and that question is still under study. Measures like this also matter clinically, because a patient who is aware but cannot move may be missed by simple bedside tests.</p>"
+  },
+  {
+   "tag": "Recap",
+   "h": "Recap: the main points",
+   "b": "<ul><li>Anaesthetics are chemically diverse and act on several targets, including GABA-A and NMDA receptors.</li><li>Morton's 1846 demonstration brought ether to surgery in Boston.</li><li>Alkire, Hudetz and Tononi (2008) argued that anaesthesia breaks down communication between brain regions.</li><li>Burst suppression on the EEG marks deep suppression, and anaesthesia differs from natural sleep.</li><li>Global workspace accounts link loss of consciousness to blocked broadcast.</li><li>Awareness during surgery is rare but real, and monitors reduce the risk without removing it.</li></ul><p>Anaesthesia suggests that consciousness depends on how brain regions are connected, not only on how active the brain is. This is still debated.</p>"
+  },
+  {
+   "tag": "Exam lens",
+   "cls": "exam",
+   "h": "How exam questions test it",
+   "b": "<p><b>Likely question 1.</b> “Anaesthesia offers a window on consciousness. Discuss.”<br>Answer outline: describe the controllable and reversible nature of anaesthesia; cite Alkire, Hudetz and Tononi (2008) and the integration view; mention the workspace account (Mashour 2020); end with the limits of inference.</p><p><b>Likely question 2.</b> “Distinguish the effects of general anaesthesia from natural sleep.”<br>Answer outline: note shared EEG features; explain burst suppression; cite Brown, Lydic and Schiff (2010); conclude that the states differ and that a sleep-like EEG does not prove the same state.</p><p><b>Likely question 3.</b> “Awareness during surgery is rare but serious. Comment on its causes and prevention.”<br>Answer outline: define awareness under anaesthesia; list the causes given in the lesson; describe depth monitors such as BIS and their limits; stress trained staff and clinical judgement.</p>"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Consider the following statements:\n1. Propofol is thought to work mainly by enhancing GABA-A receptors.\n2. Ketamine works mainly by enhancing GABA-A receptors, just as propofol does.\nWhich of the statements given above is/are correct?",
+   "o": [
+    "2 only",
+    "1 and 2 only",
+    "Neither 1 nor 2",
+    "1 only"
+   ],
+   "a": 3,
+   "w": "1 is true: propofol is thought to enhance GABA-A receptors. 2 is false: ketamine blocks NMDA receptors, a different target."
+  },
+  {
+   "q": "Consider the following statements:\n1. Morton's 1846 public demonstration in Boston used ether.\n2. Anaesthesia completely switches off all brain activity, so no pattern remains.\n3. Alkire, Hudetz and Tononi argued that anaesthesia disrupts communication between brain regions.\nWhich of the statements given above is/are correct?",
+   "o": [
+    "1 and 2 only",
+    "2 and 3 only",
+    "1, 2 and 3",
+    "1 and 3 only"
+   ],
+   "a": 3,
+   "w": "1 is true: Morton used ether in Boston in 1846. 2 is false: patterns such as burst suppression remain, and activity changes rather than vanishing. 3 is true: the 2008 review argued this. Statements 1 and 3 are correct."
+  },
+  {
+   "q": "Consider the following pairs:\n1. Propofol: an intravenous anaesthetic\n2. Sushruta Samhita: an ancient text that mentions intoxicating drinks before surgery\n3. Burst suppression: a pattern seen on the EEG in light sleep\nHow many pairs are correctly matched?",
+   "o": [
+    "All three",
+    "None",
+    "Only two",
+    "Only one"
+   ],
+   "a": 2,
+   "w": "Pairs 1 and 2 are correct. Pair 3 is wrong: burst suppression is a pattern of deep anaesthesia, not light sleep. Two are correct."
+  },
+  {
+   "q": "Consider the following statements:\nStatement-I: Awareness during surgery is rare but can happen.\nStatement-II: Depth monitors such as BIS reduce but do not remove the risk of awareness.\nWhich one of the following is correct in respect of the above statements?",
+   "o": [
+    "Both Statement-I and Statement-II are individually true and Statement-II is the correct explanation of Statement-I",
+    "Both Statement-I and Statement-II are individually true but Statement-II is not the correct explanation of Statement-I",
+    "Statement-I is true but Statement-II is false",
+    "Statement-I is false but Statement-II is true"
+   ],
+   "a": 1,
+   "w": "Both are true. Statement-II describes what monitors do, but it does not explain why awareness is rare."
+  },
+  {
+   "q": "Which one of the following is NOT a mechanism or pattern named in the lesson?",
+   "o": [
+    "Enhancing GABA-A receptors",
+    "Blocking NMDA receptors",
+    "Burst suppression",
+    "Sleep spindles"
+   ],
+   "a": 3,
+   "w": "The first three are named in the lesson. Sleep spindles are not discussed."
+  },
+  {
+   "q": "Which anaesthetic was used in William Morton's 1846 Boston demonstration?",
+   "o": [
+    "Propofol",
+    "Ketamine",
+    "Ether",
+    "Sevoflurane"
+   ],
+   "a": 2,
+   "w": "Morton's 1846 demonstration used ether."
+  },
+  {
+   "q": "Which receptor does ketamine block?",
+   "o": [
+    "GABA-A receptor",
+    "NMDA receptor",
+    "Dopamine receptor",
+    "Opioid receptor"
+   ],
+   "a": 1,
+   "w": "Ketamine blocks NMDA receptors."
+  },
+  {
+   "q": "Which ancient text is said to mention intoxicating drinks given before surgery?",
+   "o": [
+    "Charaka Samhita",
+    "Sushruta Samhita",
+    "Vedanta Sutra",
+    "Bhagavad Gita"
+   ],
+   "a": 1,
+   "w": "The Sushruta Samhita is the text named in the lesson."
+  },
+  {
+   "q": "What is the name of the EEG-based index that helps guide dosing and lowers the risk of awareness?",
+   "o": [
+    "BIS (bispectral index)",
+    "Glasgow index",
+    "Body mass index",
+    "Ejection index"
+   ],
+   "a": 0,
+   "w": "BIS is an EEG-derived depth monitor mentioned in the lesson."
+  },
+  {
+   "q": "What does burst suppression on the EEG show?",
+   "o": [
+    "Deep suppression of brain activity, with bursts and quiet periods",
+    "Full wakefulness",
+    "A seizure in the frontal lobe",
+    "Normal dreaming"
+   ],
+   "a": 0,
+   "w": "Burst suppression alternates brief bursts of activity with quiet periods, typical of deep anaesthesia."
+  }
+ ],
+ "sources": [
+  "Bigelow, H.J. (1846). Insensibility during surgical operations produced by inhalation. Boston Medical and Surgical Journal.",
+  "Alkire, M.T., Hudetz, A.G. and Tononi, G. (2008). Consciousness and anesthesia. Science.",
+  "Brown, E.N., Lydic, R. and Schiff, N.D. (2010). General anesthesia, sleep, and coma. New England Journal of Medicine.",
+  "Mashour, G.A., Roelfsema, P., Changeux, J.-P. and Dehaene, S. (2020). Conscious processing and the global neuronal workspace hypothesis. Neuron.",
+  "Casali, A.G. et al. (2013). A theoretically based index of consciousness independent of sensory processing and behavior. Science Translational Medicine.",
+  "Sushruta Samhita. Ancient Sanskrit medical text (date debated)."
+ ],
+ "verified": "2026-12-11"
+}

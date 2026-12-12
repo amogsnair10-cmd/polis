@@ -1,0 +1,194 @@
+{
+ "id": "8-0-1",
+ "title": "Parkinson's and Dopamine Loss",
+ "emoji": "🧭",
+ "cards": [
+  {
+   "tag": "Why this matters",
+   "h": "The tremor that starts quietly",
+   "b": "<p>Parkinson's disease is often described as the second most common neurodegenerative disease after Alzheimer's, and its risk rises with age. Many people first notice a small tremor in one hand, a change in handwriting or a loss of smell. Over time, movement becomes slower and stiffer, and balance can be affected.</p><p>The disease is not only about movement. Sleep, mood, digestion and thinking can also change. Its causes are only partly known, and treatments help many symptoms but do not yet stop the disease. This lesson explains the central idea: the loss of dopamine-making cells in one brain area.</p>"
+  },
+  {
+   "tag": "Core idea",
+   "h": "The dopamine cells that die",
+   "b": "<p>In Parkinson's disease, nerve cells in the <b>substantia nigra</b>, a midbrain area, slowly die. These cells make dopamine and send it to the <b>striatum</b>, part of the basal ganglia, which helps start and smooth movement. When most of the dopamine supply is lost, movement signals become weaker and less well timed.</p><p>The classic motor signs are a resting tremor, slowness of movement (bradykinesia), rigidity and problems with balance. Non-motor signs such as loss of smell, sleep problems, constipation and low mood can appear, sometimes years earlier. Under the microscope, many remaining cells contain clumps of a protein called alpha-synuclein, known as Lewy bodies.</p><svg class=\"d\" viewBox=\"0 0 320 150\" role=\"img\" aria-label=\"Dopamine route from substantia nigra to striatum\"><defs><marker id=\"arrPD\" markerWidth=\"8\" markerHeight=\"8\" refX=\"7\" refY=\"4\" orient=\"auto\"><path d=\"M0,0 L8,4 L0,8 z\" fill=\"#1d2433\"/></marker></defs><text x=\"160\" y=\"30\" text-anchor=\"middle\" font-size=\"12\" fill=\"#1d2433\">dopamine signal</text><rect x=\"10\" y=\"40\" width=\"130\" height=\"50\" rx=\"8\" fill=\"#dceaec\" stroke=\"#2f6f7a\"/><text x=\"75\" y=\"61\" text-anchor=\"middle\" font-size=\"13\" fill=\"#1d2433\">Substantia nigra</text><text x=\"75\" y=\"78\" text-anchor=\"middle\" font-size=\"12\" fill=\"#a3362a\">dopamine cells lost</text><rect x=\"180\" y=\"40\" width=\"130\" height=\"50\" rx=\"8\" fill=\"#f1e4c6\" stroke=\"#a8792a\"/><text x=\"245\" y=\"61\" text-anchor=\"middle\" font-size=\"13\" fill=\"#1d2433\">Striatum</text><text x=\"245\" y=\"78\" text-anchor=\"middle\" font-size=\"12\" fill=\"#5d6474\">movement circuits</text><line x1=\"142\" y1=\"65\" x2=\"176\" y2=\"65\" stroke=\"#1d2433\" stroke-width=\"2\" marker-end=\"url(#arrPD)\"/><text x=\"160\" y=\"125\" text-anchor=\"middle\" font-size=\"12\" fill=\"#5d6474\">Dopamine helps start and smooth movement.</text></svg>"
+  },
+  {
+   "tag": "Key idea",
+   "h": "James Parkinson and the shaking palsy",
+   "b": "<p>In 1817 the English doctor James Parkinson published <i>An Essay on the Shaking Palsy</i>. He described tremor, stooped posture, slowed movement and a tendency to fall. He did not know about dopamine, but his description gave the disease its name.</p><p>Parkinson's essay was a careful clinical description, not a theory of brain chemistry. The link between the symptoms and dopamine came much later, through laboratory and clinical work in the twentieth century.</p>"
+  },
+  {
+   "tag": "Key study",
+   "h": "Hornykiewicz and the missing dopamine",
+   "b": "<p>In the 1960s the Austrian pharmacologist Oleh Hornykiewicz and colleagues measured dopamine in the brains of people who had died with Parkinson's disease. They found that dopamine was strongly depleted in the striatum. This finding linked the disease to a specific chemical loss and gave a clear target for treatment.</p><p>Soon after, levodopa, a precursor that the brain converts into dopamine, was used and found to improve symptoms. Arvid Carlsson had shown earlier that dopamine itself acts as a neurotransmitter, and he shared the 2000 Nobel Prize in Physiology or Medicine for this and related work. Levodopa remains a central treatment for many symptoms.</p>"
+  },
+  {
+   "tag": "Key idea",
+   "h": "Lewy bodies and the spread hypothesis",
+   "b": "<p>Lewy bodies, clumps of alpha-synuclein, were described in the brains of people with Parkinson's. In 2003 Heiko Braak and colleagues proposed a staging scheme. They suggested that pathology may start in the lower brainstem or in nerves of the gut, and spread upward to the midbrain over time. The idea is that the disease travels through connected circuits, like a slow wave of damage.</p><p>The staging is influential and useful for research, but it is contested. Not every patient follows the same pattern, and it is not clear whether the spread causes the disease or follows from other processes. The idea of spread is an active hypothesis, not a proven sequence.</p>"
+  },
+  {
+   "tag": "Key idea",
+   "h": "Treatments: medicines, pumps and deep stimulation",
+   "b": "<p>Levodopa is the main medicine for motor symptoms, often given with another drug that stops it breaking down too early in the body. Dopamine agonists act directly on dopamine receptors and can be used earlier or alongside levodopa. Both help symptoms, but neither stops the loss of cells.</p><p>Deep brain stimulation places electrodes in targets such as the subthalamic nucleus or globus pallidus and sends electrical pulses. It can reduce tremor, rigidity and slowness for many patients who have troublesome side effects from medicines. It does not stop the disease from progressing, and it needs careful selection and surgery.</p>"
+  },
+  {
+   "tag": "Debate",
+   "h": "Does the disease start in the gut?",
+   "b": "<p>Braak's staging led to a bold idea: that Parkinson's may begin outside the brain, in the gut, and travel along nerves to the brain. Some studies have reported Lewy-type changes in gut nerves before movement symptoms appear, and this has made the idea attractive to researchers.</p><p>The gut idea is contested. Not all studies agree, and the timing of changes in different organs is hard to pin down. Some researchers think the disease may have several starting points. The debate matters, because it shapes research into early diagnosis and prevention.</p>"
+  },
+  {
+   "tag": "Critique",
+   "h": "Levodopa's long-term side effects",
+   "b": "<p>Levodopa works well for many years in many people, but over time the benefit can fade. Patients may have “on” and “off” periods, when movement improves and then worsens between doses. Long-term use can also cause involuntary movements called dyskinesia, which can be as troubling as the original symptoms.</p><p>This is why treatment is often timed carefully, and why doctors try to balance benefit against side effects. Levodopa treats the symptoms of dopamine loss. It does not replace the cells that have died, and it is not a cure.</p>"
+  },
+  {
+   "tag": "Myth check",
+   "h": "Myths: only shaking, only older people, and pesticides for sure",
+   "b": "<div class=\"box\"><h4>Parkinson's is just shaking</h4><p>Not true. Tremor is common, but slowness, stiffness, balance problems and non-motor signs are also central. Some people never develop a noticeable tremor.</p></div><div class=\"box\"><h4>Only old people get it</h4><p>Mostly, but not only. Risk rises with age, and some people develop the disease at a younger age, including some with specific genetic causes.</p></div><div class=\"box\"><h4>Pesticides definitely cause it</h4><p>Overstated. Some studies link exposure to certain pesticides with higher risk, but the evidence is not conclusive for everyone. Exposure is one possible factor among several, and the causes are not fully understood.</p></div>"
+  },
+  {
+   "tag": "Indian angle",
+   "h": "Mucuna, Ayurveda and limited data",
+   "b": "<p><i>Mucuna pruriens</i>, known in Ayurveda as kapikacchu, is a climbing plant whose seeds contain levodopa. A short trial by Katzenschlager and colleagues in 2004 reported that the seed powder worked about as well as standard levodopa in the short term. The trial was small and short, and it was not designed to show long-term safety, so it cannot be used to replace standard care.</p><p>Data on Parkinson's in India are limited, and most estimates come from smaller studies. Yoga and exercise programmes have also been tried, and some studies report benefits for balance and mood. Patients should not stop prescribed medicines in favour of herbal products. Any herbal use should be discussed with a neurologist.</p>"
+  },
+  {
+   "tag": "Go deeper",
+   "h": "Go deeper: the two routes of the basal ganglia",
+   "b": "<p>The basal ganglia are a set of linked structures that help select and time movement. A simple way to picture them is as two routes. The <b>direct route</b> helps a movement start, and the <b>indirect route</b> helps hold back unwanted movements. Both routes receive input from the striatum, and dopamine acts on them in opposite ways.</p><p>In the direct route, dopamine acts through receptors that make the route more active, which helps movement begin. In the indirect route, dopamine acts through receptors that make it less active, which helps hold back competing movements. When dopamine is lost, the balance tilts, and movements become slow and stiff. This model is a simplification, but it explains why dopamine replacement helps and why the timing of movement is affected.</p><p>The model also helps explain why deep brain stimulation can work. By changing activity in key nodes of these routes, stimulation can partly restore the balance for some people. Researchers are still working out the exact mechanisms, and models of the basal ganglia continue to be refined. A useful test of any model like this is whether it predicts what happens when one route is changed, and the best models make such predictions.</p>"
+  },
+  {
+   "tag": "Recap",
+   "h": "Recap: the main points",
+   "b": "<ul><li>Parkinson's involves loss of dopamine cells in the substantia nigra, leading to a dopamine shortage in the striatum.</li><li>James Parkinson (1817) described the shaking palsy. Hornykiewicz and colleagues linked it to dopamine loss in the 1960s.</li><li>Levodopa, a dopamine precursor, is the main treatment for motor symptoms, but it does not stop the disease.</li><li>Lewy bodies and the spread hypothesis (Braak and colleagues, 2003) are influential and contested.</li><li>Deep brain stimulation helps some patients but does not stop progression.</li><li>Mucuna contains levodopa. The evidence is limited, and herbal use should be discussed with a doctor.</li></ul><p>Parkinson's is a disease of lost cells and changed circuits. Treatments can ease symptoms for years, and research aims to slow it.</p>"
+  },
+  {
+   "tag": "Exam lens",
+   "cls": "exam",
+   "h": "How exam questions test it",
+   "b": "<p><b>Likely question 1.</b> “Describe the role of dopamine in the basal ganglia and its loss in Parkinson's disease.”<br>Answer outline: describe the substantia nigra and striatum; explain the direct and indirect routes; link dopamine loss to slowness and rigidity; mention Hornykiewicz's findings.</p><p><b>Likely question 2.</b> “Levodopa is the mainstay of Parkinson's treatment, yet it does not cure the disease. Discuss.”<br>Answer outline: explain how levodopa works; list motor complications such as on-off fluctuations and dyskinesia; note that it replaces dopamine but does not stop cell loss; mention deep brain stimulation as an option.</p><p><b>Likely question 3.</b> “Critically examine the idea that Parkinson's disease spreads from the gut to the brain.”<br>Answer outline: describe Braak's staging (2003); present the evidence for gut involvement; note conflicting results and the need for better markers; conclude that it is a promising but contested hypothesis.</p>"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Consider the following statements:\n1. The main problem in Parkinson's disease is the loss of dopamine-producing cells in the substantia nigra.\n2. Levodopa gives no benefit to people with dopamine loss, because it is itself dopamine.\nWhich of the statements given above is/are correct?",
+   "o": [
+    "2 only",
+    "1 and 2 only",
+    "1 only",
+    "Neither 1 nor 2"
+   ],
+   "a": 2,
+   "w": "1 is true: the dopamine-making cells in the substantia nigra are lost. 2 is false: levodopa is a precursor that the brain converts into dopamine, so it helps."
+  },
+  {
+   "q": "Consider the following statements:\n1. Levodopa is converted in the brain into dopamine.\n2. Deep brain stimulation stops Parkinson's disease from progressing.\n3. Lewy bodies, clumps of alpha-synuclein, are found in many remaining neurons in Parkinson's.\nWhich of the statements given above is/are correct?",
+   "o": [
+    "2 and 3 only",
+    "1, 2 and 3",
+    "1 and 2 only",
+    "1 and 3 only"
+   ],
+   "a": 3,
+   "w": "1 is true: levodopa becomes dopamine. 2 is false: deep brain stimulation helps symptoms but does not stop progression. 3 is true: many remaining cells contain Lewy bodies. Statements 1 and 3 are correct."
+  },
+  {
+   "q": "Consider the following pairs:\n1. James Parkinson: An Essay on the Shaking Palsy (1817)\n2. Oleh Hornykiewicz: found dopamine depletion in the striatum\n3. Mucuna pruriens: a plant whose seeds contain a dopamine blocker\nHow many pairs are correctly matched?",
+   "o": [
+    "All three",
+    "Only one",
+    "None",
+    "Only two"
+   ],
+   "a": 3,
+   "w": "Pairs 1 and 2 are correct. Pair 3 is wrong: Mucuna pruriens seeds contain levodopa, a dopamine precursor, not a blocker. Two are correct."
+  },
+  {
+   "q": "Consider the following statements:\nStatement-I: Levodopa helps the motor symptoms of Parkinson's disease for a time.\nStatement-II: Levodopa is converted into dopamine, which the remaining dopamine systems can use.\nWhich one of the following is correct in respect of the above statements?",
+   "o": [
+    "Both Statement-I and Statement-II are individually true and Statement-II is the correct explanation of Statement-I",
+    "Both Statement-I and Statement-II are individually true but Statement-II is not the correct explanation of Statement-I",
+    "Statement-I is true but Statement-II is false",
+    "Statement-I is false but Statement-II is true"
+   ],
+   "a": 0,
+   "w": "Both are true. Converting levodopa into dopamine explains why it helps the motor symptoms."
+  },
+  {
+   "q": "Which one of the following is NOT a classic motor sign of Parkinson's disease?",
+   "o": [
+    "Resting tremor",
+    "Slowness of movement",
+    "Loss of smell",
+    "Rigidity"
+   ],
+   "a": 2,
+   "w": "Resting tremor, slowness and rigidity are classic motor signs. Loss of smell is a non-motor sign."
+  },
+  {
+   "q": "What substance is lost from neurons in the substantia nigra in Parkinson's?",
+   "o": [
+    "Insulin",
+    "Dopamine",
+    "Serotonin",
+    "Melatonin"
+   ],
+   "a": 1,
+   "w": "The dopamine-making cells of the substantia nigra are lost."
+  },
+  {
+   "q": "Which drug does the brain convert into dopamine?",
+   "o": [
+    "Propofol",
+    "Ketamine",
+    "Alteplase",
+    "Levodopa"
+   ],
+   "a": 3,
+   "w": "Levodopa is converted in the brain into dopamine."
+  },
+  {
+   "q": "Who first described the shaking palsy in 1817?",
+   "o": [
+    "James Parkinson",
+    "Hans Berger",
+    "Oleh Hornykiewicz",
+    "Arvid Carlsson"
+   ],
+   "a": 0,
+   "w": "James Parkinson published An Essay on the Shaking Palsy in 1817."
+  },
+  {
+   "q": "Which treatment places electrodes in targets such as the subthalamic nucleus?",
+   "o": [
+    "Deep brain stimulation",
+    "Mechanical thrombectomy",
+    "Ketogenic diet",
+    "Mirror therapy"
+   ],
+   "a": 0,
+   "w": "Deep brain stimulation places electrodes in targets such as the subthalamic nucleus."
+  },
+  {
+   "q": "Which Indian plant has seeds that contain levodopa?",
+   "o": [
+    "Bacopa monnieri",
+    "Mucuna pruriens",
+    "Ashwagandha",
+    "Tulsi"
+   ],
+   "a": 1,
+   "w": "Mucuna pruriens, known as kapikacchu, contains levodopa in its seeds."
+  }
+ ],
+ "sources": [
+  "Parkinson, J. (1817). An Essay on the Shaking Palsy. London: Sherwood, Neely and Jones.",
+  "Hornykiewicz, O. (2006). L-DOPA: from an obscure amino acid to a magic bullet in Parkinson's disease. Cellular and Molecular Neurobiology.",
+  "Nobel Prize in Physiology or Medicine 2000 (Carlsson, Greengard and Kandel). NobelPrize.org.",
+  "Braak, H. et al. (2003). Staging of brain pathology related to sporadic Parkinson's disease. Neurobiology of Aging.",
+  "Lang, A.E. and Lozano, A.M. (1998). Parkinson's disease: first of two parts. New England Journal of Medicine.",
+  "Katzenschlager, R. et al. (2004). Mucuna pruriens in Parkinson's disease: a double blind clinical and pharmacological study. Journal of Neurology, Neurosurgery and Psychiatry."
+ ],
+ "verified": "2026-12-11"
+}

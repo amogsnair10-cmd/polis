@@ -83,7 +83,7 @@
    "w": "1 is true: cochlear implants send pulses to electrodes that stimulate the auditory nerve. 2 is false: consumer headsets have much weaker evidence, and they cannot read detailed thoughts."
   },
   {
-   "q": "Which is the most widely used neural prosthesis discussed in the lesson?",
+   "q": "Which is the most widely used neural prosthesis?",
    "o": [
     "Pacemaker",
     "Hearing aid",
@@ -127,7 +127,7 @@
    "w": "Both are true. Calibration is what allows the decoder to turn brain patterns into cursor movements, so Statement-II explains how Statement-I works."
   },
   {
-   "q": "Which one of the following is NOT an example of a neural interface discussed in the lesson?",
+   "q": "Which one of the following is NOT an example of a neural interface?",
    "o": [
     "Cochlear implant",
     "BrainGate cursor control",

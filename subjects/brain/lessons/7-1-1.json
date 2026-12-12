@@ -1,0 +1,195 @@
+{
+ "id": "7-1-1",
+ "title": "Neural Correlates of Consciousness",
+ "emoji": "🔍",
+ "cards": [
+  {
+   "tag": "Why this matters",
+   "h": "Looking for the brain's conscious spotlight",
+   "b": "<p>Philosophers ask why experience exists at all. Neuroscientists take a different route. They ask which brain events go with a conscious experience, and which events change when the same stimulus is seen or missed. This approach does not solve the hard problem, but it turns part of the mystery into questions that experiments can test.</p><p>The answers matter for medicine. A patient with severe brain injury may seem unresponsive while still aware, and another may look awake without much awareness. Knowing which brain signals track awareness can help clinicians judge what a patient can perceive.</p>"
+  },
+  {
+   "tag": "Core idea",
+   "h": "The neural correlates of consciousness",
+   "b": "<p>The <b>neural correlates of consciousness</b>, or NCCs, are the brain events linked to a particular conscious experience. Francis Crick and Christof Koch defined them in 1990 as the minimal set of neural events sufficient for a specific conscious percept. The aim is a short list of changes in brain activity that accompany experience, not a list of everything the brain does.</p><p>The usual method is a contrast. The same physical stimulus is presented, sometimes seen and sometimes not, and researchers compare brain activity in the two cases. Any difference that tracks the report is a candidate for an NCC.</p>"
+  },
+  {
+   "tag": "Key study",
+   "h": "Monkeys that report what they see",
+   "b": "<p>In 1989 Nikos Logothetis and Jeffrey Schall trained monkeys to report what they saw during binocular rivalry. In this task, each eye sees a different picture, and the viewer experiences one picture at a time while the other is suppressed. The monkeys pressed a lever to show which picture they were seeing, while researchers recorded the activity of single neurons.</p><p>Some neurons in visual areas tracked the monkey's reported percept more closely than the physical input. This suggested that the activity of some visual neurons is linked to what the animal sees, rather than to what is on the screen. Later work has refined this, and the exact areas involved are still discussed.</p>"
+  },
+  {
+   "tag": "Key study",
+   "h": "Blindsight: seeing without knowing it",
+   "b": "<p>In 1974 Lawrence Weiskrantz and colleagues described a patient known as D.B., who had damage to the primary visual cortex on one side of the brain. D.B. reported seeing nothing in part of his visual field. Yet when asked to guess where a light had appeared, or to point at it, he did far better than chance.</p><p>This condition is called <b>blindsight</b>. It shows that some visual processing can continue after damage to the main visual area without the person reporting conscious seeing. Blindsight is rare, and its interpretation is still studied, but it is a key case for thinking about what awareness needs.</p>"
+  },
+  {
+   "tag": "Key study",
+   "h": "Masked words and the late spark",
+   "b": "<p>In 2001 Stanislas Dehaene and colleagues used brain imaging to examine masked words. A word is flashed very briefly and then covered by a mask, so the person does not see it. Early visual areas still respond to the hidden word. When the same word is shown long enough to be seen, activity spreads to frontal and parietal networks. The team described this as a late, widespread spark.</p><p>The result suggested that an early response to a stimulus is not enough for awareness. The later, widespread activity appeared to mark the point where information became conscious. The interpretation is debated, but the contrast has become a standard way to study awareness.</p>"
+  },
+  {
+   "tag": "Key idea",
+   "h": "Global workspace: information broadcast",
+   "b": "<p>Bernard Baars proposed the global workspace idea in 1988. He suggested that the brain has many specialist processes working in parallel, but only some information enters a central workspace that broadcasts it widely. Information that is broadcast becomes available to memory, reasoning and report. On this view, that broadcast is what makes it conscious.</p><p>Stanislas Dehaene and colleagues later developed a neural version, the global neuronal workspace. In this model, conscious access corresponds to a sudden, widespread “ignition” of activity across frontal and parietal networks. The theory has been influential and is closely tied to the masked-word results.</p>"
+  },
+  {
+   "tag": "Debate",
+   "h": "Frontal ignition or posterior feedback?",
+   "b": "<p>Victor Lamme argued in 2006 that conscious seeing may depend on sustained, recurrent signals within the visual cortex, sometimes called a posterior hot zone. On this view, feedback loops in the back of the brain may be enough for seeing, and the frontal spark may follow awareness rather than cause it.</p><p>The global workspace view says that frontal and parietal ignition is needed for information to become available for report and action. The two views make different predictions, and large joint tests have been run to compare them. Recent results have been mixed, so neither side has clearly won. The debate is a live test of what awareness needs.</p>"
+  },
+  {
+   "tag": "Critique",
+   "h": "Correlation is not the same as cause",
+   "b": "<p>An NCC is a correlation: a brain event that goes with an experience. A correlation does not show that the event causes the experience, or that it is the whole story. Activity in frontal areas may reflect attention or the decision to report, not awareness itself.</p><p>This is the reporting problem. Most experiments ask people to say what they saw, and reporting itself engages brain networks. Researchers have built “no-report” designs in which awareness is inferred from other responses, to separate awareness from reporting. This is a major improvement, but it still relies on assumptions that can be questioned.</p>"
+  },
+  {
+   "tag": "Myth check",
+   "h": "Myths: one spot, and the mystery solved",
+   "b": "<div class=\"box\"><h4>Consciousness is located in the frontal lobes</h4><p>Not established. Frontal networks are important in some theories, but other theories put the key activity in the back of the brain. The question is open.</p></div><div class=\"box\"><h4>Brain scans can read exactly what you see</h4><p>Overstated. Decoding has improved, but it works for limited sets of images and depends on training, so it is not mind-reading in the everyday sense.</p></div><div class=\"box\"><h4>Finding the NCC will solve the hard problem</h4><p>Unlikely on its own. An NCC tells us which events go with awareness. It does not, by itself, explain why those events come with experience.</p></div>"
+  },
+  {
+   "tag": "Indian angle",
+   "h": "Coma scales and conscious states in Indian hospitals",
+   "b": "<p>The Glasgow Coma Scale, published in 1974 by Graham Teasdale and Bryan Jennett, scores eye opening, speech and movement after brain injury. It is simple and cheap, and it is widely used in hospitals, including in India, where quick decisions often depend on it. It is a behavioural measure, not a direct measure of awareness.</p><p>Research on disorders of consciousness is growing in India, as elsewhere, but it faces real limits: access to advanced brain imaging, trained staff and long-term care for families. Ideas from Indian philosophy about mind and awareness are part of the wider cultural conversation, but they do not offer tests that separate awareness from unresponsiveness. For clinical decisions, a clear behavioural scale and a careful neurological examination remain the standard.</p>"
+  },
+  {
+   "tag": "Go deeper",
+   "h": "Go deeper: testing awareness without asking",
+   "b": "<p>The reporting problem has pushed researchers towards designs that do not need a button press or a spoken answer. In some experiments, a person's eye movements, pupil responses or small automatic reactions show what they are aware of. If the same signal appears whether or not the person speaks, it suggests that the awareness is not just a product of the report.</p><p>Another approach is to compare conditions where a stimulus is seen with conditions where it is missed, while keeping the report as similar as possible. Researchers also look at how brain activity spreads over time. A signal that spreads widely and lasts may be more closely tied to awareness than a brief burst in one area.</p><p>Each design has assumptions. An eye movement may reflect attention rather than awareness. A widespread signal may reflect an effort to remember. The result is a steady narrowing of the options, not a final answer. For a reader, this is a useful lesson: good science in this area often works by ruling things out, one assumption at a time. Researchers often compare several designs side by side, so that the weak points of each one are visible to readers.</p>"
+  },
+  {
+   "tag": "Recap",
+   "h": "Recap: the main points",
+   "b": "<ul><li>NCCs are brain events that go with specific conscious experiences. Crick and Koch (1990) defined them as minimal sufficient sets.</li><li>Logothetis and Schall (1989) found visual neurons that tracked what monkeys reported seeing.</li><li>Blindsight (Weiskrantz and colleagues, 1974) shows that some processing can happen without reported seeing.</li><li>Masked-word studies (Dehaene and colleagues, 2001) link late, widespread activity to conscious access.</li><li>Global workspace and recurrent processing accounts disagree about what awareness needs.</li><li>Correlation is not cause, and reporting can confound the results.</li></ul><p>NCC research turns part of the mystery into testable questions. It does not yet say why experience exists at all.</p>"
+  },
+  {
+   "tag": "Exam lens",
+   "cls": "exam",
+   "h": "How exam questions test it",
+   "b": "<p><b>Likely question 1.</b> “What are the neural correlates of consciousness? Discuss the methods used to find them.”<br>Answer outline: define NCCs (Crick and Koch 1990); describe the contrast method; give rivalry, blindsight and masking examples; mention the reporting problem.</p><p><b>Likely question 2.</b> “Blindsight shows that vision can be separated from awareness. Discuss.”<br>Answer outline: describe D.B. (Weiskrantz 1974); explain what it shows about processing without reported seeing; add the caution that such cases are rare and the interpretation is debated.</p><p><b>Likely question 3.</b> “Compare the global workspace and recurrent processing accounts of consciousness.”<br>Answer outline: state Baars and Dehaene's ignition view and Lamme's posterior feedback view; give the predictions that differ; note that mixed test results keep the debate open.</p>"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Consider the following statements:\n1. Blindsight describes patients who can respond to visual stimuli they say they cannot see.\n2. The global workspace idea was first proposed by Frank Jackson in 1982.\nWhich of the statements given above is/are correct?",
+   "o": [
+    "2 only",
+    "1 and 2 only",
+    "Neither 1 nor 2",
+    "1 only"
+   ],
+   "a": 3,
+   "w": "1 is true: patients such as D.B. could point to or guess stimuli they did not report seeing. 2 is false: Baars proposed the global workspace idea in 1988."
+  },
+  {
+   "q": "Consider the following statements:\n1. Logothetis and Schall used monkeys whose reports of what they saw were recorded during binocular rivalry.\n2. A neural correlate of consciousness is, by definition, the cause of the experience.\n3. Lamme argued in 2006 that sustained recurrent signals within the visual cortex may be enough for seeing.\nWhich of the statements given above is/are correct?",
+   "o": [
+    "2 and 3 only",
+    "1 and 2 only",
+    "1, 2 and 3",
+    "1 and 3 only"
+   ],
+   "a": 3,
+   "w": "1 is true: monkeys reported what they saw during rivalry. 2 is false: an NCC is a correlate, and a correlation does not show cause. 3 is true: Lamme's recurrent view. Statements 1 and 3 are correct."
+  },
+  {
+   "q": "Consider the following statements:\n1. Crick and Koch defined neural correlates of consciousness as the minimal set of neural events sufficient for a specific conscious percept.\n2. Brain scans have shown that the frontal lobe alone produces all conscious experience.\n3. Dehaene and colleagues found that a masked word could activate early visual areas without the person seeing it.\nHow many of the statements given above are correct?",
+   "o": [
+    "All three",
+    "Only two",
+    "None",
+    "Only one"
+   ],
+   "a": 1,
+   "w": "1 is true: this is Crick and Koch's 1990 definition. 2 is false: the frontal lobe alone is not shown to produce all experience. 3 is true: early areas responded to masked words. Two are correct."
+  },
+  {
+   "q": "Consider the following statements:\nStatement-I: In blindsight, a patient can respond to visual stimuli while reporting no conscious seeing.\nStatement-II: Damage to the primary visual area can remove conscious seeing while some visual processing continues.\nWhich one of the following is correct in respect of the above statements?",
+   "o": [
+    "Both Statement-I and Statement-II are individually true and Statement-II is the correct explanation of Statement-I",
+    "Both Statement-I and Statement-II are individually true but Statement-II is not the correct explanation of Statement-I",
+    "Statement-I is true but Statement-II is false",
+    "Statement-I is false but Statement-II is true"
+   ],
+   "a": 0,
+   "w": "Both are true. Statement-II gives the reason for blindsight: processing survives after damage to the primary visual area, so responses can occur without reported seeing."
+  },
+  {
+   "q": "Which one of the following is NOT one of the experiment types described in the lesson?",
+   "o": [
+    "Monkeys reporting binocular rivalry",
+    "Masked words presented too briefly to be seen",
+    "A patient with damage to the primary visual area",
+    "A sleep stage scoring study"
+   ],
+   "a": 3,
+   "w": "The rivalry, masked-word and blindsight studies are described in the lesson. A sleep stage scoring study is not."
+  },
+  {
+   "q": "What is the name of the patient in the 1974 blindsight report?",
+   "o": [
+    "H.M.",
+    "D.B.",
+    "K.L.",
+    "S.F."
+   ],
+   "a": 1,
+   "w": "The patient was known as D.B."
+  },
+  {
+   "q": "What term describes the brain events linked to a specific conscious experience?",
+   "o": [
+    "Neural correlates of consciousness",
+    "Access consciousness",
+    "Dualism",
+    "Illusionism"
+   ],
+   "a": 0,
+   "w": "The lesson defines neural correlates of consciousness as the events linked to a conscious experience."
+  },
+  {
+   "q": "What is the name of the theory that information is broadcast widely across a central workspace?",
+   "o": [
+    "Blindsight theory",
+    "Sleep theory",
+    "Global workspace theory",
+    "Masking theory"
+   ],
+   "a": 2,
+   "w": "Baars proposed the global workspace in 1988, with information broadcast widely."
+  },
+  {
+   "q": "Which brain networks light up when a masked word becomes conscious in Dehaene's study?",
+   "o": [
+    "Frontal and parietal networks",
+    "Only the cerebellum",
+    "Only the brainstem",
+    "Only the hippocampus"
+   ],
+   "a": 0,
+   "w": "The later, widespread activity involved frontal and parietal networks."
+  },
+  {
+   "q": "What did the lesson warn about correlation and consciousness?",
+   "o": [
+    "Correlation always shows cause",
+    "Correlation does not show cause",
+    "Brain scans prove free will",
+    "Neural events never accompany experience"
+   ],
+   "a": 1,
+   "w": "A brain event linked to an experience may not be its cause or the whole story."
+  }
+ ],
+ "sources": [
+  "Crick, F. and Koch, C. (1990). Towards a neurobiological theory of consciousness. Seminars in the Neurosciences.",
+  "Logothetis, N.K. and Schall, J.D. (1989). Neuronal correlates of subjective visual perception. Science.",
+  "Weiskrantz, L. et al. (1974). Visual capacity in the hemianopic field following restricted occipital ablation. Brain.",
+  "Dehaene, S. et al. (2001). Cerebral mechanisms of word masking and unconscious repetition priming. Nature Neuroscience.",
+  "Baars, B.J. (1988). A Cognitive Theory of Consciousness. Cambridge University Press.",
+  "Lamme, V.A.F. (2006). Towards a true neural stance on consciousness. Trends in Cognitive Sciences.",
+  "Teasdale, G. and Jennett, B. (1974). Assessment of coma and impaired consciousness: a practical scale. Lancet."
+ ],
+ "verified": "2026-12-11"
+}
