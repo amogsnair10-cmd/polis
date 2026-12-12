@@ -1,0 +1,189 @@
+{
+ "id": "2-1-0",
+ "title": "Hearing: The Cochlea and Pitch",
+ "emoji": "👂",
+ "cards": [
+  {
+   "tag": "Why this matters",
+   "h": "How a sound wave becomes a tune",
+   "b": "<p>A sound is a pressure wave moving through air. Within a fraction of a second, the ear turns that wave into electrical signals, and the brain turns those signals into speech, music, warnings and silence. You do this every time you recognise a voice on a crowded street.</p><p>Hearing is also a practical matter. Hearing loss affects learning, work and social life, and it can often be treated when it is found early. Understanding how the ear sorts sounds by pitch helps explain both normal hearing and the reasons some people struggle.</p><p>This topic follows the sound from the outer ear into the cochlea, then to the auditory cortex. It also looks at a few popular claims about music and the brain, and where the evidence is firm.</p>"
+  },
+  {
+   "tag": "Core idea",
+   "h": "From ear canal to cochlea",
+   "b": "<p>The outer ear collects sound and funnels it down the ear canal to the <b>eardrum</b>. The eardrum vibrates, and three tiny bones of the middle ear pass the vibration on. These bones are the smallest in the human body. They carry the sound into the <b>cochlea</b>, a snail-shaped, fluid-filled organ in the inner ear.</p><p>Inside the cochlea lies the basilar membrane, which vibrates in response to sound. Rows of <b>hair cells</b> sit on this membrane. Their tiny hairs bend when the membrane moves, and that bending opens channels that trigger nerve signals. Humans typically hear sounds from about 20 hertz to 20,000 hertz.</p><svg class=\"d\" viewBox=\"0 0 320 90\" role=\"img\" aria-label=\"Uncoiled cochlea: high pitch near the base, low pitch near the apex\"><rect x=\"20\" y=\"24\" width=\"280\" height=\"32\" rx=\"16\" fill=\"#dceaec\" stroke=\"#2f6f7a\" stroke-width=\"2\"/><text x=\"80\" y=\"44\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1d2433\">Base: high pitch</text><text x=\"240\" y=\"44\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1d2433\">Apex: low pitch</text><text x=\"160\" y=\"82\" font-size=\"11\" text-anchor=\"middle\" fill=\"#5d6474\">The cochlea uncoiled</text></svg><p>The eardrum and the middle ear are part of the outer and middle ear, not the inner ear. Keep that in mind when a question asks which part does what.</p>"
+  },
+  {
+   "tag": "Key idea",
+   "h": "Place theory: pitch by position",
+   "b": "<p>In the nineteenth century Hermann Helmholtz proposed that different parts of the cochlea respond to different frequencies. This is the place theory of pitch. High sounds excite the base of the cochlea, and low sounds excite the apex.</p><p>Georg von Békésy tested the idea in the 1940s and 1950s, measuring how the cochlea moves in response to sound. He showed that a travelling wave runs along the basilar membrane, with the peak of the wave moving to a point that depends on frequency. High frequencies peak near the base and low frequencies near the apex. He received the 1961 Nobel Prize in Physiology or Medicine for this work.</p>"
+  },
+  {
+   "tag": "Key idea",
+   "h": "Timing: the brain's second clue",
+   "b": "<p>Place is not the whole story. Auditory nerve fibres can fire in step with a sound wave, a pattern called phase locking. The timing of these spikes gives the brain a second clue about pitch, and it helps especially for low sounds.</p><p>Place coding and timing coding work together. Phase locking becomes less precise above a few kilohertz, and place coding takes over for higher pitches. This division of labour is a useful model, though the boundary is not sharp and researchers still study how the two combine.</p>"
+  },
+  {
+   "tag": "Key idea",
+   "h": "Hair cells and hearing loss",
+   "b": "<p>The cochlea has two kinds of hair cell. Inner hair cells send most of the signal to the brain. Outer hair cells act as an amplifier. They boost the vibration of the basilar membrane, which sharpens the frequency tuning. Outer hair cells are very sensitive to damage.</p><p>Loud noise, ageing, some medicines and some infections can damage the hair cells. When the damage is in the inner ear or the nerve that carries the signal, the loss is called sensorineural. Hair cells do not regrow in humans in the way that cells in some other animals do, so most sensorineural loss is permanent.</p>"
+  },
+  {
+   "tag": "Key idea",
+   "h": "The auditory cortex keeps the map",
+   "b": "<p>Signals travel from the cochlea through the brainstem and the thalamus to the auditory cortex, in the temporal lobe. The auditory cortex is organised by frequency. Neighbouring neurons respond to neighbouring pitches, forming what researchers call tonotopic maps.</p><p>Maps like this are a common plan in the senses. The visual cortex has maps of the visual field, and the somatosensory cortex has a map of the body. Hearing follows the same principle, with pitch as the organising dimension.</p>"
+  },
+  {
+   "tag": "Myth check",
+   "h": "Myth: Mozart makes you smarter",
+   "b": "<p>In 1993 Frances Rauscher and colleagues reported that university students did better on a spatial reasoning task after listening to a Mozart sonata for about ten minutes. The finding was widely reported, and it became known as the Mozart effect.</p><p>Later studies and reviews found that the boost was small, short-lived and specific to a few tasks. Listening to Mozart does not raise general intelligence. Parents and schools who bought CDs for babies were acting on a result that the evidence never supported.</p><p>The story is a good example of how a small, narrow effect can grow into a popular belief. Ask whether the effect lasts, whether it applies more widely, and whether it has been repeated.</p>"
+  },
+  {
+   "tag": "Debate",
+   "h": "Can everyone learn perfect pitch?",
+   "b": "<p>Absolute pitch is the ability to name a musical note without a reference tone. It is uncommon. Its causes are debated. Some studies link it to early musical training, and others point to genetic factors. Many researchers think both play a part.</p><p>The honest position is that early training helps many people, and that the exact mix of genes and training is not settled. Claims that anyone can learn absolute pitch quickly, through a short course, go beyond the evidence.</p>"
+  },
+  {
+   "tag": "Indian angle",
+   "h": "Shrutis, screening and what the evidence shows",
+   "b": "<p>Indian classical music uses shrutis, a system often linked to 22 microtonal divisions within the octave. The idea appears in ancient theory texts, such as the Natya Shastra. Whether shrutis are fixed intervals that a listener can hear as distinct steps is debated among musicologists and acousticians.</p><p>Measurements of live performances often show gliding pitches rather than fixed steps. Practitioners describe fine distinctions, and that experience matters. The scientific question is still open, so treat any claim that the 22 shrutis are proven acoustic facts with caution.</p><p>India runs a National Programme for Prevention and Control of Deafness, started in the mid-2000s. It aims at early identification of hearing loss and care through district services. Check its current status and figures in official reports.</p>"
+  },
+  {
+   "tag": "Go deeper",
+   "h": "Go deeper: timing, echoes and devices",
+   "b": "<p>Pitch is more than a place on the cochlea. The brain also uses timing. Hair cells and auditory nerve fibres can fire in step with a sound wave, which is phase locking. This works well for low sounds, up to a few kilohertz. Above that, the cells cannot keep pace with each cycle, and place coding takes over.</p><p>The brain also builds pitch in its own way. The missing fundamental is a set of harmonics that lack the lowest note. Listeners still hear the pitch of the missing note. The brain infers it from the spacing of the higher harmonics. This is why small speakers can suggest bass notes they do not actually produce.</p><p>Hearing tests have become more precise. Otoacoustic emissions are faint sounds that the inner ear produces, and they can be measured in the ear canal. Newborn screening often uses them, because they reflect outer hair cell function. A missing or weak signal can prompt a further test.</p><p>Hearing aids and cochlear implants work differently. Hearing aids make sound louder for ears that still have working hair cells. Cochlear implants bypass damaged hair cells, using electrodes in the cochlea to stimulate the auditory nerve directly. Outcomes vary between people, and the best choice depends on the type and cause of hearing loss.</p>"
+  },
+  {
+   "tag": "Recap",
+   "h": "Recap: the main points",
+   "b": "<ul><li>The eardrum and three middle-ear bones carry sound into the cochlea.</li><li>Helmholtz proposed place theory, and von Békésy showed the travelling wave, for which he won the 1961 Nobel Prize.</li><li>Timing, through phase locking, helps the brain judge low pitches.</li><li>Inner hair cells send most signals; outer hair cells amplify them.</li><li>The auditory cortex is organised by frequency.</li><li>The Mozart effect is small and narrow, and it does not raise general intelligence.</li></ul>"
+  },
+  {
+   "tag": "Exam lens",
+   "cls": "exam",
+   "h": "How exam questions test it",
+   "b": "<p><b>Likely question 1.</b> \"Explain how the human ear converts sound waves into nerve impulses.\"<br>Answer outline: trace the path through the outer ear, eardrum, ossicles and cochlea; describe the basilar membrane and hair cells; end with the nerve signal.</p><p><b>Likely question 2.</b> \"Discuss the place and timing theories of pitch perception.\"<br>Answer outline: define place theory and cite Helmholtz and von Békésy; describe phase locking; explain how the two work together and where each is strongest.</p><p><b>Likely question 3.</b> \"Music does not make people smarter. Comment.\"<br>Answer outline: describe the Mozart effect study; note its small and short-lived results; cite the reviews that did not find a general boost; discuss how popular claims grow from narrow findings.</p>"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Consider the following statements:\n1. Human hearing covers roughly 20 hertz to 20,000 hertz.\n2. Outer hair cells are the only sensory cells that detect sound in the cochlea.\nWhich of the statements given above is/are correct?",
+   "o": [
+    "1 only",
+    "2 only",
+    "1 and 2 only",
+    "Neither 1 nor 2"
+   ],
+   "a": 0,
+   "w": "1 is true: humans typically hear about 20 hertz to 20,000 hertz. 2 is false: inner hair cells send most of the signal to the brain, and outer hair cells amplify it."
+  },
+  {
+   "q": "Consider the following statements:\n1. Von Békésy's work on the cochlea won a Nobel Prize.\n2. High-frequency sounds are detected near the base of the cochlea.\n3. The Mozart effect shows that listening to Mozart raises general intelligence.\nWhich of the statements given above is/are correct?",
+   "o": [
+    "2 and 3 only",
+    "1 and 3 only",
+    "1 and 2 only",
+    "1, 2 and 3"
+   ],
+   "a": 2,
+   "w": "1 is true: von Békésy received the 1961 Nobel Prize. 2 is true: high frequencies peak near the base. 3 is false: the Mozart effect is small and narrow, and does not raise general intelligence."
+  },
+  {
+   "q": "Consider the following pairs:\n1. Georg von Békésy: work on the travelling wave in the cochlea\n2. Hermann Helmholtz: place theory of pitch\n3. Frances Rauscher and colleagues: showed that absolute pitch is common in adults\nHow many pairs are correctly matched?",
+   "o": [
+    "Only two",
+    "Only one",
+    "All three",
+    "None"
+   ],
+   "a": 0,
+   "w": "1 is correct: von Békésy studied the travelling wave. 2 is correct: Helmholtz proposed place theory. 3 is wrong: Rauscher's 1993 study concerned the Mozart effect, and absolute pitch is uncommon. Two are correct."
+  },
+  {
+   "q": "Consider the following statements:\nStatement-I: Pitch is partly coded by where along the cochlea the hair cells respond.\nStatement-II: Pitch depends only on loudness, and the place in the cochlea plays no role.\nWhich one of the following is correct in respect of the above statements?",
+   "o": [
+    "Both Statement-I and Statement-II are individually true and Statement-II is the correct explanation of Statement-I",
+    "Statement-I is false but Statement-II is true",
+    "Statement-I is true but Statement-II is false",
+    "Both Statement-I and Statement-II are individually true but Statement-II is not the correct explanation of Statement-I"
+   ],
+   "a": 2,
+   "w": "Statement-I is true: place coding is part of pitch perception. Statement-II is false: pitch is not set by loudness, and place plays a role."
+  },
+  {
+   "q": "Which one of the following is NOT part of the inner ear?",
+   "o": [
+    "Cochlea",
+    "Basilar membrane",
+    "Hair cells",
+    "Eardrum"
+   ],
+   "a": 3,
+   "w": "The cochlea, the basilar membrane and the hair cells are inner ear structures. The eardrum sits in the outer and middle ear."
+  },
+  {
+   "q": "What is the snail-shaped organ of the inner ear called?",
+   "o": [
+    "Retina",
+    "Cochlea",
+    "Thalamus",
+    "Cornea"
+   ],
+   "a": 1,
+   "w": "The cochlea is the snail-shaped, fluid-filled organ of the inner ear."
+  },
+  {
+   "q": "What is the approximate lower limit of human hearing?",
+   "o": [
+    "20 hertz",
+    "2 hertz",
+    "200 hertz",
+    "2,000 hertz"
+   ],
+   "a": 0,
+   "w": "Humans typically hear from about 20 hertz upwards."
+  },
+  {
+   "q": "Which area of the brain is the main hearing area?",
+   "o": [
+    "Visual cortex",
+    "Cerebellum",
+    "Auditory cortex",
+    "Hippocampus"
+   ],
+   "a": 2,
+   "w": "The auditory cortex, in the temporal lobe, is the main hearing area of the cortex."
+  },
+  {
+   "q": "Which device sends signals directly to the auditory nerve for people with severe deafness?",
+   "o": [
+    "Hearing aid",
+    "Cochlear implant",
+    "Eye drops",
+    "Nasal spray"
+   ],
+   "a": 1,
+   "w": "A cochlear implant stimulates the auditory nerve directly, bypassing damaged hair cells."
+  },
+  {
+   "q": "In what unit is pitch, the frequency of a sound, measured?",
+   "o": [
+    "Metres",
+    "Hertz",
+    "Kelvin",
+    "Newtons"
+   ],
+   "a": 1,
+   "w": "Frequency and pitch are measured in hertz, which means cycles per second."
+  }
+ ],
+ "sources": [
+  "Helmholtz, H. von (1863). Die Lehre von den Tonempfindungen. Braunschweig: Vieweg.",
+  "von Békésy, G. (1960). Experiments in Hearing. McGraw-Hill.",
+  "Rauscher, F.H., Shaw, G.L. and Ky, K.N. (1993). Music and spatial task performance. Nature.",
+  "Chabris, C.F. (1999). Prelude or requiem for the 'Mozart effect'? Nature.",
+  "Schouten, J.F. (1940). The residue, a new component in subjective sound analysis. Proceedings of the Koninklijke Nederlandse Akademie.",
+  "Nobel Prize in Physiology or Medicine, 1961 (Georg von Békésy)."
+ ],
+ "verified": "2026-12-11"
+}

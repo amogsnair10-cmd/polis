@@ -1,0 +1,184 @@
+{
+ "id": "2-0-0",
+ "title": "From Retina to Visual Cortex",
+ "emoji": "👁",
+ "cards": [
+  {
+   "tag": "Why this matters",
+   "h": "Seeing is built, not photographed",
+   "b": "<p>You do not see a photograph of the world. Light hits the back of your eye, and a chain of cells turns it into signals that the brain uses to build what you see. The whole process takes a fraction of a second, and most of it happens without any effort on your part.</p><p>Understanding this chain matters for medicine, road safety and the design of screens and cameras. Damage at any point on the route, from the eye to the back of the brain, can change what a person sees. Some damage removes vision in one part of the visual field. Other damage removes a specific ability, such as seeing motion.</p>"
+  },
+  {
+   "tag": "Core idea",
+   "h": "The route: eye, relay, cortex",
+   "b": "<p>Light reaches the <b>retina</b>, a thin layer of cells at the back of the eye. The retina holds two kinds of light-sensitive cells, rods and cones. Rods work well in dim light and do not carry colour. Cones work in brighter light and carry colour information.</p><p>Signals pass from the photoreceptors to bipolar cells, then to <b>retinal ganglion cells</b>, whose long fibres form the optic nerve. The optic nerve leaves the eye at a point with no photoreceptors. This is the blind spot. You rarely notice it, because the brain fills in the gap and because your two eyes cover for each other.</p><svg class=\"d\" viewBox=\"0 0 320 90\" role=\"img\" aria-label=\"Retina, then thalamus, then visual cortex\"><rect x=\"6\" y=\"28\" width=\"92\" height=\"36\" rx=\"8\" fill=\"#dceaec\" stroke=\"#2f6f7a\"/><rect x=\"114\" y=\"28\" width=\"92\" height=\"36\" rx=\"8\" fill=\"#f1e4c6\" stroke=\"#a8792a\"/><rect x=\"222\" y=\"28\" width=\"92\" height=\"36\" rx=\"8\" fill=\"#f4dcd5\" stroke=\"#a3362a\"/><text x=\"52\" y=\"50\" font-size=\"11\" text-anchor=\"middle\" fill=\"#1d2433\">Retina</text><text x=\"160\" y=\"50\" font-size=\"11\" text-anchor=\"middle\" fill=\"#1d2433\">Thalamus</text><text x=\"268\" y=\"50\" font-size=\"11\" text-anchor=\"middle\" fill=\"#1d2433\">Visual cortex</text><line x1=\"98\" y1=\"46\" x2=\"114\" y2=\"46\" stroke=\"#5d6474\" stroke-width=\"2\"/><line x1=\"206\" y1=\"46\" x2=\"222\" y2=\"46\" stroke=\"#5d6474\" stroke-width=\"2\"/></svg><p>The optic nerves from both eyes meet at the optic chiasm. Fibres from the nasal half of each retina cross there, so the right half of the visual world is handled by the left hemisphere. From the chiasm, signals reach the lateral geniculate nucleus of the thalamus, then the primary visual cortex at the back of the brain.</p>"
+  },
+  {
+   "tag": "Key idea",
+   "h": "Rods, cones and the centre of gaze",
+   "b": "<p>Each human retina holds roughly 120 million rods and 6 million cones. Figures vary a little between sources. Most cones are packed into the fovea, a small central pit where you look directly. Rods are spread out and dominate the outer parts of the retina.</p><p>Because of this, the sharpest vision and colour come from the centre of gaze, while night vision is better from the sides. Astronomers often look slightly away from a faint star to see it better. The trick works because rods are more sensitive in dim light.</p><p>Cones come in three types with different sensitivities. That is the basis of colour vision, which is covered next.</p>"
+  },
+  {
+   "tag": "Key idea",
+   "h": "Hubel and Wiesel: edges and orientation",
+   "b": "<p>In the late 1950s David Hubel and Torsten Wiesel recorded from single neurons in the primary visual cortex of cats. Many cells responded best to a bar or edge at a particular angle, in a particular part of the visual field. Their 1959 paper described the receptive field, the region of the visual world to which a cell responds.</p><p>Their later work described other cell types, including cells that respond to edges moving in a preferred direction. The picture that emerged is that the cortex builds the visual scene from simple features such as edges and orientation.</p><p>Hubel and Wiesel shared the 1981 Nobel Prize in Physiology or Medicine with Roger Sperry. Their work was done mainly in animals, so applying it to human vision needs care.</p>"
+  },
+  {
+   "tag": "Key idea",
+   "h": "Two streams: what and where",
+   "b": "<p>Information leaving the primary visual cortex splits into two main routes. Leslie Ungerleider and Mortimer Mishkin proposed in 1982 that the ventral stream, running towards the temporal lobe, handles <b>what</b> an object is. The dorsal stream, running towards the parietal lobe, handles <b>where</b> an object is and how to act on it.</p><p>Evidence came from monkeys with damage to each route. Those with temporal damage struggled to recognise objects. Those with parietal damage struggled to judge location. Later work by David Milner and Melvyn Goodale reframed the dorsal stream as a system for guiding action.</p><p>The two-stream model is useful, but the routes are not fully separate. They exchange information, and many cells sit between them.</p>"
+  },
+  {
+   "tag": "Key idea",
+   "h": "When one area fails",
+   "b": "<p>Damage to particular visual areas shows how specialised they are. Damage near the junction of the occipital and temporal lobes, in an area often called V5 or MT, can cause motion blindness. A person may find moving objects hard to see clearly. Pouring a drink can be difficult, because the liquid seems frozen in place.</p><p>Damage to the primary visual cortex causes loss of vision in the opposite half of the visual field. Blindsight is a striking finding. Some people with this kind of damage can point to or guess objects in the blind region, even though they say they see nothing there.</p><p>Blindsight is an important clue about how vision can work without conscious seeing. Its details vary between patients and are still debated.</p>"
+  },
+  {
+   "tag": "Debate",
+   "h": "Is the eye a camera?",
+   "b": "<p>Some textbooks compare the eye to a camera, with a lens and film. The comparison is useful but misleading. The retina does processing before anything reaches the brain. Ganglion cells respond to contrast, not raw brightness, through centre-surround receptive fields.</p><p>Hermann Helmholtz argued in the 1860s that perception involves unconscious inference. On this view the brain makes its best guess from incomplete data. Richard Gregory extended the idea in the 1970s, describing perception as a hypothesis that the brain tests against the senses.</p><p>Other scientists favour more direct accounts, in which the world is picked up through rich patterns of light. The debate is about how much the brain adds to the raw signal. Both sides agree that the retina is not a passive film.</p>"
+  },
+  {
+   "tag": "Indian angle",
+   "h": "Night blindness, vitamin A and national programmes",
+   "b": "<p>Vitamin A is needed to make the light-sensitive pigment in rods. A deficiency can cause night blindness, and in severe cases it can damage the cornea. Vitamin A deficiency is one of the known causes of preventable childhood blindness, and dietary advice and supplementation programmes have been used to tackle it.</p><p>India has a long-running national eye health effort. The National Programme for Control of Blindness, started in 1976, has worked on cataract surgery, screening and eye care services. Its approach has changed over time, so check figures against the latest official reports.</p><p>Access to eye care in India is uneven, especially in rural areas. Regular eye checks, and quick referral when vision suddenly drops, are the most practical steps for most families.</p>"
+  },
+  {
+   "tag": "Go deeper",
+   "h": "Go deeper: the retina does early processing",
+   "b": "<p>The retina does more work than most people expect. In 1953 Stephen Kuffler studied ganglion cells in the cat retina and found that many have a centre-surround layout. A cell may be excited by light in its centre and inhibited by light in the ring around it, or the reverse. Such cells respond strongly to contrast, such as a dark line on a bright background, and weakly to uniform light.</p><p>Signals from ganglion cells are then sorted in the lateral geniculate nucleus into separate channels. In primates, two main types are often described as magnocellular and parvocellular. Magnocellular cells are sensitive to motion and fine contrast in dim light. Parvocellular cells are more involved in colour and fine detail. This is a helpful model, though the boundary between the two is less sharp than textbook diagrams suggest.</p><p>Vision also depends on eye movement. Tiny, quick jumps of gaze, called saccades, keep the image moving across the receptors. Some researchers argue that fixation is an active process, in which the brain samples the scene in short bursts.</p><p>The retina, the relay and the cortex are also linked by feedback as well as forward connections. Signals from cortex back to the relay are numerous, and their role is still being studied. The idea of a simple one-way relay is out of date.</p>"
+  },
+  {
+   "tag": "Recap",
+   "h": "Recap: the main points",
+   "b": "<ul><li>The retina holds rods, which work in dim light, and cones, which carry colour.</li><li>The blind spot is where the optic nerve leaves the eye, and it has no photoreceptors.</li><li>Signals cross at the optic chiasm, then pass through the thalamus to the primary visual cortex.</li><li>Hubel and Wiesel found cortical cells that respond to edges at particular angles.</li><li>Ungerleider and Mishkin described the what and where streams.</li><li>The brain makes best guesses, so the eye is not a simple camera.</li></ul>"
+  },
+  {
+   "tag": "Exam lens",
+   "cls": "exam",
+   "h": "How exam questions test it",
+   "b": "<p><b>Likely question 1.</b> \"Trace the path of visual information from the retina to the visual cortex.\"<br>Answer outline: name rods and cones; describe ganglion cells and the optic nerve; explain the optic chiasm and the thalamic relay; end at the primary visual cortex.</p><p><b>Likely question 2.</b> \"Describe the two streams of visual processing and the evidence for them.\"<br>Answer outline: define the ventral and dorsal streams; give the what and where roles; cite the monkey damage studies; note that the streams interact.</p><p><b>Likely question 3.</b> \"Is perception a passive reception of light? Discuss with examples.\"<br>Answer outline: give the camera comparison and why it fails; describe Helmholtz's unconscious inference; mention Gregory's hypothesis view; refer to blindsight and motion blindness as evidence of specialisation.</p>"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Consider the following statements:\n1. Rods work well in dim light and do not carry colour information.\n2. The blind spot is the part of the retina packed with the most cones.\nWhich of the statements given above is/are correct?",
+   "o": [
+    "2 only",
+    "1 only",
+    "1 and 2 only",
+    "Neither 1 nor 2"
+   ],
+   "a": 1,
+   "w": "1 is true: rods work in dim light and do not carry colour. 2 is false: the blind spot has no photoreceptors. Cones are packed into the fovea."
+  },
+  {
+   "q": "Consider the following statements:\n1. The optic nerves from both eyes meet at the optic chiasm.\n2. The dorsal stream is mainly concerned with where an object is and how to act on it.\n3. Blindsight shows that people with damage to the primary visual cortex always see nothing in the blind region.\nWhich of the statements given above is/are correct?",
+   "o": [
+    "2 and 3 only",
+    "1 and 3 only",
+    "1, 2 and 3",
+    "1 and 2 only"
+   ],
+   "a": 3,
+   "w": "1 is true: the optic nerves meet at the chiasm. 2 is true: the dorsal stream handles where and action. 3 is false: the word always is too strong, since some people with blindsight can respond to objects in the blind region."
+  },
+  {
+   "q": "Consider the following pairs:\n1. Hubel and Wiesel: receptive fields of cells in the visual cortex\n2. Hermann Helmholtz: unconscious inference, argued in the 1860s\n3. Leslie Ungerleider and Mortimer Mishkin: the dorsal stream handles what an object is\nHow many pairs are correctly matched?",
+   "o": [
+    "All three",
+    "Only two",
+    "Only one",
+    "None"
+   ],
+   "a": 1,
+   "w": "1 is correct: Hubel and Wiesel described receptive fields. 2 is correct: Helmholtz argued for unconscious inference. 3 is wrong: the ventral stream handles what. Two are correct."
+  },
+  {
+   "q": "Consider the following statements:\nStatement-I: Damage to the primary visual cortex can cause loss of vision in one half of the visual field.\nStatement-II: The retina works as a passive film that records light without any processing.\nWhich one of the following is correct in respect of the above statements?",
+   "o": [
+    "Statement-I is false but Statement-II is true",
+    "Both Statement-I and Statement-II are individually true and Statement-II is the correct explanation of Statement-I",
+    "Statement-I is true but Statement-II is false",
+    "Both Statement-I and Statement-II are individually true but Statement-II is not the correct explanation of Statement-I"
+   ],
+   "a": 2,
+   "w": "Statement-I is true: damage to V1 causes loss in the opposite half of the visual field. Statement-II is false: the retina does processing before the brain gets the signal."
+  },
+  {
+   "q": "Which one of the following is NOT a feature of the blind spot?",
+   "o": [
+    "It is where the optic nerve leaves the eye",
+    "It has no photoreceptors",
+    "The brain often fills in the gap",
+    "It is located in the fovea"
+   ],
+   "a": 3,
+   "w": "The first three are features of the blind spot. The fovea is the central pit of the retina, where the blind spot is not."
+  },
+  {
+   "q": "What is the central pit of the retina, where cones are packed most densely?",
+   "o": [
+    "Fovea",
+    "Optic chiasm",
+    "Thalamus",
+    "Cochlea"
+   ],
+   "a": 0,
+   "w": "The fovea is the small central pit where cones are most densely packed."
+  },
+  {
+   "q": "Which area of the cortex is the main first stop for visual signals after the thalamus?",
+   "o": [
+    "Primary visual cortex",
+    "Auditory cortex",
+    "Motor cortex",
+    "Broca's area"
+   ],
+   "a": 0,
+   "w": "Signals pass from the thalamus to the primary visual cortex at the back of the brain."
+  },
+  {
+   "q": "In which year did the National Programme for Control of Blindness start in India?",
+   "o": [
+    "1962",
+    "1976",
+    "1990",
+    "2006"
+   ],
+   "a": 1,
+   "w": "The National Programme for Control of Blindness started in 1976."
+  },
+  {
+   "q": "Which deficiency commonly causes night blindness?",
+   "o": [
+    "Iron",
+    "Iodine",
+    "Vitamin A",
+    "Vitamin C"
+   ],
+   "a": 2,
+   "w": "Vitamin A is needed to make the light-sensitive pigment in rods, so deficiency can cause night blindness."
+  },
+  {
+   "q": "What is the term for a person with damage to the primary visual cortex who can still respond to objects in the blind region while saying they see nothing?",
+   "o": [
+    "Colour blindness",
+    "Motion blindness",
+    "Phantom vision",
+    "Blindsight"
+   ],
+   "a": 3,
+   "w": "Blindsight describes this surprising ability to respond to objects in the blind region without conscious seeing."
+  }
+ ],
+ "sources": [
+  "Hubel, D.H. and Wiesel, T.N. (1959). Receptive fields of single neurones in the cat's striate cortex. Journal of Physiology.",
+  "Kuffler, S.W. (1953). Discharge patterns and functional organization of mammalian retina. Journal of Neurophysiology.",
+  "Ungerleider, L.G. and Mishkin, M. (1982). Two cortical visual systems. In Ingle, D.J., Goodale, M.A. and Mansfield, R.J.W. (eds.), Analysis of Visual Behavior. MIT Press.",
+  "Helmholtz, H. von (1867). Handbuch der physiologischen Optik. Leipzig: Voss.",
+  "Zihl, J., von Cramon, D. and Mai, N. (1983). Selective disturbance of movement vision after bilateral brain damage. Brain.",
+  "Weiskrantz, L. (1986). Blindsight: A Case Study and Implications. Oxford University Press."
+ ],
+ "verified": "2026-12-11"
+}

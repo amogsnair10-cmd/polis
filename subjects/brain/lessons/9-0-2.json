@@ -1,0 +1,195 @@
+{
+ "id": "9-0-2",
+ "title": "Brain-Computer Interfaces",
+ "emoji": "🔌",
+ "cards": [
+  {
+   "tag": "Why this matters",
+   "h": "Moving a cursor by thinking alone",
+   "b": "<p>For a person who cannot move their arms or speak, a brain-computer interface (BCI) can offer a new route to communication and control. A BCI reads brain signals, decodes what they mean, and turns them into an action, such as moving a cursor, guiding a robotic arm or producing synthetic speech.</p><p>In the last two decades the field has moved from laboratory demonstrations to small clinical studies. Hype is also high, so careful reading matters. This lesson explains how BCIs work, what has been shown, and where the limits and ethical questions lie.</p>"
+  },
+  {
+   "tag": "Core idea",
+   "h": "Record, decode, act",
+   "b": "<p>Every BCI has three steps. First, signals are recorded. Non-invasive methods such as EEG use electrodes on the scalp. They are safe and cheap, but the skull and scalp blur the signal. Invasive methods place electrodes in, on or near the cortex. They give much clearer signals, but they need surgery and carry risks such as infection and device failure.</p><p>Second, a <b>decoder</b>, usually a statistical or machine learning model, maps patterns of activity to intended actions. It is trained in a calibration session, when the user attempts known movements. Third, an output device acts, and feedback helps the user adjust. Because the user and the decoder adapt to each other, a BCI is a two-way learning process.</p>"
+  },
+  {
+   "tag": "Key idea",
+   "h": "From EEG to a named field",
+   "b": "<p>In 1924 Hans Berger recorded electrical activity from a human brain using the electroencephalogram, or EEG. He published the work in 1929. For decades EEG was mainly a clinical tool, used to study epilepsy and sleep.</p><p>In 1973 Jacques Vidal published a paper on direct brain-computer communication, and the term brain-computer interface came into use. Early systems were slow. In one well-known approach, users focused on flashing letters, and the brain's response to the target, called the P300, let the system pick the letter. It was a breakthrough, but it was very slow.</p>"
+  },
+  {
+   "tag": "Key study",
+   "h": "BrainGate and the cursor (2006)",
+   "b": "<p>In 2006 Leigh Hochberg, John Donoghue and colleagues reported in <i>Nature</i> that a man with tetraplegia, Matt Nagle, could control a computer cursor. The signals came from a small array of electrodes implanted in his motor cortex. He could open email, play simple games and move a robotic arm by imagining movements.</p><p>The result showed that people can learn to control devices with a small implant. The studies were small, with very few participants, and the devices remained experimental. The success of one person is a proof of principle, not a general treatment.</p>"
+  },
+  {
+   "tag": "Key study",
+   "h": "A speech neuroprosthesis (2023)",
+   "b": "<p>In 2023 Frank Willett and colleagues at Stanford reported in <i>Nature</i> a speech neuroprosthesis for a person with severe paralysis who could not speak. Electrodes recorded activity from the cortex that controls speech movements. A decoder turned these signals into text at about 62 words per minute, which was far faster than earlier systems.</p><p>Errors still occurred, but the speed was a major step forward. The study involved a very small number of participants, so its results cannot yet be generalised to everyone who has lost the ability to speak.</p>"
+  },
+  {
+   "tag": "Key idea",
+   "h": "The cochlear implant: the most used neural prosthesis",
+   "b": "<p>The most widely used neural prosthesis is the cochlear implant. A microphone and processor send electrical pulses to electrodes placed in the cochlea, which stimulate the auditory nerve directly. Implants were developed in the 1970s and 1980s, and they have helped many people with profound deafness understand speech.</p><p>Results vary. Children implanted early often do best, and understanding speech in noisy places remains hard for many users. Still, the success of cochlear implants shows that stimulating neural tissue can restore a sense, and it set expectations for other interfaces.</p>"
+  },
+  {
+   "tag": "Debate",
+   "h": "Hype, evidence and limits",
+   "b": "<p>Companies such as Neuralink began human trials of implanted devices in 2024. Their public claims can run ahead of peer-reviewed evidence. Experts point out that most studies have very few participants, that performance depends on calibration and daily signal quality, and that implant signals can weaken over time as tissue forms around the electrodes.</p><p>Non-invasive consumer headsets, sold for focus, meditation or gaming, have much weaker evidence. A careful reader asks three questions. How many people were studied? For how long? How was success measured? Peer review and independent replication are the test that counts.</p>"
+  },
+  {
+   "tag": "Key idea",
+   "h": "Neurorights: who owns the brain's data?",
+   "b": "<p>Brain data is among the most sensitive personal data there is. In 2021 Chile amended its constitution to protect brain activity and related personal data, one of the first national steps of its kind. Scholars have proposed a set of <b>neurorights</b>, including mental privacy, personal identity, free will and protection against bias.</p><p>Key questions remain open. Who owns neural data? How long can it be stored? Can a company use it to predict or influence behaviour? No global standard yet answers these questions, and rules differ between countries.</p>"
+  },
+  {
+   "tag": "Indian angle",
+   "h": "India: research, rights and access",
+   "b": "<p>The National Brain Research Centre (NBRC) in Manesar, Haryana, is a research institute supported by the Department of Biotechnology, and it works on brain science. Indian groups in engineering and neuroscience also work on signal processing and assistive devices.</p><p>The Digital Personal Data Protection Act, 2023 covers personal data in general, but it does not single out neural data, so questions about brain data remain open. Access is the bigger practical issue. Cochlear implants are costly. Government schemes such as ADIP have supported some assistive devices, but waiting times and gaps remain.</p>"
+  },
+  {
+   "tag": "In real life",
+   "h": "Testing a consumer brain gadget",
+   "b": "<p>Consumer EEG headsets and apps often promise better focus, sleep or meditation. Before you buy, check three things. Is there published, independent evidence for the claim? Is the device a wellness product or a tool with a clear research or medical basis? Who holds your data, and can you delete it?</p><p>Even a good signal can be read in ways that are not accurate. Treat app scores as rough guides, not diagnoses. Real clinical BCI use is part of a regulated medical programme, with trained staff and follow-up.</p>"
+  },
+  {
+   "tag": "Go deeper",
+   "h": "Go deeper: what a decoder can and cannot read",
+   "b": "<p>A BCI works because two learners adapt to each other. The user's brain changes its activity to produce signals the system can use, and the decoder is updated to match the user's patterns. Researchers call this co-adaptation. It is one reason why performance can improve with practice, and why a system trained for one person may not work for another.</p><p>Many people hope that BCIs will read free thought. The current evidence is narrower. Invasive decoders can map activity to intended movements or to speech the person is trying to produce. Non-invasive work is more limited. A 2023 study by Tang and colleagues reported that brain scans could recover the gist of heard or imagined stories, but only with the person's cooperation and with training for each individual.</p><p>Implanted devices also face biological limits. Scar tissue can form around electrodes, which weakens the signal over time. Batteries, wireless links and surgery are all points of failure.</p><p>The practical lesson is that a BCI is a specific tool trained for a specific task. Its claims should be read as narrowly as its evidence allows.</p>"
+  },
+  {
+   "tag": "Recap",
+   "h": "Recap: the main points",
+   "b": "<ul><li>A BCI records signals, decodes them and drives an output.</li><li>Berger (1924) recorded the first human EEG. Vidal (1973) helped name the field.</li><li>Hochberg and colleagues (2006) showed cursor control in a person with paralysis.</li><li>Willett and colleagues (2023) decoded speech at about 62 words per minute in a very small study.</li><li>Cochlear implants are the most widely used neural prosthesis.</li><li>Neurorights, such as Chile's 2021 reform, ask who owns brain data.</li></ul><p>The main message: BCIs are promising and narrow, and the evidence should be read with care.</p>"
+  },
+  {
+   "tag": "Exam lens",
+   "cls": "exam",
+   "h": "How exam questions test it",
+   "b": "<p><b>Likely question 1.</b> \"Brain-computer interfaces offer hope to people with paralysis. Discuss their scientific basis and limits.\"<br>Answer outline: record, decode and act; invasive versus non-invasive; BrainGate (2006) and the 2023 speech study; calibration and signal drift; the need for larger trials.</p><p><b>Likely question 2.</b> \"Should the law protect neural data as a special category? Examine the case for neurorights.\"<br>Answer outline: sensitivity of brain data; mental privacy and identity; Chile's 2021 reform; the DPDP Act, 2023 and its gap on neural data; the case against over-regulation.</p><p><b>Likely question 3.</b> \"Assistive technology can change lives, but access is the main barrier in India. Discuss.\"<br>Answer outline: cochlear implants as an example; costs and waiting times; government schemes such as ADIP; role of public research institutes such as NBRC; ethics of access.</p>"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Consider the following statements:\n1. Cochlear implants stimulate the auditory nerve directly with electrical pulses.\n2. Consumer EEG headsets have been proven to read detailed thoughts.\nWhich of the statements given above is/are correct?",
+   "o": [
+    "1 only",
+    "2 only",
+    "1 and 2 only",
+    "Neither 1 nor 2"
+   ],
+   "a": 0,
+   "w": "1 is true: cochlear implants send pulses to electrodes that stimulate the auditory nerve. 2 is false: consumer headsets have much weaker evidence, and they cannot read detailed thoughts."
+  },
+  {
+   "q": "Which is the most widely used neural prosthesis discussed in the lesson?",
+   "o": [
+    "Pacemaker",
+    "Hearing aid",
+    "Cochlear implant",
+    "Insulin pump"
+   ],
+   "a": 2,
+   "w": "The cochlear implant is the most widely used neural prosthesis. Pacemakers and insulin pumps are not neural devices, and hearing aids amplify sound rather than stimulating the nerve."
+  },
+  {
+   "q": "Consider the following statements:\n1. Hochberg and colleagues (2006) showed a person with paralysis controlling a cursor with brain signals.\n2. The 2023 speech neuroprosthesis produced about 600 words per minute.\n3. Hans Berger recorded the first human EEG in 1924.\nWhich of the statements given above is/are correct?",
+   "o": [
+    "1 and 2 only",
+    "1 and 3 only",
+    "2 and 3 only",
+    "1, 2 and 3"
+   ],
+   "a": 1,
+   "w": "1 is true: the BrainGate cursor study was in 2006. 2 is false: the speech system ran at about 62 words per minute. 3 is true: Berger recorded the first human EEG in 1924."
+  },
+  {
+   "q": "Consider the following pairs:\n1. Hans Berger: the electroencephalogram (EEG)\n2. Jacques Vidal: a 1973 paper on direct brain-computer communication\n3. Hochberg and colleagues: speech decoding at about 62 words per minute (2006)\nHow many pairs are correctly matched?",
+   "o": [
+    "All three",
+    "Only one",
+    "Only two",
+    "None"
+   ],
+   "a": 2,
+   "w": "Pairs 1 and 2 are correct. Pair 3 is wrong: the speech decoding at about 62 words per minute was the 2023 Willett study, while Hochberg's 2006 study was about cursor control. Two are correct."
+  },
+  {
+   "q": "Consider the following statements:\nStatement-I: Some brain-computer interfaces let people with paralysis control a computer cursor.\nStatement-II: The decoder is trained during calibration to map the user's brain patterns to intended actions.\nWhich one of the following is correct in respect of the above statements?",
+   "o": [
+    "Statement-I is true but Statement-II is false",
+    "Both Statement-I and Statement-II are individually true and Statement-II is the correct explanation of Statement-I",
+    "Both Statement-I and Statement-II are individually true but Statement-II is not the correct explanation of Statement-I",
+    "Statement-I is false but Statement-II is true"
+   ],
+   "a": 1,
+   "w": "Both are true. Calibration is what allows the decoder to turn brain patterns into cursor movements, so Statement-II explains how Statement-I works."
+  },
+  {
+   "q": "Which one of the following is NOT an example of a neural interface discussed in the lesson?",
+   "o": [
+    "Cochlear implant",
+    "BrainGate cursor control",
+    "Speech neuroprosthesis",
+    "Smartwatch step counter"
+   ],
+   "a": 3,
+   "w": "The cochlear implant, BrainGate and the speech neuroprosthesis are neural interfaces. A smartwatch step counter does not read or stimulate neural tissue."
+  },
+  {
+   "q": "Which technique records electrical activity from the scalp?",
+   "o": [
+    "MRI",
+    "X-ray",
+    "Ultrasound",
+    "EEG"
+   ],
+   "a": 3,
+   "w": "EEG uses electrodes on the scalp to record electrical activity. MRI, X-ray and ultrasound work in other ways."
+  },
+  {
+   "q": "Which country amended its constitution in 2021 to protect brain activity and related personal data?",
+   "o": [
+    "Chile",
+    "Canada",
+    "Brazil",
+    "Japan"
+   ],
+   "a": 0,
+   "w": "Chile amended its constitution in 2021 to protect brain activity and related personal data."
+  },
+  {
+   "q": "Which Indian law, passed in 2023, covers personal data in general but does not single out neural data?",
+   "o": [
+    "Mental Healthcare Act, 2017",
+    "Information Technology Act, 2000",
+    "Digital Personal Data Protection Act, 2023",
+    "Consumer Protection Act, 2019"
+   ],
+   "a": 2,
+   "w": "The Digital Personal Data Protection Act, 2023 covers personal data in general, but it does not single out neural data."
+  },
+  {
+   "q": "Which institute in Manesar, Haryana, works on brain research and is supported by the Department of Biotechnology?",
+   "o": [
+    "Indian Statistical Institute",
+    "National Brain Research Centre",
+    "National Institute of Virology",
+    "Raman Research Institute"
+   ],
+   "a": 1,
+   "w": "The National Brain Research Centre in Manesar is supported by the Department of Biotechnology and works on brain science."
+  }
+ ],
+ "sources": [
+  "Berger, H. (1929). Über das Elektrenkephalogramm des Menschen. Archiv für Psychiatrie und Nervenkrankheiten.",
+  "Vidal, J.J. (1973). Toward direct brain-computer communication. Annual Review of Biophysics and Bioengineering.",
+  "Hochberg, L.R. and colleagues (2006). Neuronal ensemble control of prosthetic devices by a human with tetraplegia. Nature.",
+  "Willett, F.R. and colleagues (2023). A high-performance speech neuroprosthesis. Nature.",
+  "Tang, J. and colleagues (2023). Semantic reconstruction of continuous language from non-invasive brain recordings. Nature Neuroscience.",
+  "Republic of Chile (2021). Constitutional reform on neurorights.",
+  "Digital Personal Data Protection Act, 2023. Government of India."
+ ],
+ "verified": "2026-12-11"
+}

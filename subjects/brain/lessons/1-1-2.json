@@ -1,0 +1,189 @@
+{
+ "id": "1-1-2",
+ "title": "Mapping the Brain: fMRI, EEG and PET",
+ "emoji": "🧭",
+ "cards": [
+  {
+   "tag": "Why this matters",
+   "h": "Seeing the brain light up",
+   "b": "<p>Every few months a news story says scientists have found the brain's centre for love, lying or faith. The pictures look convincing: a coloured blob on a grey brain. Where do such pictures come from, and what do they really show?</p><p>Brain imaging is one of the most useful tools in modern neuroscience. It lets researchers study healthy people and patients without opening the skull. It helps doctors look for stroke, tumours and some causes of epilepsy, and it has changed how we think about memory, language and emotion.</p><p>But the pictures are easy to misread. Each method measures something indirect. This topic explains three main tools, what each can and cannot tell us, and why a bright colour is not the same as a proven explanation.</p>"
+  },
+  {
+   "tag": "Core idea",
+   "h": "Three tools, three trade-offs",
+   "b": "<p>Each tool answers a different question. The main trade-off is between <b>time</b>, how quickly a change is measured, and <b>place</b>, how exactly we know where it happened.</p><ul><li><b>EEG</b> (electroencephalography) records electrical activity from electrodes on the scalp. It is very fast, picking up changes in milliseconds, but it blurs signals and cannot see deep structures well.</li><li><b>PET</b> (positron emission tomography) injects a small amount of a radioactive tracer and follows where it goes. It shows metabolism or blood flow over minutes, so it is slow.</li><li><b>fMRI</b> (functional magnetic resonance imaging) tracks changes in blood oxygen. It gives fine detail, often to a few millimetres, but its signal lags the neural activity by a few seconds.</li></ul>"
+  },
+  {
+   "tag": "Key idea",
+   "h": "Hans Berger and the first human EEG",
+   "b": "<p>In 1924 the German psychiatrist Hans Berger recorded electrical activity from a human head for the first time. He noticed a regular rhythm in the recordings, which he called alpha waves. He published his findings in 1929.</p><p>EEG was soon used in sleep research and to study epilepsy, where seizures show up as sudden bursts of abnormal activity. The method is relatively cheap, portable and safe, which is why it is still widely used in clinics and in research on sleep and attention.</p><p>Because EEG is measured at the scalp, researchers must work out where the signal comes from. This is known as the inverse problem. Many different patterns inside the brain can produce the same scalp recording.</p>"
+  },
+  {
+   "tag": "Key idea",
+   "h": "PET: following a tracer",
+   "b": "<p>PET detects gamma rays from a radioactive tracer injected into the blood. A common tracer is a form of glucose with a radioactive label. Brain areas that work harder use more energy, so the tracer collects there and the scanner maps where activity is high.</p><p>PET helped early researchers locate language and memory processes in the 1980s and 1990s. Its drawbacks are clear. It involves radiation, which limits how many scans a person can have. It is also slow, because the tracer takes minutes to build up.</p><p>PET still has a role, especially for studying brain chemistry. Some tracers mark specific molecules, such as receptors, in research and in some clinical settings.</p>"
+  },
+  {
+   "tag": "Key idea",
+   "h": "fMRI and the BOLD signal",
+   "b": "<p>In 1990 the physicist Seiji Ogawa and colleagues showed that MRI could detect changes in blood oxygen. This is the basis of the BOLD signal, which stands for blood-oxygen-level-dependent. When neurons fire, blood flow to the area rises by more than the neurons strictly need. The blood carries more oxygen, and the change in haemoglobin alters the magnetic signal the scanner picks up.</p><svg class=\"d\" viewBox=\"0 0 320 80\" role=\"img\" aria-label=\"Neurons fire, blood flow rises, the scanner sees the change\"><rect x=\"6\" y=\"20\" width=\"92\" height=\"40\" rx=\"8\" fill=\"#dceaec\" stroke=\"#2f6f7a\"/><rect x=\"114\" y=\"20\" width=\"92\" height=\"40\" rx=\"8\" fill=\"#f1e4c6\" stroke=\"#a8792a\"/><rect x=\"222\" y=\"20\" width=\"92\" height=\"40\" rx=\"8\" fill=\"#f4dcd5\" stroke=\"#a3362a\"/><text x=\"52\" y=\"44\" font-size=\"11\" text-anchor=\"middle\" fill=\"#1d2433\">Neurons fire</text><text x=\"160\" y=\"44\" font-size=\"11\" text-anchor=\"middle\" fill=\"#1d2433\">Blood flow up</text><text x=\"268\" y=\"44\" font-size=\"11\" text-anchor=\"middle\" fill=\"#1d2433\">Scanner signal</text><line x1=\"98\" y1=\"40\" x2=\"114\" y2=\"40\" stroke=\"#5d6474\" stroke-width=\"2\"/><line x1=\"206\" y1=\"40\" x2=\"222\" y2=\"40\" stroke=\"#5d6474\" stroke-width=\"2\"/></svg><p>fMRI images are built by comparing scans during one task with scans during rest or a control task. The result is a statistical map, not a photograph of thought. The threshold chosen for showing the map changes what it looks like.</p>"
+  },
+  {
+   "tag": "Debate",
+   "h": "Correlation is not the same as cause",
+   "b": "<p>A brain scan shows where activity changed during a task. It does not show that the area causes the task, or that a particular thought was present. Many areas activate together, and the same area can be active in several different tasks.</p><p>Researchers call the mistake of reading a thought from an active area reverse inference. It is one of the most common errors in the field. In a widely cited study, Craig Bennett and colleagues scanned a dead salmon while it was shown pictures of people in social situations, and found clusters of apparent activity. The point was partly a joke, with a serious message. When thousands of voxels, the small cubes of brain in a scan, are tested without correction for multiple comparisons, random noise can look like a brain response.</p><p>Modern studies use statistical corrections, larger samples and shared data. The basic lesson remains. A coloured blob is a hypothesis to test, not a finding of meaning.</p>"
+  },
+  {
+   "tag": "Critique",
+   "h": "Why pictures persuade",
+   "b": "<p>In 2008 David McCabe and Alan Castel tested whether brain images make reasoning look more scientific. Readers judged the same argument as more convincing when it came with a brain image than when it came with a bar graph or no image. Later studies have reported mixed results, so treat this as a warning rather than a settled fact.</p><p>Brain images have a special visual authority. They look like photographs and use bright colours. They can make a weak argument feel like neuroscience. Journalists, marketers and sometimes researchers are not immune.</p><p>A simple test for any headline: Is it about a brain area or a mental state? Did the study compare groups? How many people took part? Has the result been repeated? Missing answers should make you slow down.</p>"
+  },
+  {
+   "tag": "Indian angle",
+   "h": "MRI and EEG in Indian clinics and labs",
+   "b": "<p>MRI and EEG are now used in many Indian hospitals, and brain research happens at several centres. NIMHANS in Bengaluru, the National Institute of Mental Health and Neuro Sciences, has a neuroimaging department and works on brain disorders through both clinical scans and research.</p><p>Access is uneven. Large MRI machines are costly, and many districts have few trained neurologists or radiologists. EEG is cheaper and portable, which makes it useful where MRI is hard to reach, for example in helping to diagnose epilepsy. Good clinical judgement and a proper referral path matter as much as the machine.</p><p>When an Indian news story reports a brain scan finding, ask the same questions as anywhere else. What was the scan used for? How many people took part? Does a doctor or a published study support the claim?</p>"
+  },
+  {
+   "tag": "Key idea",
+   "h": "The brain at rest",
+   "b": "<p>Modern imaging asks how areas work together, not only which area lights up. In resting-state fMRI, a person lies still in the scanner. Regions whose signals rise and fall together form networks. One of them, the default mode network, tends to be more active when people are not focused on an outside task.</p><p>Marcus Raichle and colleagues described this pattern in 2001. It has become one of the most studied findings in the field. Its exact meaning is still debated, and it is not a switch for a single mental state.</p>"
+  },
+  {
+   "tag": "Go deeper",
+   "h": "Go deeper: from blobs to networks",
+   "b": "<p>Modern brain imaging has moved beyond asking which area lights up. Researchers now study how areas work together, and they combine tools to cover each one's weaknesses. Magnetoencephalography, or MEG, measures the tiny magnetic fields produced by brain currents and is much faster than fMRI. Transcranial magnetic stimulation, or TMS, can briefly disrupt activity in a small area, which lets researchers test whether that area is needed for a task. Combining EEG with fMRI is another common approach.</p><p>Good practice has also changed. Many labs now preregister their analysis plans, share raw data and correct for multiple comparisons. These steps reduce the chance that a striking result is just noise. Critics argue that many links between brain activity and behaviour are weaker than the headlines suggest, and that large samples are needed to find reliable effects.</p><p>The big picture is that imaging gives maps of activity and connection, not a readout of thoughts. The strongest claims come from converging evidence, where imaging, lesion studies, stimulation and behaviour all point the same way. A single study rarely settles a question, so the most useful habit is to ask what other evidence would support the same claim.</p>"
+  },
+  {
+   "tag": "Recap",
+   "h": "Recap: the main points",
+   "b": "<ul><li>EEG is fast and records from the scalp, but it is coarse about where activity comes from.</li><li>PET uses a radioactive tracer, shows metabolism over minutes, and involves radiation.</li><li>fMRI tracks blood oxygen through the BOLD signal, with fine spatial detail and a delay of a few seconds.</li><li>Hans Berger recorded the first human EEG in 1924.</li><li>A bright area on a scan is a hypothesis, and reverse inference is a common error.</li><li>Brain images can make weak arguments look more convincing, so check the evidence.</li></ul>"
+  },
+  {
+   "tag": "Exam lens",
+   "cls": "exam",
+   "h": "How exam questions test it",
+   "b": "<p><b>Likely question 1.</b> \"Compare EEG, PET and fMRI as tools for studying the brain.\"<br>Answer outline: define each tool; set out the trade-off between time resolution and spatial resolution; give one use and one limit for each; end with the need to combine methods.</p><p><b>Likely question 2.</b> \"Brain imaging can show where activity occurs but not what a person is thinking. Discuss.\"<br>Answer outline: explain the BOLD signal; describe reverse inference; give the salmon example as a warning about statistics; conclude with converging evidence.</p><p><b>Likely question 3.</b> \"Neuroscience is often misreported in the popular media. Comment.\"<br>Answer outline: refer to the effect of brain images on judgement; list the questions a careful reader should ask; mention the evidence and its limits.</p>"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Consider the following statements:\n1. EEG records electrical activity from electrodes placed on the scalp.\n2. PET is faster than EEG at measuring changes in brain activity.\nWhich of the statements given above is/are correct?",
+   "o": [
+    "2 only",
+    "1 only",
+    "1 and 2 only",
+    "Neither 1 nor 2"
+   ],
+   "a": 1,
+   "w": "1 is true: EEG uses scalp electrodes. 2 is false: PET is slow, taking minutes, while EEG measures changes in milliseconds."
+  },
+  {
+   "q": "Consider the following statements:\n1. fMRI tracks changes in blood oxygen, which is the basis of the BOLD signal.\n2. A brain scan showing activity in an area proves that a person is thinking of a specific concept.\n3. Hans Berger recorded the first human EEG in 1924.\nWhich of the statements given above is/are correct?",
+   "o": [
+    "1 and 2 only",
+    "2 and 3 only",
+    "1, 2 and 3",
+    "1 and 3 only"
+   ],
+   "a": 3,
+   "w": "1 is true: the BOLD signal reflects blood oxygen. 2 is false: an active area does not prove a specific thought, which is reverse inference. 3 is true: Berger recorded in 1924."
+  },
+  {
+   "q": "Consider the following pairs:\n1. Seiji Ogawa: the BOLD signal in MRI (1990)\n2. Hans Berger: the first human EEG recording (1924)\n3. PET: the fastest of the three tools, measuring in milliseconds\nHow many pairs are correctly matched?",
+   "o": [
+    "Only two",
+    "Only one",
+    "All three",
+    "None"
+   ],
+   "a": 0,
+   "w": "1 is correct: Ogawa and colleagues described the BOLD signal in 1990. 2 is correct: Berger recorded in 1924. 3 is wrong: PET is slow, taking minutes. Two are correct."
+  },
+  {
+   "q": "Consider the following statements:\nStatement-I: A coloured brain-scan image can make a weak argument look more scientific to readers.\nStatement-II: Brain scans measure the exact thoughts a person is having at the moment of the scan.\nWhich one of the following is correct in respect of the above statements?",
+   "o": [
+    "Both Statement-I and Statement-II are individually true and Statement-II is the correct explanation of Statement-I",
+    "Statement-I is true but Statement-II is false",
+    "Both Statement-I and Statement-II are individually true but Statement-II is not the correct explanation of Statement-I",
+    "Statement-I is false but Statement-II is true"
+   ],
+   "a": 2,
+   "w": "Statement-I is true, as the study on brain images and judgement suggests. Statement-II is false: scans show where activity changes, not the exact thoughts."
+  },
+  {
+   "q": "Which one of the following is NOT a limitation of brain imaging discussed here?",
+   "o": [
+    "Many tasks activate the same areas",
+    "fMRI can show detail to a few millimetres",
+    "Reverse inference from an active area to a specific thought",
+    "The BOLD signal lags neural activity by a few seconds"
+   ],
+   "a": 1,
+   "w": "The first, third and fourth are limitations: overlapping activity, the reading of thoughts from areas, and the delay in the signal. Fine spatial detail is a strength of fMRI."
+  },
+  {
+   "q": "Which tool records electrical activity using electrodes placed on the scalp?",
+   "o": [
+    "PET",
+    "MEG",
+    "EEG",
+    "fMRI"
+   ],
+   "a": 2,
+   "w": "EEG records electrical activity from electrodes on the scalp."
+  },
+  {
+   "q": "What does the BOLD signal reflect?",
+   "o": [
+    "Blood oxygen changes",
+    "Radioactive decay",
+    "Scalp voltage",
+    "Sound waves"
+   ],
+   "a": 0,
+   "w": "The BOLD signal reflects changes in blood oxygen, which fMRI detects."
+  },
+  {
+   "q": "Who recorded the first human EEG, in 1924?",
+   "o": [
+    "Seiji Ogawa",
+    "Craig Bennett",
+    "Marcus Raichle",
+    "Hans Berger"
+   ],
+   "a": 3,
+   "w": "Hans Berger recorded the first human EEG in 1924."
+  },
+  {
+   "q": "What did Craig Bennett's dead salmon study show?",
+   "o": [
+    "Salmon can think",
+    "Noise can look like brain activity without statistical correction",
+    "Fish brains store memory",
+    "PET is unsafe"
+   ],
+   "a": 1,
+   "w": "When many voxels are tested without correction, random noise can look like a brain response."
+  },
+  {
+   "q": "NIMHANS, a leading brain and mental health institute, is in which city?",
+   "o": [
+    "Delhi",
+    "Pune",
+    "Bengaluru",
+    "Chennai"
+   ],
+   "a": 2,
+   "w": "NIMHANS, the National Institute of Mental Health and Neuro Sciences, is in Bengaluru."
+  }
+ ],
+ "sources": [
+  "Berger, H. (1929). Über das Elektrenkephalogramm des Menschen. Archiv für Psychiatrie und Nervenkrankheiten.",
+  "Ogawa, S., Lee, T.M., Kay, A.R. and Tank, D.W. (1990). Brain magnetic resonance imaging with contrast dependent on blood oxygenation. Proceedings of the National Academy of Sciences.",
+  "Poldrack, R.A. (2006). Can cognitive processes be inferred from neuroimaging data? Trends in Cognitive Sciences.",
+  "Bennett, C.M., Baird, A.A., Miller, M.B. and Wolford, G.L. (2010). Neural correlates of interspecies perspective taking in the post-mortem Atlantic salmon. Journal of Serendipitous and Unexpected Results.",
+  "McCabe, D.P. and Castel, A.D. (2008). Seeing is believing: The effect of brain images on judgments of scientific reasoning. Cognition.",
+  "Raichle, M.E. et al. (2001). A default mode of brain function. Proceedings of the National Academy of Sciences."
+ ],
+ "verified": "2026-12-11"
+}

@@ -1,0 +1,189 @@
+{
+ "id": "2-0-2",
+ "title": "Visual Illusions and Brain Shortcuts",
+ "emoji": "🌀",
+ "cards": [
+  {
+   "tag": "Why this matters",
+   "h": "Why two equal lines look unequal",
+   "b": "<p>Look at two lines of exactly the same length, each with small arrowheads or tails at the ends. One looks longer than the other. Measure them and you will find they are equal. The effect is one of the best-known visual illusions, and it still puzzles students.</p><p>Illusions are not just party tricks. They show how the brain builds perception. The brain does not measure the world directly. It uses shortcuts, assumptions and context to make fast decisions. When those shortcuts go wrong in a picture, the error becomes visible.</p><p>This topic explains what illusions reveal, why researchers still argue about them, and what a common myth gets wrong about the brain.</p>"
+  },
+  {
+   "tag": "Core idea",
+   "h": "The brain as a best guesser",
+   "b": "<p>The retina gives the brain only partial, noisy data. To make sense of it, the brain uses expectations about how the world usually looks. The classic Müller-Lyer illusion, first described in 1889, is a good example. Arrowheads pointing outwards make a line look shorter. Tails pointing inwards make a line look longer.</p><svg class=\"d\" viewBox=\"0 0 320 110\" role=\"img\" aria-label=\"Two lines of equal length, one with outward fins and one with inward fins\"><line x1=\"30\" y1=\"35\" x2=\"130\" y2=\"35\" stroke=\"#1d2433\" stroke-width=\"2\"/><line x1=\"30\" y1=\"35\" x2=\"48\" y2=\"20\" stroke=\"#1d2433\" stroke-width=\"2\"/><line x1=\"30\" y1=\"35\" x2=\"48\" y2=\"50\" stroke=\"#1d2433\" stroke-width=\"2\"/><line x1=\"130\" y1=\"35\" x2=\"112\" y2=\"20\" stroke=\"#1d2433\" stroke-width=\"2\"/><line x1=\"130\" y1=\"35\" x2=\"112\" y2=\"50\" stroke=\"#1d2433\" stroke-width=\"2\"/><line x1=\"190\" y1=\"35\" x2=\"290\" y2=\"35\" stroke=\"#1d2433\" stroke-width=\"2\"/><line x1=\"190\" y1=\"35\" x2=\"172\" y2=\"20\" stroke=\"#1d2433\" stroke-width=\"2\"/><line x1=\"190\" y1=\"35\" x2=\"172\" y2=\"50\" stroke=\"#1d2433\" stroke-width=\"2\"/><line x1=\"290\" y1=\"35\" x2=\"308\" y2=\"20\" stroke=\"#1d2433\" stroke-width=\"2\"/><line x1=\"290\" y1=\"35\" x2=\"308\" y2=\"50\" stroke=\"#1d2433\" stroke-width=\"2\"/><text x=\"80\" y=\"85\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1d2433\">Looks shorter</text><text x=\"240\" y=\"85\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1d2433\">Looks longer</text><text x=\"160\" y=\"105\" font-size=\"11\" text-anchor=\"middle\" fill=\"#5d6474\">Both lines are the same length</text></svg><p>The brain applies a rule about depth and corners that usually works well in the real world. In a picture, the same rule gives the wrong answer.</p>"
+  },
+  {
+   "tag": "Key idea",
+   "h": "Helmholtz and unconscious inference",
+   "b": "<p>In the 1860s Hermann Helmholtz argued that perception involves unconscious inference. We do not simply receive the image on the retina. We infer the most likely cause of it, based on past experience. Helmholtz's view was controversial at the time, and it still shapes how scientists think about vision.</p><p>His work also helped show that illusions are not random errors. Many of them follow regular patterns, and those patterns suggest the rules the brain is using.</p>"
+  },
+  {
+   "tag": "Key idea",
+   "h": "Illusions that make things that are not there",
+   "b": "<p>Some illusions show the brain adding structure. Gaetano Kanizsa showed that three black shapes with missing wedges can look like a bright white triangle lying on top of them. No white triangle is drawn, yet the edges seem clear and solid. Brain studies suggest that this kind of contour is built in the visual cortex, from the same edge-detecting machinery described in the topic on the retina and visual cortex.</p><p>Other classic patterns include the Ebbinghaus illusion, in which a circle looks larger when it is surrounded by small circles, and the Hermann grid, in which faint grey spots seem to appear at the crossings of a grid of lines.</p>"
+  },
+  {
+   "tag": "Key idea",
+   "h": "The light-from-above assumption",
+   "b": "<p>Most scenes are lit from above. The brain seems to assume this, and it uses the assumption to read shading. A circle with a dark patch at the bottom looks convex, like a bump. Flip the shading and it looks like a dent. This is a helpful way to read the world, since most surfaces are lit from the top.</p><p>Researchers describe the brain's assumptions, along with the evidence in the image, in terms of probability. This is often called a Bayesian view of perception. It is a useful model, but the details of how the brain combines assumptions and evidence are still open questions.</p>"
+  },
+  {
+   "tag": "Debate",
+   "h": "Errors, or smart shortcuts?",
+   "b": "<p>Some scientists see illusions as proof that the brain is flawed. Others argue the opposite. The brain's shortcuts usually work very well in the real world. Illusions appear mainly in carefully built pictures that break the usual rules, such as flat drawings with arrowheads.</p><p>Both views have support. Illusions show that perception is not a window on reality. They also show that the same shortcuts that cause errors in a picture let us act quickly and accurately in everyday life.</p><p>The careful conclusion is that illusions reveal the rules the brain uses, and that whether they are errors or smart shortcuts depends on the question you ask.</p>"
+  },
+  {
+   "tag": "Myth check",
+   "h": "Myth: we use only 10 percent of the brain",
+   "b": "<p>A popular myth says that we use only about 10 percent of our brain. It is false. Brain imaging shows activity across the whole brain over a day, and damage to almost any region has some effect. Even simple tasks engage many areas at once.</p><p>The myth persists partly because it sounds like a promise: unlock the rest of your potential. Courses and books that sell this idea rarely have good evidence for it. The brain is a costly organ, and evolution does not usually keep 90 percent of an expensive tissue idle.</p>"
+  },
+  {
+   "tag": "Indian angle",
+   "h": "Rope and snake: an old Indian example",
+   "b": "<p>Long before modern vision science, Indian philosophers used illusions as teaching examples. In Advaita Vedanta, a famous image is the rope mistaken for a snake, known as rajju-sarpa. In dim light a person sees a coiled rope and fears a snake. When the light improves, the fear disappears, and the rope is seen as it is.</p><p>The example is a philosophical teaching, not a claim of experimental evidence. It is still a useful way to think about how perception and belief can go wrong, and how careful attention can correct them. Modern scientists would describe the same process in terms of inference from partial data.</p>"
+  },
+  {
+   "tag": "In real life",
+   "h": "The moon illusion: an open puzzle",
+   "b": "<p>The moon looks larger near the horizon than high in the sky, even though its size on the retina barely changes. This is called the moon illusion, and it has been studied for a long time. Explanations include the apparent distance of the sky and the brain's sense of size from context.</p><p>The cause is still debated. No single explanation has been accepted by all researchers. If someone says the question is settled, ask which explanation they mean and what the evidence was. It is a good example of how a familiar effect can remain open.</p>"
+  },
+  {
+   "tag": "Go deeper",
+   "h": "Go deeper: illusions across cultures",
+   "b": "<p>Are illusions the same for everyone? A famous study by Marshall Segall, Donald Campbell and Melville Herskovits, published in 1966, compared the Müller-Lyer illusion across many groups. Some groups, including people living in environments with many right angles, seemed more susceptible to the illusion than others, and some groups who lived in open, rounded landscapes showed weaker effects. The finding suggested that visual habits may shape how strongly people experience certain illusions.</p><p>The results have been debated. Later studies found variation in the size of the effect, and some researchers argue that other factors, such as schooling, testing methods and familiarity with pictures, can explain part of the difference. The core question is still open: how much of an illusion is built in, and how much is learned from the environment?</p><p>Illusions are also sensitive to attention. When people focus on the line ends, the effect can change. Ambiguous figures show a related idea. The same drawing can flip between two readings, such as a duck and a rabbit, and the brain settles on one reading at a time.</p><p>The practical lesson is cautious. An illusion can teach us about the brain's rules, but the strength of an effect may depend on who is looking, how they were tested, and what they are used to seeing.</p>"
+  },
+  {
+   "tag": "Recap",
+   "h": "Recap: the main points",
+   "b": "<ul><li>Illusions show the brain's shortcuts and assumptions at work.</li><li>Helmholtz argued in the 1860s that perception involves unconscious inference.</li><li>Kanizsa's triangle shows the brain can build contours that are not drawn.</li><li>The light-from-above assumption helps read shading in everyday scenes.</li><li>Whether illusions are errors or smart shortcuts is debated.</li><li>The claim that we use only 10 percent of the brain is a myth.</li></ul>"
+  },
+  {
+   "tag": "Exam lens",
+   "cls": "exam",
+   "h": "How exam questions test it",
+   "b": "<p><b>Likely question 1.</b> \"Illusions reveal how perception works. Discuss.\"<br>Answer outline: describe the Müller-Lyer illusion; explain the brain as a best guesser; cite Helmholtz's unconscious inference; end with the view that illusions show rules, not simply failures.</p><p><b>Likely question 2.</b> \"Is the human eye like a camera? Examine.\"<br>Answer outline: give the camera comparison; note that illusions show processing; mention the Kanizsa triangle as evidence of contour building; conclude that the eye is a biased inference system.</p><p><b>Likely question 3.</b> \"Culture shapes perception. Comment with reference to visual illusions.\"<br>Answer outline: describe the cross-cultural Müller-Lyer study; note the debate over its interpretation; discuss the role of environment and schooling; end with the need for careful evidence.</p>"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Consider the following statements:\n1. Hermann Helmholtz argued that perception involves unconscious inference.\n2. Illusions prove that the retina records the world as a passive film.\nWhich of the statements given above is/are correct?",
+   "o": [
+    "2 only",
+    "1 only",
+    "1 and 2 only",
+    "Neither 1 nor 2"
+   ],
+   "a": 1,
+   "w": "1 is true: Helmholtz argued for unconscious inference in the 1860s. 2 is false: illusions show that the brain processes the image, not that the retina is a passive film."
+  },
+  {
+   "q": "Consider the following statements:\n1. The Müller-Lyer illusion shows that the brain uses shortcuts that can go wrong in pictures.\n2. The moon illusion has a single, fully settled explanation.\n3. The strength of the Müller-Lyer illusion may vary between cultural groups.\nWhich of the statements given above is/are correct?",
+   "o": [
+    "1 and 2 only",
+    "2 and 3 only",
+    "1, 2 and 3",
+    "1 and 3 only"
+   ],
+   "a": 3,
+   "w": "1 is true: the illusion shows the brain's shortcuts. 2 is false: the moon illusion's cause is still debated. 3 is true: cross-cultural studies suggest variation, though the results are debated."
+  },
+  {
+   "q": "Consider the following pairs:\n1. Gaetano Kanizsa: illusory contours, such as a triangle that is not drawn\n2. Hermann Helmholtz: unconscious inference, argued in the 1860s\n3. Richard Gregory: the what and where streams of visual processing\nHow many pairs are correctly matched?",
+   "o": [
+    "Only one",
+    "Only two",
+    "All three",
+    "None"
+   ],
+   "a": 1,
+   "w": "1 is correct: Kanizsa showed illusory contours. 2 is correct: Helmholtz argued for unconscious inference. 3 is wrong: the what and where streams are Ungerleider and Mishkin's idea. Two are correct."
+  },
+  {
+   "q": "Consider the following statements:\nStatement-I: Illusions can show that the brain relies on shortcuts that usually work well in everyday life.\nStatement-II: The brain never makes errors when it sees a scene.\nWhich one of the following is correct in respect of the above statements?",
+   "o": [
+    "Both Statement-I and Statement-II are individually true and Statement-II is the correct explanation of Statement-I",
+    "Both Statement-I and Statement-II are individually true but Statement-II is not the correct explanation of Statement-I",
+    "Statement-I is true but Statement-II is false",
+    "Statement-I is false but Statement-II is true"
+   ],
+   "a": 2,
+   "w": "Statement-I is true: the debate notes that shortcuts usually work well. Statement-II is false: the word never is too strong, since illusions show errors."
+  },
+  {
+   "q": "Which one of the following is NOT an example of an illusion mentioned in this topic?",
+   "o": [
+    "Müller-Lyer illusion",
+    "Kanizsa triangle",
+    "Moon illusion",
+    "The 10 percent brain myth"
+   ],
+   "a": 3,
+   "w": "The first three are visual illusions. The 10 percent brain claim is a myth about brain use, not an illusion."
+  },
+  {
+   "q": "Who argued that perception involves unconscious inference?",
+   "o": [
+    "Hermann Helmholtz",
+    "Hans Berger",
+    "Ewald Hering",
+    "Stephen Kuffler"
+   ],
+   "a": 0,
+   "w": "Helmholtz argued for unconscious inference in the 1860s."
+  },
+  {
+   "q": "Which illusion uses two lines with arrow-like ends that make one look longer?",
+   "o": [
+    "Müller-Lyer",
+    "Kanizsa",
+    "Hermann grid",
+    "Moon"
+   ],
+   "a": 0,
+   "w": "The Müller-Lyer illusion uses outward or inward fins at the ends of two equal lines."
+  },
+  {
+   "q": "In Advaita Vedanta, what is the classic example of mistaking a rope for a snake?",
+   "o": [
+    "Shruti",
+    "Nirvana",
+    "Rajju-sarpa",
+    "Dharma"
+   ],
+   "a": 2,
+   "w": "Rajju-sarpa is the rope-and-snake example used in Advaita teaching."
+  },
+  {
+   "q": "What is the common myth about how much of the brain we use?",
+   "o": [
+    "10 percent",
+    "50 percent",
+    "100 percent",
+    "1 percent"
+   ],
+   "a": 0,
+   "w": "The belief that we use only 10 percent of the brain is a myth."
+  },
+  {
+   "q": "Which effect makes the moon look bigger near the horizon?",
+   "o": [
+    "Blind spot",
+    "Moon illusion",
+    "Afterimage",
+    "Colour constancy"
+   ],
+   "a": 1,
+   "w": "The moon illusion is the effect of the moon looking larger near the horizon."
+  }
+ ],
+ "sources": [
+  "Müller-Lyer, F.C. (1889). Zur Lehre von den optischen Täuschungen. Archiv für Anatomie und Physiologie.",
+  "Helmholtz, H. von (1867). Handbuch der physiologischen Optik. Leipzig: Voss.",
+  "Kanizsa, G. (1955). Margini quasi-percettivi in campi con stimolazione omogenea. Rivista di Psicologia.",
+  "Segall, M.H., Campbell, D.T. and Herskovits, M.J. (1966). The Influence of Culture on Visual Perception. Bobbs-Merrill.",
+  "Gregory, R.L. (1970). The Intelligent Eye. Weidenfeld and Nicolson.",
+  "Knill, D.C. and Richards, W. (eds.) (1996). Perception as Bayesian Inference. Cambridge University Press."
+ ],
+ "verified": "2026-12-11"
+}

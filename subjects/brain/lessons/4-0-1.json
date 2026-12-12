@@ -46,7 +46,7 @@
   {
    "tag": "Indian angle",
    "h": "Retrieval over re-reading in exam preparation",
-   "b": "<p>Indian students often prepare for school boards, engineering and medical entrance tests, and civil services. A common habit is to re-read notes. Research on the testing effect points to a better strategy. In a 2006 review, Henry Roediger and Jeffrey Karpicke described how trying to recall material, and being tested on it, often produced better long-term retention than repeated reading.</p><p>The effect is well replicated, though its size varies with the material and the delay. Solving past papers under timed conditions is a form of retrieval practice, and it is a sensible habit for Indian exams. The evidence supports the method, but it does not promise a fixed improvement for every student.</p>"
+   "b": "<p>Indian students often prepare for school boards, engineering and medical entrance tests, and civil services. A common habit is to re-read notes. Research on the testing effect points to a better strategy. In 2006 Henry Roediger and Jeffrey Karpicke reported experiments in which trying to recall material, and being tested on it, often produced better long-term retention than repeated reading.</p><p>The effect is well replicated, though its size varies with the material and the delay. Solving past papers under timed conditions is a form of retrieval practice, and it is a sensible habit for Indian exams. The evidence supports the method, but it does not promise a fixed improvement for every student.</p>"
   },
   {
    "tag": "Myth check",
@@ -56,7 +56,7 @@
   {
    "tag": "Go deeper",
    "h": "Go deeper: the engram and the search for memory traces",
-   "b": "<p>In 1904 the German biologist Richard Semon introduced the term <b>engram</b> for the physical trace that a memory leaves in the nervous system. For about a century the engram remained a concept. Modern neuroscience has tried to find it.</p><p>In 2012 Xu Liu, Steve Ramirez and Susumu Tonegawa reported a mouse study. They used a light-sensitive protein to tag the cells that were active during a fearful learning episode. Later, when they switched those tagged cells on with light, the mice showed fear behaviour as if they were recalling the memory. Stimulating a small set of cells was enough to bring back the memory.</p><p>This is among the strongest evidence that specific cells carry specific memories, but it is one study in mice, with many caveats. Memories are spread across networks, and the same cells may serve more than one memory. Whether the tagged cells capture the whole memory, or only part of it, is still open. The work does show how modern tools can test old ideas, and why the engram is now an active research field.</p>"
+   "b": "<p>In 1904 the German biologist Richard Semon introduced the term <b>engram</b> for the physical trace that a memory leaves in the nervous system. For about a century the engram remained a concept. Modern neuroscience has tried to find it.</p><p>In 2012 Xu Liu, Steve Ramirez and Susumu Tonegawa reported a mouse study. They used a light-sensitive protein to tag the cells that were active during a fearful learning episode. Later, when they switched those tagged cells on with light, the mice showed fear behaviour as if they were recalling the memory. Stimulating a small set of cells was enough to bring back the memory.</p><p>This is among the strongest evidence that specific cells carry specific memories, but it is one study in mice, with many caveats. Whether the tagged cells capture the whole memory, or only part of it, is still open. The work does show how modern tools can test old ideas, and why the engram is now an active research field. Until the full map is drawn, the engram is best treated as a powerful hypothesis that is gaining evidence, not a settled fact.</p>"
   },
   {
    "tag": "Recap",
@@ -83,7 +83,7 @@
    "w": "1 is true: episodic and semantic memory are declarative. 2 is false: priming is implicit and shows without conscious recall."
   },
   {
-   "q": "Consider the following statements:\n1. H.M. could form new explicit memories after his surgery.\n2. Parkinson's disease damages the basal ganglia, which the lesson links with some implicit learning.\n3. Eyeblink conditioning depends on cerebellar circuits.\nWhich of the statements given above is/are correct?",
+   "q": "Consider the following statements:\n1. H.M. could form new explicit memories after his surgery.\n2. Parkinson's disease damages the basal ganglia, which are linked with some implicit learning.\n3. Eyeblink conditioning depends on cerebellar circuits.\nWhich of the statements given above is/are correct?",
    "o": [
     "1 and 2 only",
     "2 and 3 only",
@@ -127,7 +127,7 @@
    "w": "Both are true. Priming is the implicit system that operates without recall, which is why amnesic patients can show it, so II explains I."
   },
   {
-   "q": "Which one of the following is NOT a feature of the hippocampus described in this lesson?",
+   "q": "Which one of the following is NOT a feature of the hippocampus?",
    "o": [
     "It is the permanent store of all long-term memories",
     "It is needed to form new explicit memories",
@@ -171,7 +171,7 @@
    "w": "Multiple trace theory, proposed by Nadel and Moscovitch in 1997, makes this claim."
   },
   {
-   "q": "What did the lesson say about the claim that people learn best through a single preferred style?",
+   "q": "Which statement about the claim that people learn best through one preferred style is correct?",
    "o": [
     "Good evidence is lacking",
     "It is confirmed by many reviews",
