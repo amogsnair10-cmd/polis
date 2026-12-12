@@ -1,0 +1,517 @@
+{
+ "brain/0-0-0_3": [
+  "microscope"
+ ],
+ "brain/0-0-1_0": [
+  "lightning-bolt"
+ ],
+ "brain/0-0-1_2": [
+  "lightning-bolt"
+ ],
+ "brain/0-0-1_9": [
+  "snake",
+  "lightning-bolt"
+ ],
+ "brain/0-0-2_0": [
+  "medicine-capsule"
+ ],
+ "brain/0-0-2_3": [
+  "frog"
+ ],
+ "brain/0-0-2_7": [
+  "rain-cloud",
+  "molecule-ball-stick"
+ ],
+ "brain/0-0-3_9": [
+  "hospital-cross"
+ ],
+ "brain/0-0-3_10": [
+  "tree-sapling"
+ ],
+ "brain/1-0-0_4": [
+  "lungs"
+ ],
+ "brain/1-0-0_5": [
+  "heartbeat-line"
+ ],
+ "brain/1-0-0_10": [
+  "lungs",
+  "heartbeat-line"
+ ],
+ "brain/1-0-1_2": [
+  "wave-sine"
+ ],
+ "brain/1-0-1_5": [
+  "tree-sapling"
+ ],
+ "brain/1-0-1_9": [
+  "compass-rose"
+ ],
+ "brain/1-0-2_1": [
+  "compass-rose",
+  "papyrus-scroll"
+ ],
+ "brain/1-0-2_4": [
+  "compass-rose"
+ ],
+ "brain/1-0-2_6": [
+  "compass-rose"
+ ],
+ "brain/1-1-0_0": [
+  "balance-of-power"
+ ],
+ "brain/1-1-0_1": [
+  "balance-of-power"
+ ],
+ "brain/1-1-0_3": [
+  "balance-of-power",
+  "microphone"
+ ],
+ "brain/1-1-1_0": [
+  "balance-of-power"
+ ],
+ "brain/1-1-1_1": [
+  "balance-of-power"
+ ],
+ "brain/1-1-1_2": [
+  "balance-of-power"
+ ],
+ "brain/1-1-2_0": [
+  "magnet-field-lines"
+ ],
+ "brain/1-1-2_2": [
+  "wave-sine"
+ ],
+ "brain/1-1-2_9": [
+  "neural-network"
+ ],
+ "brain/2-0-0_0": [
+  "human-eye"
+ ],
+ "brain/2-0-0_1": [
+  "human-eye"
+ ],
+ "brain/2-0-0_2": [
+  "human-eye"
+ ],
+ "brain/2-0-1_1": [
+  "human-eye"
+ ],
+ "brain/2-0-1_4": [
+  "human-eye",
+  "prism-rainbow"
+ ],
+ "brain/2-0-1_5": [
+  "human-eye",
+  "prism-rainbow"
+ ],
+ "brain/2-0-2_0": [
+  "lens-rays"
+ ],
+ "brain/2-0-2_3": [
+  "lens-rays"
+ ],
+ "brain/2-0-2_8": [
+  "lens-rays"
+ ],
+ "brain/2-1-0_0": [
+  "wave-sine"
+ ],
+ "brain/2-1-0_1": [
+  "wave-sine"
+ ],
+ "brain/2-1-0_8": [
+  "sitar"
+ ],
+ "brain/2-1-1_0": [
+  "open-hand"
+ ],
+ "brain/2-1-1_2": [
+  "map-contours"
+ ],
+ "brain/2-1-1_8": [
+  "lotus"
+ ],
+ "brain/2-1-2_0": [
+  "food-plate"
+ ],
+ "brain/2-1-2_1": [
+  "food-plate"
+ ],
+ "brain/2-1-2_2": [
+  "food-plate"
+ ],
+ "brain/3-0-0_0": [
+  "time-zones-clock"
+ ],
+ "brain/3-0-0_1": [
+  "time-zones-clock"
+ ],
+ "brain/3-0-0_2": [
+  "dna-helix"
+ ],
+ "brain/3-0-1_0": [
+  "moon-phases"
+ ],
+ "brain/3-0-1_1": [
+  "moon-phases"
+ ],
+ "brain/3-0-1_2": [
+  "moon-phases"
+ ],
+ "brain/3-0-2_0": [
+  "moon-phases"
+ ],
+ "brain/3-0-2_1": [
+  "papyrus-scroll"
+ ],
+ "brain/3-0-2_2": [
+  "papyrus-scroll"
+ ],
+ "brain/3-1-0_0": [
+  "nebula-cloud"
+ ],
+ "brain/3-1-0_5": [
+  "moon-phases"
+ ],
+ "brain/3-1-0_8": [
+  "lotus"
+ ],
+ "brain/3-1-1_0": [
+  "nebula-cloud"
+ ],
+ "brain/3-1-1_2": [
+  "human-eye"
+ ],
+ "brain/3-1-1_7": [
+  "lotus"
+ ],
+ "brain/3-1-2_2": [
+  "moon-phases"
+ ],
+ "brain/3-1-2_4": [
+  "moon-phases"
+ ],
+ "brain/3-1-2_10": [
+  "medicine-capsule",
+  "moon-phases"
+ ],
+ "brain/4-0-0_0": [
+  "papyrus-scroll"
+ ],
+ "brain/4-0-0_3": [
+  "papyrus-scroll",
+  "brain"
+ ],
+ "brain/4-0-0_10": [
+  "microphone"
+ ],
+ "brain/4-0-1_0": [
+  "papyrus-scroll"
+ ],
+ "brain/4-0-1_2": [
+  "compass-rose",
+  "papyrus-scroll"
+ ],
+ "brain/4-0-1_6": [
+  "compass-rose"
+ ],
+ "brain/4-0-2_3": [
+  "compass-rose"
+ ],
+ "brain/4-0-2_4": [
+  "compass-rose"
+ ],
+ "brain/4-0-2_6": [
+  "compass-rose",
+  "papyrus-scroll"
+ ],
+ "brain/4-1-0_0": [
+  "papyrus-scroll"
+ ],
+ "brain/4-1-0_2": [
+  "moon-phases",
+  "papyrus-scroll"
+ ],
+ "brain/4-1-0_3": [
+  "papyrus-scroll"
+ ],
+ "brain/4-1-1_0": [
+  "witness-stand"
+ ],
+ "brain/4-1-1_2": [
+  "witness-stand",
+  "microphone"
+ ],
+ "brain/4-1-1_6": [
+  "witness-stand",
+  "magnet-field-lines"
+ ],
+ "brain/4-1-2_1": [
+  "syringe"
+ ],
+ "brain/4-1-2_3": [
+  "papyrus-scroll"
+ ],
+ "brain/4-1-2_8": [
+  "scales-of-justice"
+ ],
+ "brain/5-0-0_0": [
+  "heartbeat-line",
+  "wave-sine"
+ ],
+ "brain/5-0-0_8": [
+  "lotus"
+ ],
+ "brain/5-0-1_8": [
+  "scales-of-justice"
+ ],
+ "brain/5-0-2_1": [
+  "molecule-ball-stick"
+ ],
+ "brain/5-0-2_3": [
+  "molecule-ball-stick"
+ ],
+ "brain/5-0-2_8": [
+  "medicine-capsule",
+  "molecule-ball-stick"
+ ],
+ "brain/5-1-0_1": [
+  "spotlight"
+ ],
+ "brain/5-1-0_2": [
+  "spotlight"
+ ],
+ "brain/5-1-0_10": [
+  "neural-network",
+  "spotlight"
+ ],
+ "brain/5-1-1_1": [
+  "spotlight"
+ ],
+ "brain/5-1-1_2": [
+  "spotlight"
+ ],
+ "brain/5-1-1_3": [
+  "spotlight"
+ ],
+ "brain/5-1-2_0": [
+  "spotlight"
+ ],
+ "brain/5-1-2_1": [
+  "spotlight"
+ ],
+ "brain/5-1-2_4": [
+  "spotlight"
+ ],
+ "brain/6-0-0_0": [
+  "microphone"
+ ],
+ "brain/6-0-0_1": [
+  "balance-of-power",
+  "microphone"
+ ],
+ "brain/6-0-0_2": [
+  "microphone"
+ ],
+ "brain/6-0-1_0": [
+  "microphone"
+ ],
+ "brain/6-0-1_1": [
+  "microphone"
+ ],
+ "brain/6-0-1_2": [
+  "microphone"
+ ],
+ "brain/6-0-2_0": [
+  "quill-and-scroll"
+ ],
+ "brain/6-0-2_1": [
+  "microphone"
+ ],
+ "brain/6-0-2_2": [
+  "neural-network",
+  "microphone"
+ ],
+ "brain/6-1-0_4": [
+  "hospital-cross",
+  "child-and-book"
+ ],
+ "brain/6-1-0_5": [
+  "hospital-cross"
+ ],
+ "brain/6-1-0_7": [
+  "hospital-cross"
+ ],
+ "brain/6-1-1_1": [
+  "child-and-book"
+ ],
+ "brain/6-1-1_2": [
+  "child-and-book",
+  "human-eye"
+ ],
+ "brain/6-1-1_9": [
+  "dna-helix",
+  "child-and-book"
+ ],
+ "brain/6-1-2_0": [
+  "child-and-book"
+ ],
+ "brain/6-1-2_9": [
+  "time-zones-clock"
+ ],
+ "brain/6-1-2_10": [
+  "time-zones-clock"
+ ],
+ "brain/7-0-0_1": [
+  "tree-sapling"
+ ],
+ "brain/7-0-0_2": [
+  "neural-network"
+ ],
+ "brain/7-0-0_4": [
+  "compass-rose"
+ ],
+ "brain/7-0-1_0": [
+  "hospital-bed"
+ ],
+ "brain/7-0-1_1": [
+  "hospital-bed"
+ ],
+ "brain/7-0-1_3": [
+  "balance-of-power"
+ ],
+ "brain/7-0-2_2": [
+  "compass-rose"
+ ],
+ "brain/7-0-2_4": [
+  "compass-rose"
+ ],
+ "brain/7-0-2_5": [
+  "medicine-capsule"
+ ],
+ "brain/7-1-0_3": [
+  "prism-rainbow"
+ ],
+ "brain/7-1-0_4": [
+  "brain"
+ ],
+ "brain/7-1-0_8": [
+  "lotus",
+  "brain"
+ ],
+ "brain/7-1-1_0": [
+  "spotlight"
+ ],
+ "brain/7-1-1_2": [
+  "human-eye"
+ ],
+ "brain/7-1-1_3": [
+  "human-eye"
+ ],
+ "brain/7-1-2_2": [
+  "syringe"
+ ],
+ "brain/7-1-2_3": [
+  "neural-network"
+ ],
+ "brain/7-1-2_4": [
+  "syringe",
+  "wave-sine"
+ ],
+ "brain/8-0-0_0": [
+  "lightning-bolt"
+ ],
+ "brain/8-0-0_1": [
+  "lightning-bolt"
+ ],
+ "brain/8-0-0_4": [
+  "lightning-bolt",
+  "medicine-capsule"
+ ],
+ "brain/8-0-1_0": [
+  "pendulum"
+ ],
+ "brain/8-0-1_1": [
+  "pendulum",
+  "molecule-ball-stick"
+ ],
+ "brain/8-0-1_2": [
+  "pendulum"
+ ],
+ "brain/8-0-2_0": [
+  "papyrus-scroll"
+ ],
+ "brain/8-0-2_7": [
+  "papyrus-scroll"
+ ],
+ "brain/8-0-2_8": [
+  "dna-helix"
+ ],
+ "brain/8-1-0_1": [
+  "syringe"
+ ],
+ "brain/8-1-0_2": [
+  "neural-network"
+ ],
+ "brain/8-1-0_4": [
+  "syringe",
+  "medicine-capsule"
+ ],
+ "brain/8-1-1_2": [
+  "medicine-capsule"
+ ],
+ "brain/8-1-1_5": [
+  "dna-helix",
+  "molecule-ball-stick"
+ ],
+ "brain/8-1-1_6": [
+  "medicine-capsule"
+ ],
+ "brain/8-1-2_4": [
+  "medicine-capsule",
+  "molecule-ball-stick"
+ ],
+ "brain/8-1-2_8": [
+  "scales-of-justice"
+ ],
+ "brain/8-1-2_9": [
+  "medicine-capsule"
+ ],
+ "brain/9-0-0_1": [
+  "neural-network"
+ ],
+ "brain/9-0-0_2": [
+  "neural-network"
+ ],
+ "brain/9-0-0_3": [
+  "neural-network"
+ ],
+ "brain/9-0-1_3": [
+  "neural-network"
+ ],
+ "brain/9-0-1_4": [
+  "neural-network"
+ ],
+ "brain/9-0-1_5": [
+  "neural-network"
+ ],
+ "brain/9-0-2_0": [
+  "robot-head"
+ ],
+ "brain/9-0-2_1": [
+  "robot-head"
+ ],
+ "brain/9-0-2_3": [
+  "robot-head"
+ ],
+ "brain/9-0-3_0": [
+  "robot-head"
+ ],
+ "brain/9-0-3_1": [
+  "robot-head"
+ ],
+ "brain/9-0-3_2": [
+  "robot-head"
+ ]
+}
