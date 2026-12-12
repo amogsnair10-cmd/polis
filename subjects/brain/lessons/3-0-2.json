@@ -1,0 +1,193 @@
+{
+ "id": "3-0-2",
+ "title": "Why We Sleep: Memory and Repair",
+ "emoji": "🧠",
+ "cards": [
+  {
+   "tag": "Why this matters",
+   "h": "Sleep may be the night shift for your brain",
+   "b": "<p>Adults spend roughly a third of each day asleep. From an evolutionary point of view that looks costly. If sleep were only rest, it would be a poor bargain. Researchers have found that the brain uses sleep for memory, emotional processing and clearing waste.</p><p>This lesson covers the evidence that sleep helps memories settle, the idea that the brain clears waste during sleep, and the debate over how far popular books have gone. Many of the claims are promising. Some are still unproven, and a few are overstated.</p>"
+  },
+  {
+   "tag": "Core idea",
+   "h": "Memories are made, then moved",
+   "b": "<p>New memories are first encoded with the help of the <b>hippocampus</b>, a structure in the temporal lobe. Over time, many of them are stored more widely in the cortex. This gradual transfer is called <b>consolidation</b>. Sleep, especially the deep slow-wave stage, appears to help this process.</p><p>Diekelmann and Born, in a 2010 review, described a view in which sleep helps the brain replay and reorganise recent experience. This is sometimes called active systems consolidation. The idea does not mean that sleep is the only time memories are stored. It means that sleep helps keep some of them.</p>"
+  },
+  {
+   "tag": "Key study",
+   "h": "Wilson and McNaughton: replay in rats (1994)",
+   "b": "<p>In 1994 Matthew Wilson and Bruce McNaughton recorded from groups of hippocampal cells in rats as the animals ran around a track. Each cell fired at a particular place, so the pattern of firing traced the route. When the rats later slept, the same firing patterns came back, often compressed in time.</p><p>The finding suggested that the brain rehearses recent experience during sleep. It has been one of the most influential results in memory research. Its exact role in human memory is still being tested, and replay in rats is not the same as a memory being saved in people.</p>"
+  },
+  {
+   "tag": "Key idea",
+   "h": "Spindles and slow waves: a timing story",
+   "b": "<p>Two rhythms of sleep are often studied together. Slow waves are large, slow brain oscillations of deep sleep. Sleep spindles are short bursts of faster activity in the lighter stage N2. Several studies find that spindles and slow waves tend to occur close together in time, and that this timing is linked with memory gains.</p><p>The link is intriguing, but it is still being mapped. Some studies show a clear pattern, while others find weaker or mixed effects. The working idea is that the timing of brain rhythms, not just their amount, may help memories move from the hippocampus to the cortex.</p>"
+  },
+  {
+   "tag": "Key idea",
+   "h": "The glymphatic idea: sleep as a waste-clearing shift",
+   "b": "<p>In 2013 a team led by Maiken Nedergaard reported a study in mice. They found that the spaces between brain cells grew during sleep, which allowed fluid to flow more freely. Fluid moving through these spaces carried away waste products, including beta-amyloid, a protein linked with Alzheimer's disease.</p><p>The team called this the glymphatic system, a play on the lymphatic system of the body. The idea is attractive because it links sleep with brain health. Whether the same process works in the same way in people is still being studied, and the human evidence so far is limited.</p>"
+  },
+  {
+   "tag": "Critique",
+   "h": "Sleep and emotion: what a night without sleep does",
+   "b": "<p>In 2007 Sang-Song Yoo, Matthew Walker and colleagues reported that one night without sleep made people's amygdala react more strongly to negative pictures. The amygdala is involved in fear and emotional reactions. In the same study, the connection with prefrontal areas that normally help regulate emotion appeared weaker.</p><p>The result suggests that sleep helps regulate emotional reactions. It is a small study by modern standards, and effects differ between people and tasks. It supports a link between sleep and emotional balance, but it does not show that one bad night causes lasting harm in the typical person.</p>"
+  },
+  {
+   "tag": "Debate",
+   "h": "How far can popular books go?",
+   "b": "<p>In 2017 Matthew Walker published <i>Why We Sleep</i>, which became a bestseller. It brought the science of sleep to a wide audience and rightly stressed that many people sleep too little. Many readers were persuaded by its warnings.</p><p>Some of its claims were criticised by sleep scientists and by other reviewers. A claim about a link between short sleep and cancer, for example, was said to go beyond the available evidence. The better approach is to separate the well-tested findings, such as the harm from chronic sleep restriction, from the more speculative claims, and to check the primary studies.</p>"
+  },
+  {
+   "tag": "Myth check",
+   "h": "Myth: you can bank sleep and pay it back at weekends",
+   "b": "<p>Many people believe that short weeknights can be repaid with a long lie-in on Saturday. Some recovery is possible. After a period of sleep restriction, one long sleep can improve alertness and some performance measures.</p><p>However, recovery is partial in some studies. Sleep taken at the weekend may not fully undo the effects of a chronic shortfall, and the body clock can shift when the schedule changes. The safer rule is to keep sleep timing regular and to avoid building a large debt in the first place.</p>"
+  },
+  {
+   "tag": "Indian angle",
+   "h": "All-nighters before exams",
+   "b": "<p>Students in India often study late before school board examinations and competitive tests. The culture of the all-nighter is strong, and many students believe that the extra hours will pay off. The sleep research suggests a more careful view.</p><p>Sleep loss before a test is linked with weaker attention and poorer recall in several studies. Sleep after learning helps consolidation. This evidence comes mostly from laboratory tasks and student surveys, not from national Indian studies, so the exact size of the effect in Indian exam settings is not known. The practical message is still clear: a night of sleep is rarely the best cost to pay before an exam.</p>"
+  },
+  {
+   "tag": "In real life",
+   "h": "Study, then sleep",
+   "b": "<p>One simple habit has a reasonable basis in the research. Study the material, then go to sleep at a normal time. The first sleep after learning seems to help the brain hold on to new material. Students who study late and then stay up even later may gain little and lose the consolidation a full night would give.</p><p>Keep a regular bedtime, use short naps rather than long ones late in the day, and review material in short sessions spread over several days. If sleep is persistently poor, or if daytime tiredness is strong, speak to a doctor before trying to fix it with more study hours.</p>"
+  },
+  {
+   "tag": "Go deeper",
+   "h": "Go deeper: the glymphatic debate",
+   "b": "<p>The glymphatic idea is one of the most exciting claims about sleep. It proposes that a waste-clearing flow runs through the brain while we sleep. Beta-amyloid, which builds up in Alzheimer's disease, is one of the substances said to be cleared this way. The mouse results were striking, and they linked sleep to a plausible route for protecting the brain.</p><p>The debate is about the details. Some researchers have questioned how the fluid moves, how much of the flow is driven by the heartbeat or breathing rather than by a separate system, and whether the mouse results apply to the human brain. Human imaging studies have tried to measure fluid movement during sleep, but their results are harder to interpret, and they do not yet give a clear picture of the pathway.</p><p>The scientific lesson is to hold the idea as promising rather than settled. It is a good example of how an elegant model can attract attention before the mechanism is proven. If the pathway is confirmed, it would connect sleep directly to the risk of neurodegenerative disease. Until then, the safest claim is that sleep probably helps brain housekeeping, and that the exact route is still being studied.</p>"
+  },
+  {
+   "tag": "Recap",
+   "h": "Recap: the main points",
+   "b": "<ul><li>Sleep helps consolidate memories, moving some from the hippocampus toward the cortex.</li><li>Wilson and McNaughton (1994) showed replay of place-cell patterns in rats during sleep.</li><li>Spindles and slow waves tend to co-occur, and this timing is linked with memory gains.</li><li>Nedergaard's 2013 mouse work proposed a glymphatic clearance pathway, which is still debated in people.</li><li>Sleep loss makes the amygdala react more strongly to negative images in a small 2007 study.</li><li>Popular claims need checking against primary studies.</li><li>Weekend catch-up sleep helps only partly.</li></ul><p>Sleep is an active part of how the brain keeps and tidies what it has learned. The details are still being worked out.</p>"
+  },
+  {
+   "tag": "Exam lens",
+   "cls": "exam",
+   "h": "How exam questions test it",
+   "b": "<p><b>Likely question 1.</b> \"Sleep is essential for memory consolidation. Discuss with reference to the evidence.\"<br>Answer outline: define consolidation and the role of the hippocampus and cortex; describe replay (Wilson and McNaughton, 1994); mention spindles and slow waves; note the limits of the evidence.</p><p><b>Likely question 2.</b> \"Explain the glymphatic system and its relevance to neurodegenerative disease.\"<br>Answer outline: describe the mouse study (2013) and the role of beta-amyloid; discuss the mechanism and the debate; state what would be needed to confirm it in people.</p><p><b>Likely question 3.</b> \"Popular science books often overstate the evidence on sleep. Comment.\"<br>Answer outline: separate well-tested findings from speculative claims; give examples from the debate; suggest how readers can check primary studies.</p>"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Consider the following statements:\n1. In rats, hippocampal cells that fired during a run were later replayed during sleep.\n2. Sleep erases memories of the day, so that new learning can begin fresh.\nWhich of the statements given above is/are correct?",
+   "o": [
+    "2 only",
+    "1 and 2 only",
+    "Neither 1 nor 2",
+    "1 only"
+   ],
+   "a": 3,
+   "w": "1 is true: Wilson and McNaughton reported replay in rats. 2 is false: sleep helps store and reorganise memories. It does not erase them."
+  },
+  {
+   "q": "Consider the following statements:\n1. Sleep spindles and slow waves tend to occur close together, and this timing has been linked with memory gains.\n2. Four hours of sleep helps adults store all their memories better than eight hours does.\n3. In the glymphatic model, the spaces between brain cells grew during sleep in mice, letting fluid carry away waste.\nWhich of the statements given above is/are correct?",
+   "o": [
+    "1 and 3 only",
+    "2 and 3 only",
+    "1 and 2 only",
+    "1, 2 and 3"
+   ],
+   "a": 0,
+   "w": "1 is true: the spindle and slow-wave timing link. 2 is false: short sleep is not better for storing memories. 3 is true: the 2013 mouse finding. So 1 and 3 are correct."
+  },
+  {
+   "q": "Consider the following statements:\n1. Matthew Walker's book on sleep is titled Why We Sleep.\n2. Memory consolidation involves only the cortex, not the hippocampus.\n3. Students recall more after all-nighters than after normal sleep before an exam.\nHow many of the statements given above are correct?",
+   "o": [
+    "All three",
+    "Only one",
+    "None",
+    "Only two"
+   ],
+   "a": 1,
+   "w": "1 is true: the 2017 book. 2 is false: consolidation involves the hippocampus and cortex together. 3 is false: sleep loss before a test is linked with poorer recall. Only one is correct."
+  },
+  {
+   "q": "Consider the following pairs:\n1. Wilson and McNaughton: replay of recent experience in rats (1994)\n2. Maiken Nedergaard: glymphatic clearance study in mice (2013)\n3. Matthew Walker: the 2013 glymphatic study in mice\nHow many pairs are correctly matched?",
+   "o": [
+    "None",
+    "All three",
+    "Only two",
+    "Only one"
+   ],
+   "a": 2,
+   "w": "Pair 1 is correct. Pair 2 is correct: the 2013 mouse study came from Nedergaard's team. Pair 3 is wrong: Walker is named for the book, not the 2013 study. Two are correct."
+  },
+  {
+   "q": "Consider the following statements:\nStatement-I: Sleep after learning tends to help the retention of new memories.\nStatement-II: During slow-wave sleep the hippocampus replays patterns from the day's learning.\nWhich one of the following is correct in respect of the above statements?",
+   "o": [
+    "Statement-I is false but Statement-II is true",
+    "Both Statement-I and Statement-II are individually true but Statement-II is not the correct explanation of Statement-I",
+    "Both Statement-I and Statement-II are individually true and Statement-II is the correct explanation of Statement-I",
+    "Statement-I is true but Statement-II is false"
+   ],
+   "a": 2,
+   "w": "Both are true. Replay during sleep is one proposed way sleep strengthens the day's memories, so II explains I."
+  },
+  {
+   "q": "Which one of the following is NOT a proposed role of sleep described in this lesson?",
+   "o": [
+    "Erasing all memories of the day",
+    "Strengthening memories from the day",
+    "Clearing waste products from the brain",
+    "Helping regulate emotional reactions"
+   ],
+   "a": 0,
+   "w": "Strengthening memories, clearing waste and regulating emotion are described. Erasing all memories is not: the lesson says sleep strengthens and reorganises memory."
+  },
+  {
+   "q": "Which system did Maiken Nedergaard's group propose to clear waste from the brain during sleep?",
+   "o": [
+    "The hepatic system",
+    "The olfactory system",
+    "The vestibular system",
+    "The glymphatic system"
+   ],
+   "a": 3,
+   "w": "The glymphatic system is the proposed clearance pathway, studied in mice in 2013."
+  },
+  {
+   "q": "In what year was Why We Sleep published?",
+   "o": [
+    "2013",
+    "2017",
+    "2007",
+    "2010"
+   ],
+   "a": 1,
+   "w": "Walker's book Why We Sleep was published in 2017."
+  },
+  {
+   "q": "Which structure is the first store for forming new memories, before they are consolidated?",
+   "o": [
+    "Hippocampus",
+    "Cerebellum",
+    "Thalamus",
+    "Hypothalamus"
+   ],
+   "a": 0,
+   "w": "New memories are first encoded with the help of the hippocampus."
+  },
+  {
+   "q": "What did the lesson say about catching up on sleep at weekends?",
+   "o": [
+    "It fully erases the effects of a short week",
+    "It fully repairs all memory loss",
+    "It can help partly, but may not undo every effect",
+    "It is never useful"
+   ],
+   "a": 2,
+   "w": "Some recovery is possible, but in some studies it does not fully undo the effects of chronic shortfall."
+  }
+ ],
+ "sources": [
+  "Wilson, M.A. and McNaughton, B.L. (1994). Reactivation of hippocampal ensemble memories during sleep. Science.",
+  "Xie, L. et al. (2013). Sleep drives metabolite clearance from the adult brain. Science.",
+  "Diekelmann, S. and Born, J. (2010). The memory function of sleep. Nature Reviews Neuroscience.",
+  "Yoo, S.-S., Gujar, N., Hu, P., Jolesz, F.A. and Walker, M.P. (2007). The human emotional brain without sleep. Current Biology.",
+  "Walker, M. (2017). Why We Sleep: Unlocking the Power of Sleep and Dreams. Scribner."
+ ],
+ "verified": "2026-12-11"
+}

@@ -1,0 +1,186 @@
+{
+ "id": "3-0-0",
+ "title": "Circadian Rhythm and the Body Clock",
+ "emoji": "🌅",
+ "cards": [
+  {
+   "tag": "Why this matters",
+   "h": "Your body keeps time without a clock on the wall",
+   "b": "<p>Your body does not wait for an alarm to tell it when to sleep. Body temperature dips late in the evening. Stress hormones rise in the hours before you wake. Alertness and hunger rise and fall across the day. These patterns repeat about once a day, even indoors and far from the sun.</p><p>Biologists call these rhythms <b>circadian</b>, from the Latin <i>circa diem</i>, meaning about a day. They shape sleep, mood and even when some medicines work best. Jet lag and night shift work show what happens when the clock falls out of step with the world. This lesson covers where the clock sits, how it runs inside cells, and why modern life often works against it.</p>"
+  },
+  {
+   "tag": "Core idea",
+   "h": "A master clock in the brain, and clocks in each cell",
+   "b": "<p>Just above the point where the optic nerves cross, in the hypothalamus, sit two small clusters of nerve cells called the <b>suprachiasmatic nucleus</b>, or SCN. The SCN is the master clock. It keeps time and sends timing signals to clocks in other organs.</p><p>Most body cells also carry their own clocks, built from the same genes. The master clock keeps these local clocks in step. Animals with a damaged SCN lose their daily rhythms of activity and sleep.</p><p>Light is the main cue that resets the clock. Special light-sensing cells in the retina, which are not the cells mainly used for seeing shapes, send signals straight to the SCN. Light in the morning tends to move the clock earlier. Light in the late evening tends to move it later.</p>"
+  },
+  {
+   "tag": "Key idea",
+   "h": "The gene loop: a clock made of feedback",
+   "b": "<p>The clock runs on a feedback loop. The proteins CLOCK and BMAL1 switch on two genes, Period and Cryptochrome. Their protein products, PER and CRY, build up over several hours, then move back into the cell's nucleus and switch off CLOCK and BMAL1. As levels fall, the brake releases and the cycle starts again. One full turn takes roughly a day.</p>\n<svg class=\"d\" viewBox=\"0 0 320 170\"><defs><marker id=\"brnA1\" markerWidth=\"8\" markerHeight=\"8\" refX=\"7\" refY=\"4\" orient=\"auto\"><path d=\"M0,0 L8,4 L0,8 z\" fill=\"#5d6474\"/></marker></defs><rect x=\"10\" y=\"20\" width=\"130\" height=\"44\" rx=\"6\" fill=\"#dceaec\" stroke=\"#2f6f7a\"/><text x=\"75\" y=\"40\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1d2433\">CLOCK + BMAL1</text><text x=\"75\" y=\"55\" font-size=\"11\" text-anchor=\"middle\" fill=\"#5d6474\">drive the genes</text><rect x=\"180\" y=\"20\" width=\"130\" height=\"44\" rx=\"6\" fill=\"#f1e4c6\" stroke=\"#a8792a\"/><text x=\"245\" y=\"40\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1d2433\">Period, Cryptochrome</text><text x=\"245\" y=\"55\" font-size=\"11\" text-anchor=\"middle\" fill=\"#5d6474\">genes switched on</text><rect x=\"180\" y=\"118\" width=\"130\" height=\"44\" rx=\"6\" fill=\"#f4dcd5\" stroke=\"#a3362a\"/><text x=\"245\" y=\"138\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1d2433\">PER and CRY</text><text x=\"245\" y=\"153\" font-size=\"11\" text-anchor=\"middle\" fill=\"#5d6474\">proteins build up</text><line x1=\"140\" y1=\"42\" x2=\"178\" y2=\"42\" stroke=\"#5d6474\" stroke-width=\"2\" marker-end=\"url(#brnA1)\"/><line x1=\"245\" y1=\"66\" x2=\"245\" y2=\"116\" stroke=\"#5d6474\" stroke-width=\"2\" marker-end=\"url(#brnA1)\"/><line x1=\"178\" y1=\"136\" x2=\"80\" y2=\"68\" stroke=\"#a3362a\" stroke-width=\"2\" marker-end=\"url(#brnA1)\"/><text x=\"120\" y=\"112\" font-size=\"11\" text-anchor=\"middle\" fill=\"#a3362a\">switch off</text></svg>\n<p>The machinery was worked out by Jeffrey Hall, Michael Rosbash and Michael Young, who studied it first in fruit flies. They shared the 2017 Nobel Prize in Physiology or Medicine. Similar loops were later found in mammals, including people.</p>"
+  },
+  {
+   "tag": "Key study",
+   "h": "Czeisler: the clock without daylight",
+   "b": "<p>In 1999 Charles Czeisler and colleagues reported a study of people kept in dim, time-free conditions. Without light to reset it each morning, the internal clock ran on a cycle close to 24 hours, but usually a little longer. People differed in how long their cycles were.</p><p>This explains the role of daylight. Our clock is not a perfect 24-hour timer. Each morning, light pulls it back to the day. Without that daily reset, the clock would drift later and later, and the sleep schedule would drift with it.</p>"
+  },
+  {
+   "tag": "Key idea",
+   "h": "Melatonin: a signal of the dark, not a sleeping pill",
+   "b": "<p>The pineal gland, a small gland in the brain, releases the hormone melatonin when it is dark. Light suppresses it. Melatonin therefore works as a signal of biological night. It helps set the timing of the clock more than it knocks people out.</p><p>Melatonin tablets are sold as sleep aids. The evidence suggests they help most with timing problems, such as jet lag or a delayed sleep schedule, and less with ordinary insomnia. Dose and timing matter, and experts do not yet agree on the best practice.</p>"
+  },
+  {
+   "tag": "Debate",
+   "h": "Larks, owls and social jet lag",
+   "b": "<p>People differ in their natural timing, which researchers call <b>chronotype</b>. Early risers are often called larks and late sleepers owls. Chronotype is partly inherited, and it shifts with age. Teenagers' body clocks tend to move later during puberty, and older adults often wake earlier.</p><p>The German chronobiologist Till Roenneberg coined the term <b>social jet lag</b> for the mismatch between the body clock and the schedule set by work or school. Some researchers argue that secondary schools should start later. Others say the evidence on school start times is mixed and that effects on grades are hard to isolate. The debate is ongoing.</p>"
+  },
+  {
+   "tag": "Myth check",
+   "h": "Blue light from screens: how strong is the case?",
+   "b": "<p>A common claim is that screens at night wreck sleep through blue light. The lab part is real. Bright light, including light from screens, can suppress melatonin and shift the clock, and the effect depends on brightness, length of exposure and timing.</p><p>The strong version is less secure. In many studies of everyday screen use at home, the effect on sleep is smaller than the headlines suggest. Late hours, stimulating content and a late bedtime may matter as much as the light itself. Researchers still disagree about how large the effect is in real life.</p>"
+  },
+  {
+   "tag": "Indian angle",
+   "h": "One clock for a very wide country",
+   "b": "<p>India uses one time zone, Indian Standard Time, which is five and a half hours ahead of UTC. The country stretches across roughly 30 degrees of longitude. Sunrise in the north-east can come well over an hour before sunrise in the west, yet offices, schools and trains all run on the same clock.</p><p>For students and workers, this means the body clock and the social clock can differ by a large margin depending on where they live. This lesson's sources do not measure that effect for India directly, so treat it as a plausible pattern rather than a measured result. Morning daylight, when it is available, remains one of the most useful free tools for keeping the clock steady.</p>"
+  },
+  {
+   "tag": "In real life",
+   "h": "Three habits that help the clock",
+   "b": "<p>Research on circadian rhythms supports three habits. First, get daylight soon after waking, ideally outdoors. Second, keep your wake-up time steady, including on weekends, within about an hour of your usual time. Third, dim lights in the evening, and move bright, stimulating activity earlier in the night if you can.</p><p>These habits are not a cure for insomnia or for a serious sleep disorder. See a doctor if sleep problems last for months, or if they leave you exhausted by day or low in mood.</p>"
+  },
+  {
+   "tag": "Go deeper",
+   "h": "Go deeper: can meals reset the body clock?",
+   "b": "<p>The clock is not set by light alone. In mice, feeding at unusual times can shift the clocks in the liver and other organs. Researchers call this food entrainment. In some experiments, the liver clock moved to match the timing of meals, even when the main clock in the brain was following light.</p><p>The idea matters because it suggests that the body has several time cues working together. Light sets the master clock, while meal timing can influence clocks in the gut, liver and muscles. The two cues can conflict. Eating late at night sends a signal that may compete with the light signal the brain expects.</p><p>In people, the picture is less clear. Studies have linked late eating with poorer metabolic health, but it is hard to separate the effect of food timing from the effects of sleep loss, activity and stress. Scientists are still testing how strongly meal timing can shift human clocks. For now, regular meal times and daylight both look helpful, and the human evidence is still building.</p>"
+  },
+  {
+   "tag": "Recap",
+   "h": "Recap: the main points",
+   "b": "<ul><li>The SCN, in the hypothalamus, is the master clock.</li><li>Light reaches it through special retinal cells. Morning light tends to advance the clock, and evening light tends to delay it.</li><li>Clock genes run a feedback loop of about one day.</li><li>Czeisler's 1999 study suggested a natural human cycle close to, but usually a little longer than, 24 hours.</li><li>Melatonin signals darkness and helps with timing more than with sedation.</li><li>Chronotypes differ between people, and social jet lag is the mismatch with work or school.</li><li>Screen light effects are real in the lab, but their size in daily life is contested.</li></ul><p>The body clock is robust but not rigid. Daylight, regular routines and meal timing all help set it, and the evidence for each varies in strength.</p>"
+  },
+  {
+   "tag": "Exam lens",
+   "cls": "exam",
+   "h": "How exam questions test it",
+   "b": "<p><b>Likely question 1.</b> \"Discuss the role of the suprachiasmatic nucleus in regulating circadian rhythms in humans.\"<br>Answer outline: define the SCN and its place in the hypothalamus; describe light input from the retina; explain the gene feedback loop; mention peripheral clocks; note the evidence on free-running rhythms.</p><p><b>Likely question 2.</b> \"Explain the concept of social jet lag and its implications for students and workers.\"<br>Answer outline: define chronotype and social jet lag; give the causes; discuss effects on health and performance; suggest responses such as flexible start times, and note the limits of the evidence.</p><p><b>Likely question 3.</b> \"Melatonin is not a simple sleeping pill. Comment.\"<br>Answer outline: describe melatonin as a signal of darkness; separate its timing effects from its sedative effects; mention the evidence for jet lag and delayed sleep; add a note on dose and timing.</p>"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Consider the following statements:\n1. The suprachiasmatic nucleus is a pair of small nerve clusters in the hypothalamus.\n2. Melatonin is released mainly in bright light, to keep the body alert.\nWhich of the statements given above is/are correct?",
+   "o": [
+    "1 only",
+    "2 only",
+    "1 and 2 only",
+    "Neither 1 nor 2"
+   ],
+   "a": 0,
+   "w": "1 is true: the SCN sits in the hypothalamus. 2 is false: the pineal gland releases melatonin in darkness, and light suppresses it."
+  },
+  {
+   "q": "Consider the following statements:\n1. The PER and CRY proteins feed back to switch off the activity of CLOCK and BMAL1.\n2. Morning light tends to move the body clock later.\n3. Czeisler's 1999 study found the natural human cycle close to 24 hours, usually a little longer.\nWhich of the statements given above is/are correct?",
+   "o": [
+    "1 and 2 only",
+    "2 and 3 only",
+    "1 and 3 only",
+    "1, 2 and 3"
+   ],
+   "a": 2,
+   "w": "1 is true: PER and CRY feed back on the clock genes. 2 is false: morning light tends to advance the clock. 3 is true: the cycle was close to 24 hours, usually slightly longer. So 1 and 3 are correct."
+  },
+  {
+   "q": "Consider the following statements:\n1. Light reaches the SCN through retinal cells that are not mainly used for seeing shapes.\n2. Teenagers' body clocks tend to shift earlier during puberty.\n3. Social jet lag describes the mismatch between the body clock and the schedule set by work or school.\nHow many of the statements given above are correct?",
+   "o": [
+    "All three",
+    "None",
+    "Only one",
+    "Only two"
+   ],
+   "a": 3,
+   "w": "1 is true: special retinal cells signal the SCN. 2 is false: teenagers' clocks tend to shift later. 3 is true: that mismatch is social jet lag. Two are correct."
+  },
+  {
+   "q": "Consider the following pairs:\n1. Jeffrey Hall, Michael Rosbash and Michael Young: 2017 Nobel Prize for the molecular clock\n2. Charles Czeisler: 2017 Nobel Prize for the molecular clock\n3. Till Roenneberg: the term social jet lag\nHow many pairs are correctly matched?",
+   "o": [
+    "Only one",
+    "Only two",
+    "All three",
+    "None"
+   ],
+   "a": 1,
+   "w": "Pair 1 is correct: the 2017 prize went to Hall, Rosbash and Young. Pair 2 is wrong: Czeisler's work was on human rhythms without daylight, not the prize. Pair 3 is correct: Roenneberg coined social jet lag. Two are correct."
+  },
+  {
+   "q": "Consider the following statements:\nStatement-I: Light can shift the timing of the body clock.\nStatement-II: Light-sensing cells in the retina send signals directly to the suprachiasmatic nucleus.\nWhich one of the following is correct in respect of the above statements?",
+   "o": [
+    "Both Statement-I and Statement-II are individually true and Statement-II is the correct explanation of Statement-I",
+    "Both Statement-I and Statement-II are individually true but Statement-II is not the correct explanation of Statement-I",
+    "Statement-I is true but Statement-II is false",
+    "Statement-I is false but Statement-II is true"
+   ],
+   "a": 0,
+   "w": "Both are true. The direct retina-to-SCN pathway is how light reaches the clock, so II explains I."
+  },
+  {
+   "q": "Which one of the following is NOT a feature of the body clock described in this lesson?",
+   "o": [
+    "Its timing is set mainly by light reaching the master clock",
+    "Its gene loop uses feedback from the PER and CRY proteins",
+    "Every person runs on exactly the same natural cycle",
+    "The master clock lies in the hypothalamus"
+   ],
+   "a": 2,
+   "w": "The first, second and fourth are features the lesson describes. The third is not: natural cycle length and timing vary from person to person, as the chronotype card shows."
+  },
+  {
+   "q": "Which hormone does the pineal gland release mainly in darkness?",
+   "o": [
+    "Cortisol",
+    "Melatonin",
+    "Insulin",
+    "Adrenaline"
+   ],
+   "a": 1,
+   "w": "Melatonin is released in darkness, and light suppresses it."
+  },
+  {
+   "q": "Which brain structure is described as the body's master clock?",
+   "o": [
+    "Cerebellum",
+    "Amygdala",
+    "Hippocampus",
+    "Suprachiasmatic nucleus"
+   ],
+   "a": 3,
+   "w": "The suprachiasmatic nucleus, in the hypothalamus, is the master clock."
+  },
+  {
+   "q": "What does the word circadian mean, from its Latin roots?",
+   "o": [
+    "About a day",
+    "Around the night",
+    "Every hour",
+    "Half a day"
+   ],
+   "a": 0,
+   "w": "Circadian comes from circa diem, meaning about a day."
+  },
+  {
+   "q": "Which everyday event does the lesson give as a sign that the body clock is out of step?",
+   "o": [
+    "Drinking water after exercise",
+    "Jet lag after flying across several time zones",
+    "Eating breakfast before a walk",
+    "Reading a book before sleep"
+   ],
+   "a": 1,
+   "w": "Jet lag and night shift work are the lesson's examples of the clock being out of step."
+  }
+ ],
+ "sources": [
+  "Nobel Assembly, Karolinska Institutet (2017). The Nobel Prize in Physiology or Medicine 2017 (press release). nobelprize.org.",
+  "Czeisler, C.A. et al. (1999). Stability, precision, and near-24-hour period of the human circadian pacemaker. Science.",
+  "Roenneberg, T. et al. (2003). Epidemiology of the human circadian clock. Sleep Medicine Reviews."
+ ],
+ "verified": "2026-12-11"
+}

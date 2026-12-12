@@ -1,0 +1,196 @@
+{
+ "id": "9-0-1",
+ "title": "Deep Learning and the Visual Cortex",
+ "emoji": "👁️",
+ "cards": [
+  {
+   "tag": "Why this matters",
+   "h": "Can a machine see the way you do?",
+   "b": "<p>Face unlock, medical scans, number-plate readers and driver-assist features all depend on computer vision. Many of these systems use deep neural networks. They learn to recognise patterns from huge sets of labelled images. They are often impressive, and they are sometimes fooled in ways a person would not be.</p><p>Vision is an unusually good place to compare brains and machines. The visual system is one of the best-studied parts of the brain, and early computer vision borrowed ideas from it. This lesson follows that link, from cells that detect edges in a cat to networks that classify millions of images, and asks how far the match really goes.</p>"
+  },
+  {
+   "tag": "Key study",
+   "h": "Hubel and Wiesel: edge detectors in the cat (1959)",
+   "b": "<p>In 1959 David Hubel and Torsten Wiesel recorded from single neurons in the primary visual cortex of anaesthetised cats. Many cells responded best to a bar or edge at a particular angle, in a particular part of the visual field. They called these <b>simple cells</b>. Other cells, the <b>complex cells</b>, responded to an edge at a given angle wherever it appeared in a larger area, and to movement in a preferred direction.</p><p>This suggested a hierarchy, in which simple features combine into more complex ones. Hubel and Wiesel shared the 1981 Nobel Prize in Physiology or Medicine with Roger Sperry. Their work remains a central reference in vision science.</p>"
+  },
+  {
+   "tag": "Key idea",
+   "h": "The visual hierarchy: from edges to objects",
+   "b": "<p>Light hits the retina. Signals travel through the lateral geniculate nucleus to the primary visual cortex, called V1. From there the <b>ventral stream</b> runs through areas such as V2 and V4 into the inferior temporal cortex. Along this path, receptive fields grow larger and cells respond to more complex features, from edges to shapes, parts and whole objects such as faces.</p><svg class=\"d\" viewBox=\"0 0 320 110\" role=\"img\" aria-label=\"Signals pass from the retina to V1, V4 and the inferior temporal cortex, with features growing more complex\"><defs><marker id=\"ar-901\" markerWidth=\"8\" markerHeight=\"8\" refX=\"7\" refY=\"4\" orient=\"auto\"><path d=\"M0,0 L8,4 L0,8 z\" fill=\"#1d2433\"/></marker></defs><rect x=\"4\" y=\"30\" width=\"62\" height=\"44\" rx=\"6\" fill=\"#f1e4c6\" stroke=\"#a8792a\"/><text x=\"35\" y=\"48\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1d2433\">Retina</text><text x=\"35\" y=\"63\" text-anchor=\"middle\" font-size=\"10\" fill=\"#5d6474\">light</text><line x1=\"68\" y1=\"52\" x2=\"84\" y2=\"52\" stroke=\"#1d2433\" stroke-width=\"1.5\" marker-end=\"url(#ar-901)\"/><rect x=\"86\" y=\"30\" width=\"62\" height=\"44\" rx=\"6\" fill=\"#dceaec\" stroke=\"#2f6f7a\"/><text x=\"117\" y=\"48\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1d2433\">V1</text><text x=\"117\" y=\"63\" text-anchor=\"middle\" font-size=\"10\" fill=\"#5d6474\">edges</text><line x1=\"150\" y1=\"52\" x2=\"166\" y2=\"52\" stroke=\"#1d2433\" stroke-width=\"1.5\" marker-end=\"url(#ar-901)\"/><rect x=\"168\" y=\"30\" width=\"62\" height=\"44\" rx=\"6\" fill=\"#dceaec\" stroke=\"#2f6f7a\"/><text x=\"199\" y=\"48\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1d2433\">V4</text><text x=\"199\" y=\"63\" text-anchor=\"middle\" font-size=\"10\" fill=\"#5d6474\">shapes</text><line x1=\"232\" y1=\"52\" x2=\"248\" y2=\"52\" stroke=\"#1d2433\" stroke-width=\"1.5\" marker-end=\"url(#ar-901)\"/><rect x=\"250\" y=\"30\" width=\"62\" height=\"44\" rx=\"6\" fill=\"#f4dcd5\" stroke=\"#a3362a\"/><text x=\"281\" y=\"48\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1d2433\">IT</text><text x=\"281\" y=\"63\" text-anchor=\"middle\" font-size=\"10\" fill=\"#5d6474\">objects</text><text x=\"160\" y=\"100\" text-anchor=\"middle\" font-size=\"11\" fill=\"#5d6474\">Ventral stream: each stage builds more complex features</text></svg><p>A second route, the <b>dorsal stream</b>, runs toward the parietal cortex. It is linked to where things are and how to act on them. The split is widely taught and useful, though the real wiring is messier than the simple diagram.</p>"
+  },
+  {
+   "tag": "Key idea",
+   "h": "Fukushima's neocognitron (1980)",
+   "b": "<p>In 1980 Kunihiko Fukushima published the <b>neocognitron</b>, a multilayer network that could recognise handwritten characters. It was explicitly inspired by Hubel and Wiesel's simple and complex cells. Its layers alternated between units that detected features and units that tolerated small shifts in position.</p><p>The neocognitron was an important precursor of the convolutional networks that followed. Its learning method was not the backpropagation method used in later work, so the modern approach came after it.</p>"
+  },
+  {
+   "tag": "Key study",
+   "h": "LeCun and the convolution (1989)",
+   "b": "<p>In 1989 Yann LeCun and colleagues trained a convolutional network with backpropagation to read handwritten zip codes for the US Postal Service. A convolution applies the same small set of weights, called a filter, at every position in the image. Because the weights are shared, a feature detected in one place can be detected anywhere.</p><p>This makes the network tolerant to shifts in position, and it matches the local, repeated structure found in early visual areas. A later version, LeNet, was used by banks to read cheques.</p>"
+  },
+  {
+   "tag": "Key study",
+   "h": "AlexNet and the 2012 turning point",
+   "b": "<p>In 2012 Alex Krizhevsky, Ilya Sutskever and Geoffrey Hinton entered a deep convolutional network, now called AlexNet, in the ImageNet image classification challenge. ImageNet contains about 1.2 million training images across 1,000 categories. AlexNet's error rate was far lower than that of the next best entry, and that gap changed the field.</p><p>Three ingredients mattered: a large labelled dataset, graphics processing units to speed up training, and better training methods. Each of these made the next generation of networks possible.</p>"
+  },
+  {
+   "tag": "Key study",
+   "h": "Do deep networks match the monkey brain? (2014)",
+   "b": "<p>In 2014 Daniel Yamins, James DiCarlo and colleagues reported that a deep network trained to recognise objects could predict the responses of neurons in the inferior temporal cortex of macaque monkeys. The networks that did best at object recognition also matched the neural data best.</p><p>The finding suggests that some object representations in the brain resemble those learned by deep networks. The match is partial, and it was measured on a limited set of images. It is evidence of similarity, not proof of the same mechanism.</p>"
+  },
+  {
+   "tag": "Debate",
+   "h": "Texture, shape and fragility",
+   "b": "<p>Deep networks can be very accurate, yet several weaknesses set them apart from human vision. First, <b>adversarial examples</b>. Szegedy and colleagues (2014) showed that very small, carefully chosen pixel changes can make a network confidently misclassify an image that looks unchanged to a person.</p><p>Second, <b>texture bias</b>. Geirhos and colleagues (2019) found that networks trained on ImageNet often rely more on texture than on shape, whereas people rely more on shape. Third, <b>feedback</b>. The brain has many feedback connections, while most standard deep networks are mainly feedforward. Each point is an open research area, and none is settled.</p>"
+  },
+  {
+   "tag": "Indian angle",
+   "h": "AI screening for eye disease in India",
+   "b": "<p>Diabetic retinopathy is a leading cause of preventable blindness, and India has a large diabetic population. Screening is slow where eye specialists are scarce. Indian eye hospitals, including Aravind Eye Hospital in Tamil Nadu, have trialled AI systems that read retinal photographs and flag cases for specialist review. Trial results have generally been encouraging in specific settings, but they depend on image quality, population and follow-up.</p><div class=\"box\"><h4>Data and consent</h4><p>Retinal images are personal health data. Their use for training AI is governed by the Digital Personal Data Protection Act, 2023, and by medical research rules. Hospitals must check consent. A model trained on one population may work less well on another, so local testing matters.</p></div>"
+  },
+  {
+   "tag": "In real life",
+   "h": "Why a sticker can fool a camera",
+   "b": "<p>In lab studies, printed patterns and stickers have been shown to fool some image classifiers, including road-sign recognisers under certain conditions. That matters for security and transport. Everyday risks are different. AI image tools make errors, and generated or edited images can look real.</p><p>Check the source of an image before you share it. Look for an original, and be cautious with pictures that provoke a strong reaction. Detecting fakes is itself an arms race, so no single check is foolproof.</p>"
+  },
+  {
+   "tag": "Go deeper",
+   "h": "Go deeper: experience shapes the seeing system",
+   "b": "<p>Hubel and Wiesel also showed that early experience shapes the visual system. In 1963 they closed one eye of young kittens for a period and found that the cortex responses driven by that eye were weakened for good. The sensitive period in which this happens is called the critical period. Visual wiring depends on what the animal sees while it is still developing.</p><p>Most standard deep networks are trained once on a fixed dataset, and they do not develop in the same way. This is one reason why they need so many examples, and why they behave differently from a child learning to recognise a cat.</p><p>Researchers have also tried to see what a network has learned. In 2014 Matthew Zeiler and Rob Fergus visualised the features of a deep network. Early layers responded to edges and colour patches, and deeper layers to parts and more complex shapes. This resembles the hierarchy in the visual cortex, although the match is in broad outline.</p><p>The lesson for a reader is that resemblance in outline is not the same as identical mechanism. Useful comparisons should be tested, not assumed.</p>"
+  },
+  {
+   "tag": "Recap",
+   "h": "Recap: the main points",
+   "b": "<ul><li>Hubel and Wiesel (1959): simple and complex cells detect edges in the cat visual cortex.</li><li>The ventral stream builds from edges to objects, and the dorsal stream handles where and how.</li><li>Fukushima (1980): the neocognitron was inspired by these cells.</li><li>LeCun (1989): convolution with shared weights gives position tolerance.</li><li>AlexNet (2012): large data, GPUs and better training won ImageNet by a wide margin.</li><li>Deep networks can predict some monkey IT responses, but adversarial and texture weaknesses remain.</li></ul><p>The main message: the visual cortex inspired computer vision, but the match is partial.</p>"
+  },
+  {
+   "tag": "Exam lens",
+   "cls": "exam",
+   "h": "How exam questions test it",
+   "b": "<p><b>Likely question 1.</b> \"Trace the influence of the visual cortex on the development of artificial neural networks.\"<br>Answer outline: Hubel and Wiesel's simple and complex cells; the neocognitron; convolution and shared weights; AlexNet and ImageNet; the monkey-brain comparison; limits.</p><p><b>Likely question 2.</b> \"Deep learning models are impressive but fragile. Discuss with reference to vision.\"<br>Answer outline: adversarial examples; texture bias; reliance on large datasets; feedback in the brain; the need for robustness testing before use in health or transport.</p><p><b>Likely question 3.</b> \"AI-based screening can extend healthcare in India. What safeguards are needed?\"<br>Answer outline: diabetic retinopathy screening and its scale; accuracy and local validation; consent and data protection under the DPDP Act, 2023; bias across populations; clinical oversight.</p>"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Consider the following statements:\n1. Hubel and Wiesel (1959) described simple cells in the cat's visual cortex that respond to edges at particular angles.\n2. Convolutional networks use a separate set of weights for every position in the image.\nWhich of the statements given above is/are correct?",
+   "o": [
+    "1 only",
+    "2 only",
+    "1 and 2 only",
+    "Neither 1 nor 2"
+   ],
+   "a": 0,
+   "w": "1 is true: simple cells respond to edges at particular angles in a particular place. 2 is false: a convolution shares the same weights across all positions."
+  },
+  {
+   "q": "Which one of the following researchers, with Torsten Wiesel, described edge-detecting cells in the cat visual cortex in 1959?",
+   "o": [
+    "Yann LeCun",
+    "Kunihiko Fukushima",
+    "David Hubel",
+    "Geoffrey Hinton"
+   ],
+   "a": 2,
+   "w": "David Hubel and Torsten Wiesel described simple and complex cells in 1959. The others worked on later networks."
+  },
+  {
+   "q": "Consider the following statements:\n1. AlexNet, in 2012, won the ImageNet challenge with a deep convolutional network.\n2. Adversarial examples show that tiny, targeted changes can make a network misclassify an image.\n3. Networks trained on ImageNet rely more on shape than on texture.\nWhich of the statements given above is/are correct?",
+   "o": [
+    "1 and 3 only",
+    "2 and 3 only",
+    "1 and 2 only",
+    "1, 2 and 3"
+   ],
+   "a": 2,
+   "w": "1 is true: AlexNet won in 2012. 2 is true: Szegedy and colleagues showed this. 3 is false: Geirhos and colleagues found that ImageNet-trained networks rely more on texture."
+  },
+  {
+   "q": "Consider the following pairs:\n1. Hubel and Wiesel (1959): simple and complex cells\n2. Fukushima (1980): the neocognitron\n3. LeCun and colleagues (1989): AlexNet\nHow many pairs are correctly matched?",
+   "o": [
+    "All three",
+    "Only two",
+    "Only one",
+    "None"
+   ],
+   "a": 1,
+   "w": "Pairs 1 and 2 are correct. Pair 3 is wrong: AlexNet was by Krizhevsky, Sutskever and Hinton in 2012. LeCun's 1989 work was a convolutional network for zip codes. Two are correct."
+  },
+  {
+   "q": "Consider the following statements:\nStatement-I: Deep networks trained on images can predict some firing patterns in the inferior temporal cortex of monkeys.\nStatement-II: Deep networks often need far more labelled images than a young child needs to learn the same objects.\nWhich one of the following is correct in respect of the above statements?",
+   "o": [
+    "Both Statement-I and Statement-II are individually true and Statement-II is the correct explanation of Statement-I",
+    "Statement-I is true but Statement-II is false",
+    "Statement-I is false but Statement-II is true",
+    "Both Statement-I and Statement-II are individually true but Statement-II is not the correct explanation of Statement-I"
+   ],
+   "a": 3,
+   "w": "Both are true. Statement-II describes a difference in data needs, which does not explain the match with monkey neurons, so it is not the explanation of Statement-I."
+  },
+  {
+   "q": "Which one of the following is NOT a stage of the ventral visual stream described in the lesson?",
+   "o": [
+    "V1",
+    "V4",
+    "Inferior temporal cortex",
+    "Dorsal parietal cortex"
+   ],
+   "a": 3,
+   "w": "V1, V4 and the inferior temporal cortex are stages of the ventral stream. The dorsal parietal route is the separate dorsal stream, linked to where things are."
+  },
+  {
+   "q": "What is the name of the 1980 model by Kunihiko Fukushima that inspired convolutional networks?",
+   "o": [
+    "Perceptron",
+    "Neocognitron",
+    "Neocortex",
+    "Hopfield net"
+   ],
+   "a": 1,
+   "w": "The neocognitron was published by Fukushima in 1980. The perceptron is a different model from 1958."
+  },
+  {
+   "q": "Which large image dataset was used in the 2012 AlexNet success?",
+   "o": [
+    "ImageNet",
+    "Wikipedia",
+    "PubMed",
+    "Census data"
+   ],
+   "a": 0,
+   "w": "AlexNet was entered in the ImageNet challenge, which contains about 1.2 million training images in 1,000 categories."
+  },
+  {
+   "q": "What is a convolution in a convolutional network?",
+   "o": [
+    "A filter that slides across the image with shared weights",
+    "A way to store sound",
+    "A type of battery",
+    "A kind of brain scan"
+   ],
+   "a": 0,
+   "w": "A convolution applies the same small filter at every position in the image, which is why the weights are shared."
+  },
+  {
+   "q": "Which Indian eye hospital is linked in the lesson with trials of AI screening for diabetic retinopathy?",
+   "o": [
+    "Tata Memorial",
+    "Aravind Eye Hospital",
+    "Lilavati Hospital",
+    "Medanta"
+   ],
+   "a": 1,
+   "w": "Aravind Eye Hospital in Tamil Nadu has trialled AI systems that read retinal photographs for diabetic retinopathy."
+  }
+ ],
+ "sources": [
+  "Hubel, D.H. and Wiesel, T.N. (1959). Receptive fields of single neurones in the cat's striate cortex. Journal of Physiology.",
+  "Fukushima, K. (1980). Neocognitron: a self-organizing neural network model for a mechanism of pattern recognition unaffected by shift in position. Biological Cybernetics.",
+  "LeCun, Y. and colleagues (1989). Backpropagation applied to handwritten zip code recognition. Neural Computation.",
+  "Krizhevsky, A., Sutskever, I. and Hinton, G.E. (2012). ImageNet classification with deep convolutional neural networks. Advances in Neural Information Processing Systems.",
+  "Yamins, D.L.K. and colleagues (2014). Performance-optimized hierarchical models predict neural responses in higher visual cortex. Proceedings of the National Academy of Sciences.",
+  "Szegedy, C. and colleagues (2014). Intriguing properties of neural networks. ICLR.",
+  "Geirhos, R. and colleagues (2019). ImageNet-trained CNNs are biased towards texture. ICLR.",
+  "Digital Personal Data Protection Act, 2023. Government of India."
+ ],
+ "verified": "2026-12-11"
+}

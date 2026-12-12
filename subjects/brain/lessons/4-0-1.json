@@ -1,0 +1,198 @@
+{
+ "id": "4-0-1",
+ "title": "Explicit and Implicit Long-Term Memory",
+ "emoji": "🧩",
+ "cards": [
+  {
+   "tag": "Why this matters",
+   "h": "Remembering that and knowing how",
+   "b": "<p>You know your home address, and you can tie your shoes without thinking about each loop. Both are long-term memories, yet they feel very different. One can be stated aloud. The other shows up only in what you do.</p><p>Neuroscience has built on this difference for decades. The split between explicit memory, which we can state, and implicit memory, which shows in performance, is one of the most useful ideas in the field. It also explains why some people with severe amnesia can learn new skills while being unable to recall the lessons that taught them.</p>"
+  },
+  {
+   "tag": "Core idea",
+   "h": "Two families of long-term memory",
+   "b": "<p>Larry Squire's influential taxonomy divides long-term memory into two broad families. <b>Declarative memory</b>, also called explicit memory, holds facts and events that can be brought to mind and described. It includes semantic memory for facts, such as the capital of France, and episodic memory for personal events, such as a school trip.</p><p><b>Non-declarative memory</b>, also called implicit memory, shows up in performance without conscious recall. It includes procedural memory for skills, priming, in which earlier exposure changes later speed or choice, and classical conditioning, in which an association is learned.</p>\n<svg class=\"d\" viewBox=\"0 0 320 170\"><rect x=\"90\" y=\"8\" width=\"140\" height=\"30\" rx=\"6\" fill=\"#f1e4c6\" stroke=\"#a8792a\"/><text x=\"160\" y=\"28\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1d2433\">Long-term memory</text><line x1=\"160\" y1=\"38\" x2=\"80\" y2=\"70\" stroke=\"#5d6474\" stroke-width=\"2\"/><line x1=\"160\" y1=\"38\" x2=\"240\" y2=\"70\" stroke=\"#5d6474\" stroke-width=\"2\"/><rect x=\"10\" y=\"70\" width=\"140\" height=\"34\" rx=\"6\" fill=\"#dceaec\" stroke=\"#2f6f7a\"/><text x=\"80\" y=\"91\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1d2433\">Explicit memory</text><rect x=\"170\" y=\"70\" width=\"140\" height=\"34\" rx=\"6\" fill=\"#f4dcd5\" stroke=\"#a3362a\"/><text x=\"240\" y=\"91\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1d2433\">Implicit memory</text><line x1=\"80\" y1=\"104\" x2=\"80\" y2=\"130\" stroke=\"#5d6474\" stroke-width=\"2\"/><line x1=\"240\" y1=\"104\" x2=\"240\" y2=\"130\" stroke=\"#5d6474\" stroke-width=\"2\"/><rect x=\"10\" y=\"130\" width=\"140\" height=\"30\" rx=\"6\" fill=\"#ffffff\" stroke=\"#5d6474\"/><text x=\"80\" y=\"150\" font-size=\"11\" text-anchor=\"middle\" fill=\"#1d2433\">Facts and events</text><rect x=\"170\" y=\"130\" width=\"140\" height=\"30\" rx=\"6\" fill=\"#ffffff\" stroke=\"#5d6474\"/><text x=\"240\" y=\"150\" font-size=\"11\" text-anchor=\"middle\" fill=\"#1d2433\">Skills, priming, conditioning</text></svg>"
+  },
+  {
+   "tag": "Key idea",
+   "h": "The hippocampus and new explicit memories",
+   "b": "<p>In 1953 surgeons removed the hippocampus and nearby structures on both sides of the brain of a young man with severe epilepsy. He is known in the literature as H.M. The surgery reduced his seizures, but it left him unable to form new explicit memories. He could hold a conversation, yet forgot events and people within minutes. William Scoville and Brenda Milner reported the case in 1957.</p><p>The lesson is that the hippocampus is needed to form new episodic and semantic memories. It is not thought to be the long-term store of those memories. Many of his older memories were largely spared, which points to other areas for long-term storage.</p>"
+  },
+  {
+   "tag": "Key idea",
+   "h": "Basal ganglia and cerebellum handle implicit learning",
+   "b": "<p>In 1996 Barbara Knowlton, Jennifer Mangels and Larry Squire tested a weather prediction task. People saw patterns of cards and learned to predict outcomes through trial and error. Healthy people improved gradually without being able to state the rules. Patients with Parkinson's disease, which damages the basal ganglia, performed much worse on this kind of learning.</p><p>Other work points to the cerebellum for simple learned responses. In eyeblink conditioning, a tone is paired with a puff of air to the eye, and the blink comes to follow the tone. The response depends on cerebellar circuits, and people often learn the pairing without being aware of it.</p>"
+  },
+  {
+   "tag": "Key study",
+   "h": "Priming: remembering without remembering",
+   "b": "<p>Amnesic patients, who cannot recall a list of words studied minutes earlier, can still show priming. In a word-completion task, given the first letters of a word, they more often complete it with a word from the list they studied, even without any sense of having studied it. The effect was reported in patients from the late 1960s onward and has been replicated in several forms.</p><p>Priming shows that memory can change behaviour without reaching awareness. A person can be affected by an earlier exposure without being able to say so. For students, this is a reminder that a feeling of familiarity does not always reflect what was actually learned.</p>"
+  },
+  {
+   "tag": "Key idea",
+   "h": "Long-term potentiation: a candidate mechanism",
+   "b": "<p>In 1973 Tim Bliss and Terje Lømo reported that brief bursts of stimulation to a pathway in the rabbit hippocampus produced a lasting increase in the strength of its connections. This effect, <b>long-term potentiation</b> or LTP, could last hours, and in some conditions much longer. LTP has since been studied intensively as a cellular basis for learning.</p><p>LTP fits the idea that memories are stored in changes to synapses. But it is still a candidate, not a proven mechanism. Many learning tasks do not clearly depend on LTP, and there are debates about how directly LTP maps onto specific memories.</p>"
+  },
+  {
+   "tag": "Debate",
+   "h": "Does the hippocampus step back over time?",
+   "b": "<p>Standard consolidation theory says that new memories depend on the hippocampus at first, then gradually become independent of it as they are stored in the cortex. Damage to the hippocampus often affects recent memories more than remote ones, which supports this idea.</p><p>Multiple trace theory, proposed in 1997 by Lynn Nadel and Morris Moscovitch, argues that the hippocampus stays involved in detailed episodic memories each time they are recalled. On this view, the hippocampus remains needed for vivid episodic memories long after learning. The two views differ mainly on episodic memories, and the debate is active.</p>"
+  },
+  {
+   "tag": "Critique",
+   "h": "Reconsolidation: do memories change when recalled?",
+   "b": "<p>In 2000 Karim Nader, Glenn Schafe and Joseph LeDoux reported that a fear memory in rats, once recalled, had to be stored again through protein synthesis in the amygdala. The idea was that a recalled memory becomes open to change for a time. It was exciting because it suggested a route to weakening painful memories.</p><p>Later replications have been mixed. Some groups found the effect under some conditions, while others did not. Human studies that try to block reconsolidation with drugs have produced uneven results. The strong claim that recall reliably rewrites memories is contested, and it should be checked carefully before being accepted, especially in therapy claims.</p>"
+  },
+  {
+   "tag": "Indian angle",
+   "h": "Retrieval over re-reading in exam preparation",
+   "b": "<p>Indian students often prepare for school boards, engineering and medical entrance tests, and civil services. A common habit is to re-read notes. Research on the testing effect points to a better strategy. In a 2006 review, Henry Roediger and Jeffrey Karpicke described how trying to recall material, and being tested on it, often produced better long-term retention than repeated reading.</p><p>The effect is well replicated, though its size varies with the material and the delay. Solving past papers under timed conditions is a form of retrieval practice, and it is a sensible habit for Indian exams. The evidence supports the method, but it does not promise a fixed improvement for every student.</p>"
+  },
+  {
+   "tag": "Myth check",
+   "h": "Myth: you have a learning style",
+   "b": "<p>Many teachers and students believe that people learn best through a preferred style, such as visual, auditory or hands-on. In 2008 Harold Pashler and colleagues reviewed this idea and found no good evidence that matching teaching to a learning style improves results. The problem was not that people differ. It was that the matching idea was rarely tested properly.</p><p>The myth persists because it feels right, and because people like to be told how they learn. A better question is which method suits the material. A diagram can help with spatial content, and retrieval practice has broad support for almost any subject.</p>"
+  },
+  {
+   "tag": "Go deeper",
+   "h": "Go deeper: the engram and the search for memory traces",
+   "b": "<p>In 1904 the German biologist Richard Semon introduced the term <b>engram</b> for the physical trace that a memory leaves in the nervous system. For about a century the engram remained a concept. Modern neuroscience has tried to find it.</p><p>In 2012 Xu Liu, Steve Ramirez and Susumu Tonegawa reported a mouse study. They used a light-sensitive protein to tag the cells that were active during a fearful learning episode. Later, when they switched those tagged cells on with light, the mice showed fear behaviour as if they were recalling the memory. Stimulating a small set of cells was enough to bring back the memory.</p><p>This is among the strongest evidence that specific cells carry specific memories, but it is one study in mice, with many caveats. Memories are spread across networks, and the same cells may serve more than one memory. Whether the tagged cells capture the whole memory, or only part of it, is still open. The work does show how modern tools can test old ideas, and why the engram is now an active research field.</p>"
+  },
+  {
+   "tag": "Recap",
+   "h": "Recap: the main points",
+   "b": "<ul><li>Explicit memory holds facts and events that can be stated. Implicit memory shows in performance.</li><li>The hippocampus is needed to form new explicit memories, but is not thought to be the long-term store.</li><li>The basal ganglia and cerebellum support certain kinds of implicit learning.</li><li>Priming shows memory influencing behaviour without awareness.</li><li>LTP is a leading candidate mechanism for learning, not a proven one.</li><li>Reconsolidation is contested, and learning styles are a myth.</li><li>Testing and retrieval practice have strong support.</li></ul><p>Long-term memory is a family of systems, not one store. Knowing which system is at work helps explain what a person can say, what they can do and what they cannot recall.</p>"
+  },
+  {
+   "tag": "Exam lens",
+   "cls": "exam",
+   "h": "How exam questions test it",
+   "b": "<p><b>Likely question 1.</b> \"Distinguish between explicit and implicit memory, with neural examples.\"<br>Answer outline: define declarative and non-declarative memory; give the examples of facts, skills and priming; cite the hippocampus and the basal ganglia and cerebellum; note the evidence from amnesic and Parkinson's patients.</p><p><b>Likely question 2.</b> \"Critically examine the role of the hippocampus in memory consolidation.\"<br>Answer outline: describe standard consolidation and the H.M. evidence; present multiple trace theory; discuss LTP as a candidate mechanism; conclude that the hippocampus's role in episodic memory is debated.</p><p><b>Likely question 3.</b> \"Is a memory rewritten each time it is recalled? Evaluate the evidence.\"<br>Answer outline: describe the 2000 rat study and reconsolidation; discuss the mixed replications; note the difficulty of human tests; state a balanced verdict.</p>"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Consider the following statements:\n1. Episodic and semantic memory are both kinds of declarative memory.\n2. Priming is a form of explicit memory that requires conscious recall.\nWhich of the statements given above is/are correct?",
+   "o": [
+    "2 only",
+    "Neither 1 nor 2",
+    "1 and 2 only",
+    "1 only"
+   ],
+   "a": 3,
+   "w": "1 is true: episodic and semantic memory are declarative. 2 is false: priming is implicit and shows without conscious recall."
+  },
+  {
+   "q": "Consider the following statements:\n1. H.M. could form new explicit memories after his surgery.\n2. Parkinson's disease damages the basal ganglia, which the lesson links with some implicit learning.\n3. Eyeblink conditioning depends on cerebellar circuits.\nWhich of the statements given above is/are correct?",
+   "o": [
+    "1 and 2 only",
+    "2 and 3 only",
+    "1 and 3 only",
+    "1, 2 and 3"
+   ],
+   "a": 1,
+   "w": "1 is false: H.M. could not form new explicit memories. 2 is true: the basal ganglia and weather prediction. 3 is true: cerebellar eyeblink conditioning. So 2 and 3 are correct."
+  },
+  {
+   "q": "Consider the following statements:\n1. Retrieval practice has been shown to help retention in lab tests.\n2. Learning styles are a well-supported explanation for differences in memory.\n3. LTP is a proven explanation of every memory.\nHow many of the statements given above are correct?",
+   "o": [
+    "Only one",
+    "Only two",
+    "All three",
+    "None"
+   ],
+   "a": 0,
+   "w": "1 is true: testing helps retention. 2 is false: the learning-style claim lacks good evidence. 3 is false: LTP is a candidate, not a proven mechanism for every memory. Only one is correct."
+  },
+  {
+   "q": "Consider the following pairs:\n1. Larry Squire: declarative and non-declarative memory families\n2. Bliss and Lømo: long-term potentiation in rabbits (1973)\n3. William Scoville and Brenda Milner: priming in amnesic patients (1957)\nHow many pairs are correctly matched?",
+   "o": [
+    "None",
+    "All three",
+    "Only two",
+    "Only one"
+   ],
+   "a": 2,
+   "w": "Pairs 1 and 2 are correct. Pair 3 is wrong: Scoville and Milner reported H.M.'s loss of new memories, not priming. Two are correct."
+  },
+  {
+   "q": "Consider the following statements:\nStatement-I: Amnesic patients can show priming without recalling the study list.\nStatement-II: Priming is an implicit form of memory that can operate without conscious recall.\nWhich one of the following is correct in respect of the above statements?",
+   "o": [
+    "Statement-I is false but Statement-II is true",
+    "Both Statement-I and Statement-II are individually true and Statement-II is the correct explanation of Statement-I",
+    "Statement-I is true but Statement-II is false",
+    "Both Statement-I and Statement-II are individually true but Statement-II is not the correct explanation of Statement-I"
+   ],
+   "a": 1,
+   "w": "Both are true. Priming is the implicit system that operates without recall, which is why amnesic patients can show it, so II explains I."
+  },
+  {
+   "q": "Which one of the following is NOT a feature of the hippocampus described in this lesson?",
+   "o": [
+    "It is the permanent store of all long-term memories",
+    "It is needed to form new explicit memories",
+    "It was studied in the rabbit experiments on LTP",
+    "Its role in consolidation is debated"
+   ],
+   "a": 0,
+   "w": "The hippocampus is not thought to be the long-term store. The other three are features the lesson describes."
+  },
+  {
+   "q": "What is the name of the lasting strengthening of synapses first reported in 1973?",
+   "o": [
+    "Engram",
+    "Reconsolidation",
+    "Consolidation",
+    "Long-term potentiation"
+   ],
+   "a": 3,
+   "w": "Long-term potentiation, or LTP, was reported by Bliss and Lømo in 1973."
+  },
+  {
+   "q": "Which term did Richard Semon introduce in 1904 for a physical memory trace?",
+   "o": [
+    "Priming",
+    "Phonological loop",
+    "Engram",
+    "Reconsolidation"
+   ],
+   "a": 2,
+   "w": "Semon introduced the term engram."
+  },
+  {
+   "q": "Which theory argues that the hippocampus stays involved in detailed episodic memories each time they are recalled?",
+   "o": [
+    "Standard consolidation theory",
+    "Multiple trace theory",
+    "Learning styles theory",
+    "Priming theory"
+   ],
+   "a": 1,
+   "w": "Multiple trace theory, proposed by Nadel and Moscovitch in 1997, makes this claim."
+  },
+  {
+   "q": "What did the lesson say about the claim that people learn best through a single preferred style?",
+   "o": [
+    "Good evidence is lacking",
+    "It is confirmed by many reviews",
+    "It is proven in every classroom",
+    "It is true only for adults"
+   ],
+   "a": 0,
+   "w": "The 2008 review by Pashler and colleagues found no good evidence for matching teaching to learning styles."
+  }
+ ],
+ "sources": [
+  "Squire, L.R. (2004). Memory systems of the brain: a brief history and current perspective. Neurobiology of Learning and Memory.",
+  "Scoville, W.B. and Milner, B. (1957). Loss of recent memory after bilateral hippocampal lesions. Journal of Neurology, Neurosurgery and Psychiatry.",
+  "Knowlton, B.J., Mangels, J.A. and Squire, L.R. (1996). A neostriatal habit learning system in humans. Science.",
+  "Bliss, T.V.P. and Lømo, T. (1973). Long-lasting potentiation of synaptic transmission in the dentate area of the anaesthetized rabbit following stimulation of the perforant path. Journal of Physiology.",
+  "Nadel, L. and Moscovitch, M. (1997). Memory consolidation, retrograde amnesia and the hippocampal complex. Current Opinion in Neurobiology.",
+  "Nader, K., Schafe, G.E. and LeDoux, J.E. (2000). Fear memories require protein synthesis in the amygdala for reconsolidation after retrieval. Nature.",
+  "Roediger, H.L. and Karpicke, J.D. (2006). Test-enhanced learning. Psychological Science.",
+  "Pashler, H. et al. (2008). Learning styles: concepts and evidence. Psychological Science in the Public Interest.",
+  "Semon, R. (1904). Die Mneme.",
+  "Liu, X., Ramirez, S. and Tonegawa, S. (2012). Optogenetic stimulation of a hippocampal engram activates fear memory recall. Nature."
+ ],
+ "verified": "2026-12-11"
+}

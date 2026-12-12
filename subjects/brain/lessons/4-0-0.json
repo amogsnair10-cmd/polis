@@ -1,0 +1,194 @@
+{
+ "id": "4-0-0",
+ "title": "Sensory and Working Memory",
+ "emoji": "🔦",
+ "cards": [
+  {
+   "tag": "Why this matters",
+   "h": "The brain holds on for a few seconds",
+   "b": "<p>You can hear the end of a sentence because the start is still held in mind. You can keep a phone number in view for the few seconds it takes to dial it. This short-term holding is working memory, the brain's scratch pad. It is small, easily disrupted, and it runs much of everyday thinking.</p><p>This lesson takes the brain's side of the story. It asks how the first brief trace of a sight or sound is held, which regions keep an item active during a delay, and how sure we are about each claim. Models of memory are useful maps, but the neurons and networks are where the evidence has to be checked.</p>"
+  },
+  {
+   "tag": "Core idea",
+   "h": "Sensory memory: a brief afterimage",
+   "b": "<p>When light or sound reaches the senses, the early sensory areas hold a fleeting copy. The visual copy is called <b>iconic memory</b>, and the auditory copy is called <b>echoic memory</b>. Iconic memory fades in well under a second. Echoic memory lasts a few seconds longer. Only a small part of this copy passes into working memory, and most is lost.</p><p>The visual trace is held in the visual cortex at the back of the brain, and the auditory trace in the auditory cortex in the temporal lobe. The copy is a by-product of how the senses process signals. It is not a store you can open at will, which is why it is so hard to study directly.</p>"
+  },
+  {
+   "tag": "Key study",
+   "h": "Sperling's flash of letters (1960)",
+   "b": "<p>In 1960 George Sperling flashed a grid of letters on a screen for a fraction of a second. Asked to report everything, people could recall only about four or five letters. But when a tone told them which row to report, after the grid had vanished, they reported most of the letters in the cued row.</p><p>The result showed that a brief, large store of visual information existed for a moment after the display ended, and that people could read it out before it faded. The method, called partial report, is still a standard way to measure sensory memory.</p>"
+  },
+  {
+   "tag": "Key idea",
+   "h": "Working memory: a workspace, not a shelf",
+   "b": "<p>In 1974 Alan Baddeley and Graham Hitch proposed a model of working memory with several parts. A phonological loop holds a few sounds, such as words to be repeated. A visuospatial sketchpad holds images and locations. A central executive directs attention and chooses what to keep. In 2000 Baddeley added an episodic buffer that links these parts to long-term memory.</p><p>The model is a workspace. Information is actively maintained and manipulated, not simply stored. This is why a person can rehearse a phone number silently while doing another task, but loses the number when another task takes over the same resource.</p>\n<svg class=\"d\" viewBox=\"0 0 320 150\"><defs><marker id=\"brnB1\" markerWidth=\"8\" markerHeight=\"8\" refX=\"7\" refY=\"4\" orient=\"auto\"><path d=\"M0,0 L8,4 L0,8 z\" fill=\"#5d6474\"/></marker></defs><rect x=\"95\" y=\"8\" width=\"130\" height=\"36\" rx=\"6\" fill=\"#f1e4c6\" stroke=\"#a8792a\"/><text x=\"160\" y=\"31\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1d2433\">Central executive</text><rect x=\"8\" y=\"100\" width=\"100\" height=\"40\" rx=\"6\" fill=\"#dceaec\" stroke=\"#2f6f7a\"/><text x=\"58\" y=\"117\" font-size=\"11\" text-anchor=\"middle\" fill=\"#1d2433\">Phonological</text><text x=\"58\" y=\"131\" font-size=\"11\" text-anchor=\"middle\" fill=\"#1d2433\">loop</text><rect x=\"210\" y=\"100\" width=\"100\" height=\"40\" rx=\"6\" fill=\"#dceaec\" stroke=\"#2f6f7a\"/><text x=\"260\" y=\"117\" font-size=\"11\" text-anchor=\"middle\" fill=\"#1d2433\">Visuospatial</text><text x=\"260\" y=\"131\" font-size=\"11\" text-anchor=\"middle\" fill=\"#1d2433\">sketchpad</text><line x1=\"130\" y1=\"44\" x2=\"70\" y2=\"98\" stroke=\"#5d6474\" stroke-width=\"2\" marker-end=\"url(#brnB1)\"/><line x1=\"190\" y1=\"44\" x2=\"250\" y2=\"98\" stroke=\"#5d6474\" stroke-width=\"2\" marker-end=\"url(#brnB1)\"/></svg>"
+  },
+  {
+   "tag": "Key idea",
+   "h": "How many items? Seven, then four",
+   "b": "<p>In 1956 George Miller wrote a famous paper titled \"The Magical Number Seven, Plus or Minus Two\". It suggested that people could hold about seven items at once. Later work showed that much of that performance came from grouping items into chunks. In 2001 Nelson Cowan argued that the true limit, once chunking is controlled, is closer to four chunks.</p><p>The exact number is debated, but the core lesson is consistent. Working memory has a small capacity, and grouping information into meaningful chunks increases what fits.</p>"
+  },
+  {
+   "tag": "Key idea",
+   "h": "The prefrontal cortex holds on during a delay",
+   "b": "<p>In the 1990s Patricia Goldman-Rakic and colleagues recorded neurons in the prefrontal cortex of monkeys. The animals saw a cue, then waited a few seconds before responding. Some neurons kept firing steadily during the delay, as if holding the cue in mind. When the cue was no longer needed, the activity stopped.</p><p>This work gave strong support to the idea that the prefrontal cortex, at the front of the brain, is central to working memory. It is one of the most cited findings in cognitive neuroscience, though later work has refined the picture.</p>"
+  },
+  {
+   "tag": "Debate",
+   "h": "Where is the held memory: frontal or sensory cortex?",
+   "b": "<p>Some researchers argue that the prefrontal cortex holds the content of working memory, as Goldman-Rakic's work suggested. Others argue that content is held in the sensory areas that first processed it, while the prefrontal cortex mainly controls attention and filters out distractions.</p><p>Human brain imaging studies have found activity in both places, and the balance seems to depend on the task and the measure used. The debate is not settled. It is a good example of a question where an elegant idea can hide a messy reality.</p>"
+  },
+  {
+   "tag": "Critique",
+   "h": "Can you train working memory?",
+   "b": "<p>In 2008 Susanne Jaeggi and colleagues reported that practice on a demanding task called dual n-back improved performance on other tests, including tests of fluid intelligence. The result was widely reported, and the idea of training working memory spread quickly into commercial apps.</p><p>Later reviews found that gains usually stay close to the trained task. Transfer to everyday memory or to general intelligence has been small and inconsistent. Researchers still debate the reasons, including the quality of control groups. The honest claim is that people get better at the training task, and that broad benefits remain unproven.</p>"
+  },
+  {
+   "tag": "Indian angle",
+   "h": "Oral memory in the Vedic tradition",
+   "b": "<p>For centuries, the Vedas were passed down by mouth. Teachers and students used structured recitation patterns called <b>pathas</b>, including the jata and ghana patterns, which repeat and interlock words in set ways. These patterns make errors easy to spot and help the memory hold long passages.</p><p>The tradition shows how chunking, rhythm and rehearsal can carry very large amounts of material. It does not show that the brain has any special capacity. It shows that practice and structure extend ordinary working memory. It is best read as a model of method, not as evidence of unusual brains.</p>"
+  },
+  {
+   "tag": "Myth check",
+   "h": "Myth: herbs and apps boost memory across the board",
+   "b": "<p>Brahmi, or <i>Bacopa monnieri</i>, is used in Ayurveda to support memory and learning. Several small trials have tested it. The results are mixed, and some show small benefits on certain tests after weeks of use. Larger and stronger trials are needed before any firm claim can be made.</p><p>Brain-training apps are similar. They may improve the exact task they train, but evidence for wider benefits remains weak. A more reliable bet is sleep, regular exercise and spaced practice, which have broader support across studies.</p>"
+  },
+  {
+   "tag": "Go deeper",
+   "h": "Go deeper: the phonological loop and the speech areas",
+   "b": "<p>The phonological loop is the part of working memory that holds speech-based material. Brain imaging studies often show activity in left frontal regions when people silently repeat a list of words. These regions include areas near Broca's area, the region long linked with speech production. Parietal regions, toward the top and back of the brain, also appear in many of these studies.</p><p>Evidence from patients points in a similar direction, though the findings are not always clear. Some people with damage to left-hemisphere language areas show reduced short-term memory for sounds, while their memory for pictures or faces may remain intact. Such patterns have been used to argue for separate systems for speech and images.</p><p>A caution applies. Patient groups are small and varied, lesions are rarely neat, and imaging maps can be shaped by the task. The idea that speech memory and speech production share machinery is attractive and partly supported. It is not proven, and the exact boundaries of the loop remain a topic of research.</p>"
+  },
+  {
+   "tag": "Recap",
+   "h": "Recap: the main points",
+   "b": "<ul><li>Sensory memory holds a brief copy of what the senses receive. Iconic memory lasts well under a second.</li><li>Sperling (1960) used partial report to show a brief, large visual store.</li><li>Baddeley and Hitch (1974) described working memory as a workspace with a central executive.</li><li>Miller (1956) suggested seven items; Cowan (2001) suggested about four chunks.</li><li>Goldman-Rakic's monkey recordings linked prefrontal neurons with holding a cue during a delay.</li><li>Training gains usually stay close to the trained task.</li><li>Herbs and apps claim more than the evidence shows.</li></ul><p>Working memory is small and active. Chunking, rehearsal and good sleep make it work better.</p>"
+  },
+  {
+   "tag": "Exam lens",
+   "cls": "exam",
+   "h": "How exam questions test it",
+   "b": "<p><b>Likely question 1.</b> \"Discuss the evidence for sensory memory and its role in perception.\"<br>Answer outline: define iconic and echoic memory; describe Sperling's partial report (1960); note the duration of each store; explain how most of the trace is lost unless attended to.</p><p><b>Likely question 2.</b> \"Working memory is more than storage. Critically examine the evidence.\"<br>Answer outline: describe the Baddeley and Hitch model and its later extension; present Goldman-Rakic's prefrontal findings; discuss the debate over where content is held; add the limits of chunking and capacity.</p><p><b>Likely question 3.</b> \"Can working memory be trained? Evaluate the evidence.\"<br>Answer outline: describe dual n-back and the early claims of transfer; discuss later reviews and their findings; note the role of control groups; conclude that gains are real on the trained task but broad benefits are unproven.</p>"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Consider the following statements:\n1. Iconic memory is the brief visual copy of what the eyes receive, and it lasts well under a second.\n2. Sperling showed that people could report almost every letter in a full grid when asked for all of them.\nWhich of the statements given above is/are correct?",
+   "o": [
+    "2 only",
+    "1 and 2 only",
+    "1 only",
+    "Neither 1 nor 2"
+   ],
+   "a": 2,
+   "w": "1 is true: iconic memory is the brief visual trace. 2 is false: in the whole-report condition people recalled only about four or five letters."
+  },
+  {
+   "q": "Consider the following statements:\n1. The central executive in the Baddeley and Hitch model directs attention.\n2. Iconic memory lasts several minutes after a display ends.\n3. Goldman-Rakic recorded prefrontal neurons that kept firing during a delay in monkeys.\nWhich of the statements given above is/are correct?",
+   "o": [
+    "1 and 3 only",
+    "2 and 3 only",
+    "1 and 2 only",
+    "1, 2 and 3"
+   ],
+   "a": 0,
+   "w": "1 is true: the central executive directs attention. 2 is false: iconic memory fades in well under a second. 3 is true: the monkey recordings. So 1 and 3 are correct."
+  },
+  {
+   "q": "Consider the following statements:\n1. Echoic memory is the auditory equivalent of iconic memory.\n2. The phonological loop holds visual images.\n3. Brain-training apps have been shown to raise general intelligence broadly.\nHow many of the statements given above are correct?",
+   "o": [
+    "Only two",
+    "All three",
+    "None",
+    "Only one"
+   ],
+   "a": 3,
+   "w": "1 is true: echoic memory is the auditory copy. 2 is false: the visuospatial sketchpad holds images. 3 is false: wider benefits are unproven. Only one is correct."
+  },
+  {
+   "q": "Consider the following pairs:\n1. George Sperling: partial report (1960)\n2. George Miller: the magical number four, from 1956\n3. Baddeley and Hitch: the phonological loop (1974)\nHow many pairs are correctly matched?",
+   "o": [
+    "All three",
+    "Only two",
+    "None",
+    "Only one"
+   ],
+   "a": 1,
+   "w": "Pair 1 is correct. Pair 2 is wrong: Miller's 1956 paper proposed seven, plus or minus two; the four-chunk figure is Cowan's. Pair 3 is correct. Two are correct."
+  },
+  {
+   "q": "Consider the following statements:\nStatement-I: People can remember more digits when they group them into chunks.\nStatement-II: Chunking lets working memory hold more meaningful units.\nWhich one of the following is correct in respect of the above statements?",
+   "o": [
+    "Statement-I is false but Statement-II is true",
+    "Both Statement-I and Statement-II are individually true but Statement-II is not the correct explanation of Statement-I",
+    "Both Statement-I and Statement-II are individually true and Statement-II is the correct explanation of Statement-I",
+    "Statement-I is true but Statement-II is false"
+   ],
+   "a": 2,
+   "w": "Both are true. Chunking is the mechanism that lets more digits fit, so II explains I."
+  },
+  {
+   "q": "Which one of the following is NOT one of the parts of the Baddeley and Hitch working memory model described in this lesson?",
+   "o": [
+    "A sensory cortex store",
+    "The phonological loop",
+    "The visuospatial sketchpad",
+    "The central executive"
+   ],
+   "a": 0,
+   "w": "The phonological loop, visuospatial sketchpad and central executive are parts of the model. A sensory cortex store is not one of its parts, and the sensory areas are described as a separate, brief copy."
+  },
+  {
+   "q": "What is the name of the test in which a cue after the display reveals which row to report?",
+   "o": [
+    "Free recall",
+    "Partial report",
+    "Recognition test",
+    "Digit span test"
+   ],
+   "a": 1,
+   "w": "Sperling used partial report, cueing one row after the grid vanished."
+  },
+  {
+   "q": "What is the name of the Indian oral recitation patterns used to pass on the Vedas?",
+   "o": [
+    "Ragas",
+    "Mudras",
+    "Chakras",
+    "Pathas"
+   ],
+   "a": 3,
+   "w": "The lesson describes pathas, including the jata and ghana patterns."
+  },
+  {
+   "q": "Which brain region did the monkey recordings in Goldman-Rakic's work point to for holding a cue?",
+   "o": [
+    "Cerebellum",
+    "Hippocampus",
+    "Prefrontal cortex",
+    "Thalamus"
+   ],
+   "a": 2,
+   "w": "The recordings were from neurons in the prefrontal cortex."
+  },
+  {
+   "q": "What did the lesson say about gains from brain-training apps?",
+   "o": [
+    "They usually stay close to the trained task",
+    "They reliably raise general intelligence",
+    "They cure memory loss",
+    "They replace the need for sleep"
+   ],
+   "a": 0,
+   "w": "Later reviews found that gains usually stay close to the trained task."
+  }
+ ],
+ "sources": [
+  "Sperling, G. (1960). The information available in brief visual presentations. Psychological Monographs.",
+  "Baddeley, A.D. and Hitch, G. (1974). Working memory. In G.H. Bower (ed.), The Psychology of Learning and Motivation, Vol. 8. Academic Press.",
+  "Miller, G.A. (1956). The magical number seven, plus or minus two. Psychological Review.",
+  "Cowan, N. (2001). The magical number 4 in short-term memory. Behavioral and Brain Sciences.",
+  "Goldman-Rakic, P.S. (1995). Cellular basis of working memory. Neuron.",
+  "Jaeggi, S.M. et al. (2008). Improving fluid intelligence with training on working memory. Proceedings of the National Academy of Sciences."
+ ],
+ "verified": "2026-12-11"
+}
