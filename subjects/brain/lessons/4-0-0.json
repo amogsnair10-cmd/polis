@@ -105,15 +105,15 @@
    "w": "1 is true: echoic memory is the auditory copy. 2 is false: the visuospatial sketchpad holds images. 3 is false: wider benefits are unproven. Only one is correct."
   },
   {
-   "q": "Consider the following pairs:\n1. George Sperling: partial report (1960)\n2. George Miller: the magical number four, from 1956\n3. Baddeley and Hitch: the phonological loop (1974)\nHow many pairs are correctly matched?",
+   "q": "Miller's 1956 paper suggested that people can hold about how many items at once, plus or minus two?",
    "o": [
-    "All three",
-    "Only two",
-    "None",
-    "Only one"
+    "Four",
+    "Seven",
+    "Nine",
+    "Twelve"
    ],
    "a": 1,
-   "w": "Pair 1 is correct. Pair 2 is wrong: Miller's 1956 paper proposed seven, plus or minus two; the four-chunk figure is Cowan's. Pair 3 is correct. Two are correct."
+   "w": "Miller proposed seven, plus or minus two. Cowan later argued that the limit, once chunking is controlled, is closer to four."
   },
   {
    "q": "Consider the following statements:\nStatement-I: People can remember more digits when they group them into chunks.\nStatement-II: Chunking lets working memory hold more meaningful units.\nWhich one of the following is correct in respect of the above statements?",

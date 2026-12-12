@@ -89,7 +89,7 @@
    "w": "1 is true: PER and CRY feed back on the clock genes. 2 is false: morning light tends to advance the clock. 3 is true: the cycle was close to 24 hours, usually slightly longer. So 1 and 3 are correct."
   },
   {
-   "q": "Consider the following statements:\n1. Light reaches the SCN through retinal cells that are not mainly used for seeing shapes.\n2. Teenagers' body clocks tend to shift earlier during puberty.\n3. Social jet lag describes the mismatch between the body clock and the schedule set by work or school.\nHow many of the statements given above are correct?",
+   "q": "Consider the following statements:\n1. The 2017 Nobel Prize in Physiology or Medicine was shared by Hall, Rosbash and Young.\n2. Teenagers' body clocks tend to shift earlier during puberty.\n3. Social jet lag describes the mismatch between the body clock and the schedule set by work or school.\nHow many of the statements given above are correct?",
    "o": [
     "All three",
     "None",
@@ -97,18 +97,18 @@
     "Only two"
    ],
    "a": 3,
-   "w": "1 is true: special retinal cells signal the SCN. 2 is false: teenagers' clocks tend to shift later. 3 is true: that mismatch is social jet lag. Two are correct."
+   "w": "1 is true: the 2017 prize went to Hall, Rosbash and Young. 2 is false: teenagers' clocks tend to shift later. 3 is true: that mismatch is social jet lag. Two are correct."
   },
   {
-   "q": "Consider the following pairs:\n1. Jeffrey Hall, Michael Rosbash and Michael Young: 2017 Nobel Prize for the molecular clock\n2. Charles Czeisler: 2017 Nobel Prize for the molecular clock\n3. Till Roenneberg: the term social jet lag\nHow many pairs are correctly matched?",
+   "q": "Which statement about chronotype is correct?",
    "o": [
-    "Only one",
-    "Only two",
-    "All three",
-    "None"
+    "It is fixed for life",
+    "It is partly inherited",
+    "It is set only by school timetables",
+    "It is the same thing as jet lag"
    ],
    "a": 1,
-   "w": "Pair 1 is correct: the 2017 prize went to Hall, Rosbash and Young. Pair 2 is wrong: Czeisler's work was on human rhythms without daylight, not the prize. Pair 3 is correct: Roenneberg coined social jet lag. Two are correct."
+   "w": "Chronotype is partly inherited and shifts with age. It is not fixed for life, not set only by school, and not the same as jet lag."
   },
   {
    "q": "Consider the following statements:\nStatement-I: Light can shift the timing of the body clock.\nStatement-II: Light-sensing cells in the retina send signals directly to the suprachiasmatic nucleus.\nWhich one of the following is correct in respect of the above statements?",

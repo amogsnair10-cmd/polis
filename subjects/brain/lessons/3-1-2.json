@@ -105,15 +105,15 @@
    "w": "1 is true: the DSM-5 category. 2 is false: about 8 percent of people in the general population have had it. 3 is true: Tele-MANAS launched in 2022. Two are correct."
   },
   {
-   "q": "Consider the following pairs:\n1. Benjamin Sharpless and John Barber: about 8 percent of people have had sleep paralysis (2011)\n2. Barry Krakow and colleagues: imagery rehearsal therapy trial (2001)\n3. Prazosin: well established as the first-line nightmare treatment\nHow many pairs are correctly matched?",
+   "q": "Which condition is strongly linked with recurring nightmares?",
    "o": [
-    "None",
-    "All three",
-    "Only one",
-    "Only two"
+    "Type 2 diabetes",
+    "Asthma",
+    "Cataract",
+    "Post-traumatic stress disorder"
    ],
    "a": 3,
-   "w": "Pair 1 is correct. Pair 2 is correct. Pair 3 is wrong: the prazosin evidence is mixed and it is not a proven first-line cure. Two are correct."
+   "w": "Recurring nightmares are a core symptom of post-traumatic stress disorder."
   },
   {
    "q": "Consider the following statements:\nStatement-I: Sleep paralysis is often accompanied by a sense of pressure or a presence in the room.\nStatement-II: Muscle paralysis from REM can persist into the moment of waking.\nWhich one of the following is correct in respect of the above statements?",

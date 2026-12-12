@@ -105,15 +105,15 @@
    "w": "1 is true: the 2017 book. 2 is false: consolidation involves the hippocampus and cortex together. 3 is false: sleep loss before a test is linked with poorer recall. Only one is correct."
   },
   {
-   "q": "Consider the following pairs:\n1. Wilson and McNaughton: replay of recent experience in rats (1994)\n2. Maiken Nedergaard: glymphatic clearance study in mice (2013)\n3. Matthew Walker: the 2013 glymphatic study in mice\nHow many pairs are correctly matched?",
+   "q": "Which emotional brain structure reacted more strongly to negative pictures after one night without sleep?",
    "o": [
-    "None",
-    "All three",
-    "Only two",
-    "Only one"
+    "Hippocampus",
+    "Cerebellum",
+    "Amygdala",
+    "Thalamus"
    ],
    "a": 2,
-   "w": "Pair 1 is correct. Pair 2 is correct: the 2013 mouse study came from Nedergaard's team. Pair 3 is wrong: Walker is named for the book, not the 2013 study. Two are correct."
+   "w": "The amygdala is involved in fear and emotional reactions. In the 2007 study, one night without sleep increased its response to negative pictures."
   },
   {
    "q": "Consider the following statements:\nStatement-I: Sleep after learning tends to help the retention of new memories.\nStatement-II: During slow-wave sleep the hippocampus replays patterns from the day's learning.\nWhich one of the following is correct in respect of the above statements?",

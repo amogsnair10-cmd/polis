@@ -105,15 +105,15 @@
    "w": "1 is true: N3 is slow-wave sleep. 2 is true: brainstem circuits, including the pons, drive REM atonia. 3 is false: wearables are less accurate than lab EEG. Two are correct."
   },
   {
-   "q": "Consider the following pairs:\n1. Aserinsky and Kleitman: reported REM sleep (1953)\n2. Michel Jouvet: brainstem lesions in cats that removed REM paralysis (1960s)\n3. David Foulkes: REM was the only stage that produced dream reports\nHow many pairs are correctly matched?",
+   "q": "Which researcher reported in the 1960s that people woken from non-REM sleep often described thoughts or scenes?",
    "o": [
-    "None",
-    "All three",
-    "Only one",
-    "Only two"
+    "Michel Jouvet",
+    "William Dement",
+    "Nathaniel Kleitman",
+    "David Foulkes"
    ],
    "a": 3,
-   "w": "Pair 1 is correct. Pair 2 is correct: Jouvet's cat work showed the pons role. Pair 3 is wrong: Foulkes reported dream-like reports from non-REM sleep too. Two are correct."
+   "w": "David Foulkes reported dream-like reports from non-REM sleep. Jouvet studied the pons, Dement linked REM to dreams, and Kleitman worked on the 1953 discovery."
   },
   {
    "q": "Consider the following statements:\nStatement-I: REM sleep is the stage in which the skeletal muscles are least active.\nStatement-II: A brainstem mechanism blocks most motor signals to the muscles during REM sleep.\nWhich one of the following is correct in respect of the above statements?",

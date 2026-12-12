@@ -83,7 +83,7 @@
    "w": "1 is true: van Eeden coined the term in 1913. 2 is false: most lucid dreams occur during REM sleep."
   },
   {
-   "q": "Consider the following statements:\n1. LaBerge's team used pre-agreed eye movements to signal from inside lucid dreams.\n2. Lucid dreamers can always control every detail of a dream.\n3. MILD is a technique based on the intention to remember that one is dreaming.\nWhich of the statements given above is/are correct?",
+   "q": "Consider the following statements:\n1. Lucid dreams are described as most often occurring in REM sleep.\n2. Lucid dreamers can always control every detail of a dream.\n3. MILD is a technique based on the intention to remember that one is dreaming.\nWhich of the statements given above is/are correct?",
    "o": [
     "1 and 2 only",
     "2 and 3 only",
@@ -91,10 +91,10 @@
     "1 and 3 only"
    ],
    "a": 3,
-   "w": "1 is true: the 1981 eye-signal study. 2 is false: control is partial and variable. 3 is true: MILD relies on that intention. So 1 and 3 are correct."
+   "w": "1 is true: most lucid dreams occur in REM. 2 is false: control is partial and variable. 3 is true: MILD relies on that intention. So 1 and 3 are correct."
   },
   {
-   "q": "Consider the following statements:\n1. Eye signals recorded with eye-movement sensors have been used to confirm lucid dreams in the lab.\n2. Surveys agree closely on exactly how many people have lucid dreams.\n3. WBTB involves waking after several hours of sleep and then returning to sleep.\nHow many of the statements given above are correct?",
+   "q": "Consider the following statements:\n1. Frontal areas showed higher gamma-band activity during lucid REM in a small 2009 study.\n2. Surveys agree closely on exactly how many people have lucid dreams.\n3. Reality checks ask the dreamer to test whether they are dreaming.\nHow many of the statements given above are correct?",
    "o": [
     "Only two",
     "All three",
@@ -102,18 +102,18 @@
     "Only one"
    ],
    "a": 0,
-   "w": "1 is true: the eye-signal method. 2 is false: surveys give very different figures. 3 is true: that is WBTB. Two are correct."
+   "w": "1 is true: the 2009 frontal gamma study. 2 is false: surveys give very different figures. 3 is true: reality checks test for dreaming. Two are correct."
   },
   {
-   "q": "Consider the following pairs:\n1. Stephen LaBerge: MILD technique\n2. Frederik van Eeden: the term lucid dream (1913)\n3. Yoga nidra: a Tibetan Buddhist dream practice\nHow many pairs are correctly matched?",
+   "q": "Which team reported a small 2006 pilot trial of lucid dreaming for nightmares?",
    "o": [
-    "Only one",
-    "All three",
-    "Only two",
-    "None"
+    "LaBerge and colleagues",
+    "Voss and colleagues",
+    "Spoormaker and van den Bout",
+    "Van Eeden"
    ],
    "a": 2,
-   "w": "Pair 1 is correct. Pair 2 is correct. Pair 3 is wrong: yoga nidra is an Indian relaxation practice, and dream yoga is Tibetan. Two are correct."
+   "w": "Spoormaker and van den Bout reported the 2006 pilot. LaBerge's team ran the 1981 eye-signal study, Voss's team the 2009 frontal study, and van Eeden coined the term."
   },
   {
    "q": "Consider the following statements:\nStatement-I: Lucid dreamers can signal to researchers from inside a dream.\nStatement-II: Pre-agreed eye movements recorded during REM sleep can show that a dreamer is aware.\nWhich one of the following is correct in respect of the above statements?",
@@ -160,15 +160,15 @@
    "w": "Frederik van Eeden coined the term, in a paper published in 1913."
   },
   {
-   "q": "Which method let researchers confirm lucid dreams from the laboratory?",
+   "q": "How does lucidity vary between dreamers?",
    "o": [
-    "Pre-agreed eye movements",
-    "Measuring eye colour",
-    "Testing vision charts",
-    "Eye drops before sleep"
+    "It comes in degrees, from noticing something odd to acting on purpose",
+    "It is all or nothing",
+    "It only happens in children",
+    "It is identical in every dream"
    ],
    "a": 0,
-   "w": "Pre-agreed eye movements were recorded during REM sleep in the 1981 study."
+   "w": "Lucidity comes in degrees. Some dreamers only notice something odd, while others think clearly and act on purpose."
   },
   {
    "q": "Which practice is from Tibetan Buddhism rather than from the Indian yoga tradition?",

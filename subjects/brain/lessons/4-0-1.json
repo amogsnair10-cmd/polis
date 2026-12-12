@@ -105,15 +105,15 @@
    "w": "1 is true: testing helps retention. 2 is false: the learning-style claim lacks good evidence. 3 is false: LTP is a candidate, not a proven mechanism for every memory. Only one is correct."
   },
   {
-   "q": "Consider the following pairs:\n1. Larry Squire: declarative and non-declarative memory families\n2. Bliss and Lømo: long-term potentiation in rabbits (1973)\n3. William Scoville and Brenda Milner: priming in amnesic patients (1957)\nHow many pairs are correctly matched?",
+   "q": "Which researcher is associated with the split between declarative and non-declarative memory?",
    "o": [
-    "None",
-    "All three",
-    "Only two",
-    "Only one"
+    "Donald Hebb",
+    "Richard Semon",
+    "Larry Squire",
+    "Tim Bliss"
    ],
    "a": 2,
-   "w": "Pairs 1 and 2 are correct. Pair 3 is wrong: Scoville and Milner reported H.M.'s loss of new memories, not priming. Two are correct."
+   "w": "Larry Squire's taxonomy divides long-term memory into declarative and non-declarative families. Semon coined engram, and Bliss studied LTP."
   },
   {
    "q": "Consider the following statements:\nStatement-I: Amnesic patients can show priming without recalling the study list.\nStatement-II: Priming is an implicit form of memory that can operate without conscious recall.\nWhich one of the following is correct in respect of the above statements?",
