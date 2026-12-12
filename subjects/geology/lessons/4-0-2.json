@@ -1,0 +1,188 @@
+{
+ "id": "4-0-2",
+ "title": "Earthquake Hazard and Building Codes",
+ "emoji": "🧱",
+ "cards": [
+  {
+   "tag": "Why this matters",
+   "h": "Why buildings, not shaking alone, cause most deaths",
+   "b": "<p>The ground shaking is only part of the story. In many earthquakes, most deaths come from collapsing buildings, walls and bridges. Two places can feel the same quake in very different ways. A house on soft soil can shake far more than one on rock. A school with weak joints can collapse while a well-designed block nearby stands.</p><p>This lesson explains how hazard, exposure and vulnerability combine into risk, and how building codes and planning reduce it.</p>"
+  },
+  {
+   "tag": "Core idea",
+   "h": "Hazard, exposure and vulnerability make risk",
+   "b": "<p>Hazard is the physical event: how strong the shaking is likely to be at a site over a set period. Exposure is what is in the way: people, homes, roads and factories. Vulnerability is how easily those things are damaged.</p><p>Risk combines all three. A strong quake in an empty desert is a large hazard but a small risk. A moderate quake under a crowded, weak building can be a very large risk.</p><p>Engineers and planners cannot change the hazard. They can change the exposure and the vulnerability, by choosing where to build and how to build.</p>"
+  },
+  {
+   "tag": "Key idea",
+   "h": "Soft soil and the danger of liquefaction",
+   "b": "<p>Shaking is not the same everywhere. Soft soil and loose fill can amplify ground motion, so a building on them can shake more strongly than one on hard rock nearby.</p><p>Loose, water-saturated sand can also lose its strength during shaking. The grains lose contact with each other, and the sand begins to behave like a liquid. This is called liquefaction. Buildings can tilt or sink, and buried pipes can float or crack.</p><p>Steep, loose slopes add a separate hazard. Strong shaking can trigger landslides, especially after heavy rain.</p>"
+  },
+  {
+   "tag": "Key idea",
+   "h": "Why buildings fail",
+   "b": "<p>A building fails when shaking pushes it sideways and the structure cannot absorb the energy. Two common weak points are the soft storey and unreinforced masonry. A soft storey is an open ground floor with few walls. Unreinforced masonry is brick or stone wall with no steel or concrete tying it together.</p><p>Poor joints, heavy roofs on weak walls and extra floors added later also raise the risk. Many collapses happen in the lower storeys, where the load is greatest.</p><p>The design lesson is that a building should bend and absorb energy without losing its shape. Stiffness alone is not enough.</p>"
+  },
+  {
+   "tag": "Key idea",
+   "h": "Designing for shaking: ductility and bracing",
+   "b": "<p>Earthquake-resistant design aims for ductility, which is the ability to deform without breaking suddenly. Steel and reinforced concrete can be designed to bend and absorb energy, which gives people time to leave.</p><p>Common methods include shear walls, which resist sideways forces; bracing, which adds diagonal members; and base isolation, which places flexible bearings under a building so that less of the ground motion reaches it.</p><p>In masonry houses, reinforced bands at the plinth, lintel and roof levels tie the walls together. These are simple and cheap measures that can help a great deal.</p>"
+  },
+  {
+   "tag": "Key study",
+   "h": "Japan's rules after Miyagi (1978)",
+   "b": "<p>In 1978 an earthquake off the coast of Miyagi prefecture, in northern Japan, damaged many buildings. The damage led to a revision of Japan's building standards. The new rules took effect in 1981, and buildings designed under them are often called new-standard buildings.</p><p>Studies of later earthquakes have often found that buildings built under the newer rules performed better than older ones. This is one of the clearest arguments for building codes.</p><p>Codes help only when they are followed. Japan's case shows both the value of a code and the importance of enforcement.</p>"
+  },
+  {
+   "tag": "Debate",
+   "h": "Retrofit old buildings, or only regulate new ones?",
+   "b": "<p>Most people agree that new buildings should follow a modern code. The harder question is what to do with the many older buildings that were built before the code, or built badly.</p><p>Retrofitting means strengthening an existing building. It can save lives, but it is costly. Owners may not know the risk, and tenants may not have the money for the work. Some argue that the state should subsidise retrofits. Others argue that owners should carry the cost of their own risk.</p><p>There is also an enforcement problem. A code on paper does not stop unsafe building. Local approvals, inspections and training of masons and engineers decide what happens on the ground.</p>"
+  },
+  {
+   "tag": "Key idea",
+   "h": "Hazard maps measure chance, not timing",
+   "b": "<p>A seismic hazard map shows the level of shaking that has a given chance of being exceeded over a period of time. A common format gives the chance of a certain level of shaking in fifty years. The map does not say when a quake will happen.</p><p>Such maps are based on past quakes, fault studies and the rate at which strain builds in the crust. They are revised when new data arrive. A map can look calm and still be wrong if the historical record is short.</p><p>Engineers use the map to choose design forces. The map is a planning tool, not a warning.</p>"
+  },
+  {
+   "tag": "Indian angle",
+   "h": "India's seismic zones, Latur and Bhuj",
+   "b": "<p>IS 1893 is India's main seismic design standard. It divides the country into seismic zones II to V, with zone V the most hazardous. The zone a site falls in sets the design forces for buildings, bridges and dams.</p><p>Latur in Maharashtra, in 1993, showed the cost of unreinforced masonry. Many houses and schools collapsed, and the loss of life was heavy. Bhuj in Gujarat, in 2001, showed the same weakness in towns and villages, and it strengthened the push for safer building.</p><p>The National Disaster Management Authority has issued guidelines on earthquake risk. Zone maps and codes work together with those guidelines.</p>"
+  },
+  {
+   "tag": "Go deeper",
+   "h": "Go deeper: liquefaction and the 1964 quakes",
+   "b": "<p>In June 1964 an earthquake struck Niigata, a city on the coast of Japan's main island. Parts of the city stood on soft, wet sand. During the shaking, the sand lost its strength. Several apartment blocks tilted sideways, some almost onto their sides, while nearby buildings on firmer ground stayed upright. The buildings were not simply badly built. The problem was the ground beneath them.</p><p>Later that same year, on 27 March 1964, a far larger earthquake struck Alaska. Its moment magnitude is about 9.2, one of the largest ever recorded. Liquefaction and landslides damaged parts of Anchorage and other towns, and a tsunami caused damage along the coast.</p><p>These events changed how engineers study the ground. Before approving foundations on areas that may liquefy, engineers now check soil strength, groundwater depth and grain size. Remedies include compacting loose sand, draining water, and using deep piles that pass through weak layers into firmer ground.</p><p>In India, similar risks can occur on river floodplains and on reclaimed land near the coast, where soft, saturated sediments are common. A site study before construction is one of the cheapest forms of protection.</p>"
+  },
+  {
+   "tag": "Recap",
+   "h": "Recap: the main points",
+   "b": "<p><ul><li>Shaking alone does not explain most deaths. Collapsing buildings often do.</li><li>Hazard is the shaking, exposure is what is in the way, and vulnerability is how easily it is damaged. Together they make risk.</li><li>Soft soil can amplify shaking, and loose wet sand can liquefy.</li><li>Soft storeys and unreinforced masonry are common weak points.</li><li>Ductility, bracing, shear walls and base isolation help buildings survive.</li><li>Japan's 1981 rules followed the 1978 Miyagi quake, and later studies found better performance.</li><li>In India, IS 1893 zones II to V set design forces, and Latur and Bhuj show what happens without them.</li></ul><p>A code protects people only when it is enforced.</p></p>"
+  },
+  {
+   "tag": "Exam lens",
+   "h": "How exam questions test it",
+   "b": "<p><p><b>Likely question 1.</b> \"Earthquake risk is a function of hazard, exposure and vulnerability. Discuss.\"<br>Answer outline: define each term; give an example where hazard is high but risk is low, and the reverse; propose measures that reduce vulnerability.</p><p><b>Likely question 2.</b> \"Explain liquefaction and its impact on buildings. How can it be managed?\"<br>Answer outline: loose water-saturated sand loses strength; cite the 1964 examples; list site studies, ground improvement and deep foundations.</p><p><b>Likely question 3.</b> \"Earthquake-resistant buildings are not enough without enforcement. Comment with reference to India.\"<br>Answer outline: IS 1893 and zoning; Latur and Bhuj; retrofitting debate; inspections and local capacity.</p></p>",
+   "cls": "exam"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Consider the following statements:\n1. Ground shaking can be stronger on soft soils than on hard rock.\n2. Liquefaction makes firm rock more likely to fail than loose sand.\nWhich of the statements given above is/are correct?",
+   "o": [
+    "2 only",
+    "1 and 2 only",
+    "1 only",
+    "Neither 1 nor 2"
+   ],
+   "a": 2,
+   "w": "1 is true: soft soils can amplify shaking. 2 is false: liquefaction affects loose, water-saturated sand, not firm rock."
+  },
+  {
+   "q": "Consider the following statements:\n1. In many earthquakes, most deaths come from collapsing buildings.\n2. Soft-storey buildings are generally safer because their open ground floor flexes.\n3. Ductile structures can deform without sudden collapse.\nWhich of the statements given above is/are correct?",
+   "o": [
+    "1 and 2 only",
+    "1 and 3 only",
+    "2 and 3 only",
+    "1, 2 and 3"
+   ],
+   "a": 1,
+   "w": "1 is true: collapsing buildings cause most deaths in many quakes. 2 is false: soft storeys are a known weak point. 3 is true: ductility lets a structure bend without sudden failure."
+  },
+  {
+   "q": "Consider the following statements:\n1. India's standard divides the country into seismic zones II to V.\n2. Japan's post-1978 building rules took effect in 1981.\n3. Risk and hazard mean the same thing.\nHow many of the statements given above are correct?",
+   "o": [
+    "Only two",
+    "Only one",
+    "All three",
+    "None"
+   ],
+   "a": 0,
+   "w": "1 is true: the zones run from II to V. 2 is true: the new rules took effect in 1981. 3 is false: hazard is the shaking, while risk combines hazard, exposure and vulnerability. Two are correct."
+  },
+  {
+   "q": "Consider the following statements:\nStatement-I: Earthquake-resistant codes are useful only for buildings made of concrete.\nStatement-II: Indian standards set design forces that depend on the seismic zone of a site.\nWhich one of the following is correct in respect of the above statements?",
+   "o": [
+    "Both Statement-I and Statement-II are individually true and Statement-II is the correct explanation of Statement-I",
+    "Both Statement-I and Statement-II are individually true but Statement-II is not the correct explanation of Statement-I",
+    "Statement-I is true but Statement-II is false",
+    "Statement-I is false but Statement-II is true"
+   ],
+   "a": 3,
+   "w": "Statement-I is false: the word 'only' is wrong, because codes cover masonry, steel and concrete. Statement-II is true: the zone sets the design forces."
+  },
+  {
+   "q": "Which one of the following is NOT a feature of earthquake-resistant design?",
+   "o": [
+    "Thin, unbraced walls with no tying bands",
+    "Ductile materials that bend without sudden failure",
+    "Shear walls that resist sideways forces",
+    "Base isolation that reduces the ground motion reaching the building"
+   ],
+   "a": 0,
+   "w": "The first three are features of earthquake-resistant design. Thin, unbraced walls with no bands are the weakness that design tries to avoid."
+  },
+  {
+   "q": "What is liquefaction?",
+   "o": [
+    "Melting of rock deep in the mantle",
+    "Loose, water-saturated sand losing strength during shaking",
+    "Flooding caused by a tsunami",
+    "Cracking of hard granite"
+   ],
+   "a": 1,
+   "w": "Liquefaction happens when loose, water-saturated sand loses strength in shaking, so the ground behaves like a liquid."
+  },
+  {
+   "q": "Which Indian standard is the main seismic design code for buildings?",
+   "o": [
+    "IS 456",
+    "IS 2911",
+    "IS 1893",
+    "IS 800"
+   ],
+   "a": 2,
+   "w": "IS 1893 sets the criteria for earthquake-resistant design and uses the seismic zones."
+  },
+  {
+   "q": "Which feature makes a multi-storey building vulnerable to collapse in an earthquake?",
+   "o": [
+    "Shear walls",
+    "Base isolators",
+    "Ductile columns",
+    "A soft storey with an open ground floor"
+   ],
+   "a": 3,
+   "w": "A soft storey has few walls on its ground floor, so it can fail under sideways shaking."
+  },
+  {
+   "q": "Which Indian seismic zone is the most hazardous on the standard map?",
+   "o": [
+    "Zone II",
+    "Zone III",
+    "Zone V",
+    "Zone IV"
+   ],
+   "a": 2,
+   "w": "Zone V is the most hazardous zone on the IS 1893 map described in this lesson."
+  },
+  {
+   "q": "Which best describes seismic risk?",
+   "o": [
+    "Expected shaking at a site",
+    "Expected loss from shaking, combining hazard, exposure and vulnerability",
+    "The depth of the focus",
+    "The largest magnitude ever recorded"
+   ],
+   "a": 1,
+   "w": "Hazard is the expected shaking alone. Risk combines hazard, exposure and vulnerability into expected loss."
+  }
+ ],
+ "sources": [
+  "Bureau of Indian Standards. IS 1893 (Part 1): Criteria for Earthquake Resistant Design of Structures. Latest edition.",
+  "Bureau of Indian Standards. IS 13920: Ductile Design and Detailing of Reinforced Concrete Structures. Latest edition.",
+  "Stein, S. and Wysession, M. (2003). An Introduction to Seismology, Earthquakes, and Earth Structure. Blackwell.",
+  "Kramer, S.L. (1996). Geotechnical Earthquake Engineering. Prentice Hall.",
+  "National Disaster Management Authority, India. Guidelines on earthquake risk management."
+ ],
+ "verified": "2026-12-11"
+}

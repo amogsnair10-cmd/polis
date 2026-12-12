@@ -1,0 +1,192 @@
+{
+ "id": "8-0-0",
+ "title": "Milankovitch Cycles and Orbital Forcing",
+ "emoji": "🌍",
+ "cards": [
+  {
+   "tag": "Why this matters",
+   "h": "Why do ice ages come and go?",
+   "b": "<p>Over the last few million years, Earth has moved in and out of glacial periods. Yet the Sun's output changes very little over such spans. Something else must control the timing. A large part of the answer lies in slow changes in Earth's orbit and its tilt.</p><p>These changes are called <b>orbital forcing</b>. They alter how much sunlight reaches each part of Earth, and in which season. Understanding them helps explain why ice sheets grew in some periods and shrank in others.</p><p>This lesson looks at the three orbital cycles, how they were linked to the ice ages, and why the link is still not fully explained.</p>"
+  },
+  {
+   "tag": "Core idea",
+   "h": "Three slow cycles in Earth's orbit",
+   "b": "<p>Milankovitch cycles are three regular changes in Earth's orbit and axis:</p><ul><li><b>Eccentricity:</b> the shape of the orbit changes, from nearly circular to slightly oval. The main cycle is about 100,000 years.</li><li><b>Obliquity:</b> the tilt of Earth's axis moves between about 22.1 and 24.5 degrees. The cycle is about 41,000 years.</li><li><b>Precession:</b> the axis wobbles, so the timing of the seasons shifts against the orbit. The cycle is about 19,000 to 23,000 years.</li></ul><p>Each cycle is small, but together they change the amount of sunlight that reaches high latitudes.</p>"
+  },
+  {
+   "tag": "Key idea",
+   "h": "Summer sunlight in the north",
+   "b": "<p>The key idea is about summer. Ice sheets grow when northern summers are too cool to melt the snow that falls in winter. Snow then piles up year after year and becomes ice.</p><p>Most land ice in the last ice ages lay over North America and northern Europe. So the summer sunlight received at high northern latitudes became a central measure in the theory.</p><p>When summer sunlight is weaker, snow can survive the summer, and the ice sheets can grow. When summer sunlight is stronger, the ice retreats. The three cycles change this summer sunlight in different ways and at different times.</p>"
+  },
+  {
+   "tag": "Key study",
+   "h": "Milankovitch and the 1941 book",
+   "b": "<p>The Serbian engineer and mathematician <b>Milutin Milanković</b> worked out how the orbital cycles change the sunlight received at each latitude and season. He spent many years on the calculations.</p><p>His main book, <i>Canon of Insolation and the Ice-Age Problem</i>, appeared in 1941. In it he argued that the orbital cycles could explain the timing of the ice ages.</p><p>Milanković's work was later tested against better records, and it became one of the most important ideas in Quaternary science.</p>"
+  },
+  {
+   "tag": "Key idea",
+   "h": "The deep-sea record confirms the link",
+   "b": "<p>In 1976 James Hays, John Imbrie and Nicholas Shackleton published a study in <i>Science</i>, titled roughly \"Variations in the Earth's orbit: pacemaker of the ice ages\". They used deep-sea sediment cores from the Southern Ocean and the Indian Ocean.</p><p>The cores contain the shells of tiny sea animals, and the ratio of oxygen isotopes in those shells records past ice volume and temperature. The authors found peaks in the records that matched the periods of the orbital cycles.</p><p>The match was strong evidence that orbital changes paced the ice ages. It moved the idea from an elegant theory to a test that could be checked in the ocean floor.</p>"
+  },
+  {
+   "tag": "Debate",
+   "h": "The 100,000-year puzzle",
+   "b": "<p>Eccentricity has a main cycle of about 100,000 years. Yet the orbital changes in eccentricity are small. Over the late Pleistocene, the strongest ice-age cycles run at roughly 100,000 years, which matches eccentricity. Why the response is so strong is not fully explained.</p><p>One view is that ice sheets respond in a non-linear way. A small forcing may tip a large ice sheet into growth, and the ice itself then changes the climate. Another view is that changes in atmospheric carbon dioxide and in dust amplify the signal.</p><p>The disagreement is about amplification, not about whether the orbit matters. Researchers still ask how such a small change can produce such large results.</p>"
+  },
+  {
+   "tag": "Critique",
+   "h": "The orbit is a pacemaker, not the whole engine",
+   "b": "<p>The title of the 1976 study used the word <b>pacemaker</b> for a reason. A pacemaker sets the rhythm, but other parts of the system do the work. Orbital forcing sets the timing of many ice-age cycles, but it does not explain every feature of the record.</p><p>Some cycles in the ocean records are weaker than the orbit alone would predict. Some ice-age terminations seem to lag behind the forcing. Scientists therefore add feedbacks, such as carbon dioxide release from the oceans and changes in the reflectivity of ice and snow.</p><p>The lesson is that Milankovitch cycles explain much of the timing, but a full explanation needs the wider climate system.</p>"
+  },
+  {
+   "tag": "Indian angle",
+   "h": "The monsoon and the precession cycle",
+   "b": "<p>The Indian summer monsoon depends on the heating contrast between the land and the Indian Ocean. Stronger summer sunlight in the Northern Hemisphere tends to heat the Asian land mass more, which draws in moist air from the sea. Precession is the main orbital cycle that changes this summer sunlight.</p><p>Records from marine sediments in the Arabian Sea, and from cave deposits in China and Oman, show monsoon strength rising and falling with the precession cycle over long periods. Indian researchers use similar marine and lake records to study past monsoon change.</p><p>The link is a useful example of how orbital cycles reach far beyond ice sheets. They change rainfall, rivers and the people who depend on them.</p>"
+  },
+  {
+   "tag": "In real life",
+   "h": "Why orbital change is too slow to explain today",
+   "b": "<p>Orbital cycles take thousands of years to change the climate. Human-caused greenhouse gas rise is much faster. Carbon dioxide has risen to levels far above the pre-industrial value in only a few centuries, and the climate responds quickly to it.</p><p>This is why geologists separate the two. The Milankovitch record shows how the climate responded to slow orbital changes in the past. It does not suggest that orbital cycles can explain warming in the last century.</p><p>Scientists use the ice-age record as a test for climate models. A model that can reproduce past orbital responses has a better chance of predicting the future.</p>"
+  },
+  {
+   "tag": "Key idea",
+   "h": "Insolation as a measure",
+   "b": "<p>Insolation means the amount of solar energy received at the top of the atmosphere. It can be calculated for any latitude, season and year, if the orbit is known. Milanković's method used these calculations to build a timeline of past insolation.</p><p>Geologists then compare that timeline with ice-volume records from ocean sediments and with ice cores. When the two line up, the orbit is a likely cause. When they do not, other factors must be involved.</p><p>Insolation is a useful measure, but it is not the same as climate. It is one input that the climate system then processes.</p>"
+  },
+  {
+   "tag": "Go deeper",
+   "h": "The 100,000-year problem in more detail",
+   "b": "<p>The ice ages of the last few million years do not follow a single steady rhythm. Early in the record, the strongest cycle matches obliquity, about 41,000 years. Later, from roughly a million years ago, the dominant cycle is closer to 100,000 years. Researchers call this the mid-Pleistocene transition, and it is one of the big unsolved questions in palaeoclimate.</p><p>Eccentricity changes the total sunlight received over a year only slightly. So the link between this weak forcing and the strong 100,000-year response has been a central puzzle. Proposed answers include internal ice-sheet dynamics, where the ice sheets slowly build up over many cycles before they collapse, and the feedback of carbon dioxide held in the deep ocean.</p><p>No single answer is widely accepted. The safest statement is that the orbit sets the timing, while the ice sheets, the ocean and the air carbon dioxide together decide how strong each glacial period becomes.</p><p>Scientists also compare several independent records before accepting a timing, such as ocean cores, cave deposits and ice cores. Agreement across records is stronger evidence than any single record.</p>"
+  },
+  {
+   "tag": "Recap",
+   "h": "Recap: the main points",
+   "b": "<ul><li>Milankovitch cycles are changes in eccentricity (about 100,000 years), obliquity (about 41,000 years) and precession (about 19,000 to 23,000 years).</li><li>They change how much sunlight reaches high northern latitudes in summer, which affects whether snow survives the summer.</li><li>Milanković's 1941 book set out the theory.</li><li>Hays, Imbrie and Shackleton (1976) matched deep-sea records to the orbital cycles.</li><li>The 100,000-year cycle is strong for its small forcing, and the reason is still debated.</li><li>The monsoon is linked to precession, and this is seen in marine and cave records.</li></ul><p>Orbit sets the rhythm of the ice ages, but the wider climate system shapes how they unfold.</p>"
+  },
+  {
+   "tag": "Exam lens",
+   "h": "How exam questions test it",
+   "b": "<p><b>Likely question 1.</b> \"Milankovitch cycles explain the ice ages. Critically examine.\"<br>Answer outline: describe the three cycles and their periods; explain the summer insolation argument; cite the deep-sea evidence from 1976; discuss the 100,000-year problem and feedbacks.</p><p><b>Likely question 2.</b> \"Explain how the orbital cycles affect the Indian monsoon.\"<br>Answer outline: explain the land-sea heating contrast; link precession to summer sunlight; cite marine and cave records; note the monsoon is also affected by other factors.</p><p><b>Likely question 3.</b> \"Distinguish between eccentricity, obliquity and precession.\"<br>Answer outline: define each; give the approximate period; say which changes the seasonal timing and which changes the tilt or the orbit shape.</p>",
+   "cls": "exam"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Consider the following statements:\n1. Eccentricity is the change in the shape of Earth's orbit around the Sun.\n2. Precession is the change in the tilt of Earth's axis.\nWhich of the statements given above is/are correct?",
+   "o": [
+    "2 only",
+    "1 only",
+    "1 and 2 only",
+    "Neither 1 nor 2"
+   ],
+   "a": 1,
+   "w": "1 is true: eccentricity is the change in the orbit's shape. 2 is false: the tilt is obliquity, while precession is the wobble of the axis."
+  },
+  {
+   "q": "Consider the following statements:\n1. Obliquity moves the tilt of Earth's axis between about 22 and 24.5 degrees.\n2. The obliquity cycle is shorter than the eccentricity cycle.\n3. Precession changes the timing of the seasons against the orbit.\nWhich of the statements given above is/are correct?",
+   "o": [
+    "1 and 2 only",
+    "2 and 3 only",
+    "1 and 3 only",
+    "1, 2 and 3"
+   ],
+   "a": 2,
+   "w": "1 is true: the tilt range is about 22.1 to 24.5 degrees. 2 is false: obliquity is about 41,000 years and eccentricity about 100,000 years. 3 is true: precession shifts the seasons."
+  },
+  {
+   "q": "Consider the following statements:\n1. Milankovitch cycles act alone and need no feedback to explain the ice ages.\n2. The precession cycle is roughly 19,000 to 23,000 years.\n3. Orbital cycles can help explain the timing of ice-age patterns in deep-sea records.\nHow many of the statements given above are correct?",
+   "o": [
+    "Only one",
+    "Only two",
+    "All three",
+    "None"
+   ],
+   "a": 1,
+   "w": "1 is false: the lesson says the orbit is a pacemaker and feedbacks are needed. 2 is true. 3 is true: the deep-sea records matched the cycles. Two are correct."
+  },
+  {
+   "q": "Consider the following statements:\nStatement-I: Summer sunlight at high northern latitudes is widely used to explain the growth of ice sheets.\nStatement-II: Cool summers allow snow to survive and build up as ice.\nWhich one of the following is correct in respect of the above statements?",
+   "o": [
+    "Both Statement-I and Statement-II are individually true and Statement-II is the correct explanation of Statement-I",
+    "Both Statement-I and Statement-II are individually true but Statement-II is not the correct explanation of Statement-I",
+    "Statement-I is true but Statement-II is false",
+    "Statement-I is false but Statement-II is true"
+   ],
+   "a": 0,
+   "w": "Both are true. Statement-II gives the reason why summer sunlight matters: cool summers let snow survive, so Statement-II explains Statement-I."
+  },
+  {
+   "q": "Which one of the following is NOT one of the three main orbital cycles in Milankovitch theory?",
+   "o": [
+    "Eccentricity",
+    "Obliquity",
+    "Precession",
+    "Continental drift"
+   ],
+   "a": 3,
+   "w": "Eccentricity, obliquity and precession are the three orbital cycles. Continental drift is a process of the Earth's crust, not an orbital cycle."
+  },
+  {
+   "q": "What is the approximate main period of the eccentricity cycle?",
+   "o": [
+    "About 100,000 years",
+    "About 41,000 years",
+    "About 23,000 years",
+    "About 1 million years"
+   ],
+   "a": 0,
+   "w": "Eccentricity has a main cycle of about 100,000 years. Obliquity is about 41,000 years and precession about 19,000 to 23,000 years."
+  },
+  {
+   "q": "Who worked out the orbital theory of the ice ages that bears his name?",
+   "o": [
+    "James Hutton",
+    "Charles Lyell",
+    "Walter Cannon",
+    "Milutin Milankovic"
+   ],
+   "a": 3,
+   "w": "Milutin Milanković developed the theory and set it out in his 1941 book. The other names are not linked to the orbital theory in this lesson."
+  },
+  {
+   "q": "Which orbital cycle mainly changes the timing of the seasons?",
+   "o": [
+    "Eccentricity",
+    "Obliquity",
+    "Precession",
+    "Plate motion"
+   ],
+   "a": 2,
+   "w": "Precession shifts the timing of the seasons against the orbit. Eccentricity changes the orbit's shape, obliquity changes the tilt, and plate motion is not an orbital cycle."
+  },
+  {
+   "q": "What is the main driver of the Indian summer monsoon, according to this lesson?",
+   "o": [
+    "Volcanic ash in the upper air",
+    "Heating contrast between land and sea",
+    "Movement of the Indian plate alone",
+    "Melting of Himalayan glaciers alone"
+   ],
+   "a": 1,
+   "w": "The monsoon depends on the heating contrast between the land and the Indian Ocean, which is linked to summer sunlight. The other options are not the main driver named in the lesson."
+  },
+  {
+   "q": "Why are orbital changes too slow to explain the warming in the last century?",
+   "o": [
+    "They act over thousands of years",
+    "They act within a single season",
+    "They only affect the oceans",
+    "They have no effect on sunlight"
+   ],
+   "a": 0,
+   "w": "Orbital cycles change the climate over thousands of years. The recent warming has been much faster and is linked to greenhouse gas rise."
+  }
+ ],
+ "sources": [
+  "Milanković, M. (1941). Kanon der Erdbestrahlung und seine Anwendung auf das Eiszeitenproblem. Belgrade: Royal Serbian Academy.",
+  "Hays, J.D., Imbrie, J. and Shackleton, N.J. (1976). Variations in the Earth's orbit: pacemaker of the ice ages. Science, 194.",
+  "Berger, A. (1978). Long-term variations of daily insolation and Quaternary climatic changes. Journal of the Atmospheric Sciences, 35.",
+  "Lisiecki, L.E. and Raymo, M.E. (2005). A Pliocene-Pleistocene stack of 57 globally distributed benthic δ18O records. Paleoceanography, 20."
+ ],
+ "verified": "2026-12-11"
+}

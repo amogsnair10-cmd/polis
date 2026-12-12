@@ -1,0 +1,189 @@
+{
+ "id": "4-0-1",
+ "title": "Seismic Waves and Magnitude Scales",
+ "emoji": "🌍",
+ "cards": [
+  {
+   "tag": "Why this matters",
+   "h": "Why the first seconds of a quake matter",
+   "b": "<p>On 26 January 2001 a major earthquake struck Gujarat, in western India. The shaking lasted well under a minute. Many thousands of people died, and most of the deaths came from collapsing buildings.</p><p>Seismologists cannot stop an earthquake, but they can measure it. Two questions follow every quake: how big was it, and how hard did the ground shake where I live? This lesson explains the waves that carry the energy and the scales used to answer both questions.</p><p>The answers guide building codes, warnings and relief. A single magnitude number does not tell you what happened in your town.</p>"
+  },
+  {
+   "tag": "Core idea",
+   "h": "An earthquake is energy travelling as waves",
+   "b": "<p>An earthquake starts at a point called the focus, or hypocentre, inside the Earth. There, rock suddenly slips along a fault. The point on the surface directly above the focus is the epicentre. From the focus, energy spreads out as seismic waves.</p><p>Seismic waves come in two families. Body waves travel through the Earth's interior. Surface waves travel along the outer layer only. Each type has its own speed, its own motion and its own role in the damage.</p><p>Seismometers record ground motion. Scientists read the arrival times of each wave to work out how far away the quake was.</p>"
+  },
+  {
+   "tag": "Key idea",
+   "h": "P-waves: the fastest, push and pull",
+   "b": "<p>Primary waves, or P-waves, are the fastest seismic waves, so they always arrive first at a station. They are compressional. The ground moves forward and back in the direction the wave travels, like a spring pushed along its length.</p><p>P-waves travel through solids and liquids. That is why they pass through the Earth's core and can be recorded on the far side of the planet.</p><p>Their arrival is often felt as a sharp thump. On their own they are usually less damaging than the waves that follow.</p>"
+  },
+  {
+   "tag": "Key idea",
+   "h": "S-waves and the shadow zone",
+   "b": "<p>Secondary waves, or S-waves, arrive after P-waves. They are shear waves. The ground moves side to side, at right angles to the direction of travel.</p><p>S-waves are slower than P-waves and cannot travel through liquids. The outer core is liquid, so S-waves stop at its edge. Stations on the far side of the planet, beyond a certain angle, record no direct S-waves. That gap is called the S-wave shadow zone.</p><p>Scientists used this shadow in the early twentieth century to show that the outer core is liquid. No one could sample it directly.</p>"
+  },
+  {
+   "tag": "Key idea",
+   "h": "Surface waves: slowest, but strongest at the surface",
+   "b": "<p>Surface waves travel along the outer layer of the Earth. They are slower than body waves, but they often have the largest amplitude. They cause most of the shaking that people feel at the surface.</p><p>Love waves move the ground side to side, horizontally. Rayleigh waves roll in a circular or elliptical path, rather like waves on the sea. Both can shake buildings hard, and both weaken with distance from the quake.</p><p>In a strong quake, a long, rolling shake after the first jolt is often the surface waves arriving.</p>"
+  },
+  {
+   "tag": "Key study",
+   "h": "Richter and the magnitude scale (1935)",
+   "b": "<p>In 1935 Charles Richter and Beno Gutenberg, working in California, introduced a magnitude scale for local earthquakes in southern California. Richter used the largest wave amplitude on a seismograph and corrected it for distance from the quake.</p><p>The scale is logarithmic. Each whole-number step means the wave amplitude is about ten times larger. The energy released rises by about 32 times for each step.</p><p>The scale was a breakthrough because it gave one number for each quake, based on instrument readings rather than on what people felt.</p>"
+  },
+  {
+   "tag": "Debate",
+   "h": "Richter or moment magnitude?",
+   "b": "<p>The Richter scale works well for small and moderate quakes. For very large quakes it tends to underestimate the size, because the measured waves stop growing as the fault rupture gets longer.</p><p>Seismologists now mostly use the moment magnitude scale, written Mw. It is based on the seismic moment: the stiffness of the rock, the area of the fault that slipped, and the average distance it slipped. Hiroo Kanamori helped develop the idea in the 1970s.</p><p>News reports still quote Richter numbers. The two numbers can differ, especially for large quakes, so it helps to know which scale is being used.</p>"
+  },
+  {
+   "tag": "Key idea",
+   "h": "Intensity: what a quake does in one place",
+   "b": "<p>Magnitude measures the quake itself. Intensity measures what the shaking did at a given place. One quake has one magnitude but many intensities, because intensity depends on distance, soil and buildings.</p><p>The Modified Mercalli Intensity scale uses Roman numerals from I to XII. Low values mean people feel a faint tremor. High values mean buildings are destroyed and the ground is changed. Because it is based on observed effects, it is often built from reports after a quake.</p><p>Engineers need both measures: magnitude to describe the source, and intensity to describe the damage.</p>"
+  },
+  {
+   "tag": "Indian angle",
+   "h": "India's quakes and the seismic zone map",
+   "b": "<p>Latur, in Maharashtra, was struck by a damaging earthquake in 1993. It lies far from the major plate boundaries, deep in the stable interior of the Peninsula. Many houses made of unreinforced masonry collapsed. The lesson is that stable regions are not safe.</p><p>The Bhuj earthquake of 2001 in Gujarat caused heavy losses in towns and villages. Both events pushed India toward safer building practice.</p><p>The National Centre for Seismology, under the Ministry of Earth Sciences, runs the national network that detects and reports Indian earthquakes.</p><p>India's main seismic design standard, IS 1893, divides the country into seismic zones II to V. Zone V is the most hazardous. The zone a site falls in sets how strong buildings must be.</p>"
+  },
+  {
+   "tag": "Go deeper",
+   "h": "Go deeper: the 1960 Valdivia quake",
+   "b": "<p>On 22 May 1960 a huge earthquake struck south-central Chile, near the city of Valdivia. Its moment magnitude is 9.5, the largest earthquake ever recorded by instruments. The fault that slipped is a subduction zone, where the Nazca plate dives beneath the South American plate.</p><p>The rupture ran for hundreds of kilometres along the fault, and the shaking lasted several minutes. The quake also set off a destructive tsunami. Its waves crossed the Pacific and caused deaths in Hawaii and Japan, thousands of kilometres away. Many people were killed in Chile itself, by the shaking and by the sea.</p><p>Seismometers around the world recorded the waves, and scientists used those records to trace the slip along a very long stretch of the fault. The event is still a standard reference point when students compare magnitude scales at the very top end, where the older Richter number stops being reliable.</p><p>The event shows three points from this lesson. A magnitude above 9 needs the moment magnitude scale. Surface shaking can be strong and long. And the waves travelled through the whole planet, so stations far away could record them.</p>"
+  },
+  {
+   "tag": "Recap",
+   "h": "Recap: the main points",
+   "b": "<p><ul><li>An earthquake releases energy as seismic waves that start at the focus.</li><li>P-waves are the fastest, travel through solids and liquids, and arrive first.</li><li>S-waves are shear waves, slower, and cannot pass through the liquid outer core, which creates a shadow zone.</li><li>Surface waves are slower than body waves but often cause the strongest shaking at the surface.</li><li>The Richter scale (1935) is logarithmic: about ten times the amplitude and about 32 times the energy per step.</li><li>Moment magnitude is now preferred for large quakes.</li><li>Mercalli intensity measures what the shaking did at one place.</li><li>In India, the National Centre for Seismology and the IS 1893 zone map matter most.</li></ul><p>Magnitude describes the source. Intensity describes the damage.</p></p>"
+  },
+  {
+   "tag": "Exam lens",
+   "h": "How exam questions test it",
+   "b": "<p><p><b>Likely question 1.</b> \"Distinguish between P-waves and S-waves. What does the shadow zone reveal about the Earth's interior?\"<br>Answer outline: compare speed, motion and the media each travels through; explain that S-waves do not cross the liquid outer core; conclude that the core is liquid.</p><p><b>Likely question 2.</b> \"Distinguish between earthquake magnitude and intensity. Why is the moment magnitude scale preferred for great earthquakes?\"<br>Answer outline: define each; note the Richter scale is logarithmic; explain how Richter underestimates very large quakes; describe Mw as based on seismic moment.</p><p><b>Likely question 3.</b> \"Discuss earthquake vulnerability in India with reference to seismic zoning.\"<br>Answer outline: give Latur and Bhuj as examples; explain the IS 1893 zones; mention the role of the National Centre for Seismology; end with the need for enforced building codes.</p></p>",
+   "cls": "exam"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Consider the following statements:\n1. P-waves can travel through both solids and liquids.\n2. S-waves can travel through the liquid outer core.\nWhich of the statements given above is/are correct?",
+   "o": [
+    "1 only",
+    "2 only",
+    "1 and 2 only",
+    "Neither 1 nor 2"
+   ],
+   "a": 0,
+   "w": "1 is true: P-waves are compressional and pass through solids and liquids. 2 is false: S-waves cannot pass through liquids, which is why they stop at the outer core."
+  },
+  {
+   "q": "Consider the following statements:\n1. Surface waves are slower than body waves.\n2. Love waves move the ground side to side.\n3. Rayleigh waves travel through the Earth's core, like P-waves.\nWhich of the statements given above is/are correct?",
+   "o": [
+    "2 and 3 only",
+    "1 and 3 only",
+    "1 and 2 only",
+    "1, 2 and 3"
+   ],
+   "a": 2,
+   "w": "1 is true: surface waves are slower than body waves. 2 is true: Love waves move horizontally. 3 is false: Rayleigh waves are surface waves that roll along the outer layer, not through the core."
+  },
+  {
+   "q": "Consider the following statements:\n1. The Richter scale is logarithmic.\n2. Each whole-number step on the Richter scale means about ten times more energy released.\n3. Charles Richter and Beno Gutenberg introduced the scale in 1935.\nHow many of the statements given above are correct?",
+   "o": [
+    "Only one",
+    "Only two",
+    "All three",
+    "None"
+   ],
+   "a": 1,
+   "w": "1 is true. 2 is false: each step is about ten times the amplitude and about 32 times the energy. 3 is true. Two are correct."
+  },
+  {
+   "q": "Consider the following statements:\nStatement-I: Moment magnitude is now preferred for very large earthquakes.\nStatement-II: Moment magnitude is based on rock stiffness, fault area and average slip.\nWhich one of the following is correct in respect of the above statements?",
+   "o": [
+    "Both Statement-I and Statement-II are individually true and Statement-II is the correct explanation of Statement-I",
+    "Both Statement-I and Statement-II are individually true but Statement-II is not the correct explanation of Statement-I",
+    "Statement-I is true but Statement-II is false",
+    "Statement-I is false but Statement-II is true"
+   ],
+   "a": 3,
+   "w": "Both statements are true. Statement-II describes what Mw measures, but it does not explain why Mw is preferred for large quakes, which is that Richter underestimates them."
+  },
+  {
+   "q": "Which one of the following is NOT a feature of P-waves?",
+   "o": [
+    "They are shear waves that cannot pass through liquids",
+    "They arrive first at seismic stations",
+    "They are compressional",
+    "They can pass through liquids"
+   ],
+   "a": 0,
+   "w": "The first three are features of P-waves. Shear waves that cannot pass through liquids describe S-waves."
+  },
+  {
+   "q": "Which one of the following best describes the epicentre?",
+   "o": [
+    "The point deep inside the Earth where rupture starts",
+    "The place where seismic stations are built",
+    "The point on the surface directly above the focus",
+    "The boundary between crust and mantle"
+   ],
+   "a": 2,
+   "w": "The epicentre is the surface point above the focus, where the rupture starts underground."
+  },
+  {
+   "q": "Which seismic wave arrives first at a station?",
+   "o": [
+    "S-waves",
+    "P-waves",
+    "Love waves",
+    "Rayleigh waves"
+   ],
+   "a": 1,
+   "w": "P-waves are the fastest seismic waves and always arrive first."
+  },
+  {
+   "q": "Why is there an S-wave shadow zone on the far side of the Earth from a quake?",
+   "o": [
+    "S-waves are faster than P-waves",
+    "The crust absorbs all seismic waves",
+    "Epicentres are always deep",
+    "The liquid outer core stops S-waves"
+   ],
+   "a": 3,
+   "w": "S-waves cannot travel through liquids, so the liquid outer core blocks them."
+  },
+  {
+   "q": "Which scale did Charles Richter and Beno Gutenberg introduce in 1935?",
+   "o": [
+    "Mercalli intensity scale",
+    "Richter scale",
+    "Moment magnitude scale",
+    "Focus depth scale"
+   ],
+   "a": 1,
+   "w": "The Richter scale was introduced in 1935 for local quakes in southern California."
+  },
+  {
+   "q": "Which Indian agency runs the national seismic monitoring network?",
+   "o": [
+    "National Disaster Management Authority",
+    "Central Water Commission",
+    "National Centre for Seismology",
+    "Indian Space Research Organisation"
+   ],
+   "a": 2,
+   "w": "The National Centre for Seismology, under the Ministry of Earth Sciences, runs the national network."
+  }
+ ],
+ "sources": [
+  "Richter, C.F. (1935). An instrumental earthquake magnitude scale. Bulletin of the Seismological Society of America.",
+  "Kanamori, H. (1977). The energy release in great earthquakes. Journal of Geophysical Research.",
+  "Stein, S. and Wysession, M. (2003). An Introduction to Seismology, Earthquakes, and Earth Structure. Blackwell.",
+  "Bureau of Indian Standards. IS 1893 (Part 1): Criteria for Earthquake Resistant Design of Structures. Latest edition.",
+  "National Centre for Seismology, Ministry of Earth Sciences, India.",
+  "U.S. Geological Survey, summary of the 1960 Valdivia, Chile earthquake."
+ ],
+ "verified": "2026-12-11"
+}

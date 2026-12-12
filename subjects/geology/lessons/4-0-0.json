@@ -1,0 +1,191 @@
+{
+ "id": "4-0-0",
+ "title": "Elastic Rebound and Fault Mechanics",
+ "emoji": "💥",
+ "cards": [
+  {
+   "tag": "Why this matters",
+   "h": "A road that snapped in two",
+   "b": "<p>After the 1906 San Francisco earthquake, surveyors found that fences and roads had been cut and offset along a line in the ground. In places the ground had moved sideways by several metres. How does solid rock store enough force to do this?</p><p>The answer is <b>elastic rebound</b>, a theory proposed by the American geologist Harry Fielding Reid after the 1906 event. It explains why earthquakes happen, and why faults are the sources of most of them. This lesson explains the mechanism and the types of fault."
+  },
+  {
+   "tag": "Core idea",
+   "h": "Strain builds, then the fault slips",
+   "b": "<p>Plate motion slowly deforms the rock near a fault. The rock bends and stores <b>elastic strain energy</b>, much like a bent spring. At a certain point, friction on the fault can no longer hold, and the fault slips suddenly. The stored energy is released as seismic waves, and the rock springs back to a less strained shape. This is elastic rebound.</p><p>The cycle then repeats. Strain builds again over years to centuries, and another earthquake may follow. The pattern is roughly regular on a given fault, but the exact timing cannot be predicted with precision."
+  },
+  {
+   "tag": "Key idea",
+   "h": "Three kinds of fault",
+   "b": "<p>Faults are classified by the direction of motion. In a <b>normal fault</b>, the hanging-wall block moves down relative to the footwall. This happens where the crust is stretched. In a <b>reverse fault</b>, the hanging wall moves up, which happens where the crust is compressed. A reverse fault with a low dip is called a <b>thrust</b>.</p><p>In a <b>strike-slip fault</b>, the blocks slide sideways past each other. The San Andreas Fault in California is a famous example. Many large faults combine more than one type of motion."
+  },
+  {
+   "tag": "Key idea",
+   "h": "Focus and epicentre",
+   "b": "<p>The point inside the Earth where the rupture starts is the <b>focus</b>, also called the hypocentre. The point on the surface directly above it is the <b>epicentre</b>. Shaking is usually strongest near the epicentre, but damage depends on the depth of the focus, the rock type and the local soil.</p><p>Shallow earthquakes, with foci less than about 70 kilometres deep, are generally the most damaging to buildings. Deep earthquakes can be felt over wide areas but usually cause less damage at the surface."
+  },
+  {
+   "tag": "Key idea",
+   "h": "Fault size and magnitude",
+   "b": "<p>The size of an earthquake depends on the area of the fault that slips and how far it slides. A larger, deeper rupture releases more energy. The Richter scale uses the amplitude of seismic waves. The moment magnitude scale uses the fault area and the amount of slip, and it is now the standard for large quakes.</p><p>Each whole step on the scale means about 32 times more energy released. A magnitude 7 quake releases roughly 32 times the energy of a magnitude 6. The steps are a multiplying factor, not a simple addition."
+  },
+  {
+   "tag": "Key idea",
+   "h": "Locked faults and fault creep",
+   "b": "<p>Friction holds the two sides of a fault together. A locked section can accumulate large strain over many years, and then fail in a short burst. A section that creeps slowly releases strain without large earthquakes. This slow movement is called <b>fault creep</b>.</p><p>Some faults creep steadily and others stay locked. Locked sections store more energy and are therefore more dangerous. Geologists look for creeping and locked sections when they assess the risk from a fault."
+  },
+  {
+   "tag": "Debate",
+   "h": "Can a fault stay stuck for centuries?",
+   "b": "<p>Scientists debate how long faults stay locked and what triggers the final slip. Some argue that small changes in stress, from nearby quakes or from loads on the crust, can set off the next one. Others stress that the fault's own properties, such as friction and rock type, control the timing.</p><p>The debate matters for hazard planning. A fault that has been quiet for a long time may still be dangerous. This is one reason geologists map past earthquakes as well as recent ones."
+  },
+  {
+   "tag": "Critique",
+   "h": "Reid's theory and its limits",
+   "b": "<p>Elastic rebound explained a great deal, but not everything. Some earthquakes occur on faults that are not clearly mapped at the surface. Some happen far from plate boundaries, deep inside a plate. Elastic rebound describes the release of stored strain, but the physics of friction on a real fault is more complex than a simple spring.</p><p>Modern work combines field measurements, GPS and laboratory experiments on friction. The core idea remains sound, and it is the starting point for most earthquake models."
+  },
+  {
+   "tag": "Indian angle",
+   "h": "Koyna, Latur and Bhuj: three Indian lessons",
+   "b": "<p>The Koyna earthquake of 1967 in Maharashtra, of magnitude about 6.3, was one of the first clearly linked to a large reservoir. The weight of the water and changing pore pressure can raise stress on existing faults. This is called reservoir-induced seismicity, and Koyna is a classic example.</p><p>The Latur earthquake of 1993 in Maharashtra, of magnitude about 6.2, and the Bhuj earthquake of 2001 in Gujarat, of magnitude about 7.7, show that India's interior can have destructive quakes. The Indian Meteorological Department runs the national seismic monitoring network, and the Geological Survey of India studies the faults."
+  },
+  {
+   "tag": "In real life",
+   "h": "From elastic rebound to building codes",
+   "b": "<p>Engineers use the physics of earthquakes to set design forces. Buildings are designed to resist the shaking expected in their zone. In India, the seismic design code, IS 1893, divides the country into zones with different expected shaking. Good design uses flexible frames, sound foundations and ductile detailing.</p><p>Older masonry buildings are the most at risk. Retrofitting them, and checking that new buildings follow the code, are practical steps that save lives. An earthquake cannot be stopped, but the damage it causes can be reduced."
+  },
+  {
+   "tag": "Go deeper",
+   "h": "Go deeper: Reid, the 1906 quake and the rebound",
+   "b": "<p>After the 1906 San Francisco earthquake, a state commission was set up to study the event. Harry Fielding Reid led the analysis of the geodetic survey data. Surveyors had measured positions of survey points along the coast before and after the quake. Those measurements showed that the land on each side of the fault had shifted over a wide zone, not only at the rupture itself.</p><p>Reid concluded that the rock on both sides had been strained elastically for a long time before the slip. When the fault broke, the rock rebounded to a less strained position. He published this in a report on the earthquake, which described the mechanics in detail.</p><p>The lesson is one of method as well as theory. Reid used measurements taken before and after a single event to infer what had happened over years underground. Modern GPS does the same job, but with far more precision and far more stations. Elastic rebound is still tested that way today.</p>"
+  },
+  {
+   "tag": "Recap",
+   "h": "Recap: the main points",
+   "b": "<ul><li>Rock near a fault stores elastic strain as plates move.</li><li>When friction fails, the fault slips and the stored energy is released as seismic waves.</li><li>Normal faults stretch the crust, reverse faults compress it, and strike-slip faults slide sideways.</li><li>The focus is the rupture point, and the epicentre is directly above it.</li><li>Each whole step on the magnitude scale means about 32 times more energy.</li><li>Koyna (1967) shows how a reservoir can trigger quakes in India.</li></ul>"
+  },
+  {
+   "tag": "Exam lens",
+   "h": "How exam questions test it",
+   "b": "<p><b>Likely question 1.</b> “Explain the elastic rebound theory of earthquakes.”<br>Answer outline: strain build-up; friction and sudden slip; the release of stored energy; the cycle of repeat earthquakes.</p><p><b>Likely question 2.</b> “Distinguish between the types of faults with examples.”<br>Answer outline: normal, reverse and strike-slip; the thrust as a low-angle reverse fault; the San Andreas as the strike-slip example.</p><p><b>Likely question 3.</b> “Discuss the causes of earthquakes in India, with examples.”<br>Answer outline: plate collision in the Himalaya; reservoir-induced seismicity at Koyna; intraplate quakes such as Latur and Bhuj; the role of building codes.</p>",
+   "cls": "exam"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Consider the following statements:\n1. In elastic rebound, rock stores strain before a fault slips.\n2. Normal faults form where the crust is being compressed.\nWhich of the statements given above is/are correct?",
+   "o": [
+    "2 only",
+    "1 and 2 only",
+    "1 only",
+    "Neither 1 nor 2"
+   ],
+   "a": 2,
+   "w": "1 is true: strain builds in the rock before the fault slips. 2 is false: normal faults form where crust is stretched, and reverse faults where it is compressed."
+  },
+  {
+   "q": "Consider the following statements:\n1. Strike-slip faults move blocks sideways past each other.\n2. Each whole step on the magnitude scale means about 32 times more energy.\n3. The San Andreas Fault is a normal fault.\nWhich of the statements given above is/are correct?",
+   "o": [
+    "1 and 2 only",
+    "2 and 3 only",
+    "1 and 3 only",
+    "1, 2 and 3"
+   ],
+   "a": 0,
+   "w": "1 and 2 are true. 3 is false: the San Andreas Fault is a strike-slip fault."
+  },
+  {
+   "q": "Consider the following statements:\n1. The focus is the point on the surface directly above the rupture.\n2. Shallow earthquakes are generally the most damaging to buildings.\n3. Fault creep releases strain without large earthquakes.\nHow many of the statements given above are correct?",
+   "o": [
+    "Only one",
+    "All three",
+    "None",
+    "Only two"
+   ],
+   "a": 3,
+   "w": "1 is false: the epicentre is the point above the focus. 2 and 3 are true. Two are correct."
+  },
+  {
+   "q": "Consider the following statements:\nStatement-I: Rock can store energy before an earthquake.\nStatement-II: Rock near a fault bends elastically, and the stored energy is released when the fault slips.\nWhich one of the following is correct in respect of the above statements?",
+   "o": [
+    "Both Statement-I and Statement-II are individually true but Statement-II is not the correct explanation of Statement-I",
+    "Statement-I is true but Statement-II is false",
+    "Statement-I is false but Statement-II is true",
+    "Both Statement-I and Statement-II are individually true and Statement-II is the correct explanation of Statement-I"
+   ],
+   "a": 3,
+   "w": "Both are true. The stored elastic energy is released in the earthquake, so Statement-II explains Statement-I."
+  },
+  {
+   "q": "Which one of the following is NOT a type of fault?",
+   "o": [
+    "Normal fault",
+    "Focal fault",
+    "Reverse fault",
+    "Strike-slip fault"
+   ],
+   "a": 1,
+   "w": "Normal, reverse and strike-slip faults are the types named in the lesson. The focus is where rupture starts, not a type of fault."
+  },
+  {
+   "q": "Who proposed the elastic rebound theory after the 1906 San Francisco earthquake?",
+   "o": [
+    "Alfred Wegener",
+    "Harry Hess",
+    "Harry Fielding Reid",
+    "Charles Richter"
+   ],
+   "a": 2,
+   "w": "Reid proposed elastic rebound after the 1906 San Francisco earthquake."
+  },
+  {
+   "q": "What is the point inside the Earth where an earthquake's rupture starts called?",
+   "o": [
+    "Focus",
+    "Epicentre",
+    "Fault plane",
+    "Crater"
+   ],
+   "a": 0,
+   "w": "The focus, or hypocentre, is where rupture starts. The epicentre is the point on the surface directly above it."
+  },
+  {
+   "q": "Which fault is the strike-slip example given in the lesson?",
+   "o": [
+    "Main Central Thrust",
+    "San Andreas Fault",
+    "Main Frontal Thrust",
+    "Mid-Atlantic Ridge"
+   ],
+   "a": 1,
+   "w": "The San Andreas Fault in California is the strike-slip example given in the lesson."
+  },
+  {
+   "q": "What does each whole step on the magnitude scale mean for energy?",
+   "o": [
+    "About 2 times more energy",
+    "About 10 times more energy",
+    "About 100 times more energy",
+    "About 32 times more energy"
+   ],
+   "a": 3,
+   "w": "Each whole step means roughly 32 times more energy released, a multiplying factor rather than an addition."
+  },
+  {
+   "q": "Which Indian earthquake of 1967 was linked to a large reservoir?",
+   "o": [
+    "Latur earthquake",
+    "Bhuj earthquake",
+    "Koyna earthquake",
+    "Chamoli earthquake"
+   ],
+   "a": 2,
+   "w": "The Koyna earthquake of 1967 in Maharashtra is the classic example of reservoir-induced seismicity. Latur (1993) and Bhuj (2001) are other Indian quakes named in the lesson, but they are not the reservoir example."
+  }
+ ],
+ "sources": [
+  "Reid, H.F. (1910). The mechanics of the earthquake. Vol. 2 of The California Earthquake of April 18, 1906: Report of the State Earthquake Investigation Commission. Washington: Carnegie Institution.",
+  "Bureau of Indian Standards. IS 1893: Criteria for earthquake resistant design of structures.",
+  "Press, F. and Siever, R. (2001). Understanding Earth. 3rd edn. New York: W.H. Freeman."
+ ],
+ "verified": "2026-12-11"
+}

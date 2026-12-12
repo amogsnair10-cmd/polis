@@ -1,0 +1,192 @@
+{
+ "id": "8-0-2",
+ "title": "Ice Cores as Climate Records",
+ "emoji": "🧪",
+ "cards": [
+  {
+   "tag": "Why this matters",
+   "h": "Thermometers did not exist 800,000 years ago",
+   "b": "<p>No thermometer has recorded the temperature of the Earth 800,000 years ago. Yet scientists can say how cold it was, and how much carbon dioxide the air held. The main source of that knowledge is ice.</p><p>Layers of snow turn into ice over many years, and they trap small samples of the ancient air and the chemistry of the snow. Drilling deep into the ice sheets of Antarctica and Greenland has given us a record of past climate that reaches far beyond any written or instrumental record.</p><p>This lesson explains how ice cores work, what they measure, and where their limits lie.</p>"
+  },
+  {
+   "tag": "Core idea",
+   "h": "Ice as an archive",
+   "b": "<p>Each year's snowfall adds a layer to the ice sheet. Deeper layers are older, and as the ice is compressed, bubbles of air are trapped inside. Those bubbles are small samples of the atmosphere at the time the ice formed.</p><p>The longest records come from Antarctica. The <b>EPICA Dome C</b> core reaches back about 800,000 years, and the <b>Vostok</b> core reaches back about 420,000 years. Both were drilled by international teams over many years.</p><p>Ice cores therefore give a direct sample of the air, along with proxies that track temperature and other conditions.</p>"
+  },
+  {
+   "tag": "Key idea",
+   "h": "Oxygen isotopes as a thermometer",
+   "b": "<p>Water is made of oxygen atoms. Most oxygen is the lighter isotope, oxygen-16, but a small share is the heavier oxygen-18. When water evaporates, the lighter isotope evaporates more easily. When it rains or snows, the heavier isotope falls out first.</p><p>In colder conditions, snow contains less of the heavy oxygen-18 than in warmer conditions. By measuring the ratio of the two isotopes in the ice, scientists estimate the temperature when the snow fell. This ratio is written as delta-18O.</p><p>The method is indirect. It depends on how the isotopes behave, and on the local conditions where the snow fell.</p>"
+  },
+  {
+   "tag": "Key idea",
+   "h": "Carbon dioxide in the bubbles",
+   "b": "<p>Air bubbles in the ice hold a direct sample of past carbon dioxide. Over the Vostok and Dome C records, the levels move between a glacial low of roughly 180 parts per million and interglacial highs of about 280 parts per million.</p><p>The link between carbon dioxide and temperature is clear in the ice. Warmer periods tend to have more carbon dioxide, and colder periods have less. The record suggests that carbon dioxide is part of the feedback that amplifies the orbital changes.</p><p>Modern carbon dioxide is well above the pre-industrial level of about 280 parts per million, so the ice record gives a useful baseline for comparison.</p>"
+  },
+  {
+   "tag": "Key study",
+   "h": "Vostok and the lake beneath the ice",
+   "b": "<p>The Vostok core was drilled by Russian and French teams at a station in central East Antarctica. The work produced a record of about 420,000 years, published in <i>Nature</i> in 1999 by Petit and colleagues.</p><p>Beneath the Vostok station lies <b>Lake Vostok</b>, a large lake under several kilometres of ice. The lake was sealed from the surface for a very long time. Its existence raised questions about how to drill without contaminating it, and this was one reason for careful protocols in later cores.</p><p>The Vostok record remains one of the most important climate records of the last several glacial cycles.</p>"
+  },
+  {
+   "tag": "Debate",
+   "h": "How do we date the ice?",
+   "b": "<p>Dating an ice core is harder than it sounds. In the top few thousand years, scientists can count annual layers in some cores. Deeper down, the layers are thinner and squeezed, so counting becomes unreliable.</p><p>For deeper ice, researchers use ice-flow models and tie the core to dated climate records from the ocean and from caves. This creates an <b>age model</b>. Its error grows with depth, so the oldest parts of a core are less precise.</p><p>Another point is that the air in a bubble is younger than the ice around it. Bubbles close off at some depth, so the gas can be a few hundred to a thousand years younger than the surrounding ice. Scientists correct for this in their analysis.</p>"
+  },
+  {
+   "tag": "Critique",
+   "h": "Is the ice record global?",
+   "b": "<p>Ice cores are local records. The oxygen isotope ratio in Antarctic snow reflects the conditions above that ice sheet, and the temperature it records is a regional signal. The signal may differ from what is happening in the tropics or in the oceans.</p><p>Carbon dioxide and methane are well mixed in the atmosphere, so the bubbles give a global signal for those gases. Temperature is harder to read globally, so scientists combine ice cores with ocean and lake records to build a wider picture.</p><p>The lesson is that a single core is strong evidence, but only one part of the evidence.</p>"
+  },
+  {
+   "tag": "Indian angle",
+   "h": "India's ice and the Himalayas",
+   "b": "<p>India runs research stations in Antarctica, Maitri and Bharati, and it has its own polar research institute, the National Centre for Polar and Ocean Research in Goa. Teams from these centres study ice, snow and sediment as part of wider climate research.</p><p>Himalayan ice cores are harder to read than polar cores. Summer melt and monsoon rain can disturb the layers, and the snow may carry dust from many sources. Careful sampling is needed to separate the signal from the noise.</p><p>The Himalayan and Karakoram glaciers feed the Ganga, the Indus and the Brahmaputra. Their record matters for both climate science and water supply.</p>"
+  },
+  {
+   "tag": "In real life",
+   "h": "Why the ice record matters for today's carbon dioxide",
+   "b": "<p>Direct measurements of carbon dioxide at Mauna Loa in Hawaii began in 1958. The curve of rising carbon dioxide from that site is one of the most famous records in science. It shows a steady climb, with a seasonal swing from the growth and decay of plants.</p><p>The ice record links that modern curve to the past. It shows that carbon dioxide levels were much lower in the glacial periods, and that the present levels are far above anything in the last 800,000 years of the Antarctic record.</p><p>This is why scientists use ice cores to check climate models. A model that can reproduce the past ice record has a better chance of predicting the future.</p>"
+  },
+  {
+   "tag": "Key idea",
+   "h": "Dust and sea salt as clues",
+   "b": "<p>Not everything trapped in ice is gas. Tiny particles of dust and sea salt also fall with the snow. Dust tends to be higher in cold, dry and windy periods, when the land is more exposed. Sea salt can show how strong the winds were over the ocean.</p><p>These particles help scientists build a picture of past winds, dryness and the sources of dust. They also add context to the temperature and gas records.</p><p>Together, the dust, salt, isotopes and gases form a combined archive.</p>"
+  },
+  {
+   "tag": "Go deeper",
+   "h": "The ice age gap and the ice core clock",
+   "b": "<p>Ice cores have a built-in problem: the layers get thinner with depth, because the ice flows and is squeezed under its own weight. Near the top, a year of snow may be a clear layer. Deep in the core, a thousand years of ice can be compressed into a few metres. This thinning makes the lower part of the record harder to date precisely.</p><p>Scientists solve this by building an age model. They use models of ice flow to estimate how the layers thinned, and they match the core's changes to dated records from ocean sediments and caves. When a feature in the ice matches a feature in a dated record, it gives an anchor point. Between anchors, the age is estimated from the flow model.</p><p>The age of the air in the bubbles is also treated carefully. The gas is younger than the ice around it, so the two ages must be compared with a correction. Good ice-core work reports both the ice age and the gas age, and the uncertainty for each. The result is a record that is very detailed for the last few hundred thousand years, with growing uncertainty in the oldest parts.</p>"
+  },
+  {
+   "tag": "Recap",
+   "h": "Recap: the main points",
+   "b": "<ul><li>Layers of ice trap air bubbles, which are samples of the ancient atmosphere.</li><li>EPICA Dome C reaches back about 800,000 years, and Vostok about 420,000 years.</li><li>Oxygen isotope ratios in the ice are used as a temperature proxy.</li><li>Carbon dioxide in the bubbles moved between about 180 and 280 parts per million over glacial cycles.</li><li>Lake Vostok lies under several kilometres of ice.</li><li>Ages come from layer counting near the top, and from ice-flow models and matching deeper down.</li><li>Ice cores are local for temperature, but global for well-mixed gases.</li></ul><p>Ice cores are one of the best climate archives on Earth, but they must be read with care.</p>"
+  },
+  {
+   "tag": "Exam lens",
+   "h": "How exam questions test it",
+   "b": "<p><b>Likely question 1.</b> \"Ice cores are the best archive of past climate. Critically examine.\"<br>Answer outline: describe the trapped air and the proxies; give the Antarctic record lengths; discuss dating and local limits; conclude with the role of combining records.</p><p><b>Likely question 2.</b> \"Explain how oxygen isotopes help reconstruct past temperature.\"<br>Answer outline: explain the lighter and heavier isotopes; say how colder snow is depleted in oxygen-18; note the regional limits.</p><p><b>Likely question 3.</b> \"Why are Himalayan ice records harder to interpret than polar ones?\"<br>Answer outline: summer melt and monsoon rain; dust from many sources; need for careful sampling; importance for water supply.</p>",
+   "cls": "exam"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Consider the following statements:\n1. Air trapped in bubbles in polar ice shows past atmospheric carbon dioxide.\n2. Ice cores from Antarctica record only the last 10,000 years.\nWhich of the statements given above is/are correct?",
+   "o": [
+    "2 only",
+    "Neither 1 nor 2",
+    "1 and 2 only",
+    "1 only"
+   ],
+   "a": 3,
+   "w": "1 is true: the bubbles hold samples of past air. 2 is false: the Dome C core reaches about 800,000 years."
+  },
+  {
+   "q": "Consider the following statements:\n1. Oxygen isotope ratios in ice can indicate past temperature.\n2. The EPICA Dome C core covers about 800,000 years.\n3. Dust in ice cores is a sign of wetter, more forested conditions.\nWhich of the statements given above is/are correct?",
+   "o": [
+    "1 and 3 only",
+    "2 and 3 only",
+    "1 and 2 only",
+    "1, 2 and 3"
+   ],
+   "a": 2,
+   "w": "1 is true: isotope ratios act as a temperature proxy. 2 is true: about 800,000 years. 3 is false: dust is higher in cold, dry and windy periods."
+  },
+  {
+   "q": "Consider the following statements:\n1. Ice cores record only the global climate, with no regional differences.\n2. Air bubbles in ice can be used to measure past carbon dioxide.\n3. Himalayan ice records are simple to read because there is no summer melt.\nHow many of the statements given above are correct?",
+   "o": [
+    "Only one",
+    "Only two",
+    "All three",
+    "None"
+   ],
+   "a": 0,
+   "w": "1 is false: temperature signals are local, although well-mixed gases are global. 2 is true: the bubbles hold carbon dioxide. 3 is false: summer melt disturbs the Himalayan layers. Only one is correct."
+  },
+  {
+   "q": "Consider the following statements:\nStatement-I: Polar ice cores are used to reconstruct past carbon dioxide levels.\nStatement-II: Air trapped in bubbles preserves samples of the past atmosphere.\nWhich one of the following is correct in respect of the above statements?",
+   "o": [
+    "Statement-I is true but Statement-II is false",
+    "Both Statement-I and Statement-II are individually true and Statement-II is the correct explanation of Statement-I",
+    "Both Statement-I and Statement-II are individually true but Statement-II is not the correct explanation of Statement-I",
+    "Statement-I is false but Statement-II is true"
+   ],
+   "a": 1,
+   "w": "Both are true. The trapped air is the direct sample that makes the carbon dioxide record possible, so Statement-II explains Statement-I."
+  },
+  {
+   "q": "Which one of the following is NOT one of the records that ice cores give, as described in this lesson?",
+   "o": [
+    "Past carbon dioxide levels",
+    "Past temperature from oxygen isotopes",
+    "Dust as a sign of aridity",
+    "Ocean floor fossils"
+   ],
+   "a": 3,
+   "w": "Carbon dioxide, oxygen isotopes and dust are all records that ice cores give. Ocean floor fossils come from marine sediments, not from ice cores."
+  },
+  {
+   "q": "What do the trapped air bubbles in ice cores allow scientists to measure?",
+   "o": [
+    "Past ocean depth",
+    "Past carbon dioxide levels",
+    "Future rainfall",
+    "The size of Lake Vostok"
+   ],
+   "a": 1,
+   "w": "The bubbles hold samples of past air, so they show past carbon dioxide levels. The other options are not measured this way."
+  },
+  {
+   "q": "Which Antarctic ice core reaches back about 800,000 years?",
+   "o": [
+    "Mauna Loa",
+    "Lake Vostok",
+    "EPICA Dome C",
+    "Maitri station"
+   ],
+   "a": 2,
+   "w": "The EPICA Dome C core reaches about 800,000 years. Mauna Loa is a Hawaiian observatory, Lake Vostok is a subglacial lake, and Maitri is an Indian research station."
+  },
+  {
+   "q": "What is the main use of the oxygen isotope ratio in ice?",
+   "o": [
+    "Counting volcanic eruptions",
+    "Measuring wind speed over the ocean",
+    "Estimating past temperature",
+    "Dating ocean fossils"
+   ],
+   "a": 2,
+   "w": "The oxygen isotope ratio in ice is a proxy for past temperature. The other options are not its main use in this lesson."
+  },
+  {
+   "q": "Which Indian institute works on polar and ocean research, including Antarctic ice studies?",
+   "o": [
+    "Survey of India",
+    "Birbal Sahni Institute of Palaeosciences",
+    "Indian Institute of Science",
+    "National Centre for Polar and Ocean Research"
+   ],
+   "a": 3,
+   "w": "The National Centre for Polar and Ocean Research in Goa runs polar and ocean research, including Antarctic work. The other options are not described in this lesson as polar research centres."
+  },
+  {
+   "q": "Where did the direct modern carbon dioxide record begin in 1958?",
+   "o": [
+    "Vostok, Antarctica",
+    "Dome C, Antarctica",
+    "Mauna Loa, Hawaii",
+    "Maitri, India"
+   ],
+   "a": 0,
+   "w": "The direct record of carbon dioxide at Mauna Loa, Hawaii began in 1958. The other places are Antarctic ice-core or research sites."
+  }
+ ],
+ "sources": [
+  "Petit, J.R. et al. (1999). Climate and atmospheric history of the past 420,000 years from the Vostok ice core, Antarctica. Nature, 399.",
+  "EPICA community members (2004). Eight glacial cycles from an Antarctic ice core. Nature, 429.",
+  "Dansgaard, W. et al. (1993). Evidence for general instability of past climate from a 250-kyr ice-core record. Nature, 364.",
+  "Keeling, C.D. et al. (1976). Atmospheric carbon dioxide variations at Mauna Loa Observatory, Hawaii. Tellus, 28."
+ ],
+ "verified": "2026-12-11"
+}
