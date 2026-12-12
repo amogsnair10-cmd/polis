@@ -144,15 +144,15 @@
    "w": "Both are true. Statement-II gives the dopamine explanation for the psychosis described in Statement-I, so it is the correct explanation."
   },
   {
-   "q": "What is the glutamate hypothesis of schizophrenia linked to?",
+   "q": "Which brain chemical does the glutamate hypothesis of schizophrenia focus on?",
    "o": [
-    "Serotonin hypothesis",
-    "Monoamine hypothesis",
-    "Glutamate (NMDA) hypothesis",
-    "Cholinergic hypothesis"
+    "Serotonin",
+    "Glutamate, acting through NMDA receptors",
+    "Acetylcholine",
+    "Histamine"
    ],
-   "a": 2,
-   "w": "The glutamate (NMDA) hypothesis links schizophrenia-like symptoms to disrupted glutamate signalling, which drugs such as PCP and ketamine affect."
+   "a": 1,
+   "w": "The glutamate (NMDA) hypothesis focuses on glutamate signalling at NMDA receptors, which PCP and ketamine block. The others are not its focus."
   },
   {
    "q": "Which one of the following is NOT a symptom of schizophrenia?",
