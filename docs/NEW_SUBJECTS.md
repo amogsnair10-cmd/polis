@@ -19,12 +19,12 @@ Mythology and Comparative Religion, Geology, Brain and Mind. Work across session
 | 1 | sociology | Sociology | UPSC optional | done | 53/53 written and web fact-checked |
 | 2 | polity | Indian Polity | UPSC GS-II | done | 56/56 written and web fact-checked |
 | 3 | economy | Indian Economy | UPSC GS-III | done and LIVE | 58/58 written and web fact-checked |
-| 4 | psychology | Psychology | fun | todo | 0 |
-| 5 | philosophy | Philosophy | fun | todo | 0 |
-| 6 | econfun | Economics for Curious People | fun | todo | 0 |
-| 7 | mythology | Mythology and Comparative Religion | fun | todo | 0 |
-| 8 | geology | Geology and Earth Science | fun | todo | 0 |
-| 9 | brain | The Human Brain and Mind | fun | todo | 0 |
+| 4 | psychology | Psychology | fun | done and LIVE | all lessons written and web fact-checked (12 Dec) |
+| 5 | philosophy | Philosophy | fun | done and LIVE | all lessons written and web fact-checked (12 Dec) |
+| 6 | econfun | Economics for Curious People | fun | done and LIVE | all lessons written and web fact-checked (12 Dec) |
+| 7 | mythology | Mythology and Comparative Religion | fun | done and LIVE | all lessons written and web fact-checked (12 Dec) |
+| 8 | geology | Geology and Earth Science | fun | done and LIVE | all lessons written and web fact-checked (12 Dec) |
+| 9 | brain | The Human Brain and Mind | fun | done and LIVE | all lessons written and web fact-checked (12 Dec) |
 
 ## Status 11 Dec (wiring done for the remaining 7)
 Subjects economy, psychology, philosophy, econfun, mythology, geology, brain are WIRED (subjects.json with "soon": true, theme, icon, hero scene, syllabus.json) but have NO lessons. Reused Lumen poses until the owner sends sheets C and D (docs/LUMEN_NEW_SUBJECTS_PROMPTS.txt).
@@ -38,3 +38,10 @@ Photos: art/photo_queries/<id>.json is made by a Haiku agent per subject after t
 
 ## Mythology & Comparative Religion: tone rule (owner's instruction)
 Owner is an atheist and wants it brutally honest. Writers must: separate what is historically/archaeologically evidenced from what is faith claim or legend; say plainly when a figure/event has no contemporary evidence, when a text was written centuries later, edited, or borrowed from older traditions; name violence, misogyny, caste, and failed prophecies in scriptures without softening; compare religions evenly (no tradition gets a pass, none is mocked for sport); state scholarly consensus, and where scholars disagree say so. No preaching either way. Every claim still web-fact-checked.
+
+## Status 12 Dec: ALL TEN requested subjects are LIVE (no "soon" left in subjects.json)
+Anthropology, Sociology, Polity, Economy, Psychology, Philosophy, Econfun, Mythology, Geology, Brain: every lesson written, web fact-checked by Haiku checkers, pushed to main.
+Still open (not content): (1) photos: `python3 scripts/photos.py anthropology` was still running; Sociology and Polity photos are merged into photos.json (commit 844cc42). When anthropology finishes, merge photos-anthropology.json into photos.json the same way and commit art/photos/anthropology.
+(2) Photo queries + doodle maps for economy, psychology, philosophy, econfun, mythology, geology, brain (Haiku agents, docs/PHOTO_QUERY_BRIEF.md), then `python3 scripts/photos.py <ids>`.
+(3) Lumen sheets C and D (docs/LUMEN_NEW_SUBJECTS_PROMPTS.txt): owner makes images, then cut into art/lumen/subjects-c-*.webp, subjects-d-*.webp and update SUBJPOSE in app.js.
+(4) Phone-test the new subjects. Many writers flagged citations as "from memory": a second web-search pass on citations only is worthwhile later.
