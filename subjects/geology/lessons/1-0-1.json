@@ -1,0 +1,187 @@
+{
+ "id": "1-0-1",
+ "title": "Mineral Identification: Hardness and Streak",
+ "emoji": "🔍",
+ "cards": [
+  {
+   "tag": "Why this matters",
+   "h": "Naming a rock without a lab",
+   "b": "<p>A field geologist often has no lab, no microscope and no time. A rock or mineral has to be named on the spot, using simple tests a hand lens, a steel nail, a piece of glass and a small bottle of dilute acid can show. The same tests are used in schools, in mines and in exam practicals.</p><p>These tests work because each mineral has a set of properties that come from its atomic structure. Hardness, the colour of the powder, how it breaks and how dense it feels are all clues to what the atoms are doing inside.</p><p>This lesson covers the main tests, the Mohs scale, the streak test and how to avoid being misled by colour.</p>"
+  },
+  {
+   "tag": "Core idea",
+   "h": "The main physical clues",
+   "b": "<p>Geologists look at several properties together. <b>Colour</b> is the first thing we see, but it is often unreliable. <b>Streak</b> is the colour of the powder a mineral leaves behind. <b>Lustre</b> describes how the surface reflects light, such as metallic, glassy, pearly or earthy. <b>Hardness</b> describes how hard the mineral is to scratch.</p><p><b>Cleavage</b> is the tendency to break along flat planes, and <b>fracture</b> describes breaks that are not flat. <b>Specific gravity</b> compares the mineral's weight with an equal volume of water. <b>Magnetism</b> and the reaction to acid are extra tests.</p><p>No single test is enough. A good identification combines several clues, and the more clues agree, the more confident we can be.</p>"
+  },
+  {
+   "tag": "Key idea",
+   "h": "The Mohs scale: a ladder of hardness",
+   "b": "<p>In 1822 the German mineralogist Friedrich Mohs proposed a scale of ten reference minerals, from softest to hardest. A mineral can scratch any mineral below it on the scale and can be scratched by any above it. The ten are talc (1), gypsum (2), calcite (3), fluorite (4), apatite (5), orthoclase (6), quartz (7), topaz (8), corundum (9) and diamond (10).</p><p>The scale is a ranking, not a measurement. Diamond is 10, but it is much harder than corundum, which is 9. A fingernail is about 2.5, a copper coin about 3, and a steel file about 6.5, so you can use everyday objects to test a mineral.</p><p>Mohs hardness is one of the most useful clues in the field, because it is quick, cheap and reliable when used carefully.</p>"
+  },
+  {
+   "tag": "Key idea",
+   "h": "The streak test",
+   "b": "<p>To run a streak test, rub the mineral across a piece of unglazed porcelain. The powder left behind shows the true colour of the mineral. A mineral can look black or grey as a lump and still leave a different colour as a streak.</p><p><b>Hematite</b> can look dark grey or black, but it leaves a red-brown streak. <b>Magnetite</b> leaves a black streak. <b>Pyrite</b> leaves a greenish-black streak. Streaks are often more reliable than the colour of the lump.</p><p>The test works best on minerals softer than the porcelain. Harder minerals can scratch the plate without leaving a streak, and that is itself a clue.</p>"
+  },
+  {
+   "tag": "Key idea",
+   "h": "Cleavage and fracture: how it breaks",
+   "b": "<p>Some minerals break along flat, smooth planes. This is cleavage. Mica is a clear example. It splits into thin, flexible sheets along one direction, which is called perfect cleavage. Calcite breaks into rhombs, because it has cleavage in more than one direction.</p><p>Other minerals break with a curved, shell-like surface. This is called conchoidal fracture, and quartz is the classic case. Quartz has no cleavage planes, so it breaks unpredictably, with curved edges, much like glass.</p><p>Cleavage reflects the internal structure. Planes of weak bonding, as in the sheets of mica, become the break points.</p>"
+  },
+  {
+   "tag": "Key idea",
+   "h": "Lustre and specific gravity",
+   "b": "<p>Lustre is the way a surface shines. Metallic minerals, such as pyrite and galena, look like polished metal. Non-metallic minerals may be glassy, like quartz, pearly, like some micas, silky, like some fibrous minerals, or dull and earthy.</p><p>Specific gravity measures how heavy a mineral is for its size. Galena, a lead ore, has a specific gravity of about 7.5, which makes it feel very heavy for a small piece. Gold is far denser, at around 19, which is one reason heavy sands are worked for gold.</p><p>Lustre and density together narrow the list. A heavy, metallic lustre points to a metallic ore, while a light, glassy lustre suggests a silicate.</p>"
+  },
+  {
+   "tag": "Debate",
+   "h": "Why colour is the least reliable clue",
+   "b": "<p>Colour is the first thing most people notice, and the one most likely to mislead. Quartz can be clear, milky, pink, purple, yellow or smoky, depending on tiny impurities. Those impurities change the colour without changing the basic mineral. Two samples of the same mineral can look completely different.</p><p>Other minerals show the reverse problem. Different minerals can look alike. Many greenish and brownish minerals share a similar colour, so colour alone cannot separate them.</p><p>The careful approach is to start with colour, then check streak, hardness and cleavage. Colour is a starting clue, not a conclusion.</p>"
+  },
+  {
+   "tag": "Indian angle",
+   "h": "India's iron ore and the streak test",
+   "b": "<p>India is one of the world's major producers of iron ore, and the main ores are hematite and magnetite. Major deposits are found in Odisha, in the Keonjhar and Sundargarh areas, and in Chhattisgarh and Karnataka, including the Bellary-Hospet belt.</p><p>Field geologists in these areas often use the streak test to tell a good iron ore from a rock that only looks like one. Hematite's red-brown streak and magnetite's black streak help separate the two, and magnetism is a simple extra clue, because magnetite is strongly magnetic.</p><p>For UPSC, link the minerals to the states that produce them. Iron ore is a pillar of India's steel industry, and its location is shaped by the old, stable crust described in earlier lessons.</p>"
+  },
+  {
+   "tag": "In real life",
+   "h": "A kitchen-table test: calcite fizzes",
+   "b": "<p>Calcite is a carbonate mineral, CaCO3, not a silicate, and it is easy to test at home. Its key reaction is with acid. Limestone and marble are mostly calcite, and a drop of dilute acid makes them fizz because calcite releases carbon dioxide. Vinegar is a weak acid and will work on a small piece, although the reaction is slower.</p><p>Use only a tiny drop and keep the acid away from your eyes and skin. A steel nail, a copper coin and a piece of glass can be used for a simple hardness check. A nail scratches calcite, but calcite will not scratch quartz.</p><p>These simple tests are the same ones used in the field. They show that good geology can begin in the kitchen.</p>"
+  },
+  {
+   "tag": "Go deeper",
+   "h": "Go deeper: the fool's gold that fooled everyone",
+   "b": "<p>Pyrite is an iron sulphide that looks like gold, which is why it has been nicknamed fool's gold for centuries. Its brassy colour and metallic lustre can be very convincing to a beginner. The difference is in the detail. Pyrite is brittle, and when it breaks it gives small cubic or irregular pieces, rather than the soft, malleable behaviour of gold.</p><p>The streak test is decisive. Pyrite leaves a greenish-black streak, while native gold leaves a golden-yellow streak. Gold is also much denser than pyrite. A heavy metal that is soft and bends is far more likely to be gold than a brittle, lighter sample.</p><p>Hematite also needs care. It can form in rounded shapes, and some hematite is hard to tell apart from other dark minerals on sight. The red-brown streak is the simplest way to check it. Magnetite is attracted to a magnet, which is a fast and cheap test, and magnetite is also an important iron ore.</p><p>These tests all rest on the same principle. A mineral's atomic structure controls how it breaks, how it reflects light, how heavy it feels and what colour its powder shows. Use several clues together and the picture becomes clear.</p>"
+  },
+  {
+   "tag": "Recap",
+   "h": "Recap: the main points",
+   "b": "<ul><li>Use several clues together: colour, streak, lustre, hardness, cleavage and specific gravity.</li><li>The Mohs scale ranks ten reference minerals from talc (1) to diamond (10).</li><li>The streak test uses unglazed porcelain and shows the true colour of the powder.</li><li>Quartz has no cleavage and breaks with a curved, conchoidal fracture.</li><li>Calcite fizzes in dilute acid, because it releases carbon dioxide.</li><li>Colour is the least reliable single clue, so it should not be used alone.</li></ul><p>Good identification combines simple tests. The same principles help in the field, in the lab and in the exam.</p>"
+  },
+  {
+   "tag": "Exam lens",
+   "cls": "exam",
+   "h": "How exam questions test it",
+   "b": "<p><b>Likely question 1.</b> \"Describe the physical properties used to identify minerals in the field.\"<br>Answer outline: list colour, streak, lustre, hardness, cleavage and fracture, and specific gravity; explain why colour is unreliable; give one example of how a streak or hardness test resolves a confusion.</p><p><b>Likely question 2.</b> \"How would you distinguish quartz, calcite and mica in a field test?\"<br>Answer outline: use hardness, to separate quartz from calcite; use the acid test for calcite; use cleavage to identify mica as sheet-like; note the conchoidal fracture of quartz.</p><p><b>Likely question 3.</b> \"Iron ores are important for India's economy. Discuss the main ore minerals and the tests used to identify them.\"<br>Answer outline: name hematite and magnetite; name the main states, Odisha, Chhattisgarh and Karnataka; describe the streak and magnetism tests; link the ores to steel production.</p>"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Consider the following statements:\n1. Hematite can show a red-brown streak even when the specimen looks black or grey.\n2. Quartz shows perfect cleavage in one direction.\nWhich of the statements given above is/are correct?",
+   "o": [
+    "2 only",
+    "1 and 2 only",
+    "1 only",
+    "Neither 1 nor 2"
+   ],
+   "a": 2,
+   "w": "1 is true: the streak shows the true colour of the powder. 2 is false: quartz has no cleavage and breaks with a curved, conchoidal fracture."
+  },
+  {
+   "q": "Consider the following statements:\n1. Diamond, at 10 on the Mohs scale, can scratch corundum.\n2. Mica shows perfect cleavage in one direction.\n3. Calcite fizzes in dilute acid because it is a silicate.\nWhich of the statements given above is/are correct?",
+   "o": [
+    "1 and 2 only",
+    "2 and 3 only",
+    "1 and 3 only",
+    "1, 2 and 3"
+   ],
+   "a": 0,
+   "w": "1 is true: diamond is the hardest and scratches corundum, which is 9. 2 is true: mica splits into thin sheets. 3 is false: calcite is a carbonate and fizzes because it releases carbon dioxide."
+  },
+  {
+   "q": "Consider the following statements:\n1. Lustre helps separate metallic from non-metallic minerals.\n2. Streak is the colour of a mineral's powder.\n3. Colour is the most reliable test for identifying minerals.\nHow many of the statements given above are correct?",
+   "o": [
+    "All three",
+    "Only two",
+    "Only one",
+    "None"
+   ],
+   "a": 1,
+   "w": "1 is true: lustre separates metallic from non-metallic. 2 is true: streak is the powder colour. 3 is false: colour varies, as quartz shows. Two are correct."
+  },
+  {
+   "q": "Consider the following statements:\nStatement-I: Quartz is identified by its curved, conchoidal fracture rather than by cleavage.\nStatement-II: Quartz has no cleavage planes.\nWhich one of the following is correct in respect of the above statements?",
+   "o": [
+    "Both Statement-I and Statement-II are individually true but Statement-II is not the correct explanation of Statement-I",
+    "Statement-I is true but Statement-II is false",
+    "Statement-I is false but Statement-II is true",
+    "Both Statement-I and Statement-II are individually true and Statement-II is the correct explanation of Statement-I"
+   ],
+   "a": 3,
+   "w": "Both are true. Because quartz has no cleavage planes, it breaks with a curved fracture, which is how it is recognised."
+  },
+  {
+   "q": "Which one of the following is NOT a reference mineral on the Mohs hardness scale?",
+   "o": [
+    "Halite",
+    "Gypsum",
+    "Topaz",
+    "Corundum"
+   ],
+   "a": 0,
+   "w": "Gypsum, topaz and corundum are all on the Mohs scale. Halite is not one of its ten reference minerals."
+  },
+  {
+   "q": "Which mineral is 10 on the Mohs scale?",
+   "o": [
+    "Corundum",
+    "Topaz",
+    "Diamond",
+    "Quartz"
+   ],
+   "a": 2,
+   "w": "Diamond is 10, the top of the Mohs scale. Corundum is 9, topaz is 8 and quartz is 7."
+  },
+  {
+   "q": "What is the streak colour of magnetite?",
+   "o": [
+    "Red-brown",
+    "Black",
+    "Yellow",
+    "White"
+   ],
+   "a": 1,
+   "w": "Magnetite leaves a black streak. Hematite leaves a red-brown streak, and the other colours are not typical for these minerals."
+  },
+  {
+   "q": "Which simple test rubs a mineral across unglazed porcelain?",
+   "o": [
+    "Cleavage test",
+    "Lustre test",
+    "Specific gravity test",
+    "Streak test"
+   ],
+   "a": 3,
+   "w": "The streak test rubs a mineral on unglazed porcelain to see the colour of its powder. The other three tests look at different properties."
+  },
+  {
+   "q": "Which mineral fizzes in dilute hydrochloric acid?",
+   "o": [
+    "Calcite",
+    "Quartz",
+    "Mica",
+    "Hematite"
+   ],
+   "a": 0,
+   "w": "Calcite reacts with dilute acid, releasing carbon dioxide. Quartz, mica and hematite do not fizz in this way."
+  },
+  {
+   "q": "Which mineral is often called fool's gold?",
+   "o": [
+    "Galena",
+    "Pyrite",
+    "Hematite",
+    "Magnetite"
+   ],
+   "a": 1,
+   "w": "Pyrite is often called fool's gold because it looks like gold. Galena, hematite and magnetite are different minerals."
+  }
+ ],
+ "sources": [
+  "Klein, C. and Dutrow, B. (2007). Manual of Mineral Science. Wiley.",
+  "Nesse, W.D. (2012). Introduction to Mineralogy, 2nd edition. Oxford University Press.",
+  "Mohs, F. (1822). Grundriss der Mineralogie. Dresden.",
+  "Indian Bureau of Mines, Nagpur. Indian Minerals Yearbook (annual)."
+ ],
+ "verified": "2026-12-11"
+}

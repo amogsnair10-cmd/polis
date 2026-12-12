@@ -1,0 +1,182 @@
+{
+ "id": "0-0-2",
+ "title": "Earth's Magnetic Field and the Dynamo",
+ "emoji": "🧲",
+ "cards": [
+  {
+   "tag": "Why this matters",
+   "h": "The invisible shield around the planet",
+   "b": "<p>A compass needle swings because the Earth has a magnetic field. Migrating birds, navigation systems and many satellites depend on it. The field also gives us the aurora, the coloured lights seen near the poles on strong nights.</p><p>The field matters for a bigger reason. It deflects most charged particles from the Sun, known as the solar wind, and so protects the atmosphere and the surface. Mars has no strong global field today, and scientists think the loss of its field may be linked to changes in its atmosphere, although the details are still debated.</p><p>This lesson explains where the field comes from, why it changes direction over time, and what it means for India.</p>"
+  },
+  {
+   "tag": "Core idea",
+   "h": "A field like a tilted bar magnet",
+   "b": "<p>Over long periods, the field looks roughly like the field of a bar magnet placed at the centre of the Earth. Geologists call this a dipole. The dipole is tilted by about 11 degrees from the axis of rotation.</p><p>Because of that tilt, the magnetic poles are not at the geographic poles. They are offset, and they wander over time. The field strength at the surface is much weaker than a fridge magnet, but a compass can sense it easily.</p><p>The field is not produced by a permanent magnet inside the Earth. The core is far too hot for a permanent magnet to keep its magnetism. The field must be regenerated all the time by moving electric currents in the liquid outer core.</p>"
+  },
+  {
+   "tag": "Key study",
+   "h": "Gauss, Larmor and the idea of a dynamo",
+   "b": "<p>In the 1830s the German mathematician Carl Friedrich Gauss used mathematics to describe the Earth's field from measurements taken at many places. His methods are still used to model the field today.</p><p>In 1919 the physicist Joseph Larmor proposed that the Sun's magnetic field could be produced by a moving, electrically conducting fluid, which he called a dynamo. Later, in the 1940s and 1950s, researchers including Walter Elsasser and Edward Bullard applied this idea to the Earth. The liquid outer core became the leading candidate for the Earth's dynamo.</p><p>The name fits. A dynamo is a machine that turns motion into electricity and magnetism. The Earth's core does the same thing, without any machine.</p>"
+  },
+  {
+   "tag": "How it works",
+   "h": "How the geodynamo works",
+   "b": "<p>The outer core is a liquid mixture of iron and nickel, and it is an electrical conductor. Heat from the inner core and the lower mantle makes the liquid rise and sink in large columns, which is convection.</p><p>The Earth rotates, and this rotation twists the rising and sinking columns. The twisting is called the Coriolis effect. Moving, twisting conductor creates electric currents, and electric currents create a magnetic field. The field then acts back on the flow, and the system sustains itself.</p><p>Computer models of this process, such as the simulation by Gary Glatzmaier and Paul Roberts published in 1995, reproduce a field that looks like Earth's and even flips its polarity over time. These models are one of the strongest tests of the theory.</p>"
+  },
+  {
+   "tag": "Key idea",
+   "h": "Reversals: the field flips and returns",
+   "b": "<p>The field has not always pointed the same way. Rocks that formed when lava cooled record the direction of the field at that time. Rocks show normal and reversed polarity, and the record shows that the field has flipped many times.</p><p>The most recent full reversal, the Brunhes-Matuyama reversal, happened about 780,000 years ago. Reversals do not happen at a regular interval. Some periods have had many reversals, and others have had none for millions of years.</p><p>A reversal is not a sudden switch. Over a period of thousands of years the field weakens, changes shape and then builds up in the opposite direction. The process is slow, and life on the surface has lived through many of them.</p>"
+  },
+  {
+   "tag": "Debate",
+   "h": "Does a weak field mean a flip is coming?",
+   "b": "<p>In recent decades, scientists have measured changes in the strength of the field, and some regions have weaker field strength than others. This has led to public talk of an imminent flip. The careful view is more cautious.</p><p>Reversals are irregular, so a weakening field does not tell us when the next one will come. Some researchers think that the field can weaken for long periods without reversing. Others think weakening can be a warning sign. The evidence is not yet enough to settle the matter.</p><p>What we can say is that a reversal would not switch off the field in a single day, and that the shield would be weaker during the transition. Predictions should be made with care, and they should be tested against long records.</p>"
+  },
+  {
+   "tag": "Indian angle",
+   "h": "India's compass, maps and magnetic research",
+   "b": "<p>India sits within a region where the difference between magnetic north and true north, called magnetic declination, is significant and changes over time. Survey maps print this declination so that a compass reading can be corrected. Surveyors and navigators in India must take it into account.</p><p>The Indian Institute of Geomagnetism, in Navi Mumbai, studies the Earth's magnetic field and its changes over time. Magnetic surveys are also used in mineral exploration, because magnetic rocks show up as anomalies in the field, which can point to iron-rich bodies below the surface.</p><p>For UPSC, the link is simple. A magnetic survey measures the field, and the same measurements can help to map rocks, faults and mineral deposits. Remember the institute name and its work.</p>"
+  },
+  {
+   "tag": "In real life",
+   "h": "Try it: find the declination on a map",
+   "b": "<p>Next time you look at a printed or online topographic map, look in the margin for a small diagram with three north arrows. One shows true north, one shows grid north, and one shows magnetic north. The angle between them is the declination.</p><p>If you have a compass, set it on a flat surface away from metal objects, such as keys and phones. Compare its reading with the map. The gap is the declination for your location, and it is small in many places but not zero.</p><p>This simple exercise shows the field at work. It also shows why careful navigators always check the declination printed for the date and place they are in.</p>"
+  },
+  {
+   "tag": "Go deeper",
+   "h": "Go deeper: the shield that guards life",
+   "b": "<p>The magnetic field creates a bubble around the Earth called the magnetosphere. Charged particles from the Sun are pushed around it, and the solar wind bends and compresses the field on the side facing the Sun. The bubble has a long tail on the far side.</p><p>Some charged particles become trapped in the field. In 1958 the American physicist James Van Allen used data from the first American satellite, Explorer 1, to detect zones of trapped radiation. These zones are now called the Van Allen belts. They are high above the atmosphere and form a region where particles are held by the field.</p><p>Charged particles that do reach the upper atmosphere can cause the aurora. The particles excite gases high in the sky, which then glow in green, red and other colours. Aurorae are seen most often near the poles, but during very strong solar storms they can be visible much farther from them.</p><p>Venus has no strong global field, yet it still has a thick atmosphere, so the field is not the only factor that protects a planet. Scientists study the field together with the atmosphere and the solar wind to understand how habitable planets stay that way.</p>"
+  },
+  {
+   "tag": "Recap",
+   "h": "Recap: the main points",
+   "b": "<ul><li>The field is roughly a tilted dipole, offset from the rotation axis by about 11 degrees.</li><li>It is generated in the liquid outer core by a self-sustaining dynamo.</li><li>Gauss (1830s) described the field, and Larmor (1919) proposed the dynamo idea.</li><li>The most recent full reversal was the Brunhes-Matuyama reversal, about 780,000 years ago.</li><li>Reversals are irregular, so a weakening field does not give a date.</li><li>The Van Allen belts, found in 1958, are zones of trapped particles held by the field.</li></ul><p>The field shields life from the Sun, and it is generated by the same liquid metal that makes the core a moving system.</p>"
+  },
+  {
+   "tag": "Exam lens",
+   "cls": "exam",
+   "h": "How exam questions test it",
+   "b": "<p><b>Likely question 1.</b> \"Explain the origin of the Earth's magnetic field.\"<br>Answer outline: say the field is not a permanent magnet; describe convection in the liquid outer core; explain how rotation and the Coriolis effect twist the flow; end with the self-sustaining nature of the dynamo.</p><p><b>Likely question 2.</b> \"Discuss the evidence for and the causes of geomagnetic reversals.\"<br>Answer outline: describe normal and reversed polarity in rocks; give the Brunhes-Matuyama reversal at about 780,000 years ago; explain that reversals are irregular; link the process to the outer core dynamo and to models such as the 1995 simulation.</p><p><b>Likely question 3.</b> \"Why is the magnetic field important for life on the Earth? Comment.\"<br>Answer outline: describe the shield against the solar wind; mention the Van Allen belts and the aurora; note that the field is one of several factors that keep a planet habitable.</p>"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Consider the following statements:\n1. Earth's magnetic field is generated mainly in the solid inner core.\n2. Earth's magnetic field is roughly like a bar magnet, tilted about 11 degrees from the rotation axis.\nWhich of the statements given above is/are correct?",
+   "o": [
+    "1 only",
+    "2 only",
+    "1 and 2 only",
+    "Neither 1 nor 2"
+   ],
+   "a": 1,
+   "w": "1 is false: the field is generated in the liquid outer core. 2 is true: the field is roughly dipolar, tilted about 11 degrees."
+  },
+  {
+   "q": "Consider the following statements:\n1. Convection of liquid iron in the outer core helps drive the dynamo.\n2. Earth's magnetic poles always coincide with the geographic poles.\n3. The Brunhes-Matuyama reversal happened about 780,000 years ago.\nWhich of the statements given above is/are correct?",
+   "o": [
+    "2 and 3 only",
+    "1 and 2 only",
+    "1, 2 and 3",
+    "1 and 3 only"
+   ],
+   "a": 3,
+   "w": "1 is true: convection of liquid metal drives the dynamo. 2 is false: the magnetic poles are offset and wander. 3 is true: the reversal dates to about 780,000 years ago."
+  },
+  {
+   "q": "Consider the following statements:\n1. The magnetic field shields the surface from charged particles of the solar wind.\n2. The field is generated mainly in the crust.\n3. Reversals happen at fixed, regular intervals.\nHow many of the statements given above are correct?",
+   "o": [
+    "Only one",
+    "Only two",
+    "All three",
+    "None"
+   ],
+   "a": 0,
+   "w": "1 is true: the field shields the surface from solar particles. 2 is false: it comes from the outer core. 3 is false: reversals are irregular. One is correct."
+  },
+  {
+   "q": "Consider the following statements:\nStatement-I: Magnetic reversals are recorded in rocks.\nStatement-II: Reversals happen at a fixed interval of about 10,000 years.\nWhich one of the following is correct in respect of the above statements?",
+   "o": [
+    "Both Statement-I and Statement-II are individually true and Statement-II is the correct explanation of Statement-I",
+    "Both Statement-I and Statement-II are individually true but Statement-II is not the correct explanation of Statement-I",
+    "Statement-I is true but Statement-II is false",
+    "Statement-I is false but Statement-II is true"
+   ],
+   "a": 2,
+   "w": "Statement-I is true: rocks record past reversals. Statement-II is false: reversals are irregular, not regular at a fixed interval."
+  },
+  {
+   "q": "Which one of the following is NOT one of the ingredients of the geodynamo?",
+   "o": [
+    "Convection in a liquid conductor",
+    "A permanent iron magnet at the core",
+    "Rotation of the planet",
+    "Electrically conducting liquid iron"
+   ],
+   "a": 1,
+   "w": "Convection, rotation and a conducting liquid iron core are the ingredients of the dynamo. A permanent iron magnet at the core is not, because the core is far too hot for one."
+  },
+  {
+   "q": "Which layer of the Earth generates the magnetic field?",
+   "o": [
+    "Liquid outer core",
+    "Solid inner core",
+    "Mantle",
+    "Crust"
+   ],
+   "a": 0,
+   "w": "The field is generated by convection in the liquid outer core. The inner core is solid, and the mantle and crust are not the source."
+  },
+  {
+   "q": "Roughly what is the angle between Earth's magnetic axis and its rotation axis?",
+   "o": [
+    "About 2 degrees",
+    "About 45 degrees",
+    "About 90 degrees",
+    "About 11 degrees"
+   ],
+   "a": 3,
+   "w": "The field is roughly dipolar and tilted about 11 degrees from the rotation axis. The other angles do not match this figure."
+  },
+  {
+   "q": "Which belt around the Earth traps charged particles?",
+   "o": [
+    "Ozone layer",
+    "Ionosphere",
+    "Van Allen belts",
+    "Aurora zone"
+   ],
+   "a": 2,
+   "w": "The Van Allen belts are zones of trapped charged particles held by the magnetic field. The ozone layer and the ionosphere are layers of the atmosphere."
+  },
+  {
+   "q": "Who discovered the Van Allen belts in 1958?",
+   "o": [
+    "Carl Friedrich Gauss",
+    "James Van Allen",
+    "Joseph Larmor",
+    "Walter Elsasser"
+   ],
+   "a": 1,
+   "w": "James Van Allen's instruments detected the belts in 1958. Gauss described the field in the 1830s, and Larmor proposed the dynamo idea in 1919."
+  },
+  {
+   "q": "Which Indian institute studies the Earth's magnetic field?",
+   "o": [
+    "Indian Institute of Geomagnetism",
+    "Indian Institute of Remote Sensing",
+    "Indian Institute of Oceanography",
+    "Indian Institute of Tropical Meteorology"
+   ],
+   "a": 0,
+   "w": "The Indian Institute of Geomagnetism, in Navi Mumbai, studies the field. The other institutes work on different subjects."
+  }
+ ],
+ "sources": [
+  "Gauss, C.F. (1839). Allgemeine Theorie des Erdmagnetismus.",
+  "Larmor, J. (1919). How could a rotating body such as the Sun become a magnet? Reports of the British Association.",
+  "Glatzmaier, G.A. and Roberts, P.H. (1995). A three-dimensional self-consistent computer simulation of a geomagnetic field reversal. Nature.",
+  "Stein, S. and Wysession, M. (2003). An Introduction to Seismology, Earthquakes, and Earth Structure. Blackwell."
+ ],
+ "verified": "2026-12-11"
+}

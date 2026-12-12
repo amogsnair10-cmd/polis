@@ -1,0 +1,189 @@
+{
+ "id": "0-0-0",
+ "title": "How We Know Earth's Interior: Seismic Waves",
+ "emoji": "🌍",
+ "cards": [
+  {
+   "tag": "Why this matters",
+   "h": "We have never seen inside the Earth",
+   "b": "<p>The deepest hole ever drilled, the Kola Superdeep Borehole in northwest Russia, reached about 12 kilometres. The Earth's radius is about 6,371 kilometres. Drilling can only scratch the outer skin, so how do we know what lies at 2,900 kilometres or 5,000 kilometres down?</p><p>The answer is earthquakes. Every quake sends waves through the planet. The waves speed up, slow down, bend and sometimes disappear, depending on the rock they pass through. By reading those changes at many seismograph stations, geologists have mapped the interior, much as a doctor reads an X-ray.</p><p>This lesson explains the main waves and the early discoveries they made possible. It leads into the next lesson on the crust, mantle and core.</p>"
+  },
+  {
+   "tag": "Core idea",
+   "h": "P waves, S waves and surface waves",
+   "b": "<p>An earthquake releases three main kinds of wave. <b>P waves</b>, or primary waves, push and pull the rock in the direction the wave travels. They are the fastest, and they can pass through both solids and liquids.</p><p><b>S waves</b>, or secondary waves, shake the rock from side to side, at right angles to their path. They are slower than P waves, and they cannot pass through liquid.</p><p><b>Surface waves</b> travel only along the outer skin of the planet. They are the slowest to arrive, but they often cause the most shaking at the surface.</p><p>Because P waves are faster, they reach a station first. The gap between the P-wave and S-wave arrivals grows with distance. Seismologists use that gap to estimate how far away the quake was.</p>"
+  },
+  {
+   "tag": "Key idea",
+   "h": "Richard Oldham and the hidden core, 1906",
+   "b": "<p>Richard Dixon Oldham worked for the Geological Survey of India. Earlier, he had written a detailed report on the great 1897 earthquake in Assam, in northeast India.</p><p>In 1906 he studied records of distant earthquakes. He noticed that some stations recorded no direct P waves, although the waves had been recorded at others. The missing area lay on the far side of the planet from the quake, in a band now called the P-wave shadow zone.</p><p>Oldham argued that something inside the Earth was bending the waves, and that the planet must have a dense central core. It was one of the first clear pieces of evidence that the interior is layered.</p>"
+  },
+  {
+   "tag": "Key idea",
+   "h": "Mohorovičić and the Moho, 1909",
+   "b": "<p>After a damaging earthquake in the Kupa valley in 1909, the Croatian seismologist Andrija Mohorovičić studied the waves recorded across Europe. He found that the speed of seismic waves jumped sharply at a certain depth. Below that depth the waves moved faster, which showed that the rock was denser.</p><p>This sharp boundary is now called the <b>Moho</b>, after him. It separates the crust from the mantle. On average it lies about 35 kilometres down under continents and only about 7 kilometres down under oceans.</p><p>The Moho is found by measuring waves, not by drilling. That is why its depth changes from place to place, as the next lesson explains.</p>"
+  },
+  {
+   "tag": "Key idea",
+   "h": "Gutenberg and Lehmann: the core and its solid centre",
+   "b": "<p>In 1914 the seismologist Beno Gutenberg located a deep boundary at about 2,900 kilometres. Below it, the speed of P waves dropped sharply, and S waves disappeared. This boundary between the mantle and the core is sometimes called the Gutenberg discontinuity.</p><p>In 1936 the Danish seismologist Inge Lehmann noticed faint waves that did not fit the simple picture. She argued that they had reflected from a solid inner core, inside the liquid outer core. Later work confirmed her idea, and the inner core is now a standard part of Earth models.</p><p>Together these discoveries show that the core has two parts. The outer core is liquid and the inner core is solid. Seismology, not drilling, revealed that layering.</p>"
+  },
+  {
+   "tag": "How it works",
+   "h": "Shadow zones: where the waves go missing",
+   "b": "<p>When a quake happens, waves travel through the planet along curved paths. The liquid outer core stops S waves completely, so they never reach the far side of the Earth. The region on the surface where they are missing is the S-wave shadow zone.</p><p>P waves are bent by the core as well. They are largely missing from a band of the surface roughly 100 to 140 degrees from the quake. This is the P-wave shadow zone, and Oldham used it to infer the core.</p><p>A shadow zone is a region on the surface, not a layer inside the Earth. Keep this distinction clear, because exam questions often mix the two.</p>"
+  },
+  {
+   "tag": "Debate",
+   "h": "How sure are we about the inside?",
+   "b": "<p>Seismology gives us a picture of the interior, but it is an inference, not a view. Waves tell us about speed and reflection, and geologists combine those clues into models. The best-known model, the Preliminary Reference Earth Model, was published in 1981 by Adam Dziewonski and Don Anderson. It is still widely used as a reference.</p><p>Models have limits. Some regions, such as the deep mantle, are crossed by few waves, so the picture there is less certain. Researchers also debate finer details, such as whether the inner core turns slightly differently from the rest of the planet. A proposal of this kind, made in 1996, has been argued over since, and the evidence is mixed.</p><p>The careful position is that the main layers are well established, while the finer structure is still being tested.</p>"
+  },
+  {
+   "tag": "Indian angle",
+   "h": "India's shaky ground and seismic zones",
+   "b": "<p>India's northern and northeastern edges sit where the Indian plate pushes into Asia, and they are among the most seismically active areas in the world. The 1897 Assam earthquake, which Oldham studied, was a major event in that region.</p><p>The National Centre for Seismology, under the Ministry of Earth Sciences, runs seismic monitoring across the country. India's earthquake design code, IS 1893, divides the country into seismic zones. In the current edition the zones are numbered II to V, and Zone V covers the Himalayan belt and much of the northeast.</p><p>For UPSC, link seismic waves to hazard and policy. Waves tell us where the energy comes from, and zoning tells engineers how strong buildings must be.</p>"
+  },
+  {
+   "tag": "In real life",
+   "h": "Early warning: seconds that can save lives",
+   "b": "<p>P waves travel faster than S waves, and much faster than surface waves. Early-warning systems use that gap. When sensors near an epicentre detect the first P waves, a warning can be sent before the stronger S waves and surface waves arrive.</p><p>The warning time depends on distance. It is very short near the epicentre and longer farther away. Systems like this are in use in Japan and in parts of the United States. Warnings can slow trains, open lift doors and prompt people to take cover.</p><p>Remember the limit. Early warning gives seconds, not minutes, and it does not replace strong building design. The same physics that gives warning also explains why buildings need to flex and hold.</p>"
+  },
+  {
+   "tag": "Go deeper",
+   "h": "Go deeper: the hole that stopped at 12 kilometres",
+   "b": "<p>The Kola Superdeep Borehole on the Kola Peninsula in northwest Russia was drilled by Soviet scientists from 1970. The aim was to study the rock at great depth and test ideas about the crust and the layers below it. The hole reached about 12,262 metres, and drilling later stopped.</p><p>The drilling taught scientists something that simple models had not predicted. At depth the rock was much hotter than expected. Some early estimates put the temperature near the bottom at around 100 degrees Celsius, but the measured figure was far higher, at around 180 degrees. Careful measurement of the rock is what revealed the gap.</p><p>The borehole also shows the limits of drilling. Even the deepest hole has reached only a tiny fraction of the distance to the core, which lies about 2,900 kilometres down. For that reason, most of what we know about the deep Earth comes from seismic waves, which pass through the whole planet.</p><p>Drilling gives direct samples but only near the surface. Seismology gives a global picture, but as inferred structure. Good geology uses both. For the exam, keep two numbers in mind: about 12 kilometres for the hole and about 2,900 kilometres for the core boundary.</p>"
+  },
+  {
+   "tag": "Recap",
+   "h": "Recap: the main points",
+   "b": "<ul><li>P waves are the fastest and can pass through solids and liquids.</li><li>S waves are slower and cannot pass through liquid.</li><li>Oldham (1906) used the P-wave shadow zone to argue for a central core.</li><li>Mohorovičić (1909) found the Moho, the boundary at the base of the crust.</li><li>Gutenberg (1914) located the core-mantle boundary at about 2,900 km.</li><li>Lehmann (1936) identified a solid inner core.</li></ul><p>Seismic waves let us see inside a planet we cannot drill. The layers are known from how waves behave, and the models are refined as new data arrive.</p>"
+  },
+  {
+   "tag": "Exam lens",
+   "cls": "exam",
+   "h": "How exam questions test it",
+   "b": "<p><b>Likely question 1.</b> \"Discuss how seismic waves have helped us understand the interior of the Earth.\"<br>Answer outline: define P, S and surface waves; explain changes in speed and the shadow zones; name Oldham, Mohorovičić, Gutenberg and Lehmann; end with the layered model.</p><p><b>Likely question 2.</b> \"Explain why the S-wave shadow zone supports the view that the outer core is liquid.\"<br>Answer outline: S waves are shear waves that cannot pass through liquid; describe the missing band on the far side of the planet; link it to a liquid outer core.</p><p><b>Likely question 3.</b> \"Seismic waves are central to hazard planning in India. Comment with examples.\"<br>Answer outline: explain what waves reveal about faults and energy release; cite the 1897 Assam earthquake, the seismic zoning in IS 1893 and the national monitoring network; note the limits of prediction and the value of early warning.</p>"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Consider the following statements:\n1. P waves can travel through both solids and liquids.\n2. S waves travel faster than P waves.\nWhich of the statements given above is/are correct?",
+   "o": [
+    "1 only",
+    "2 only",
+    "1 and 2 only",
+    "Neither 1 nor 2"
+   ],
+   "a": 0,
+   "w": "1 is true: P waves pass through solids and liquids. 2 is false: S waves are slower, so they arrive after P waves."
+  },
+  {
+   "q": "Consider the following statements:\n1. The Moho is the boundary between the crust and the mantle.\n2. Oldham used shadow zones in 1906 to argue that Earth has a central core.\n3. Inge Lehmann found the inner core to be liquid.\nWhich of the statements given above is/are correct?",
+   "o": [
+    "2 and 3 only",
+    "1 and 3 only",
+    "1 and 2 only",
+    "1, 2 and 3"
+   ],
+   "a": 2,
+   "w": "1 is true: the Moho lies at the base of the crust. 2 is true: Oldham's shadow-zone work pointed to a core. 3 is false: Lehmann found a solid inner core."
+  },
+  {
+   "q": "Consider the following statements:\n1. The P-wave shadow zone lies roughly 100 to 140 degrees from an earthquake.\n2. S waves can travel through the liquid outer core.\n3. Shadow zones were used to argue that Earth has a dense central core.\nHow many of the statements given above are correct?",
+   "o": [
+    "All three",
+    "Only two",
+    "Only one",
+    "None"
+   ],
+   "a": 1,
+   "w": "1 is true: the shadow zone lies roughly 100 to 140 degrees away. 2 is false: S waves cannot pass through liquid. 3 is true: Oldham used this to argue for a core. Two are correct."
+  },
+  {
+   "q": "Consider the following statements:\nStatement-I: Seismologists can estimate the distance to an earthquake from the time gap between P-wave and S-wave arrivals.\nStatement-II: S waves travel faster than P waves.\nWhich one of the following is correct in respect of the above statements?",
+   "o": [
+    "Both Statement-I and Statement-II are individually true and Statement-II is the correct explanation of Statement-I",
+    "Both Statement-I and Statement-II are individually true but Statement-II is not the correct explanation of Statement-I",
+    "Statement-I is true but Statement-II is false",
+    "Statement-I is false but Statement-II is true"
+   ],
+   "a": 2,
+   "w": "Statement-I is true: the gap grows with distance, so it gives distance. Statement-II is false: S waves are slower than P waves."
+  },
+  {
+   "q": "Which one of the following is NOT a layer boundary inside the Earth?",
+   "o": [
+    "The Moho",
+    "The core-mantle boundary",
+    "The inner core boundary",
+    "The P-wave shadow zone"
+   ],
+   "a": 3,
+   "w": "The Moho, the core-mantle boundary and the inner core boundary are all boundaries inside the Earth. The P-wave shadow zone is a region on the surface, not a layer."
+  },
+  {
+   "q": "Which seismic wave arrives first at a seismograph?",
+   "o": [
+    "S waves",
+    "P waves",
+    "Surface waves",
+    "Core waves"
+   ],
+   "a": 1,
+   "w": "P waves are the fastest seismic waves, so they arrive first. S waves are slower, and surface waves are slower still."
+  },
+  {
+   "q": "Why are S waves absent on the far side of the Earth from an earthquake?",
+   "o": [
+    "They cannot pass through liquid",
+    "They are absorbed by the crust",
+    "They travel only along the surface",
+    "They turn into P waves"
+   ],
+   "a": 0,
+   "w": "S waves cannot pass through liquid, and the outer core is liquid. The other options do not explain the missing waves."
+  },
+  {
+   "q": "Who used earthquake shadow zones in 1906 to argue for a central core?",
+   "o": [
+    "Andrija Mohorovičić",
+    "Richard Dixon Oldham",
+    "Beno Gutenberg",
+    "Inge Lehmann"
+   ],
+   "a": 1,
+   "w": "Oldham argued for a central core in 1906. Mohorovičić found the Moho in 1909, Gutenberg located the core boundary in 1914, and Lehmann found the inner core in 1936."
+  },
+  {
+   "q": "In which year did Inge Lehmann identify a solid inner core?",
+   "o": [
+    "1936",
+    "1906",
+    "1909",
+    "1914"
+   ],
+   "a": 0,
+   "w": "Lehmann identified the solid inner core in 1936. The other years are linked to Oldham (1906), Mohorovičić (1909) and Gutenberg (1914)."
+  },
+  {
+   "q": "About how deep is the Moho under continents, on average?",
+   "o": [
+    "About 7 km",
+    "About 2,900 km",
+    "About 6,371 km",
+    "About 35 km"
+   ],
+   "a": 3,
+   "w": "The Moho is about 35 km down under continents on average, and about 7 km under oceans. The other figures are the core boundary depth and the Earth's radius."
+  }
+ ],
+ "sources": [
+  "Oldham, R.D. (1906). The constitution of the interior of the earth, as revealed by earthquakes. Quarterly Journal of the Geological Society.",
+  "Lehmann, I. (1936). P'. Publications du Bureau Central Seismologique International, Series A.",
+  "Dziewonski, A.M. and Anderson, D.L. (1981). Preliminary reference Earth model. Physics of the Earth and Planetary Interiors.",
+  "Stein, S. and Wysession, M. (2003). An Introduction to Seismology, Earthquakes, and Earth Structure. Blackwell.",
+  "Kozlovsky, E.A. (ed.) (1987). The Superdeep Well of the Kola Peninsula. Springer.",
+  "Bureau of Indian Standards. IS 1893 (Part 1): Criteria for Earthquake Resistant Design of Structures."
+ ],
+ "verified": "2026-12-11"
+}

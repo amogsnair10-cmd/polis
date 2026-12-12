@@ -1,0 +1,188 @@
+{
+ "id": "2-1-0",
+ "title": "Sediment, Lithification and Layers",
+ "emoji": "🏖️",
+ "cards": [
+  {
+   "tag": "Why this matters",
+   "h": "Most of the surface is loose stuff turned to rock",
+   "b": "<p>Sedimentary rocks cover a large share of the land surface, even though they make up only a small part of the Earth's crust by volume. They hold the record of past rivers, seas, deserts and ice. Their layers are the first thing a geologist reads.</p><p>Sedimentary rocks also matter for people. They hold groundwater, coal, oil, gas and building stone. Many of India's major water and mineral resources lie in sedimentary basins.</p><p>This topic sets up the rest of the rocks section. It explains how loose grains become solid rock.</p>"
+  },
+  {
+   "tag": "Core idea",
+   "h": "From rock to grain and back again",
+   "b": "<p>Sediment starts as rock that breaks down. <b>Weathering</b> breaks rock into pieces by heat, cold, water and chemical action. Moving water, wind and ice then carry the pieces away. Sediment is <b>deposited</b> when the transport energy drops, for example when a river slows in a lake or on a delta.</p><p>Sediment piles up in layers. As the pile grows, the deeper layers are buried. Burial sets the stage for the next step, which turns loose grains into solid rock.</p><p>The process is a cycle. Sedimentary rock can be weathered again, and its grains can start the journey once more.</p>"
+  },
+  {
+   "tag": "Key idea",
+   "h": "Lithification: squeezing and gluing",
+   "b": "<p>Loose sediment becomes solid rock through <b>lithification</b>. It has two main parts. <b>Compaction</b> squeezes the grains together as more layers pile up above. Water between the grains is pushed out, and the grains pack more tightly.</p><p><b>Cementation</b> follows. Minerals such as calcite, silica or iron oxide dissolve in water and then settle in the spaces between the grains. These minerals act like glue, holding the grains together.</p><p>Cementation can happen at low temperatures, close to the surface. The sediment becomes rock without melting. The rock stays sedimentary.</p>"
+  },
+  {
+   "tag": "Key idea",
+   "h": "Grain size and energy: reading the layers",
+   "b": "<p>Grain size tells you how much energy the water or wind had when the grains were dropped. Big grains need strong currents to move, so coarse layers suggest high energy. Fine mud settles in still water, so mud layers suggest calm conditions.</p><p>The three main groups follow this rule. <b>Conglomerate</b> is made of rounded pebbles and boulders, cemented together. <b>Sandstone</b> is made of sand-sized grains, often quartz, cemented together. <b>Shale</b> and mudstone are made of fine mud.</p><p>Shale is fine mud that has been compacted, and it often splits into thin layers.</p>"
+  },
+  {
+   "tag": "Key study",
+   "h": "Nicolas Steno's three rules",
+   "b": "<p>In 1669 the Danish scientist Nicolas Steno published a short work on how solid layers form. He gave three simple principles that still guide field geology.</p><p>The first is <b>superposition</b>. In an undisturbed sequence, each layer is older than the one above it and younger than the one below. The second is <b>original horizontality</b>. Layers are laid down nearly flat, so a tilted bed was tilted later. The third is <b>lateral continuity</b>. A layer once extended sideways until it thinned out or met a barrier.</p><p>These rules are the basis of relative dating. They let geologists put rock layers in order without knowing their exact ages.</p>"
+  },
+  {
+   "tag": "Debate",
+   "h": "Are the gaps in the record real?",
+   "b": "<p>Layers do not always form a neat stack. Sometimes a surface was eroded, and a long span of time is missing from the record. A boundary of this kind is called an <b>unconformity</b>. The missing time may be a few thousand years or many millions.</p><p>Some geologists argue that gaps are normal and that the record is always incomplete. Others argue that many apparent gaps can be filled once fossils, chemistry and dating are used together. The debate is about how much of the missing time can be recovered.</p><p>The careful view is that every sedimentary sequence is a partial record. Recognising gaps is part of reading the rocks correctly.</p>"
+  },
+  {
+   "tag": "Key idea",
+   "h": "Structures inside layers",
+   "b": "<p>Many layers hold small structures that show how they formed. <b>Cross-bedding</b> is a set of slanted layers inside a thicker bed. It forms when a current drops sand on the slope of a ripple or dune. The slant shows which way the current flowed.</p><p><b>Ripple marks</b> are small wave-like ridges on a bed surface. <b>Mud cracks</b> are polygonal cracks that form when wet mud dries and shrinks. Mud cracks suggest the surface was exposed to air for a time.</p><p>These structures are small clues, but together they let geologists rebuild past environments such as rivers, beaches, lakes and deserts.</p>"
+  },
+  {
+   "tag": "Indian angle",
+   "h": "The Vindhyan basin and the Gondwana basins",
+   "b": "<p>Central India holds one of the thickest and most important sedimentary successions of the Proterozoic. The <b>Vindhyan Supergroup</b> is a thick pile of sandstones, shales and limestones. It is exposed in parts of Madhya Pradesh, Uttar Pradesh and Rajasthan.</p><p>Later, from the Permian onwards, the Gondwana basins filled with river and lake sediments. These basins hold most of India's coal. The Gondwana rocks also preserve plant fossils, which link India's coal to the old supercontinent of Gondwana.</p><p>For UPSC geography, the message is that India's sedimentary basins are the places to look for groundwater, coal, oil and some building stone.</p>"
+  },
+  {
+   "tag": "Picture it",
+   "h": "Reading a stack of beds",
+   "b": "<p>In an undisturbed stack, the oldest bed is at the bottom and the youngest is at the top. The sketch shows how Steno's first rule turns a stack of beds into a timeline.</p><svg class=\"d\" viewBox=\"0 0 320 200\" role=\"img\" aria-label=\"Stack of sedimentary beds, youngest at top, oldest at bottom\"><rect x=\"20\" y=\"20\" width=\"200\" height=\"36\" fill=\"#f1e4c6\" stroke=\"#5d6474\"/><text x=\"30\" y=\"43\" font-size=\"12\" fill=\"#1d2433\">Youngest bed (top)</text><rect x=\"20\" y=\"56\" width=\"200\" height=\"36\" fill=\"#dceaec\" stroke=\"#5d6474\"/><text x=\"30\" y=\"79\" font-size=\"12\" fill=\"#1d2433\">Younger bed</text><rect x=\"20\" y=\"92\" width=\"200\" height=\"36\" fill=\"#f1e4c6\" stroke=\"#5d6474\"/><text x=\"30\" y=\"115\" font-size=\"12\" fill=\"#1d2433\">Older bed</text><rect x=\"20\" y=\"128\" width=\"200\" height=\"36\" fill=\"#dceaec\" stroke=\"#5d6474\"/><text x=\"30\" y=\"151\" font-size=\"12\" fill=\"#1d2433\">Oldest bed (bottom)</text><text x=\"20\" y=\"190\" font-size=\"12\" fill=\"#1d2433\">Superposition: older below, younger above</text></svg>"
+  },
+  {
+   "tag": "Go deeper",
+   "h": "Go deeper: sedimentary basins and where oil forms",
+   "b": "<p>A sedimentary basin is a large area that sinks slowly while sediment piles up. Over millions of years, a basin can hold kilometres of layers. Basins are the main places to look for groundwater, coal, oil and gas.</p><p>Oil and gas form from organic matter, mostly in fine-grained, organic-rich shales. When these rocks are buried deep enough and heated, the organic matter slowly changes into hydrocarbons. The fluid then moves into more porous rock, such as sandstone or limestone, and may be trapped under a seal of impermeable rock.</p><p>India has several important oil basins. The Cambay basin in Gujarat is a long-producing onshore basin. The Mumbai High field lies in the offshore basin west of Mumbai, in the Arabian Sea. The Krishna-Godavari basin on the east coast is another major area of study and production.</p><p>Students should remember the chain: source rock, reservoir rock and seal. The sedimentary layers provide all three, which is why this topic matters for both geology and energy. A strong exam answer names all three parts and gives an example of each, drawn from a basin the reader can describe in its own words.</p>"
+  },
+  {
+   "tag": "Recap",
+   "h": "Recap: the main points",
+   "b": "<ul><li>Weathering breaks rock; water, wind and ice carry sediment; deposition happens when energy drops.</li><li>Lithification: compaction squeezes grains, and cementation glues them together.</li><li>Grain size shows energy: conglomerate, sandstone and shale.</li><li>Cross-bedding and ripples show currents; mud cracks show drying.</li><li>Steno (1669): superposition, original horizontality and lateral continuity.</li><li>Unconformities are gaps in the record.</li><li>India: the Vindhyan Supergroup and the Gondwana basins hold key layers and coal.</li></ul><p>Layers are a timeline. Read them from bottom to top, and check for gaps.</p>"
+  },
+  {
+   "tag": "Exam lens",
+   "cls": "exam",
+   "h": "How exam questions test it",
+   "b": "<p><b>Likely question 1.</b> \"Explain the processes that turn loose sediment into sedimentary rock.\"<br>Answer outline: define lithification; describe compaction and cementation; name common cements; give an example such as sandstone.</p><p><b>Likely question 2.</b> \"Discuss how Steno's principles help in relative dating of rock layers.\"<br>Answer outline: state superposition, original horizontality and lateral continuity; apply each to a field example; note the role of unconformities.</p><p><b>Likely question 3.</b> \"Sedimentary basins are important for India's energy and water. Discuss.\"<br>Answer outline: define a basin; name groundwater, coal, oil and gas; give the Vindhyan, Gondwana and Cambay examples; note the need for careful management.</p>"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Consider the following statements:\n1. Compaction squeezes sediment grains together as more layers pile up above.\n2. Cementation happens only when sediment is heated above the melting point of rock.\nWhich of the statements given above is/are correct?",
+   "o": [
+    "1 only",
+    "2 only",
+    "1 and 2 only",
+    "Neither 1 nor 2"
+   ],
+   "a": 0,
+   "w": "1 is true: compaction packs grains more tightly under the weight above. 2 is false: cementation happens at low temperatures without melting."
+  },
+  {
+   "q": "What is the name for the principle that in an undisturbed stack, older layers lie below younger ones?",
+   "o": [
+    "Lithification",
+    "Superposition",
+    "Cross-bedding",
+    "Weathering"
+   ],
+   "a": 1,
+   "w": "Superposition is Steno's first rule: older layers lie below younger ones in an undisturbed sequence."
+  },
+  {
+   "q": "Consider the following statements:\n1. Coarse grains such as those in conglomerate usually point to strong currents.\n2. Mud cracks suggest that the surface dried out.\n3. Cross-bedding shows that the layers were folded into a dome.\nWhich of the statements given above is/are correct?",
+   "o": [
+    "2 and 3 only",
+    "1 and 3 only",
+    "1 and 2 only",
+    "1, 2 and 3"
+   ],
+   "a": 2,
+   "w": "1 is true: big grains need strong currents. 2 is true: mud cracks form as wet mud dries. 3 is false: cross-bedding shows the direction of a current."
+  },
+  {
+   "q": "Which rock forms when pebbles and boulders are cemented together?",
+   "o": [
+    "Shale",
+    "Coal",
+    "Slate",
+    "Conglomerate"
+   ],
+   "a": 3,
+   "w": "Conglomerate is made of cemented pebbles and boulders. Shale is made of fine mud."
+  },
+  {
+   "q": "Consider the following statements:\n1. Steno's principle of lateral continuity says layers once extended sideways.\n2. Sandstone is often made of quartz grains cemented together.\n3. Conglomerate is made of fine mud that settled in still water.\nHow many of the statements given above are correct?",
+   "o": [
+    "Only two",
+    "Only one",
+    "None",
+    "All three"
+   ],
+   "a": 0,
+   "w": "1 is true: layers once extended sideways. 2 is true: sandstone is cemented sand, often quartz. 3 is false: conglomerate is made of pebbles and boulders, and fine mud makes shale. Only two are correct."
+  },
+  {
+   "q": "In which year did Nicolas Steno publish his work on layers?",
+   "o": [
+    "1815",
+    "1669",
+    "1928",
+    "1884"
+   ],
+   "a": 1,
+   "w": "Steno published his principles in 1669."
+  },
+  {
+   "q": "Consider the following statements:\nStatement-I: Sedimentary rocks cover a large share of the land surface.\nStatement-II: Sedimentary rocks form only from lava that has cooled quickly.\nWhich one of the following is correct in respect of the above statements?",
+   "o": [
+    "Both Statement-I and Statement-II are individually true and Statement-II is the correct explanation of Statement-I",
+    "Both Statement-I and Statement-II are individually true but Statement-II is not the correct explanation of Statement-I",
+    "Statement-I is true but Statement-II is false",
+    "Statement-I is false but Statement-II is true"
+   ],
+   "a": 2,
+   "w": "Statement-I is true: sedimentary rocks cover a large share of the surface. Statement-II is false: sediment forms from weathered material, not only from quick-cooled lava."
+  },
+  {
+   "q": "Which process breaks rock into sediment at the start of the cycle?",
+   "o": [
+    "Metamorphism",
+    "Crystallisation",
+    "Subduction",
+    "Weathering"
+   ],
+   "a": 3,
+   "w": "Weathering breaks rock into pieces, which transport then carries away."
+  },
+  {
+   "q": "Which one of the following is NOT a transport agent for sediment?",
+   "o": [
+    "Lava flows",
+    "Rivers",
+    "Wind",
+    "Glaciers"
+   ],
+   "a": 0,
+   "w": "Rivers, wind and glaciers carry sediment. Lava flows are molten rock, not a sediment carrier."
+  },
+  {
+   "q": "Which large Proterozoic sedimentary succession lies in central India?",
+   "o": [
+    "Deccan Traps",
+    "Vindhyan Supergroup",
+    "Dharwar schists",
+    "Eastern Ghats granulites"
+   ],
+   "a": 1,
+   "w": "The Vindhyan Supergroup is a thick Proterozoic sedimentary succession in central India."
+  }
+ ],
+ "sources": [
+  "Steno, N. (1669). De solido intra solidum naturaliter contento dissertationis prodromus. Florence.",
+  "Grotzinger, J. and Jordan, T. Understanding Earth. W.H. Freeman.",
+  "Pettijohn, F.J. Sedimentary Rocks. Harper and Row.",
+  "Krishnan, M.S. Geology of India and Burma.",
+  "Geological Survey of India, publications on the Vindhyan Supergroup and the Gondwana basins."
+ ],
+ "verified": "2026-12-11"
+}

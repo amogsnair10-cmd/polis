@@ -1,0 +1,187 @@
+{
+ "id": "2-0-1",
+ "title": "Intrusive vs Extrusive Rocks",
+ "emoji": "🪨",
+ "cards": [
+  {
+   "tag": "Why this matters",
+   "h": "One magma, two very different rocks",
+   "b": "<p>Imagine two rocks of the same chemistry. One is a granite with large, glittering crystals. The other is a black glassy rock that breaks with a sharp edge. Both began as magma. The difference lies in where they cooled.</p><p>Geologists first split igneous rocks into two groups: <b>intrusive</b> rocks, which cool underground, and <b>extrusive</b> rocks, which cool at the surface. This split is the first question to ask about any igneous rock in the field.</p><p>The split matters for mining, for building stone and for hazards. Deep intrusions can hold valuable minerals, while surface lava can flow over towns.</p>"
+  },
+  {
+   "tag": "Core idea",
+   "h": "Cooling place sets the texture",
+   "b": "<p>Intrusive rocks, also called plutonic rocks, cool slowly, deep underground. They are usually <b>coarse-grained</b>, with crystals large enough to see with the eye. Granite is the classic example.</p><p>Extrusive rocks, also called volcanic rocks, cool quickly at the surface or in the air. They are usually <b>fine-grained</b> or glassy, because the crystals have little time to grow. Basalt is the classic example.</p><p>The two groups can have the same chemistry. Granite and rhyolite are chemically similar, and so are basalt and gabbro. The main difference is the cooling place, and that shows up as the texture.</p>"
+  },
+  {
+   "tag": "Key idea",
+   "h": "Dykes, sills and batholiths",
+   "b": "<p>Intrusive bodies come in many shapes. A <b>dyke</b> is a sheet of rock that cuts across the layers of the rock around it. A <b>sill</b> is a sheet that runs parallel to those layers.</p><p>A <b>batholith</b> is a very large body of intrusive rock. Its exposed surface is usually more than 100 square kilometres. Many batholiths are exposed in the cores of mountain ranges.</p><p>The simple test is the layers. If the intrusion cuts across them, it is a dyke. If it lies along them, it is a sill. A batholith is too big to see whole and is mapped from many exposures.</p>"
+  },
+  {
+   "tag": "Key idea",
+   "h": "Extrusive rocks: lava, glass and froth",
+   "b": "<p>Lava that cools into a glassy rock is called <b>obsidian</b>. It has no crystals and breaks with sharp, curved edges. Lava full of gas bubbles can cool into <b>pumice</b>, which is light and frothy. Some pumice is light enough to float on water.</p><p>Fine ash that falls from an eruption can harden into <b>tuff</b>. Extrusive rocks often form lava flows, which spread out in sheets or pile up as domes.</p><p>Many lava flows also trap gas bubbles, which give the rock a frothy or pitted look.</p>"
+  },
+  {
+   "tag": "Key study",
+   "h": "Porphyritic and pegmatitic textures",
+   "b": "<p>A <b>porphyry</b> has a porphyritic texture. Large crystals, called phenocrysts, sit in a fine background. This shows two stages of cooling. The large crystals grew first, slowly, deep down. Then the magma moved up and cooled quickly, forming the fine background.</p><p>At the other extreme is a <b>pegmatite</b>. It is an intrusive rock with very coarse crystals, sometimes many centimetres across. Pegmatites form late, from water-rich melt that is left after most of the magma has crystallised.</p><p>Pegmatites are often the source of mica, gemstones such as tourmaline and beryl, and some rare elements.</p>"
+  },
+  {
+   "tag": "Debate",
+   "h": "Is the line between intrusive and extrusive always sharp?",
+   "b": "<p>The two groups are useful but not perfect. Some magma stops in shallow chambers, close to the surface. Rocks formed there are called <b>hypabyssal</b>. They have grain sizes between the coarse intrusive and fine extrusive types, and they often form dykes and sills.</p><p>A second problem is the cooling time. Texture depends on how fast the rock cooled, not only on its depth. A lava that cools slowly under a thick flow may end up coarser than expected. A deep intrusion that cools quickly near its edge may show a finer margin.</p><p>Geologists therefore treat intrusive and extrusive as the two ends of a range. The careful question in the field is: what does the texture say about cooling speed?</p>"
+  },
+  {
+   "tag": "Indian angle",
+   "h": "Dolerite dykes across the Indian shield",
+   "b": "<p>The old rocks of peninsular India, called the Indian shield, are cut by many dykes. Dolerite dykes, a medium-grained rock of basaltic chemistry, are common in these old terrains. Their trends are mapped because they record past cracking of the crust.</p><p>Some dykes in India are linked to the same magmatic episodes that produced the Deccan Traps. Geologists compare the age and chemistry of dykes and flows to test that link. Not every dyke is linked, so each one needs its own dating.</p><p>For UPSC geography, the main idea is that the Indian shield is not made of only one rock. Its igneous history includes intrusions, lava flows and dykes of many ages.</p>"
+  },
+  {
+   "tag": "In the field",
+   "h": "Clues to tell them apart",
+   "b": "<p>In the field, start with grain size. Use a hand lens to see whether the crystals can be made out by eye. Coarse crystals suggest an intrusive rock. Glassy or very fine material suggests an extrusive rock.</p><p>Next look at the shape of the body. A rock that cuts across layers is probably a dyke. A thick, sheet-like body along layers is probably a sill. Look at the edges, too. Chilled, glassy margins often mark a body that cooled against cold rock.</p><p>Finally look for gas holes. Vesicles usually point to shallow lava, because gas escapes near the surface.</p>"
+  },
+  {
+   "tag": "Picture it",
+   "h": "Where each intrusion sits",
+   "b": "<p>The sketch shows how one magma source can produce several bodies. Lava flows out at the surface. A dyke feeds it from below, a sill spreads along the layers, and a batholith forms a large body deep down.</p><svg class=\"d\" viewBox=\"0 0 320 200\" role=\"img\" aria-label=\"Lava flow, dyke, sill and batholith\"><rect x=\"0\" y=\"60\" width=\"320\" height=\"140\" fill=\"#f1e4c6\"/><rect x=\"20\" y=\"40\" width=\"110\" height=\"18\" fill=\"#a3362a\"/><text x=\"20\" y=\"32\" font-size=\"12\" fill=\"#1d2433\">Lava flow (extrusive)</text><rect x=\"200\" y=\"60\" width=\"12\" height=\"70\" fill=\"#5d6474\"/><text x=\"218\" y=\"100\" font-size=\"12\" fill=\"#1d2433\">Dyke</text><rect x=\"40\" y=\"120\" width=\"120\" height=\"10\" fill=\"#5d6474\"/><text x=\"40\" y=\"116\" font-size=\"12\" fill=\"#1d2433\">Sill</text><ellipse cx=\"260\" cy=\"168\" rx=\"55\" ry=\"26\" fill=\"#5d6474\"/><text x=\"8\" y=\"190\" font-size=\"12\" fill=\"#1d2433\">Batholith</text><text x=\"8\" y=\"80\" font-size=\"12\" fill=\"#1d2433\">Underground: intrusive</text></svg>"
+  },
+  {
+   "tag": "Go deeper",
+   "h": "Go deeper: the Koderma mica belt and pegmatites",
+   "b": "<p>Pegmatites are one of the most useful intrusive rocks for minerals. Because they form late from water-rich melt, they can grow very large crystals and gather rare elements. Their crystals are used in many products.</p><p>India's best-known pegmatite field is the Koderma-Gaya belt, which runs through Jharkhand and Bihar. It has long been known for <b>sheet mica</b>, mica that can be split into thin, flexible sheets. Sheet mica has been used for electrical insulation, and ground mica is used in paints and cosmetics.</p><p>Mining in these areas has raised concerns about working conditions, safety and the environment, and regulation has been a long-running issue. The rock sets the resource, but people and policy decide how it is mined.</p><p>A geologist asks three questions about a pegmatite. How big are the crystals? What minerals are present? Was the melt rich in water and rare elements? These answers help predict where a mineral deposit may be found, but each site needs its own survey before any claim is made. Good field practice is to record the exact location, sketch the crystal sizes and keep a sample, so that later workers can check the texture against the mineral list.</p>"
+  },
+  {
+   "tag": "Recap",
+   "h": "Recap: the main points",
+   "b": "<ul><li>Intrusive rocks cool slowly underground and are coarse-grained, such as granite.</li><li>Extrusive rocks cool quickly at the surface and are fine-grained or glassy, such as basalt and obsidian.</li><li>Dykes cut across layers; sills run along them; batholiths are very large.</li><li>Pumice is frothy and can float; hypabyssal rocks sit between the two groups.</li><li>India: dolerite dykes cross the Indian shield; pegmatites in the Koderma-Gaya belt yield sheet mica.</li></ul><p>Texture, not just chemistry, tells you where a rock cooled.</p>"
+  },
+  {
+   "tag": "Exam lens",
+   "cls": "exam",
+   "h": "How exam questions test it",
+   "b": "<p><b>Likely question 1.</b> \"Distinguish between intrusive and extrusive igneous rocks, with examples.\"<br>Answer outline: define each by the cooling place; give texture and grain size; give examples such as granite, basalt and obsidian; note the shallow middle group.</p><p><b>Likely question 2.</b> \"Explain the forms of igneous intrusions and their significance for mining.\"<br>Answer outline: describe dykes, sills and batholiths; link pegmatites to minerals such as mica; give the Koderma-Gaya example; mention the need for surveys.</p><p><b>Likely question 3.</b> \"Texture is a more reliable clue than chemistry to how a rock formed. Discuss.\"<br>Answer outline: explain the cooling-speed link; show that chemistry can be shared by intrusive and extrusive rocks; use porphyritic texture; state the limits and the need for field and lab work.</p>"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Consider the following statements:\n1. Intrusive rocks cool slowly underground and tend to be coarse-grained.\n2. Obsidian is an intrusive rock with large crystals.\nWhich of the statements given above is/are correct?",
+   "o": [
+    "2 only",
+    "1 and 2 only",
+    "Neither 1 nor 2",
+    "1 only"
+   ],
+   "a": 3,
+   "w": "1 is true: slow cooling underground gives coarse grains. 2 is false: obsidian is a glassy extrusive rock with no crystals."
+  },
+  {
+   "q": "Which glassy rock forms when lava cools very quickly?",
+   "o": [
+    "Granite",
+    "Obsidian",
+    "Gneiss",
+    "Marble"
+   ],
+   "a": 1,
+   "w": "Obsidian is a glassy extrusive rock that forms from quickly cooled lava."
+  },
+  {
+   "q": "Consider the following statements:\n1. A dyke cuts across the layers of the rock it intrudes.\n2. A sill runs parallel to the layers of the rock around it.\n3. A batholith is a thin sheet of lava.\nWhich of the statements given above is/are correct?",
+   "o": [
+    "1 and 3 only",
+    "2 and 3 only",
+    "1 and 2 only",
+    "1, 2 and 3"
+   ],
+   "a": 2,
+   "w": "1 is true: dykes cut across layers. 2 is true: sills lie along them. 3 is false: a batholith is a very large intrusive body, not a thin lava sheet."
+  },
+  {
+   "q": "Which frothy rock full of gas bubbles can sometimes float on water?",
+   "o": [
+    "Pumice",
+    "Batholith",
+    "Dyke",
+    "Sill"
+   ],
+   "a": 0,
+   "w": "Pumice is frothy and light, and some of it floats. The other three are intrusive bodies, not frothy rock."
+  },
+  {
+   "q": "Consider the following statements:\n1. Pumice is frothy and full of gas bubbles.\n2. Pegmatites are very coarse-grained rocks.\n3. Hypabyssal rocks are always fine-grained and glassy.\nHow many of the statements given above are correct?",
+   "o": [
+    "All three",
+    "Only one",
+    "None",
+    "Only two"
+   ],
+   "a": 3,
+   "w": "1 is true. 2 is true: pegmatites have very coarse crystals. 3 is false: hypabyssal rocks have grain sizes between the coarse and fine groups. Only two are correct."
+  },
+  {
+   "q": "Which intrusive body cuts across the layers of the rock around it?",
+   "o": [
+    "Sill",
+    "Dyke",
+    "Batholith",
+    "Lava flow"
+   ],
+   "a": 1,
+   "w": "A dyke cuts across layers. A sill lies along them. A batholith is very large, and a lava flow is extrusive."
+  },
+  {
+   "q": "Consider the following statements:\nStatement-I: Porphyritic rocks have large crystals set in a fine background.\nStatement-II: Porphyritic texture shows crystals that grew in one stage of rapid cooling.\nWhich one of the following is correct in respect of the above statements?",
+   "o": [
+    "Both Statement-I and Statement-II are individually true and Statement-II is the correct explanation of Statement-I",
+    "Both Statement-I and Statement-II are individually true but Statement-II is not the correct explanation of Statement-I",
+    "Statement-I is true but Statement-II is false",
+    "Statement-I is false but Statement-II is true"
+   ],
+   "a": 2,
+   "w": "Statement-I is true: large crystals sit in a fine background. Statement-II is false: porphyritic texture shows two stages of cooling."
+  },
+  {
+   "q": "What is a pegmatite best known for?",
+   "o": [
+    "Very coarse crystals",
+    "Glassy surface",
+    "Frothy texture",
+    "Thin layers of mud"
+   ],
+   "a": 0,
+   "w": "Pegmatites are intrusive rocks with very coarse crystals. The other options describe extrusive or sedimentary rocks."
+  },
+  {
+   "q": "Which one of the following is NOT a feature of extrusive rocks?",
+   "o": [
+    "Cool quickly at the surface",
+    "Often fine-grained or glassy",
+    "Form large batholiths underground",
+    "Include obsidian and pumice"
+   ],
+   "a": 2,
+   "w": "The first, second and fourth describe extrusive rocks. Batholiths are large intrusive bodies that form underground."
+  },
+  {
+   "q": "In which Indian states is the Koderma-Gaya mica belt?",
+   "o": [
+    "Kerala",
+    "Jharkhand and Bihar",
+    "Rajasthan",
+    "Odisha"
+   ],
+   "a": 1,
+   "w": "The Koderma-Gaya belt runs through Jharkhand and Bihar and is known for sheet mica from pegmatites."
+  }
+ ],
+ "sources": [
+  "Winter, J.D. An Introduction to Igneous and Metamorphic Petrology. Prentice Hall.",
+  "Grotzinger, J. and Jordan, T. Understanding Earth. W.H. Freeman.",
+  "Krishnan, M.S. Geology of India and Burma.",
+  "Geological Survey of India, publications on the Indian shield dyke swarms and the Koderma-Gaya mica belt."
+ ],
+ "verified": "2026-12-11"
+}

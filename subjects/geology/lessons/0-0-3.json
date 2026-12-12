@@ -1,0 +1,188 @@
+{
+ "id": "0-0-3",
+ "title": "Earth's Age and Radiometric Dating",
+ "emoji": "⏳",
+ "cards": [
+  {
+   "tag": "Why this matters",
+   "h": "How old is old?",
+   "b": "<p>Geology is a science of long time. Mountains rise and wear down, oceans open and close, and species appear and vanish over spans far longer than a human life. To read that history, we need dates, and the dates must be right.</p><p>In 1788 the Scottish geologist James Hutton argued that the Earth had a very long history and that its rocks record slow processes that go on over immense periods. His view was controversial, because many people then expected a much shorter history.</p><p>This lesson explains how we measure the age of the Earth, why the answer is about 4.54 billion years, and how this shapes the way we read the rocks of India.</p>"
+  },
+  {
+   "tag": "Core idea",
+   "h": "Radioactive clocks: parent, daughter and half-life",
+   "b": "<p>Some atoms are unstable. They break down, or decay, into other atoms at a steady rate. The original atom is the <b>parent</b>, and the new atom is the <b>daughter</b>. The time taken for half of the parent atoms to decay is the <b>half-life</b>.</p><p>Each pair has its own half-life. Uranium-238 decays to lead-206 with a half-life of about 4.47 billion years. Uranium-235 decays to lead-207 with a half-life of about 0.70 billion years. Potassium-40 decays to argon-40 with a half-life of about 1.25 billion years. Carbon-14 decays to nitrogen-14 with a half-life of about 5,730 years.</p><p>Because the rate is steady, measuring the ratio of parent to daughter in a rock tells us how long the clock has been running.</p>"
+  },
+  {
+   "tag": "Key idea",
+   "h": "Kelvin's wrong answer and Holmes's right direction",
+   "b": "<p>In the nineteenth century, the physicist William Thomson, later Lord Kelvin, estimated the age of the Earth by calculating how long it would take a hot planet to cool. His estimates ranged over tens of millions of years, far too short for the rocks and the fossils.</p><p>The missing ingredient was radioactivity. In 1913 the British geologist Arthur Holmes published <i>The Age of the Earth</i>. He argued that heat from radioactive decay could keep the Earth hot for much longer, and he proposed that the Earth was more than a billion years old.</p><p>Holmes was right in direction and largely right in spirit. He later became one of the leading advocates of radiometric dating.</p>"
+  },
+  {
+   "tag": "Key study",
+   "h": "Clair Patterson and the meteorite clock, 1956",
+   "b": "<p>In 1956 the American geochemist Clair Patterson published a careful study of lead isotopes in meteorites. He used a meteorite from Canyon Diablo, in Arizona, and other samples. Meteorites are thought to have formed with the early solar system, and they give a clean record because they were not reworked by Earth's tectonics.</p><p>Patterson's result was about 4.55 billion years. He took that to be the age of the solar system, and the Earth formed at about the same time. Later work has refined the figure to about 4.54 billion years for the Earth itself.</p><p>Patterson's careful work also showed how easily modern samples become contaminated with lead. He later became known for his campaign against lead in petrol.</p>"
+  },
+  {
+   "tag": "Key idea",
+   "h": "Zircon: a mineral that keeps the clock honest",
+   "b": "<p>Zircon is a mineral that often takes up uranium when it crystallises, but it rejects lead. Any lead inside a zircon crystal must therefore have come from the decay of uranium since the crystal formed. That makes zircon one of the best clocks for uranium-lead dating.</p><p>Zircon grains are tough, so they survive weathering and are carried into sediments. Zircon crystals from the Jack Hills in Western Australia have been dated to about 4.4 billion years, making them among the oldest known pieces of Earth material.</p><p>The method depends on a few assumptions. The sample must have stayed closed to lead and uranium, and the starting amount of lead must be known or estimated. Good labs test those assumptions.</p>"
+  },
+  {
+   "tag": "How it works",
+   "h": "Choosing the right clock",
+   "b": "<p>No single clock fits every job. The half-life must match the age of the rock. Carbon-14 has a short half-life, about 5,730 years, so it can date only recent organic material, roughly up to 50,000 years old. It cannot date old rocks, because almost all of the carbon-14 would have gone.</p><p>Potassium-argon and argon-argon dating are used for volcanic rocks that contain potassium, because the argon escapes when the rock melts and then accumulates after it cools. Uranium-lead dating, often on zircon, is the workhorse for the oldest rocks.</p><p>Heating can reset a clock. If a rock is melted or heated enough, the daughter atoms may escape and the count starts again. Geologists therefore check the rock's history before trusting a date.</p>"
+  },
+  {
+   "tag": "Debate",
+   "h": "Can we trust the clocks?",
+   "b": "<p>Radiometric dating is one of the most powerful tools in geology, but it rests on assumptions. Decay rates are treated as constant. Samples are assumed to be closed systems. The starting amount of the daughter isotope must be known or modelled.</p><p>Critics point out that contamination, weathering and heating can all disturb a clock. The usual reply is cross-checking. When two or three independent clocks give the same answer for one rock, the date is more secure. When they disagree, the sample is examined more closely.</p><p>The careful position is that radiometric dates are reliable when they agree across methods and when the rock's history is understood. A single date from a single method should always be treated with some caution.</p>"
+  },
+  {
+   "tag": "Indian angle",
+   "h": "India's ancient rocks and the Deccan Traps",
+   "b": "<p>India holds some of the oldest rocks on Earth. The Dharwar craton in southern India contains rocks dated to more than 3 billion years, and the Singhbhum craton in eastern India also contains very old rocks. These ancient cores are the stable shield on which younger rocks lie.</p><p>India also has one of the most dramatic volcanic events in its history. The Deccan Traps are vast layers of basalt lava in western and central India. They are dated to about 66 million years ago, the time of the boundary between the Cretaceous and the Palaeogene periods.</p><p>Indian research institutes, including the Wadia Institute of Himalayan Geology in Dehradun and the Geological Survey of India, carry out dating work. For UPSC, link radiometric dates to the Dharwar craton, the Deccan Traps and the story of the Indian plate.</p>"
+  },
+  {
+   "tag": "In real life",
+   "h": "Try it: a half-life coin game",
+   "b": "<p>You can model radioactive decay with coins. Put 100 coins on a table, all heads up. Flip them all once. Every coin that lands tails has decayed. Remove those coins and count the ones left. Roughly half should remain.</p><p>Repeat the flip with the remaining coins. After each round, about half of the coins are left. You have just modelled a half-life. The rule is that the proportion remaining halves each time, not the number of years.</p><p>This is why radiometric dating works. The ratio of parent to daughter tells us how many half-lives have passed, and from that we can work out the age.</p>"
+  },
+  {
+   "tag": "Go deeper",
+   "h": "Go deeper: why meteorites give the age of the Earth",
+   "b": "<p>The age of the Earth cannot be measured directly from Earth rocks alone, because the oldest surface rocks have been recycled by plate tectonics and erosion. Scientists therefore look for materials that formed early and were not reworked. Meteorites are the best candidates. Many of them are thought to be remnants of the material that formed the planets.</p><p>The method used by Patterson depended on lead isotopes. Lead has several isotopes, and their ratios change in a known way as uranium decays. By comparing the ratios in meteorite lead with those in a modern reference sample, Patterson could estimate when the lead had separated from the uranium. The Canyon Diablo meteorite gave his best result.</p><p>Later studies of the Moon and of other meteorites have refined the figure. The current scientific estimate for the Earth is about 4.54 billion years, with a small uncertainty.</p><p>The Indian context is useful for the exam. The oldest Indian rocks are older than 3 billion years, but they are far younger than the Earth. The Deccan Traps, at about 66 million years, are a much younger event. Keep both points in mind when you read a question about the age of rocks or the age of the Earth.</p>"
+  },
+  {
+   "tag": "Recap",
+   "h": "Recap: the main points",
+   "b": "<ul><li>Parent atoms decay into daughter atoms at a steady rate, measured by a half-life.</li><li>Kelvin's cooling estimates were too short, because they left out radioactive heat.</li><li>Holmes (1913) argued for a much older Earth based on radioactivity.</li><li>Patterson (1956) used meteorite lead to get about 4.55 billion years.</li><li>Zircon is a key uranium-lead clock, because it rejects lead when it forms.</li><li>Carbon-14 is useful only for recent material, up to about 50,000 years.</li></ul><p>The Earth is about 4.54 billion years old. Indian rocks, the Dharwar craton and the Deccan Traps, span much of that history.</p>"
+  },
+  {
+   "tag": "Exam lens",
+   "cls": "exam",
+   "h": "How exam questions test it",
+   "b": "<p><b>Likely question 1.</b> \"Discuss the principle of radiometric dating and its limitations.\"<br>Answer outline: define parent and daughter isotopes and half-life; describe a suitable pair for old rocks; list the assumptions, including closed-system behaviour and known starting amounts; note that heating can reset the clock.</p><p><b>Likely question 2.</b> \"How has the age of the Earth been determined? Examine the contribution of Clair Patterson.\"<br>Answer outline: describe the early estimates of Kelvin and the role of radioactivity; explain Patterson's meteorite lead method and the figure of about 4.55 billion years; give the current estimate of about 4.54 billion years for the Earth.</p><p><b>Likely question 3.</b> \"Comment on the geological significance of the Deccan Traps.\"<br>Answer outline: describe the basalt lava flows of western and central India; give their date of about 66 million years ago; link them to the Cretaceous-Palaeogene boundary and to debates about the mass extinction.</p>"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Consider the following statements:\n1. Carbon-14 dating is suitable for dating the Earth itself.\n2. The half-life of a radioactive isotope is the time taken for half of its parent atoms to decay.\nWhich of the statements given above is/are correct?",
+   "o": [
+    "1 only",
+    "1 and 2 only",
+    "Neither 1 nor 2",
+    "2 only"
+   ],
+   "a": 3,
+   "w": "1 is false: carbon-14 is useful only for recent organic material, up to about 50,000 years. 2 is true: that is the definition of half-life."
+  },
+  {
+   "q": "Consider the following statements:\n1. Uranium-lead dating can be used on zircon crystals.\n2. Potassium-argon dating is best suited to rocks that contain no potassium.\n3. Patterson's meteorite work gave an age of about 4.5 billion years for the Earth.\nWhich of the statements given above is/are correct?",
+   "o": [
+    "2 and 3 only",
+    "1 and 3 only",
+    "1 and 2 only",
+    "1, 2 and 3"
+   ],
+   "a": 1,
+   "w": "1 is true: zircon takes up uranium and rejects lead. 2 is false: potassium-argon dating works on rocks that contain potassium. 3 is true: meteorite lead gave about 4.55 billion years."
+  },
+  {
+   "q": "Consider the following statements:\n1. The half-life of carbon-14 is about 5,730 years.\n2. Uranium-238 decays to lead-206.\n3. Heating a rock cannot reset its radiometric clock.\nHow many of the statements given above are correct?",
+   "o": [
+    "All three",
+    "Only one",
+    "Only two",
+    "None"
+   ],
+   "a": 2,
+   "w": "1 is true: the carbon-14 half-life is about 5,730 years. 2 is true: uranium-238 gives lead-206. 3 is false: heating can reset the clock. Two are correct."
+  },
+  {
+   "q": "Consider the following statements:\nStatement-I: Carbon-14 dating is unsuitable for rocks millions of years old.\nStatement-II: Carbon-14 has a half-life of only about 5,730 years.\nWhich one of the following is correct in respect of the above statements?",
+   "o": [
+    "Both Statement-I and Statement-II are individually true and Statement-II is the correct explanation of Statement-I",
+    "Both Statement-I and Statement-II are individually true but Statement-II is not the correct explanation of Statement-I",
+    "Statement-I is true but Statement-II is false",
+    "Statement-I is false but Statement-II is true"
+   ],
+   "a": 0,
+   "w": "Both are true. Carbon-14's short half-life means it is gone long before millions of years pass, which explains why it cannot date old rocks."
+  },
+  {
+   "q": "Which one of the following is NOT a correct parent-daughter pair in radiometric dating?",
+   "o": [
+    "Uranium-238 to lead-206",
+    "Potassium-40 to argon-40",
+    "Carbon-14 to nitrogen-14",
+    "Potassium-40 to lead-206"
+   ],
+   "a": 3,
+   "w": "Uranium-238 gives lead-206, potassium-40 gives argon-40, and carbon-14 gives nitrogen-14. Potassium-40 does not decay to lead-206."
+  },
+  {
+   "q": "What is the approximate age of the Earth?",
+   "o": [
+    "About 4.54 billion years",
+    "About 66 million years",
+    "About 780,000 years",
+    "About 5,730 years"
+   ],
+   "a": 0,
+   "w": "Radiometric dating gives about 4.54 billion years. The other figures belong to other events or to carbon-14."
+  },
+  {
+   "q": "What is the half-life of carbon-14?",
+   "o": [
+    "About 1.25 billion years",
+    "About 5,730 years",
+    "About 4.47 billion years",
+    "About 66 million years"
+   ],
+   "a": 1,
+   "w": "Carbon-14 has a half-life of about 5,730 years. The other figures belong to potassium-40, uranium-238 and the Deccan Traps."
+  },
+  {
+   "q": "Which mineral is widely used in uranium-lead dating because it rejects lead when it forms?",
+   "o": [
+    "Zircon",
+    "Quartz",
+    "Calcite",
+    "Halite"
+   ],
+   "a": 0,
+   "w": "Zircon takes up uranium but rejects lead when it crystallises, so lead inside it comes from decay. The other minerals are not typically used for this method."
+  },
+  {
+   "q": "Which Indian formation is linked with volcanic activity about 66 million years ago?",
+   "o": [
+    "Dharwar craton",
+    "Gondwana coalfields",
+    "Deccan Traps",
+    "Siwalik hills"
+   ],
+   "a": 2,
+   "w": "The Deccan Traps are dated to about 66 million years ago. The other three formations are not linked with that volcanic event."
+  },
+  {
+   "q": "Who argued in 1788 that the Earth had a very long history?",
+   "o": [
+    "Lord Kelvin",
+    "Clair Patterson",
+    "Arthur Holmes",
+    "James Hutton"
+   ],
+   "a": 3,
+   "w": "James Hutton argued for a very long history in 1788. Kelvin's cooling estimates were too short, Patterson dated meteorites, and Holmes promoted radioactive dating."
+  }
+ ],
+ "sources": [
+  "Dalrymple, G.B. (1991). The Age of the Earth. Stanford University Press.",
+  "Holmes, A. (1913). The Age of the Earth. Harper.",
+  "Patterson, C.C. (1956). Age of meteorites and the earth. Geochimica et Cosmochimica Acta.",
+  "Stein, S. and Wysession, M. (2003). An Introduction to Seismology, Earthquakes, and Earth Structure. Blackwell.",
+  "Wadia Institute of Himalayan Geology, Dehradun. Publications on geochronology of the Indian craton."
+ ],
+ "verified": "2026-12-11"
+}
