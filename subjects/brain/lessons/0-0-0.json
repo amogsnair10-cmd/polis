@@ -1,0 +1,188 @@
+{
+ "id": "0-0-0",
+ "title": "Neurons, Dendrites and Axons",
+ "emoji": "🧠",
+ "cards": [
+  {
+   "tag": "Why this matters",
+   "h": "Why a single cell type runs the show",
+   "b": "<p>The brain holds roughly 86 billion nerve cells, called neurons, by the best-known estimate. Every thought, memory and movement depends on how they pass messages. Yet each neuron is a small cell, and most of its job is receiving and sending signals.</p><p>Words like \"axon\" and \"synapse\" appear in news about dementia, depression and brain-computer devices. Knowing what they point to makes that news easier to read.</p><p>This lesson covers the basic parts of a neuron and why their shape matters. Later lessons follow the signal along the fibre and across the gap to the next cell.</p>"
+  },
+  {
+   "tag": "Core idea",
+   "h": "Three main parts: cell body, dendrites and axon",
+   "b": "<p>A typical neuron has three main parts. The <b>cell body</b> holds the nucleus and keeps the cell alive. The <b>dendrites</b> are branching fibres that receive signals from many other cells. The <b>axon</b> is a long fibre that carries the outgoing signal away from the cell body, often toward another neuron, a muscle or a gland.</p><p>Each neuron typically has one axon. Near its end the axon splits into small branches called axon terminals. This is where the message is passed on, usually at a synapse. Lesson 0-0-2 covers that junction.</p><p>Think of a neuron as a tiny processing unit. Inputs arrive at the dendrites, the cell body combines them, and the axon sends the result onward.</p>"
+  },
+  {
+   "tag": "Core idea",
+   "h": "Picture it: one neuron from input to output",
+   "b": "<p>The drawing shows the usual direction of a signal. Input enters at the dendrites, passes through the cell body, travels down the axon, and leaves at the terminals.</p><svg class=\"d\" viewBox=\"0 0 320 130\" role=\"img\" aria-label=\"Diagram of a neuron: dendrites, cell body, axon and terminals\"><rect x=\"6\" y=\"18\" width=\"78\" height=\"26\" rx=\"6\" fill=\"#f1e4c6\" stroke=\"#a8792a\"/><text x=\"45\" y=\"35\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1d2433\">Dendrites</text><line x1=\"84\" y1=\"31\" x2=\"116\" y2=\"56\" stroke=\"#5d6474\" stroke-width=\"2\"/><ellipse cx=\"150\" cy=\"65\" rx=\"36\" ry=\"24\" fill=\"#dceaec\" stroke=\"#2f6f7a\"/><text x=\"150\" y=\"69\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1d2433\">Cell body</text><line x1=\"186\" y1=\"65\" x2=\"246\" y2=\"65\" stroke=\"#5d6474\" stroke-width=\"3\"/><text x=\"216\" y=\"56\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1d2433\">Axon</text><rect x=\"246\" y=\"46\" width=\"62\" height=\"38\" rx=\"6\" fill=\"#f4dcd5\" stroke=\"#a3362a\"/><text x=\"277\" y=\"69\" font-size=\"11\" text-anchor=\"middle\" fill=\"#1d2433\">Terminals</text><text x=\"160\" y=\"118\" font-size=\"12\" text-anchor=\"middle\" fill=\"#5d6474\">Signal flows left to right</text></svg><p>Not all neurons look alike. Sensory neurons, motor neurons and interneurons differ in where their cell bodies and fibres sit. The basic plan, however, is similar across most of the nervous system.</p><p>A brain region such as the hippocampus is made of millions of neurons. It is not a single part of one neuron.</p>"
+  },
+  {
+   "tag": "Key idea",
+   "h": "Ramón y Cajal: the neuron as a separate cell",
+   "b": "<p>In the 1880s and 1890s the Spanish anatomist Santiago Ramón y Cajal used a silver staining method, first developed by Camillo Golgi, to see single nerve cells in fine detail. His drawings showed neurons as distinct cells with their own branches, not one continuous net.</p><p>This idea is often called the <b>neuron doctrine</b>. Golgi disagreed with Cajal's conclusions. The two men shared the Nobel Prize in Physiology or Medicine in 1906, even though they had reached different views about the structure of the nervous system.</p><p>The neuron doctrine became a foundation of modern neuroscience. It is the reason we treat the neuron as the basic unit of the brain.</p>"
+  },
+  {
+   "tag": "Key idea",
+   "h": "How many neurons? The best-known estimate",
+   "b": "<p>A widely quoted estimate puts the human brain at about 86 billion neurons. Suzana Herculano-Houzel and Roberto Lent developed a counting method in 2005, and Herculano-Houzel's 2009 work used it to produce this figure for the human brain.</p><p>Neurons are not spread evenly. The cerebellum, at the back of the brain, holds most of them, even though it is smaller than the cerebrum. Neuron shape also varies widely. A single Purkinje cell in the cerebellum has a large, branching dendritic tree and can receive input from a vast number of other cells.</p><p>A popular claim says glial cells outnumber neurons ten to one. Counts in the human brain do not support that ratio. Treat 86 billion as a good estimate, not an exact count.</p>"
+  },
+  {
+   "tag": "Key idea",
+   "h": "Dendrites collect, the axon decides",
+   "b": "<p>Dendrites are branching fibres covered with tiny spine-like points. Synapses from other neurons arrive at these points. Many small inputs add up across the dendrites and the cell body. If the combined input is strong enough, the cell may fire, sending a signal down the axon.</p><p>The place where the axon leaves the cell body is called the axon hillock, or initial segment. Many neurons are thought to make their firing decision there. Lesson 0-0-1 explains how the spike itself works.</p><p>This is a simplified picture. Research on how dendrites compute is active, and dendrites can generate local electrical events. The core message still holds: dendrites collect input, and the axon sends output.</p>"
+  },
+  {
+   "tag": "Debate",
+   "h": "Are all neurons the same type?",
+   "b": "<p>Neuroscientists sort neurons in several ways. By function, there are sensory neurons that carry information in from the body, motor neurons that carry commands out to muscles, and interneurons that connect neurons inside the brain or spinal cord. Most textbooks teach this three-way split.</p><p>Newer methods that measure gene activity in single cells have found many more subtypes than the simple split suggests. Researchers do not agree on one final number of neuron types. The answer depends on whether you sort by shape, genes or connections.</p><p>So the honest position is that the classification is useful but still debated. Any claim that the brain has an exact number of neuron types should come with a named source and method.</p>"
+  },
+  {
+   "tag": "Critique",
+   "h": "Neuromyth check: the 10 percent myth",
+   "b": "<p>A popular claim says we use only 10 percent of our brains. Brain imaging and studies of brain damage show this is wrong. Damage to almost any region causes some loss of function, and over a day most regions are active at some level. Even during sleep, many brain circuits are busy.</p><p>A related myth says neurons cannot be replaced. For most of the adult brain, new neurons are not made in large numbers. There is a real debate about a small amount of new neurons in the hippocampus, which we return to in lesson 1-0-2.</p><p>When you see a striking brain fact online, ask who measured it, how, and in whom.</p>"
+  },
+  {
+   "tag": "Indian angle",
+   "h": "Leprosy shows what nerve damage feels like",
+   "b": "<p>Leprosy, caused by the bacterium <i>Mycobacterium leprae</i>, damages peripheral nerves. These are the nerves outside the brain and spinal cord. The result can be numbness in the hands and feet. Because the person cannot feel the injury, small wounds can become serious.</p><p>India has historically had a large share of the world's leprosy cases. The national programme focuses on early diagnosis and multidrug treatment, which stop the infection and reduce the risk of lasting nerve damage. Check the latest figures from the national programme before quoting numbers.</p><p>This topic shows that nerve cells are not only in the brain. The axons running to your fingers can be damaged in ways that change how you feel the world.</p>"
+  },
+  {
+   "tag": "Go deeper",
+   "h": "Go deeper: counting cells without a microscope",
+   "b": "<p>Counting every neuron by eye is impossible. Herculano-Houzel and Lent's 2005 method, called the isotropic fractionator, works differently. The brain is first dissolved into a liquid, which breaks up the cells but keeps their nuclei intact. The liquid is then stirred so the nuclei are evenly spread, and a small sample is counted under a microscope. Multiplying the sample count by the total volume gives an estimate for the whole brain.</p><p>The method has limits. It counts nuclei, so researchers need markers to tell neurons from glial cells. Cell sizes vary, sampling adds error, and the method destroys the tissue, so it is used on post-mortem brains and on animals. Estimates also depend on the species and the individual brain being measured.</p><p>The lesson is that the 86 billion figure is a careful estimate with error bars. It is a useful number, but it is not a measurement you can read off a scanner. Good science states how a number was made, not only what it is.</p>"
+  },
+  {
+   "tag": "Recap",
+   "h": "Recap: the main points",
+   "b": "<ul><li>A typical neuron has a cell body, dendrites that receive input, and an axon that sends output.</li><li>Ramón y Cajal showed that neurons are separate cells, and the neuron doctrine followed.</li><li>The best-known estimate is about 86 billion neurons, with method-dependent error.</li><li>Dendrites collect input, and the axon, often starting near its hillock, sends the output.</li><li>Neuron classification by function is useful but still debated.</li><li>The 10 percent myth is wrong. Peripheral nerve damage, as in leprosy, shows why nerves matter outside the brain.</li></ul><p>The neuron is the building block of brain science. Knowing its parts makes the rest of the course easier to follow.</p>"
+  },
+  {
+   "tag": "Exam lens",
+   "cls": "exam",
+   "h": "How exam questions test it",
+   "b": "<p><b>Likely question 1.</b> \"Describe the structure of a neuron and explain how it transmits information.\"<br>Answer outline: name the cell body, dendrites and axon; explain input at dendrites and integration at the cell body; describe output at the axon and terminals; mention the synapse as the junction.</p><p><b>Likely question 2.</b> \"Discuss the neuron doctrine and its significance.\"<br>Answer outline: state Cajal's view of neurons as separate cells; mention the staining method and the 1906 Nobel Prize; explain why the doctrine matters for later neuroscience; note that the doctrine is now understood alongside work on glia and networks.</p><p><b>Likely question 3.</b> \"Critically examine the claim that we use only 10 percent of our brain.\"<br>Answer outline: call it a myth; cite imaging and lesion evidence; explain why brain damage causes deficits; note that activity levels vary by task and time.</p>"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Consider the following statements:\n1. The axon carries the outgoing signal away from the cell body.\n2. Dendrites are the main output channel that passes the signal to the next neuron.\nWhich of the statements given above is/are correct?",
+   "o": [
+    "1 only",
+    "2 only",
+    "1 and 2 only",
+    "Neither 1 nor 2"
+   ],
+   "a": 0,
+   "w": "1 is true: the axon sends the signal onward. 2 is false: dendrites receive input, and the axon sends the output."
+  },
+  {
+   "q": "Consider the following statements:\n1. Ramón y Cajal's drawings showed neurons as separate cells.\n2. Golgi and Cajal shared the Nobel Prize in 1906.\n3. Cajal argued that the nervous system is one continuous net of fibres.\nWhich of the statements given above is/are correct?",
+   "o": [
+    "2 and 3 only",
+    "1 and 3 only",
+    "1 and 2 only",
+    "1, 2 and 3"
+   ],
+   "a": 2,
+   "w": "1 is true: the neuron doctrine. 2 is true: both shared the 1906 prize. 3 is false: Cajal argued that neurons are separate cells, the opposite of a continuous net."
+  },
+  {
+   "q": "Consider the following statements:\n1. The best-known estimate puts the human brain at about 86 billion neurons.\n2. Glial cells outnumber neurons by ten to one in the human brain.\n3. Each neuron typically has a single axon that branches at its end.\nHow many of the statements given above are correct?",
+   "o": [
+    "Only one",
+    "All three",
+    "None",
+    "Only two"
+   ],
+   "a": 3,
+   "w": "1 is true: the 86 billion estimate. 2 is false: counts in the human brain do not support a ten-to-one ratio. 3 is true: one axon, branching at the terminals. Two are correct."
+  },
+  {
+   "q": "Consider the following statements:\nStatement-I: Dendrites are often highly branched.\nStatement-II: Branching allows a neuron to collect input from many other neurons.\nWhich one of the following is correct in respect of the above statements?",
+   "o": [
+    "Both Statement-I and Statement-II are individually true but Statement-II is not the correct explanation of Statement-I",
+    "Statement-I is true but Statement-II is false",
+    "Both Statement-I and Statement-II are individually true and Statement-II is the correct explanation of Statement-I",
+    "Statement-I is false but Statement-II is true"
+   ],
+   "a": 2,
+   "w": "Both are true. Branching lets dendrites collect input from many cells, so Statement-II explains Statement-I."
+  },
+  {
+   "q": "Which one of the following is NOT one of the three main parts of a neuron described in this lesson?",
+   "o": [
+    "Cell body",
+    "Dendrites",
+    "Axon",
+    "Hippocampus"
+   ],
+   "a": 3,
+   "w": "The three main parts are the cell body, dendrites and axon. The hippocampus is a brain region made of many neurons, not part of one neuron."
+  },
+  {
+   "q": "Which part of a neuron mainly receives incoming signals from other cells?",
+   "o": [
+    "Dendrites",
+    "Axon",
+    "Nucleus only",
+    "Myelin"
+   ],
+   "a": 0,
+   "w": "Dendrites are the branching fibres that receive signals. The axon sends the output onward."
+  },
+  {
+   "q": "What is the best-known estimate for the number of neurons in the human brain?",
+   "o": [
+    "About 86 thousand",
+    "About 86 billion",
+    "About 8.6 million",
+    "About 860 trillion"
+   ],
+   "a": 1,
+   "w": "The best-known estimate is about 86 billion neurons, with error bars that depend on the counting method."
+  },
+  {
+   "q": "In which year did Ramón y Cajal and Camillo Golgi share the Nobel Prize?",
+   "o": [
+    "1884",
+    "1894",
+    "1906",
+    "1952"
+   ],
+   "a": 2,
+   "w": "The two men shared the Nobel Prize in Physiology or Medicine in 1906."
+  },
+  {
+   "q": "Which condition, caused by a bacterium, damages peripheral nerves and can lead to numbness?",
+   "o": [
+    "Malaria",
+    "Dengue",
+    "Cholera",
+    "Leprosy"
+   ],
+   "a": 3,
+   "w": "Leprosy is caused by Mycobacterium leprae and damages peripheral nerves, which can cause numbness."
+  },
+  {
+   "q": "Which claim lesson 0-0-0 calls a myth?",
+   "o": [
+    "Most neurons have one axon",
+    "We use only 10 percent of our brain",
+    "Dendrites receive input",
+    "The axon sends signals away from the cell body"
+   ],
+   "a": 1,
+   "w": "The 10 percent claim is a myth. The other three statements are correct descriptions of neurons in this lesson."
+  }
+ ],
+ "sources": [
+  "Ramón y Cajal, S. (1894). The Croonian Lecture: La fine structure des centres nerveux. Proceedings of the Royal Society of London.",
+  "Herculano-Houzel, S. and Lent, R. (2005). Isotropic fractionator: a simple, rapid method for the quantification of total cell and neuron numbers in the brain. Journal of Neuroscience.",
+  "Herculano-Houzel, S. (2009). The human brain in numbers: a linearly scaled-up primate brain. Frontiers in Human Neuroscience.",
+  "Kandel, E.R., Koester, J.D., Mack, S.H. and Siegelbaum, S.A. Principles of Neural Science (current edition).",
+  "World Health Organization. Leprosy fact sheet (current version)."
+ ],
+ "verified": "2026-12-11"
+}

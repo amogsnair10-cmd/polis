@@ -1,0 +1,189 @@
+{
+ "id": "8-0-2",
+ "title": "Alzheimer's Disease and Tau",
+ "emoji": "🧠",
+ "cards": [
+  {
+   "tag": "Why this matters",
+   "h": "Memory loss is not always normal ageing",
+   "b": "<p>Most of us forget a name now and then. That is normal. Alzheimer's disease is different. It slowly takes away memory, language and judgement, and in later stages it can stop a person from living alone. It is the most common cause of dementia, although other diseases can also cause dementia.</p><p>Why study the brain changes behind it? Because treatment depends on them. For more than a century, the disease could only be confirmed after death, when a pathologist examined brain tissue under a microscope. Newer brain scans and blood tests now show some of the same changes while a person is alive.</p><p>This lesson covers the two protein changes that define the disease: amyloid plaques and tau tangles. It also covers the drugs that target amyloid, and the evidence on whether they help.</p>"
+  },
+  {
+   "tag": "Core idea",
+   "h": "Plaques outside the cell, tangles inside",
+   "b": "<p>Amyloid-beta is a small fragment made when a larger protein, amyloid precursor protein, is cut. In Alzheimer's disease, amyloid-beta can clump outside neurons into <b>amyloid plaques</b>.</p><p>Tau is a protein inside neurons. In healthy cells it helps stabilise microtubules, the internal tracks that carry materials along the axon. In Alzheimer's, tau becomes chemically changed, detaches from these tracks and clumps inside the cell as <b>neurofibrillary tangles</b>.</p><div class=\"box\"><h4>Key distinction</h4><p>Plaques sit outside the cell. Tangles sit inside it. Both are seen at autopsy. Brain regions with many tangles tend to show nerve cell loss and shrinkage.</p></div>"
+  },
+  {
+   "tag": "Key idea",
+   "h": "Alois Alzheimer and the patient Auguste D.",
+   "b": "<p>In 1906 the German physician Alois Alzheimer presented the case of a woman he called Auguste D. She had memory loss, confusion and changes in behaviour. After she died, he examined her brain and found the plaques and tangles. He published the case in 1907.</p><p>At the time, the illness was thought to be rare and to start early in life. Later research showed that the same brain changes are the most common cause of dementia in later life. The disease was afterwards named after him.</p><p>His report described one case. He could not know how the changes spread or why they formed. Those questions took decades of work to answer.</p>"
+  },
+  {
+   "tag": "Key study",
+   "h": "Braak staging: tangles spread in steps",
+   "b": "<p>In 1991 the neuropathologists Heiko and Eva Braak published a staging system based on post-mortem brains. They found that tau tangles appear in a fairly fixed order. The first sign is usually in the <b>entorhinal cortex</b>, an area beside the hippocampus that links the cortex to memory systems. Later the tangles spread into the hippocampus, and then into large areas of the neocortex.</p><svg class=\"d\" viewBox=\"0 0 320 110\" role=\"img\" aria-label=\"Tau spreads from the entorhinal cortex to the hippocampus and then the neocortex\"><defs><marker id=\"ar-braak-802\" markerWidth=\"8\" markerHeight=\"8\" refX=\"7\" refY=\"4\" orient=\"auto\"><path d=\"M0,0 L8,4 L0,8 z\" fill=\"#1d2433\"/></marker></defs><rect x=\"8\" y=\"30\" width=\"88\" height=\"40\" rx=\"6\" fill=\"#f1e4c6\" stroke=\"#a8792a\"/><text x=\"52\" y=\"55\" text-anchor=\"middle\" font-size=\"12\" fill=\"#1d2433\">Entorhinal</text><rect x=\"116\" y=\"30\" width=\"88\" height=\"40\" rx=\"6\" fill=\"#dceaec\" stroke=\"#2f6f7a\"/><text x=\"160\" y=\"55\" text-anchor=\"middle\" font-size=\"12\" fill=\"#1d2433\">Hippocampus</text><rect x=\"224\" y=\"30\" width=\"88\" height=\"40\" rx=\"6\" fill=\"#f4dcd5\" stroke=\"#a3362a\"/><text x=\"268\" y=\"55\" text-anchor=\"middle\" font-size=\"12\" fill=\"#1d2433\">Neocortex</text><line x1=\"96\" y1=\"50\" x2=\"114\" y2=\"50\" stroke=\"#1d2433\" stroke-width=\"1.5\" marker-end=\"url(#ar-braak-802)\"/><line x1=\"204\" y1=\"50\" x2=\"222\" y2=\"50\" stroke=\"#1d2433\" stroke-width=\"1.5\" marker-end=\"url(#ar-braak-802)\"/><text x=\"52\" y=\"94\" text-anchor=\"middle\" font-size=\"11\" fill=\"#5d6474\">Stages I-II</text><text x=\"160\" y=\"94\" text-anchor=\"middle\" font-size=\"11\" fill=\"#5d6474\">Stages III-IV</text><text x=\"268\" y=\"94\" text-anchor=\"middle\" font-size=\"11\" fill=\"#5d6474\">Stages V-VI</text></svg><p>This order helps explain why memory problems often come first. Stages I and II affect the entorhinal cortex, III and IV the limbic areas, and V and VI the neocortex. Later studies using tau PET scans in living people have broadly supported the pattern. Still, the staging is a model, not a perfect map of every case.</p>"
+  },
+  {
+   "tag": "Key idea",
+   "h": "The amyloid cascade hypothesis",
+   "b": "<p>In 1992 John Hardy and Gerald Higgins proposed the <b>amyloid cascade hypothesis</b>. In their view, a build-up of amyloid-beta starts the chain. It then leads to tau changes, nerve cell damage and, finally, dementia. The idea gave research a clear starting point, and for many years it shaped the search for drugs.</p><p>Genetics gave it strong support. Rare inherited forms of early-onset Alzheimer's are caused by changes in the genes for amyloid precursor protein, presenilin 1 or presenilin 2. These changes increase amyloid production. A common variant of the APOE gene, called APOE4, is the strongest common genetic risk factor, though it does not make the disease certain.</p>"
+  },
+  {
+   "tag": "Debate",
+   "h": "Are plaques the cause, or just a sign?",
+   "b": "<p>Critics say the cascade is too simple. Some people have many plaques and no memory problems when they are tested. Others have memory problems with few plaques. Many researchers now think tau may be closer to the symptoms, because tau levels track decline better in many studies.</p><p>The field also had a setback. A 2006 paper by Sylvain Lesné and colleagues in <i>Nature</i>, which described a form of amyloid linked to memory loss in mice, was retracted in 2024 after concerns about the images. A retraction does not disprove the amyloid hypothesis. It does show why key results need independent checks.</p><p>Drugs that target amyloid are the main test of the idea. Lecanemab (approved in the United States in 2023) and donanemab (2024) are antibodies that clear amyloid from the brain. Trials show a modest slowing of decline in early disease. They can also cause brain swelling or bleeding, a risk called ARIA. The benefit is real but small, and the debate continues.</p>"
+  },
+  {
+   "tag": "Indian angle",
+   "h": "Dementia in India: a growing load",
+   "b": "<p>India has a growing older population, and dementia is becoming a major concern. The Dementia India Report of 2010, prepared by the Alzheimer's and Related Disorders Society of India (ARDSI), estimated several million people with dementia. The numbers have grown since, so use current figures for any answer.</p><p>Care is mostly family-led. Few places have memory clinics, and many families wait a long time before seeing a doctor. Stigma, the belief that memory loss is just part of old age, and a shortage of geriatric psychiatrists and neurologists make this harder.</p><div class=\"box\"><h4>Herbal claims need caution</h4><p>Products based on Ayurvedic herbs such as brahmi and ashwagandha are sold for memory. Trials in people with Alzheimer's disease are small and mixed. No herbal product has been shown to prevent or cure the disease.</p></div>"
+  },
+  {
+   "tag": "In real life",
+   "h": "Memory worry or a warning sign?",
+   "b": "<p>Forgetting where you left your keys is common. Some changes deserve a doctor's visit. Examples are repeating the same questions often, losing the way in familiar places, struggling with familiar tasks such as paying bills, or sudden changes in mood or personality. These are signs to check, not a diagnosis.</p><p>Many causes of memory trouble can be treated or reversed. Thyroid problems, vitamin B12 deficiency, depression, some medicines and sleep apnoea can all affect memory. Tau tangles and amyloid plaques are the disease itself, so treating these other causes does not reverse them.</p><p>Doctors usually check blood tests, medicines, mood and sleep before reaching a conclusion. Bring a family member to the appointment. They often notice changes that the person does not.</p>"
+  },
+  {
+   "tag": "Key idea",
+   "h": "Who is at risk? Genes and lifestyle",
+   "b": "<p>Most cases of Alzheimer's occur in later life, and no single cause explains them. The rare inherited forms cause the disease early, often before age 65, and carry a very high chance of developing it. The common APOE4 variant raises risk without guaranteeing disease.</p><p>In 2024 the Lancet Commission on dementia prevention listed 14 modifiable risk factors across life. They include high blood pressure, hearing loss, diabetes, smoking, obesity, physical inactivity, depression, social isolation, air pollution and low education. The commission estimated that about 45 per cent of dementia cases may be linked to these factors.</p><p>These are associations. Looking after them is good for health in any case. Lifestyle programmes have shown modest benefits for thinking skills in some older adults, but no one can yet be sure that a given person will avoid the disease.</p>"
+  },
+  {
+   "tag": "Go deeper",
+   "h": "Go deeper: why one retraction matters",
+   "b": "<p>Science corrects itself, but the process can be slow and painful. The 2006 Lesné paper was widely cited, and it influenced a generation of work on soluble forms of amyloid. Its retraction in 2024 raised a hard question. How much of the field's direction depended on a few results that were not checked independently as well as they should have been?</p><p>This does not mean amyloid is irrelevant. Genetic evidence, brain scans and the modest effects of antibody drugs all point to amyloid playing a role. What the case shows is the need for replication. Independent labs should reproduce a result before it becomes the basis for expensive drug trials.</p><p>The history of drug trials is also instructive. Many amyloid-targeting drugs were tested and failed before the newer antibodies showed a small benefit. A failed trial does not always mean the idea is wrong. It can mean the drug came too late in the disease, was given to the wrong people, or did not reach the right target. In the same way, a positive trial with a small effect does not mean the problem is solved.</p><p>For a reader, the lesson is to hold two thoughts together. A dramatic claim can come from a respected journal and still need checking. A theory can also be partly right while its treatments are still weak. Both points apply well beyond Alzheimer's.</p>"
+  },
+  {
+   "tag": "Recap",
+   "h": "Recap: the main points",
+   "b": "<ul><li>Alzheimer (presented 1906, published 1907) described plaques and tangles in a patient with memory loss.</li><li>Amyloid-beta forms plaques outside neurons. Tau forms tangles inside them.</li><li>Braak and Braak (1991): tangles start in the entorhinal cortex, then spread to the hippocampus and the neocortex.</li><li>Hardy and Higgins (1992): amyloid starts a cascade that leads to tau changes and dementia.</li><li>APOE4 is the strongest common genetic risk factor. Rare inherited mutations cause early-onset disease.</li><li>Lecanemab and donanemab clear amyloid and slow decline modestly, with risks of brain swelling and bleeding.</li></ul><p>The main message: the disease is real, the story is incomplete, and the current treatments are useful but limited.</p>"
+  },
+  {
+   "tag": "Exam lens",
+   "cls": "exam",
+   "h": "How exam questions test it",
+   "b": "<p><b>Likely question 1.</b> \"Describe the neuropathological changes in Alzheimer's disease and their significance.\"<br>Answer outline: define amyloid plaques (outside the cell) and neurofibrillary tangles (inside the cell, made of changed tau); describe the Braak staging; link the spread to memory loss; end with the limits of the amyloid hypothesis.</p><p><b>Likely question 2.</b> \"Discuss the amyloid cascade hypothesis. Why has it been both influential and controversial?\"<br>Answer outline: state Hardy and Higgins (1992); give the genetic support (APP, presenilin genes, APOE4); list the critiques (plaques without symptoms, the role of tau, the retraction, failed trials); conclude with a balanced view.</p><p><b>Likely question 3.</b> \"Dementia is a growing public health challenge in India. Discuss.\"<br>Answer outline: ageing population; family-led care; stigma and diagnosis delays; modifiable risk factors; the role of memory clinics and community programmes; warn against unproven remedies.</p>"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Consider the following statements:\n1. Amyloid-beta clumps outside neurons as plaques, while tau forms tangles inside them.\n2. In healthy neurons, tau is found mainly in amyloid plaques outside the cell.\nWhich of the statements given above is/are correct?",
+   "o": [
+    "1 only",
+    "2 only",
+    "1 and 2 only",
+    "Neither 1 nor 2"
+   ],
+   "a": 0,
+   "w": "1 is true: amyloid-beta forms plaques outside neurons, and tau forms tangles inside them. 2 is false: in healthy cells tau helps stabilise microtubules, and the plaques sit outside the cell."
+  },
+  {
+   "q": "What does the amyloid cascade hypothesis say starts the chain of events?",
+   "o": [
+    "Tau tangles",
+    "Build-up of amyloid-beta",
+    "Loss of dopamine",
+    "Vitamin B12 deficiency"
+   ],
+   "a": 1,
+   "w": "Hardy and Higgins (1992) proposed that a build-up of amyloid-beta starts the chain, which then leads to tau changes and dementia."
+  },
+  {
+   "q": "Consider the following statements:\n1. Heiko and Eva Braak published their tangle staging system in 1991.\n2. In Braak staging, tangles first appear in the hippocampus.\n3. Stages V and VI of Braak staging involve the neocortex.\nWhich of the statements given above is/are correct?",
+   "o": [
+    "1 and 2 only",
+    "2 and 3 only",
+    "1 and 3 only",
+    "1, 2 and 3"
+   ],
+   "a": 2,
+   "w": "1 is true: the Braaks published the staging in 1991. 2 is false: tangles usually appear first in the entorhinal cortex. 3 is true: stages V and VI reach the neocortex. Hence 1 and 3 only."
+  },
+  {
+   "q": "Which one of the following best describes lecanemab?",
+   "o": [
+    "A drug that restores dopamine",
+    "A vitamin supplement",
+    "A ketamine-based nasal spray",
+    "An antibody that clears amyloid from the brain"
+   ],
+   "a": 3,
+   "w": "Lecanemab is an antibody that clears amyloid from the brain. It slows decline modestly in early disease. Dopamine, vitamins and ketamine are not its mechanism."
+  },
+  {
+   "q": "Consider the following pairs:\n1. Dementia India Report (2010): prepared by the Alzheimer's and Related Disorders Society of India\n2. APOE4: a rare inherited mutation that causes early-onset disease\n3. Lesné and colleagues (2006): a Nature paper retracted in 2024\nHow many pairs are correctly matched?",
+   "o": [
+    "All three",
+    "Only two",
+    "Only one",
+    "None"
+   ],
+   "a": 1,
+   "w": "Pair 1 is correct. Pair 2 is wrong: APOE4 is a common variant, while rare early-onset cases come from APP, presenilin 1 or presenilin 2. Pair 3 is correct. Two are correct."
+  },
+  {
+   "q": "Consider the following statements:\nStatement-I: Thyroid problems and vitamin B12 deficiency can cause memory problems that may be reversed.\nStatement-II: Tau tangles and amyloid plaques are the disease itself, so treating these other causes does not reverse them.\nWhich one of the following is correct in respect of the above statements?",
+   "o": [
+    "Both Statement-I and Statement-II are individually true but Statement-II is not the correct explanation of Statement-I",
+    "Both Statement-I and Statement-II are individually true and Statement-II is the correct explanation of Statement-I",
+    "Statement-I is true but Statement-II is false",
+    "Statement-I is false but Statement-II is true"
+   ],
+   "a": 0,
+   "w": "Both are true. Statement-II describes the disease itself and does not explain why the other causes are reversible, so it is not the explanation of Statement-I."
+  },
+  {
+   "q": "Which one of the following is NOT a reason why a failed drug trial may not mean that the underlying idea is wrong?",
+   "o": [
+    "The drug came too late in the disease",
+    "The drug was given to the wrong people",
+    "The drug was proven safe in every trial",
+    "The drug did not reach the right target"
+   ],
+   "a": 2,
+   "w": "The first, second and fourth are reasons a trial can fail without the idea being wrong. Being proven safe is not one of them, and it does not explain a failed trial."
+  },
+  {
+   "q": "How many modifiable risk factors did the 2024 Lancet Commission list for dementia?",
+   "o": [
+    "7",
+    "24",
+    "45",
+    "14"
+   ],
+   "a": 3,
+   "w": "The commission listed 14 modifiable risk factors. The 45 per cent figure is the share of cases it estimated may be linked to them, not the number of factors."
+  },
+  {
+   "q": "In which year did Alois Alzheimer present the case of Auguste D.?",
+   "o": [
+    "1906",
+    "1851",
+    "1952",
+    "1994"
+   ],
+   "a": 0,
+   "w": "Alzheimer presented the case in 1906 and published it in 1907. The other years are unrelated to this case."
+  },
+  {
+   "q": "Which of the following best describes the evidence for herbal products such as brahmi for Alzheimer's disease?",
+   "o": [
+    "Proven to cure the disease",
+    "Small, mixed trials and no proven cure",
+    "Approved by regulators as a dementia drug",
+    "Shown in large trials to prevent the disease"
+   ],
+   "a": 1,
+   "w": "Trials in people with Alzheimer's are small and mixed, and no herbal product has been shown to prevent or cure the disease."
+  }
+ ],
+ "sources": [
+  "Alzheimer, A. (1907). Über eine eigenartige Erkrankung der Hirnrinde. Allgemeine Zeitschrift für Psychiatrie.",
+  "Braak, H. and Braak, E. (1991). Neuropathological stageing of Alzheimer-related changes. Acta Neuropathologica.",
+  "Hardy, J.A. and Higgins, G.A. (1992). Alzheimer's disease: the amyloid cascade hypothesis. Science.",
+  "Lesné, S. and colleagues (2006). A specific amyloid-beta protein assembly in the brain impairs memory. Nature. Retracted 2024.",
+  "Livingston, G. and colleagues (2024). Dementia prevention, intervention, and care: 2024 report of the Lancet standing Commission. The Lancet.",
+  "Alzheimer's and Related Disorders Society of India (2010). Dementia India Report."
+ ],
+ "verified": "2026-12-11"
+}

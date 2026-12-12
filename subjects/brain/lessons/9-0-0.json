@@ -1,0 +1,196 @@
+{
+ "id": "9-0-0",
+ "title": "Artificial Neurons and Neural Networks",
+ "emoji": "🕸️",
+ "cards": [
+  {
+   "tag": "Why this matters",
+   "h": "Brain-like machines, or a loose metaphor?",
+   "b": "<p>Chatbots, image recognisers and voice assistants all run on <b>neural networks</b>. The name suggests that machines copy the brain. Part of that is true, and part is a metaphor that has stretched a long way. Knowing the difference is useful for students, for citizens and for anyone who must judge AI claims.</p><p>This lesson traces the artificial neuron from its origins in 1943 to the learning methods that made modern AI possible. It also asks the honest question: how close is the match to real brains, and what has been learned from the comparison?</p>"
+  },
+  {
+   "tag": "Core idea",
+   "h": "What an artificial neuron actually does",
+   "b": "<p>An artificial neuron takes several numbers as inputs. It multiplies each input by a <b>weight</b>, which sets how much that input counts. It adds the results together, and then passes the sum through an <b>activation function</b>. That function decides the output, for example by squashing the sum into a range between 0 and 1.</p><p>A network is many such units arranged in layers. Learning means adjusting the weights so that outputs match examples. The unit is simple. Its power comes from the number of units, the layers and the data used to set the weights.</p><svg class=\"d\" viewBox=\"0 0 320 120\" role=\"img\" aria-label=\"Three inputs are weighted and summed, then passed through an activation function to give an output\"><defs><marker id=\"ar-900\" markerWidth=\"8\" markerHeight=\"8\" refX=\"7\" refY=\"4\" orient=\"auto\"><path d=\"M0,0 L8,4 L0,8 z\" fill=\"#1d2433\"/></marker></defs><circle cx=\"24\" cy=\"25\" r=\"14\" fill=\"#dceaec\" stroke=\"#2f6f7a\"/><text x=\"24\" y=\"29\" text-anchor=\"middle\" font-size=\"12\" fill=\"#1d2433\">x1</text><circle cx=\"24\" cy=\"60\" r=\"14\" fill=\"#dceaec\" stroke=\"#2f6f7a\"/><text x=\"24\" y=\"64\" text-anchor=\"middle\" font-size=\"12\" fill=\"#1d2433\">x2</text><circle cx=\"24\" cy=\"95\" r=\"14\" fill=\"#dceaec\" stroke=\"#2f6f7a\"/><text x=\"24\" y=\"99\" text-anchor=\"middle\" font-size=\"12\" fill=\"#1d2433\">x3</text><line x1=\"38\" y1=\"25\" x2=\"98\" y2=\"55\" stroke=\"#1d2433\" stroke-width=\"1.2\"/><line x1=\"38\" y1=\"60\" x2=\"98\" y2=\"60\" stroke=\"#1d2433\" stroke-width=\"1.2\"/><line x1=\"38\" y1=\"95\" x2=\"98\" y2=\"65\" stroke=\"#1d2433\" stroke-width=\"1.2\"/><text x=\"58\" y=\"36\" font-size=\"11\" fill=\"#a3362a\">w1</text><text x=\"60\" y=\"56\" font-size=\"11\" fill=\"#a3362a\">w2</text><text x=\"58\" y=\"84\" font-size=\"11\" fill=\"#a3362a\">w3</text><rect x=\"98\" y=\"38\" width=\"92\" height=\"44\" rx=\"6\" fill=\"#f1e4c6\" stroke=\"#a8792a\"/><text x=\"144\" y=\"56\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1d2433\">Weighted</text><text x=\"144\" y=\"70\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1d2433\">sum</text><line x1=\"190\" y1=\"60\" x2=\"210\" y2=\"60\" stroke=\"#1d2433\" stroke-width=\"1.5\" marker-end=\"url(#ar-900)\"/><rect x=\"210\" y=\"38\" width=\"100\" height=\"44\" rx=\"6\" fill=\"#f4dcd5\" stroke=\"#a3362a\"/><text x=\"260\" y=\"56\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1d2433\">Activation</text><text x=\"260\" y=\"70\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1d2433\">function</text><text x=\"160\" y=\"110\" text-anchor=\"middle\" font-size=\"11\" fill=\"#5d6474\">Learning adjusts the weights w1 to w3</text></svg>"
+  },
+  {
+   "tag": "Key idea",
+   "h": "McCulloch and Pitts: logic in neurons (1943)",
+   "b": "<p>In 1943 Warren McCulloch and Walter Pitts published <i>A logical calculus of the ideas immanent in nervous activity</i>. They modelled a neuron as a unit that receives on-or-off inputs, adds them up and fires if the total reaches a threshold. They showed that networks of such units could carry out logical operations such as AND, OR and NOT.</p><p>This was a theory of computation, not a learning system. The weights were fixed by the designer. Still, it linked neural activity to logic, and it became a foundation for later work in computing and neuroscience.</p>"
+  },
+  {
+   "tag": "Key idea",
+   "h": "Hebb's rule: connections change with use (1949)",
+   "b": "<p>In 1949 Donald Hebb published <i>The Organization of Behavior</i>. He proposed that when one neuron repeatedly helps to fire another, the connection between them is strengthened. The popular summary \"cells that fire together, wire together\" is a paraphrase and is often oversimplified, so do not quote it as Hebb's own words.</p><p>Hebbian ideas inspired early learning rules for artificial networks. Most modern machine learning uses error-driven rules instead, which adjust weights to reduce a measure of mistake. Hebb's lasting contribution is the idea that learning changes connections.</p>"
+  },
+  {
+   "tag": "Key study",
+   "h": "Rosenblatt's perceptron (1958)",
+   "b": "<p>In 1958 Frank Rosenblatt described the <b>perceptron</b>, a network that learned its weights from examples. When it made a mistake, its weights were adjusted. It could learn to sort simple visual patterns. Press reports of the time made grand claims about what such machines would soon do.</p><p>A single layer of learned weights has real limits, and those limits were not yet understood. The gap between the early hype and the actual capability is a recurring theme in AI history.</p>"
+  },
+  {
+   "tag": "Key idea",
+   "h": "Minsky and Papert and the XOR problem (1969)",
+   "b": "<p>In 1969 Marvin Minsky and Seymour Papert published <i>Perceptrons</i>, a rigorous study of single-layer networks. They showed that such a network cannot solve some simple problems. The clearest example is XOR, the exclusive-or function. A single straight line cannot separate its outputs, so one layer is not enough.</p><p>Many readers took the book as a verdict against the whole approach. Funding and interest fell in the 1970s, a period often called an AI winter. The book did not rule out networks with more than one layer, but that point was often missed.</p>"
+  },
+  {
+   "tag": "Key study",
+   "h": "Backpropagation: training hidden layers (1986)",
+   "b": "<p>In 1986 David Rumelhart, Geoffrey Hinton and Ronald Williams published a paper in <i>Nature</i> on learning by backpropagation. The method sends the output error backwards through the network and calculates how much each weight contributed to it. The weights in hidden layers can then be adjusted to reduce the error.</p><p>Earlier versions of the idea existed, but this paper made it widely known. Hidden layers let a network learn features that a single layer cannot, such as the XOR function. Later, faster computers and large datasets made training very large networks practical.</p>"
+  },
+  {
+   "tag": "Debate",
+   "h": "Are artificial neurons like real ones?",
+   "b": "<p>A typical artificial neuron multiplies inputs by weights, adds them and applies a simple function. Real neurons are far more complex. They send spikes in precise timing, have branching dendrites, respond to many chemical messengers and depend on support cells. Some researchers argue that these details matter for learning and energy use. Others argue that the simple abstraction captures the key computation.</p><p>The honest answer is that the word neural is a loose analogy. It names an inspiration, not a model of the brain. Treating the two as equivalent leads to overclaiming in both directions.</p>"
+  },
+  {
+   "tag": "Indian angle",
+   "h": "India, AI and data",
+   "b": "<p>The IndiaAI Mission, approved by the Union Cabinet in 2024, supports computing capacity, datasets, skills and startups. Research on neural networks is carried out at institutes such as the Indian Institute of Science in Bengaluru and the Indian Institutes of Technology.</p><p>Two issues matter for India. The first is affordable access to computing power. The second is data. Training data often includes personal data, which raises questions under the Digital Personal Data Protection Act, 2023. Indian language data is also thinner than English data in many areas, which affects how well tools work for Indian users.</p>"
+  },
+  {
+   "tag": "In real life",
+   "h": "How to read an AI claim",
+   "b": "<p>When someone says an AI system thinks like a brain, ask what is being compared, and on what evidence. Check whether the claim is backed by a published test on data the system has not seen. A fluent answer is not proof of understanding. Large language models can produce confident errors.</p><p>Check important facts, especially on health, money or law, against a reliable source. Use AI for drafting, summarising or brainstorming, but verify before relying on it. A neural network is a tool built from simple units and learned weights. It is not a copy of a mind.</p>"
+  },
+  {
+   "tag": "Go deeper",
+   "h": "Go deeper: memory as an energy landscape",
+   "b": "<p>In 1982 John Hopfield published a network that could store patterns as stable states. Each pattern is like a valley in an energy landscape. When a damaged or partial input is given, the network settles into the nearest valley and recovers the stored pattern. This is called associative memory, and it links to the way people often recall a whole memory from a fragment.</p><p>Hopfield drew on ideas from physics, especially the way physical systems settle into low-energy states. His work became a bridge between statistical physics and computation. Geoffrey Hinton extended these ideas, including with Boltzmann machines, which learn from data using probabilistic states.</p><p>In 2024 the Nobel Prize in Physics was shared by John Hopfield and Geoffrey Hinton for foundational discoveries that enable machine learning with artificial neural networks. The prize recognised the methods, not the claim that these networks explain the brain.</p><p>For a student, the key point is that the best ideas in this field often came from borrowing from other sciences. The borrowed tools are powerful, but each one carries assumptions that must be checked.</p>"
+  },
+  {
+   "tag": "Recap",
+   "h": "Recap: the main points",
+   "b": "<ul><li>An artificial neuron weights inputs, sums them and applies an activation function.</li><li>McCulloch and Pitts (1943) showed that networks of simple units can compute logic.</li><li>Hebb (1949): connections change with use. The popular slogan is a paraphrase.</li><li>Rosenblatt (1958): the perceptron learned weights from examples.</li><li>Minsky and Papert (1969): single layers cannot solve XOR, which helped trigger an AI winter.</li><li>Rumelhart, Hinton and Williams (1986): backpropagation trains hidden layers.</li></ul><p>The main message: the artificial neuron is a loose analogy, and its power comes from learning and scale.</p>"
+  },
+  {
+   "tag": "Exam lens",
+   "cls": "exam",
+   "h": "How exam questions test it",
+   "b": "<p><b>Likely question 1.</b> \"Trace the development of artificial neural networks from the McCulloch-Pitts neuron to backpropagation.\"<br>Answer outline: 1943 logic units; 1949 Hebbian learning; 1958 perceptron; 1969 limits (XOR); 1986 backpropagation with hidden layers; end with the 2024 recognition and modern scale.</p><p><b>Likely question 2.</b> \"Artificial neural networks are inspired by the brain but are not models of it. Comment.\"<br>Answer outline: compare the artificial neuron with real neurons (spikes, timing, dendrites, chemistry); give the case for the analogy; give the case against; conclude with a balanced view.</p><p><b>Likely question 3.</b> \"India's AI ambitions depend on computing power and data. Discuss.\"<br>Answer outline: the IndiaAI Mission; the costs of compute; data availability and language gaps; privacy under the DPDP Act, 2023; the need for skills and research institutions.</p>"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Consider the following statements:\n1. Rosenblatt's perceptron, described in 1958, learned its weights from examples.\n2. Minsky and Papert (1969) showed that a single-layer perceptron can solve any logic function, including XOR.\nWhich of the statements given above is/are correct?",
+   "o": [
+    "1 only",
+    "2 only",
+    "1 and 2 only",
+    "Neither 1 nor 2"
+   ],
+   "a": 0,
+   "w": "1 is true: the perceptron adjusted its weights from examples. 2 is false: Minsky and Papert showed that a single layer cannot solve XOR."
+  },
+  {
+   "q": "Which part of an artificial neuron decides the output from the weighted sum?",
+   "o": [
+    "Learning rate",
+    "Batch size",
+    "Activation function",
+    "Dropout"
+   ],
+   "a": 2,
+   "w": "The activation function takes the weighted sum and decides the output. The other options are training settings or techniques, not the output step."
+  },
+  {
+   "q": "Consider the following statements:\n1. McCulloch and Pitts (1943) showed how networks of simple units could compute logical operations.\n2. Backpropagation was popularised in 1986 by Rumelhart, Hinton and Williams.\n3. Hebb's 1949 book proved that neural networks can learn any function.\nWhich of the statements given above is/are correct?",
+   "o": [
+    "1 and 3 only",
+    "2 and 3 only",
+    "1 and 2 only",
+    "1, 2 and 3"
+   ],
+   "a": 2,
+   "w": "1 is true: the 1943 model computed logic. 2 is true: the 1986 Nature paper made backpropagation widely known. 3 is false: Hebb proposed a rule for strengthening connections, and proved nothing of the kind."
+  },
+  {
+   "q": "Consider the following pairs:\n1. McCulloch and Pitts (1943): a logical calculus of nervous activity\n2. Rosenblatt (1958): the perceptron\n3. Hopfield (1986): the backpropagation method\nHow many pairs are correctly matched?",
+   "o": [
+    "Only two",
+    "All three",
+    "Only one",
+    "None"
+   ],
+   "a": 0,
+   "w": "Pairs 1 and 2 are correct. Pair 3 is wrong: backpropagation was popularised in 1986 by Rumelhart, Hinton and Williams. Hopfield's network came in 1982 and is a different model. Two are correct."
+  },
+  {
+   "q": "Consider the following statements:\nStatement-I: A single-layer perceptron cannot solve the XOR problem.\nStatement-II: XOR outputs cannot be separated by a single straight line.\nWhich one of the following is correct in respect of the above statements?",
+   "o": [
+    "Statement-I is true but Statement-II is false",
+    "Statement-I is false but Statement-II is true",
+    "Both Statement-I and Statement-II are individually true but Statement-II is not the correct explanation of Statement-I",
+    "Both Statement-I and Statement-II are individually true and Statement-II is the correct explanation of Statement-I"
+   ],
+   "a": 3,
+   "w": "Both are true. The reason XOR cannot be solved by one layer is that no single straight line separates its outputs, so Statement-II explains Statement-I."
+  },
+  {
+   "q": "Which one of the following is NOT a simplification that most artificial neurons make compared with real neurons?",
+   "o": [
+    "Ignoring spike timing",
+    "Ignoring neuromodulators",
+    "Ignoring dendritic structure",
+    "Summing weighted inputs"
+   ],
+   "a": 3,
+   "w": "Artificial neurons usually ignore spike timing, neuromodulators and dendritic structure. Summing weighted inputs is the core operation they do, so it is not a simplification."
+  },
+  {
+   "q": "Hopfield and Hinton shared which Nobel Prize in 2024?",
+   "o": [
+    "Physics",
+    "Chemistry",
+    "Physiology or Medicine",
+    "Economics"
+   ],
+   "a": 0,
+   "w": "The 2024 Nobel Prize in Physics was shared by John Hopfield and Geoffrey Hinton for foundational work on artificial neural networks."
+  },
+  {
+   "q": "Which process sends error signals backwards through a network to adjust its weights?",
+   "o": [
+    "Photosynthesis",
+    "Backpropagation",
+    "Sleep",
+    "Pruning"
+   ],
+   "a": 1,
+   "w": "Backpropagation calculates how much each weight contributed to the output error and adjusts the weights to reduce it."
+  },
+  {
+   "q": "Which Indian mission, approved in 2024, supports computing capacity, datasets and skills for AI?",
+   "o": [
+    "Swachh Bharat Mission",
+    "Jal Jeevan Mission",
+    "Make in India",
+    "IndiaAI Mission"
+   ],
+   "a": 3,
+   "w": "The IndiaAI Mission, approved by the Union Cabinet in 2024, supports computing capacity, datasets, skills and startups."
+  },
+  {
+   "q": "What is a weight in an artificial neuron?",
+   "o": [
+    "The neuron's physical size",
+    "The number of layers",
+    "A number that scales how much an input counts",
+    "The output colour"
+   ],
+   "a": 2,
+   "w": "A weight is a number that scales how much an input counts in the weighted sum. Learning adjusts these numbers."
+  }
+ ],
+ "sources": [
+  "McCulloch, W.S. and Pitts, W. (1943). A logical calculus of the ideas immanent in nervous activity. Bulletin of Mathematical Biophysics.",
+  "Hebb, D.O. (1949). The Organization of Behavior. Wiley.",
+  "Rosenblatt, F. (1958). The perceptron: a probabilistic model for information storage and organization in the brain. Psychological Review.",
+  "Minsky, M. and Papert, S. (1969). Perceptrons: An Introduction to Computational Geometry. MIT Press.",
+  "Rumelhart, D.E., Hinton, G.E. and Williams, R.J. (1986). Learning representations by back-propagating errors. Nature.",
+  "Hopfield, J.J. (1982). Neural networks and physical systems with emergent collective computational abilities. Proceedings of the National Academy of Sciences.",
+  "Royal Swedish Academy of Sciences (2024). Scientific background: the Nobel Prize in Physics 2024.",
+  "Digital Personal Data Protection Act, 2023. Government of India."
+ ],
+ "verified": "2026-12-11"
+}

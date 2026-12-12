@@ -1,0 +1,190 @@
+{
+ "id": "5-1-1",
+ "title": "Attention Networks and Neglect",
+ "emoji": "🎯",
+ "cards": [
+  {
+   "tag": "Why this matters",
+   "h": "Why would someone shave only half their face?",
+   "b": "<p>After some strokes, a person may shave only one side of the face, eat from only one half of the plate, or bump into door frames on one side. They are not blind on that side. Their eyes work, yet the left side of the world seems to have gone missing.</p><p>This condition is called hemispatial neglect. It shows that attention is not a single spotlight that the eyes switch on. It is a set of brain systems that work together. Studying neglect has taught scientists a lot about how we choose what to notice and what to ignore.</p><p>This lesson looks at how attention is organised, what goes wrong in neglect, and where the evidence is strong or still uncertain.</p>"
+  },
+  {
+   "tag": "Core idea",
+   "h": "Attention is three systems, not one",
+   "b": "<p>In 1990 Michael Posner and Steven Petersen described attention as three networks. The <b>alerting</b> network keeps the brain ready and watchful. The <b>orienting</b> network chooses where to look or listen. The <b>executive control</b> network resolves conflicts, such as ignoring a loud advert so you can finish a sentence.</p><p>The networks use different parts of the brain. Alerting depends on brainstem arousal systems and frontal and parietal areas. Orienting relies on parietal and frontal regions. Executive control depends strongly on the front of the brain. The three work together, but damage can affect one more than the others.</p><svg class=\"d\" viewBox=\"0 0 320 100\"><rect x=\"8\" y=\"16\" width=\"92\" height=\"60\" rx=\"8\" fill=\"#f1e4c6\" stroke=\"#a8792a\"/><text x=\"54\" y=\"44\" text-anchor=\"middle\" font-size=\"12\" fill=\"#1d2433\">Alerting</text><text x=\"54\" y=\"62\" text-anchor=\"middle\" font-size=\"10\" fill=\"#5d6474\">stay ready</text><rect x=\"114\" y=\"16\" width=\"92\" height=\"60\" rx=\"8\" fill=\"#dceaec\" stroke=\"#2f6f7a\"/><text x=\"160\" y=\"44\" text-anchor=\"middle\" font-size=\"12\" fill=\"#1d2433\">Orienting</text><text x=\"160\" y=\"62\" text-anchor=\"middle\" font-size=\"10\" fill=\"#5d6474\">choose where</text><rect x=\"220\" y=\"16\" width=\"92\" height=\"60\" rx=\"8\" fill=\"#f4dcd5\" stroke=\"#a3362a\"/><text x=\"266\" y=\"44\" text-anchor=\"middle\" font-size=\"12\" fill=\"#1d2433\">Executive</text><text x=\"266\" y=\"62\" text-anchor=\"middle\" font-size=\"10\" fill=\"#5d6474\">resolve conflict</text></svg>"
+  },
+  {
+   "tag": "Key study",
+   "h": "Posner's cueing task: the helpful cue",
+   "b": "<p>In the early 1980s Posner tested how a cue shifts attention. A person fixed their eyes on a centre point. A brief cue then appeared on the left or the right. A target light followed, and the person pressed a button as soon as they saw it.</p><p>Sometimes the cue pointed to the place where the target appeared. These were <b>valid</b> cues. Sometimes it pointed the wrong way. People responded faster after valid cues than after invalid ones, even though their eyes had not moved. This is called covert orienting, or attention shifting without eye movement.</p><p>The cueing task became one of the most used tools in attention research. Versions of it are still used to test patients and healthy adults.</p>"
+  },
+  {
+   "tag": "Key idea",
+   "h": "Two attention systems in the cortex",
+   "b": "<p>In 2002 Maurizio Corbetta and Gordon Shulman proposed a useful split. A <b>dorsal</b> network, including the intraparietal sulcus and frontal eye fields, supports goal-directed attention. You use it when you search for your keys.</p><p>A <b>ventral</b> network, centred on the temporoparietal junction and the frontal cortex, responds to surprising or unexpected events and reorients attention to them. You use it when a car horn makes you turn your head. Corbetta and Shulman argued that the ventral system is more strongly lateralised to the right hemisphere.</p><p>The exact borders of these networks are still debated. Treat the split as a helpful model, not a map with fixed walls.</p>"
+  },
+  {
+   "tag": "Key idea",
+   "h": "What neglect is, and what it is not",
+   "b": "<p>Neglect most often follows damage to the right hemisphere, especially in the parietal or temporoparietal areas. It leads to problems with the left side of space. Left-sided neglect after left-hemisphere damage also occurs, but it is less common and often milder.</p><p>Doctors use simple paper tests. In <b>line bisection</b>, the patient marks the middle of a line and tends to mark far to the right. In <b>letter cancellation</b>, they cross out target letters and miss those on one side. In <b>clock drawing</b>, the numbers are often crowded on the right.</p><p>Neglect is not blindness. Basic vision tests can be normal. The problem is that the brain does not give attention to the affected side.</p>"
+  },
+  {
+   "tag": "Debate",
+   "h": "Is neglect about attention or about the map of space?",
+   "b": "<p>In 1978 Edoardo Bisiach and Claudio Luzzatti asked two patients with left neglect to describe Milan's cathedral square, the Piazza del Duomo, from memory. The patients were asked to imagine standing at one end and facing the cathedral. They reported the buildings on one side and left out those on the other.</p><p>When they imagined standing at the opposite end, the side they left out flipped. The result suggests that neglect can affect the brain's internal map of space, not only the input from the eyes.</p><p>Some researchers see neglect mainly as a problem of attention. Others see it as a problem of spatial representation. Both views have supporters, and the debate is still open.</p>"
+  },
+  {
+   "tag": "Myth check",
+   "h": "Healthy people lean left too",
+   "b": "<p>Ask a healthy adult to mark the middle of a line by eye and many will place the mark slightly to the left of centre. Psychologists call this <b>pseudoneglect</b>. It appears in many studies and is usually linked to the right hemisphere's larger role in spatial attention.</p><p>This matters because it shows that a small left bias is normal. Neglect is a much stronger and more disabling pattern. A slight leftward mark in a test does not mean someone has a brain problem.</p><p>Results also depend on the task, the hand used and, in some studies, the direction in which a person reads. The effect is real, but its causes are still being studied.</p>"
+  },
+  {
+   "tag": "Indian angle",
+   "h": "Dharana, meditation and the attention evidence",
+   "b": "<p>Patanjali's <i>Yoga Sutras</i> (3.1) describe <b>dharana</b> as fixing the mind on one place or object. That is an early description of sustained attention, and yoga and meditation teachers in India have trained it for centuries.</p><p>Modern research has tested this. A 2007 study led by Yi-Yuan Tang in the journal PNAS reported better attention and self-regulation after a short meditation course. Other trials of mindfulness report small or mixed attention effects.</p><p><b>Evidence level:</b> promising but not strong. Many studies are small, some lack an active control group, and expectation effects are hard to rule out. Meditation is not a treatment for neglect. Stroke rehabilitation access in India is uneven, so neglect may go unrecognised. Nothing here is a claim about specific Indian figures.</p>"
+  },
+  {
+   "tag": "In real life",
+   "h": "When to get help after a stroke",
+   "b": "<p>Neglect is one of the signs doctors check after a stroke, but it is easy for families to miss. Watch for a person who eats from only one side of the plate, always bumps into things on one side, does not dress one side of the body, or seems not to hear people on one side.</p><p>Stroke needs emergency care at once. Sudden face drooping, weakness in one arm, trouble speaking or sudden confusion are reasons to act now. Note the time the symptoms began. In India, dial 112, the national emergency number, or 108 for an ambulance in many states.</p><p>Do not try to diagnose neglect at home. A doctor or therapist can test it properly and plan rehabilitation.</p>"
+  },
+  {
+   "tag": "Go deeper",
+   "h": "Go deeper: prisms that shift the world",
+   "b": "<p>In 1998 Yves Rossetti and colleagues published a study in <i>Nature</i> on a method called <b>prism adaptation</b>. Patients wore goggles with prisms that shifted their view to the right. They then pointed at targets while wearing the goggles. The pointing errors slowly corrected themselves, and the patients often pointed too far to the right at first.</p><p>When the goggles were removed, the pointing shifted back toward the left. In that brief window, some patients showed less neglect on paper tests. The result was striking, and it suggested that neglect involves a changing sense of where the body is aimed.</p><p>The method is not a cure. Effects often fade within hours or days, many trials are small, and results vary from patient to patient. Researchers are still testing when it helps and for how long. Other rehabilitation approaches, such as training patients to scan the left side deliberately, are also studied. Because neglect slows recovery and independence, even small gains matter to the people who have it.</p><p>Neglect also shows that attention can be lost without the person noticing. Many patients do not realise that anything is missing, a pattern called anosognosia. That lack of awareness can make rehabilitation harder, which is one reason observations from family and carers matter.</p>"
+  },
+  {
+   "tag": "Recap",
+   "h": "Recap: the main points",
+   "b": "<ul><li>Posner and Petersen (1990): alerting, orienting and executive control are three networks.</li><li>Posner's cueing task (1980): valid cues speed detection without eye movement.</li><li>Corbetta and Shulman (2002): dorsal and ventral networks serve goal-directed and surprise-driven attention.</li><li>Neglect usually follows right-hemisphere damage and affects the left side of space.</li><li>Bisiach and Luzzatti (1978): neglect can affect a mental map of space.</li><li>Pseudoneglect: a slight leftward bias is normal in healthy people.</li></ul><p>The safest conclusion is that attention is distributed and that neglect shows its fragility. Treat any single network model as a useful guide, not a final map.</p>"
+  },
+  {
+   "tag": "Exam lens",
+   "cls": "exam",
+   "h": "How exam questions test it",
+   "b": "<p><b>Likely question 1.</b> \"Attention is not a unitary process. Discuss with reference to Posner's model.\"<br>Answer outline: define the three networks (alerting, orienting, executive control); give the brain regions; use the cueing task as evidence; end with the limits of the model.</p><p><b>Likely question 2.</b> \"Explain hemispatial neglect. Why does it not mean blindness?\"<br>Answer outline: define neglect and its usual lesion site; describe line bisection, cancellation and clock drawing; explain that basic vision can be intact; mention the attention versus representation debate.</p><p><b>Likely question 3.</b> \"Discuss the role of the dorsal and ventral attention networks in goal-directed and stimulus-driven attention.\"<br>Answer outline: define each network; give Corbetta and Shulman's model; note the right-hemisphere lateralisation claim and that its borders are debated.</p>"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Consider the following statements:\n1. In Posner's cueing task, a valid cue made people respond faster than an invalid cue.\n2. Hemispatial neglect is caused mainly by damage to the eyes.\nWhich of the statements given above is/are correct?",
+   "o": [
+    "2 only",
+    "1 only",
+    "1 and 2 only",
+    "Neither 1 nor 2"
+   ],
+   "a": 1,
+   "w": "1 is true: valid cues speeded responses. 2 is false: neglect follows brain damage, usually in the right parietal or temporoparietal area, and basic vision can be normal."
+  },
+  {
+   "q": "Consider the following statements:\n1. Posner's three attention networks are alerting, orienting and executive control.\n2. The ventral attention network is the main system for goal-directed, top-down attention.\n3. Neglect after right-hemisphere damage usually affects the left side of space.\nWhich of the statements given above is/are correct?",
+   "o": [
+    "1 and 3 only",
+    "2 and 3 only",
+    "1 and 2 only",
+    "1, 2 and 3"
+   ],
+   "a": 0,
+   "w": "1 is true. 2 is false: the dorsal network handles goal-directed attention, and the ventral network reorients to surprising events. 3 is true."
+  },
+  {
+   "q": "Consider the following pairs:\n1. Posner's cueing task: tests how a cue shifts attention\n2. Dorsal attention network: mainly stimulus-driven reorienting\n3. Piazza del Duomo study: neglect in a remembered city square\nHow many pairs are correctly matched?",
+   "o": [
+    "Only one",
+    "Only two",
+    "All three",
+    "None"
+   ],
+   "a": 1,
+   "w": "1 is correct. 2 is wrong: stimulus-driven reorienting belongs to the ventral network. 3 is correct, as Bisiach and Luzzatti tested remembered space. Two are correct."
+  },
+  {
+   "q": "Consider the following statements:\nStatement-I: Healthy adults often place the midpoint of a line slightly to the left of centre.\nStatement-II: The usual explanation involves the right hemisphere's larger role in spatial attention.\nWhich one of the following is correct in respect of the above statements?",
+   "o": [
+    "Statement-I is true but Statement-II is false",
+    "Both Statement-I and Statement-II are individually true but Statement-II is not the correct explanation of Statement-I",
+    "Statement-I is false but Statement-II is true",
+    "Both Statement-I and Statement-II are individually true and Statement-II is the correct explanation of Statement-I"
+   ],
+   "a": 3,
+   "w": "Both are true. The right-hemisphere account is the usual explanation of pseudoneglect, the slight leftward bias in healthy people."
+  },
+  {
+   "q": "Which one of the following is NOT one of Posner's three attention networks?",
+   "o": [
+    "Orienting",
+    "Executive control",
+    "Dorsal attention network",
+    "Alerting"
+   ],
+   "a": 2,
+   "w": "Orienting, executive control and alerting are Posner's three networks. The dorsal attention network comes from the later Corbetta and Shulman model."
+  },
+  {
+   "q": "Which brain side is most often linked with left-sided neglect?",
+   "o": [
+    "Right parietal or temporoparietal area",
+    "Left cerebellum",
+    "Brainstem alone",
+    "Left retina"
+   ],
+   "a": 0,
+   "w": "Neglect most often follows right-hemisphere damage, especially in the parietal or temporoparietal areas, and affects the left side of space."
+  },
+  {
+   "q": "In line bisection, what do many healthy adults do?",
+   "o": [
+    "Place the midpoint slightly to the left",
+    "Place it far to the right",
+    "Always get it exactly right",
+    "Refuse to mark the line"
+   ],
+   "a": 0,
+   "w": "Many healthy adults place the midpoint slightly to the left, a pattern called pseudoneglect."
+  },
+  {
+   "q": "What happens in Posner's cueing task when the cue is valid?",
+   "o": [
+    "Responses are slower",
+    "The target is never seen",
+    "Responses are faster",
+    "The eyes must move to the target"
+   ],
+   "a": 2,
+   "w": "Valid cues make people respond faster, even though their eyes have not moved."
+  },
+  {
+   "q": "Which early text describes dharana as fixing the mind on one place?",
+   "o": [
+    "Charaka Samhita",
+    "Patanjali's Yoga Sutras",
+    "Manusmriti",
+    "Arthashastra"
+   ],
+   "a": 1,
+   "w": "Patanjali's Yoga Sutras (3.1) describe dharana as fixing the mind on one place or object."
+  },
+  {
+   "q": "Which sign of left-sided neglect might a family notice at meals?",
+   "o": [
+    "Losing the sense of smell",
+    "Speaking very quickly",
+    "Eating food from only one side of the plate",
+    "Sleeping more than usual"
+   ],
+   "a": 2,
+   "w": "A person with left neglect may eat only from the right side of the plate, and this is a sign families can notice."
+  }
+ ],
+ "sources": [
+  "Posner, M.I. (1980). Orienting of attention. Quarterly Journal of Experimental Psychology.",
+  "Posner, M.I. and Petersen, S.E. (1990). The attention system of the human brain. Annual Review of Neuroscience.",
+  "Corbetta, M. and Shulman, G.L. (2002). Control of goal-directed and stimulus-driven attention in the brain. Nature Reviews Neuroscience.",
+  "Bisiach, E. and Luzzatti, C. (1978). Unilateral neglect of representational space. Cortex.",
+  "Rossetti, Y. et al. (1998). Prism adaptation to a rightward optical deviation rehabilitates left hemispatial neglect. Nature.",
+  "Tang, Y.-Y. et al. (2007). Short-term meditation training improves attention and self-regulation. PNAS.",
+  "Patanjali. Yoga Sutras, 3.1 (dharana)."
+ ],
+ "verified": "2026-12-11"
+}

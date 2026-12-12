@@ -1,0 +1,193 @@
+{
+ "id": "0-0-3",
+ "title": "Glia: The Brain's Support Cells",
+ "emoji": "🧽",
+ "cards": [
+  {
+   "tag": "Why this matters",
+   "h": "The cells we ignored for a century",
+   "b": "<p>Neuron textbooks once put glia in a footnote, as the glue that holds the brain together. That picture is out of date. Glial cells make myelin, clear waste, respond to injury, and interact with synapses. Diseases such as multiple sclerosis show what happens when they fail.</p><p>Glia are often described as the brain's \"support\" cells, and the word is partly right. Yet the support label can hide a more active role. This lesson sorts out what each type does and which claims go beyond the evidence.</p>"
+  },
+  {
+   "tag": "Core idea",
+   "h": "Four main types of glia",
+   "b": "<p>In the central nervous system, the brain and spinal cord, the main glial types are astrocytes, oligodendrocytes and microglia. In the peripheral nervous system, the nerves outside the brain and spinal cord, the main myelin-making cells are Schwann cells.</p><p><b>Astrocytes</b> are star-shaped cells that wrap around synapses and blood vessels. <b>Oligodendrocytes</b> make myelin for the axons of the brain and spinal cord. <b>Microglia</b> are the brain's immune cells, which respond to damage and infection. <b>Schwann cells</b> make myelin outside the central nervous system.</p><p>Each type has a different job, and none of them carries electrical spikes the way neurons do.</p>"
+  },
+  {
+   "tag": "In picture",
+   "h": "Picture it: the glial families at a glance",
+   "b": "<p>The sketch sorts the cells by where they work and what they do. Notice that myelin is made by two different cell types in two different places.</p><svg class=\"d\" viewBox=\"0 0 320 150\" role=\"img\" aria-label=\"Table of glial cell types and their jobs\"><rect x=\"6\" y=\"12\" width=\"150\" height=\"58\" rx=\"8\" fill=\"#dceaec\" stroke=\"#2f6f7a\"/><text x=\"81\" y=\"33\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1d2433\">Astrocyte</text><text x=\"81\" y=\"52\" font-size=\"11\" text-anchor=\"middle\" fill=\"#1d2433\">Wraps synapses</text><rect x=\"164\" y=\"12\" width=\"150\" height=\"58\" rx=\"8\" fill=\"#f1e4c6\" stroke=\"#a8792a\"/><text x=\"239\" y=\"33\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1d2433\">Oligodendrocyte</text><text x=\"239\" y=\"52\" font-size=\"11\" text-anchor=\"middle\" fill=\"#1d2433\">Myelin in CNS</text><rect x=\"6\" y=\"84\" width=\"150\" height=\"58\" rx=\"8\" fill=\"#f4dcd5\" stroke=\"#a3362a\"/><text x=\"81\" y=\"105\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1d2433\">Microglia</text><text x=\"81\" y=\"124\" font-size=\"11\" text-anchor=\"middle\" fill=\"#1d2433\">Immune cells</text><rect x=\"164\" y=\"84\" width=\"150\" height=\"58\" rx=\"8\" fill=\"#eef0f3\" stroke=\"#5d6474\"/><text x=\"239\" y=\"105\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1d2433\">Schwann cell</text><text x=\"239\" y=\"124\" font-size=\"11\" text-anchor=\"middle\" fill=\"#1d2433\">Myelin outside brain</text></svg><p>The two myelin-making types are close cousins in function but work in different parts of the nervous system.</p>"
+  },
+  {
+   "tag": "Key idea",
+   "h": "Myelin: one cell, many axons",
+   "b": "<p>Myelin is a fatty sheath that wraps axons and speeds the spike, as described in lesson 0-0-1. An oligodendrocyte in the brain can extend its processes to wrap sections of several different axons. A Schwann cell usually wraps one section of one axon.</p><p>This difference matters for injury and repair. Damage to the central myelin can affect many axons at once, while a Schwann cell can sometimes help a damaged peripheral nerve regrow.</p><p>Myelin is not a passive insulator. It is a living structure that is built, adjusted and repaired over life, and its thickness can change with experience.</p>"
+  },
+  {
+   "tag": "Key idea",
+   "h": "Astrocytes and the three-part synapse",
+   "b": "<p>Astrocytes sit close to synapses and can sense the transmitter released there. Researchers have described a <b>tripartite synapse</b>, with a sending neuron, a receiving neuron and an astrocyte. The astrocyte can take up transmitter and can release its own chemical signals back to the synapse.</p><p>Astrocytes also regulate blood flow and help control the ion balance around neurons. Their calcium signals change over seconds and can spread across many cells.</p><p>How much astrocytes shape the messages carried by neurons is still debated. The evidence that they modulate synapses is real, but claims that they do the brain's computing are not yet established.</p>"
+  },
+  {
+   "tag": "Key idea",
+   "h": "Microglia: pruning and cleaning up",
+   "b": "<p>Microglia are the brain's immune cells. They patrol the tissue, respond to injury and infection, and clear dead cells and debris. During development they also engulf some synapses, a process called synaptic pruning.</p><p>A 2011 study by Beatriz Paolicelli and colleagues found that microglia help remove synapses in the developing brain. Mice with impaired microglial pruning kept extra synapses. The work is influential, though many details are still being tested.</p><p>Microglia also respond strongly to disease. Their role in neurodegenerative disorders is an active research field, and their effects can be harmful or protective depending on context.</p>"
+  },
+  {
+   "tag": "Key idea",
+   "h": "Who named the glia, and who saw them first",
+   "b": "<p>In the mid-1800s the German pathologist Rudolf Virchow described a supporting tissue in the brain and spinal cord, which he called neuroglia, meaning nerve glue. The name stuck even as researchers found that glia do far more than glue.</p><p>In the early twentieth century, Pío del Río Hortega, a student of Ramón y Cajal, used silver staining methods to identify microglia and oligodendrocytes. His work gave glia their modern classification, which is still used.</p><p>The history shows how neuron-centred the field was for a long time. Glia were seen as a backdrop until better tools made their activity visible.</p>"
+  },
+  {
+   "tag": "Debate",
+   "h": "Do glia think?",
+   "b": "<p>Astrocytes show slow calcium signals that can spread through networks of cells. Some researchers argue that these signals are a form of information processing, and that glia may help store or integrate information. Others argue that the signals are real but do not yet show that glia process information the way neurons do.</p><p>The disagreement is partly about definitions. What counts as information? A calcium wave that changes blood flow is clearly a signal. Whether it encodes a thought or a memory is a much harder question.</p><p>The careful view is that glia are active partners in brain function. Strong claims that they are the hidden thinkers of the brain should wait for more evidence.</p>"
+  },
+  {
+   "tag": "Critique",
+   "h": "Neuromyth: glia outnumber neurons ten to one",
+   "b": "<p>A widely repeated claim says glia outnumber neurons ten to one in the human brain. It appears in many books and websites. The number came from older, less precise estimates.</p><p>When Herculano-Houzel and colleagues counted cells with the isotropic fractionator method, they found that the human brain has about as many glial cells as neurons, with counts that vary by region. The ten-to-one figure does not hold up well.</p><p>The lesson is that a famous number can persist long after better data appear. Look for the date and the method behind any ratio you read.</p>"
+  },
+  {
+   "tag": "Indian angle",
+   "h": "Multiple sclerosis: a myelin disease in India",
+   "b": "<p>Multiple sclerosis is an immune disease in which the body attacks myelin in the brain and spinal cord. Symptoms include weakness, numbness, vision problems and fatigue. It usually starts in young adults and often follows a relapsing course.</p><p>Reports of multiple sclerosis in India exist, and the disease is studied at Indian neurology centres. However, national data are patchy, figures vary between studies, and access to disease-modifying treatment differs widely across regions and income groups. Check current data from neurology bodies before quoting prevalence.</p><p>This is a case where myelin science matters for patients. Early diagnosis and specialist care can slow the course in many people.</p>"
+  },
+  {
+   "tag": "Go deeper",
+   "h": "Go deeper: glia, learning and the limits of hype",
+   "b": "<p>Glia are now linked to learning in animal studies. Astrocytes can respond to neuromodulators such as noradrenaline, and some experiments suggest they help control the strength of synapses. Microglia can change how synapses form and are involved in the response to injury. Myelin is thought to change with practice, so learning a skill may slowly alter how fibres are wrapped.</p><p>These results are important, but the leap from a rodent experiment to a claim about human intelligence is large. Many studies use small samples, short time frames or single brain regions. Human evidence is often indirect, relying on imaging or post-mortem tissue.</p><p>Popular articles sometimes present glia as the missing piece of brain science, or as a secret source of thought. A useful test is whether the claim is tested in humans, replicated by other groups and measured against alternatives. If not, treat it as a hypothesis.</p>"
+  },
+  {
+   "tag": "Recap",
+   "h": "Recap: the main points",
+   "b": "<ul><li>Central glia are astrocytes, oligodendrocytes and microglia. Schwann cells make myelin in the peripheral nerves.</li><li>Oligodendrocytes wrap several axons. Schwann cells usually wrap one section of one axon.</li><li>Astrocytes can help shape synapses, in a tripartite synapse, but how much is debated.</li><li>Microglia clear debris, respond to injury and help prune synapses during development.</li><li>The ten-to-one glia ratio is a myth, and counts in the human brain are closer to one to one.</li><li>Multiple sclerosis is a myelin disease, and Indian data on it are patchy.</li></ul><p>Glia are essential partners of neurons. The strong claims about them are still being tested.</p>"
+  },
+  {
+   "tag": "Exam lens",
+   "cls": "exam",
+   "h": "How exam questions test it",
+   "b": "<p><b>Likely question 1.</b> \"Describe the role of glial cells in the nervous system.\"<br>Answer outline: name the main types; explain myelination in the CNS and PNS; astrocytes and synapse support; microglia and immune roles; conclude that glia are active partners.</p><p><b>Likely question 2.</b> \"Glia are merely support cells. Comment.\"<br>Answer outline: state the old view; present evidence of glial roles in signalling, myelin and immunity; discuss the limits of current evidence; give a balanced view.</p><p><b>Likely question 3.</b> \"Discuss the significance of myelin for nerve conduction and disease.\"<br>Answer outline: myelin structure and nodes; saltatory conduction and speed; central versus peripheral myelin; demyelinating disease such as multiple sclerosis.</p>"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Consider the following statements:\n1. Oligodendrocytes make myelin for axons in the brain and spinal cord.\n2. Schwann cells make myelin for axons in the brain.\nWhich of the statements given above is/are correct?",
+   "o": [
+    "1 only",
+    "2 only",
+    "1 and 2 only",
+    "Neither 1 nor 2"
+   ],
+   "a": 0,
+   "w": "1 is true: oligodendrocytes myelinate central axons. 2 is false: Schwann cells myelinate peripheral nerves."
+  },
+  {
+   "q": "Consider the following statements:\n1. Microglia are the brain's immune cells.\n2. Astrocytes are the main cells that make myelin in the spinal cord.\n3. Microglia help prune synapses during development.\nWhich of the statements given above is/are correct?",
+   "o": [
+    "2 and 3 only",
+    "1 and 3 only",
+    "1 and 2 only",
+    "1, 2 and 3"
+   ],
+   "a": 1,
+   "w": "1 is true: microglia respond to injury and infection. 2 is false: oligodendrocytes make central myelin. 3 is true: microglia help prune synapses."
+  },
+  {
+   "q": "Consider the following statements:\n1. Astrocytes take up transmitter and can release their own signals near synapses.\n2. The ten-to-one glia ratio is well supported by modern counts in the human brain.\n3. A single Schwann cell usually wraps one section of one axon.\nHow many of the statements given above are correct?",
+   "o": [
+    "Only one",
+    "All three",
+    "Only two",
+    "None"
+   ],
+   "a": 2,
+   "w": "1 is true: the tripartite synapse idea. 2 is false: modern counts do not support ten to one. 3 is true. Two are correct."
+  },
+  {
+   "q": "Consider the following statements:\nStatement-I: Multiple sclerosis involves the immune system attacking myelin.\nStatement-II: Myelin loss can slow or disrupt nerve signals.\nWhich one of the following is correct in respect of the above statements?",
+   "o": [
+    "Both Statement-I and Statement-II are individually true but Statement-II is not the correct explanation of Statement-I",
+    "Statement-I is true but Statement-II is false",
+    "Statement-I is false but Statement-II is true",
+    "Both Statement-I and Statement-II are individually true and Statement-II is the correct explanation of Statement-I"
+   ],
+   "a": 3,
+   "w": "Both are true. Because myelin speeds conduction, its loss slows or disrupts signals, which explains the symptoms of demyelination."
+  },
+  {
+   "q": "Which one of the following is NOT one of the four main glial types named in this lesson?",
+   "o": [
+    "Neuron",
+    "Astrocyte",
+    "Oligodendrocyte",
+    "Microglia"
+   ],
+   "a": 0,
+   "w": "Astrocytes, oligodendrocytes and microglia are central glia, and Schwann cells are peripheral. A neuron is not a glial cell."
+  },
+  {
+   "q": "Which cell type makes myelin for nerves outside the brain and spinal cord?",
+   "o": [
+    "Astrocyte",
+    "Schwann cell",
+    "Microglia",
+    "Purkinje cell"
+   ],
+   "a": 1,
+   "w": "Schwann cells make myelin in the peripheral nervous system."
+  },
+  {
+   "q": "Which glial type acts as the brain's immune cells?",
+   "o": [
+    "Astrocyte",
+    "Oligodendrocyte",
+    "Microglia",
+    "Schwann cell"
+   ],
+   "a": 2,
+   "w": "Microglia respond to injury and infection and clear debris."
+  },
+  {
+   "q": "Who described the glia-like supporting tissue that Virchow named neuroglia?",
+   "o": [
+    "Otto Loewi",
+    "Antonio Damasio",
+    "Santiago Ramón y Cajal",
+    "Rudolf Virchow"
+   ],
+   "a": 3,
+   "w": "Rudolf Virchow described the supporting tissue and named it neuroglia in the mid-1800s."
+  },
+  {
+   "q": "What is the name for a synapse that includes an astrocyte as well as the sending and receiving neurons?",
+   "o": [
+    "Tripartite synapse",
+    "Nodal gap",
+    "Refractory synapse",
+    "Saltatory junction"
+   ],
+   "a": 0,
+   "w": "A tripartite synapse has a sending neuron, a receiving neuron and an astrocyte."
+  },
+  {
+   "q": "What did Pío del Río Hortega use to identify microglia and oligodendrocytes?",
+   "o": [
+    "Electrical recordings from single axons",
+    "Silver staining methods",
+    "Functional MRI scans",
+    "Genetic sequencing of blood"
+   ],
+   "a": 1,
+   "w": "Del Río Hortega used silver staining methods to identify these glial types in the early twentieth century."
+  }
+ ],
+ "sources": [
+  "Herculano-Houzel, S. (2009). The human brain in numbers: a linearly scaled-up primate brain. Frontiers in Human Neuroscience.",
+  "Paolicelli, R.C. et al. (2011). Synaptic pruning by microglia is necessary for normal brain development. Science.",
+  "Verkhratsky, A. and Nedergaard, M. (2018). Physiology of astroglia. Physiological Reviews.",
+  "Araque, A. et al. (1999). Tripartite synapses: glia, the unacknowledged partner. Trends in Neurosciences.",
+  "Multiple Sclerosis International Federation. Atlas of MS (current edition)."
+ ],
+ "verified": "2026-12-11"
+}

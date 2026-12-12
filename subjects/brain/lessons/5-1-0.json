@@ -1,0 +1,199 @@
+{
+ "id": "5-1-0",
+ "title": "Spotlight and Filter Models of Attention",
+ "emoji": "🧠",
+ "cards": [
+  {
+   "tag": "Why this matters",
+   "h": "How do you hear your name across a noisy room?",
+   "b": "<p>At a crowded wedding, you can follow one conversation while dozens of others buzz around you. Then someone across the room says your name, and you turn at once. You did not decide to listen to that voice, yet you noticed it.</p><p>Attention lets us select a small part of the world for deeper processing. It is limited, and it shapes what we see, hear and remember. Driving, studying and listening to a lecture all depend on it. This lesson explains how psychologists and neuroscientists model this selection, and where the models fail.</p>"
+  },
+  {
+   "tag": "Core idea",
+   "h": "Attention as a filter",
+   "b": "<p>In 1958 Donald Broadbent proposed a <b>filter model</b>. He argued that the mind can only handle a limited amount of information at once. Attention acts as a filter early on, selecting a message based on simple physical features, such as the voice's pitch or the ear it came from. Messages that fail the filter are not analysed for meaning.</p><p>The filter idea was a major step, because it turned a vague idea into a testable claim. It predicted that unattended messages would not be understood. Later experiments tested this, and the simple version did not hold in every case.</p>"
+  },
+  {
+   "tag": "Key study",
+   "h": "Cherry and the cocktail party",
+   "b": "<p>In 1953 Colin Cherry used <b>dichotic listening</b>. Participants wore headphones and heard two different spoken messages, one in each ear. They were asked to repeat, or shadow, the message in one ear. Most could report that message well, but they noticed little about the other one.</p><p>Participants usually noticed a change in the unattended voice, such as a switch from speech to a tone, or a change in the speaker's voice. They often did not notice that the message had turned to a different language. The study showed that we track some features of an ignored message, which helped inspire later filter and attenuation ideas.</p>"
+  },
+  {
+   "tag": "Key idea",
+   "h": "Attenuation: a dimmer, not a gate",
+   "b": "<p>In 1964 Anne Treisman proposed that unattended messages are not blocked completely. Instead, they are <b>attenuated</b>, or weakened, like a volume knob turned down. Important words, such as your own name, can still get through because they are strongly tagged as relevant.</p><p>This idea explains why you notice your name in a crowd. It also explains why an ignored message can sometimes be partly understood. The model is influential, but researchers still debate exactly where in the processing chain the weakening happens and how much meaning the unattended stream reaches.</p>"
+  },
+  {
+   "tag": "Key study",
+   "h": "The spotlight: cues move attention",
+   "b": "<p>In 1980 Michael Posner, Charles Snyder and Brian Davidson described the <b>spotlight</b> metaphor. Participants fixed their eyes on a point. A cue, such as a brief flash, appeared on the left or right, and then a target appeared. When the cue was in the same place as the target, people responded faster.</p><p>The result suggests attention can move to a location before the eyes move, and that it enhances processing at the spotlight. Posner's cueing paradigm became one of the most used tools in attention research. The spotlight model is useful, though it simplifies a complex system.</p>"
+  },
+  {
+   "tag": "Key study",
+   "h": "Missing the gorilla",
+   "b": "<p>In 1999 Daniel Simons and Christopher Chabris asked viewers to count passes in a short video of two teams passing basketballs. Halfway through, a person in a gorilla suit walked across the court, stopped, beat its chest and left. About half of the viewers did not report seeing the gorilla.</p><p>This is called inattentional blindness. The clip shows that attention can be fully occupied by one task, so that a surprising event is not noticed at all. The result is famous and has been repeated in many forms, with the effect varying with the task and the viewer.</p>"
+  },
+  {
+   "tag": "Debate",
+   "h": "Early filter or late selection?",
+   "b": "<p>Broadbent's filter was an early-selection model. Other researchers, including John Deutsch and Diana Deutsch in 1963, argued for late selection, in which all messages are analysed for meaning and only then is one chosen for action. The debate went back and forth over the following decades.</p><p>Daniel Kahneman, in his 1973 book <i>Attention and Effort</i>, offered a capacity model. Attention is a limited resource that can be shared among tasks, with the amount needed depending on difficulty. Modern work often blends these views. Selection can happen at several stages, depending on the task and the load.</p>"
+  },
+  {
+   "tag": "Key idea",
+   "h": "The brain: competition for attention",
+   "b": "<p>Robert Desimone and John Duncan proposed in 1995 a <b>biased competition</b> model. Visual stimuli compete for processing in the brain, and attention biases that competition in favour of the attended item. The effect shows up in the visual cortex, where neurons respond more strongly to stimuli that are attended.</p><p>On this view, attention is not a separate beam that adds signal. It changes how strongly one input wins over others. The model fits many experiments, and it links the psychology of selection with neural responses. The details of which regions control this competition remain an active area of research.</p>"
+  },
+  {
+   "tag": "Critique",
+   "h": "The spotlight is useful, but imperfect",
+   "b": "<p>The spotlight metaphor is easy to picture, but it can mislead. A real spotlight has a fixed size. Some experiments suggest that attention can be wider or narrower, depending on the task. Charles Eriksen and James St. James proposed in 1986 a zoom-lens model, in which the size of the attended region can change.</p><p>A second problem is that people often treat attention as a single thing. Research shows that attention can be directed to locations, objects, features and time. Metaphors help us think, but they are not the mechanism itself. Always ask what the model predicts and how it could be tested.</p>"
+  },
+  {
+   "tag": "Indian angle",
+   "h": "Attention in Indian classrooms and on Indian roads",
+   "b": "<p>Attention matters in many Indian settings. Large classes, long exam hours and crowded roads all place heavy demands on it. Studies in India, as elsewhere, show that distraction lowers performance in tasks that need sustained focus. Mobile phone use while driving is a known risk factor for crashes, and road safety campaigns in India warn against it.</p><p>Yoga and meditation are often said to improve attention. Some trials, including ones from Indian research groups, report small benefits on attention tests. Many of these studies are short or small, and the results vary across tasks. These practices can be helpful, but they are not a proven fix for attention problems, and any persistent difficulty deserves assessment by a clinician.</p>"
+  },
+  {
+   "tag": "Go deeper",
+   "h": "Go deeper: networks behind attention",
+   "b": "<p>Michael Posner and Steven Petersen proposed in 1990 that attention is not one system but several networks working together. In their model, one network helps keep the brain alert, another orients attention to locations, and an executive network resolves conflict, for example between a strong distraction and a goal. The networks involve different brain regions, including parts of the parietal and frontal cortex, and their interactions are studied with brain imaging and with patients who have damage to these areas.</p><p>The model helps explain why spatial neglect, a condition in which a person ignores one side of space after brain injury, can take different forms. It also links the spotlight to specific brain systems. The model is influential, though not all researchers accept every part of the division into three networks. Some argue that the networks overlap more than the simple diagram suggests.</p><p>For students of attention, the useful habit is to ask which stage of processing a finding concerns. Selection by features, selection by location and conflict resolution may look similar in an experiment, but they can have different causes.</p>"
+  },
+  {
+   "tag": "Recap",
+   "h": "Recap: the main points",
+   "b": "<ul><li>Broadbent (1958): an early filter selects messages by physical features.</li><li>Cherry (1953): dichotic listening showed we track some features of an ignored voice.</li><li>Treisman (1964): unattended messages are weakened, not blocked.</li><li>Posner (1980): cues move attention and speed responses at the attended location.</li><li>Simons and Chabris (1999): attention can leave a surprising event unnoticed.</li><li>Desimone and Duncan (1995): attention biases competition between stimuli.</li></ul><p>Attention is a selection process, and the models differ mainly in where and how selection happens.</p>"
+  },
+  {
+   "tag": "Exam lens",
+   "cls": "exam",
+   "h": "How exam questions test it",
+   "b": "<p><b>Likely question 1.</b> \"Compare the early selection and late selection theories of attention.\"<br>Answer outline: define the filter; present Broadbent's view and the Cherry evidence; describe the late-selection rival; conclude that the debate is about where selection happens.</p><p><b>Likely question 2.</b> \"Discuss the spotlight and zoom-lens models of attention.\"<br>Answer outline: explain Posner's cueing result; describe the zoom-lens variation; discuss the limits of metaphor; note the biased competition account.</p><p><b>Likely question 3.</b> \"Inattentional blindness shows the limits of attention. Comment.\"<br>Answer outline: describe the Simons and Chabris gorilla study; explain why a surprising event can go unnoticed; link to driving safety; add the limits of the evidence.</p>"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Consider the following statements:\n1. Broadbent's filter model proposed that attention selects messages based on physical features before their meaning is processed.\n2. Posner's 1980 spotlight study found that cues had no effect on reaction times.\nWhich of the statements given above is/are correct?",
+   "o": [
+    "2 only",
+    "1 only",
+    "1 and 2 only",
+    "Neither 1 nor 2"
+   ],
+   "a": 1,
+   "w": "1 is true: the filter selected by physical features early. 2 is false: cued locations gave faster responses."
+  },
+  {
+   "q": "Consider the following statements:\n1. Simons and Chabris (1999) found that every viewer noticed the gorilla.\n2. Treisman's attenuation idea means that unattended messages are blocked completely.\nWhich of the statements given above is/are correct?",
+   "o": [
+    "1 only",
+    "2 only",
+    "1 and 2 only",
+    "Neither 1 nor 2"
+   ],
+   "a": 3,
+   "w": "1 is false: about half the viewers missed it. 2 is false: attenuation weakens unattended messages rather than blocking them."
+  },
+  {
+   "q": "Consider the following statements:\n1. Cherry's shadowing studies presented different messages to each ear.\n2. Desimone and Duncan's biased competition model says attention changes how strongly stimuli compete.\n3. Eriksen and St. James's zoom-lens model says the attended area always has a fixed size.\nHow many of the statements given above are correct?",
+   "o": [
+    "Only one",
+    "Only two",
+    "All three",
+    "None"
+   ],
+   "a": 1,
+   "w": "1 is true: dichotic listening used different messages in each ear. 2 is true: attention biases competition. 3 is false: the zoom-lens model allows the size to change. Two are correct."
+  },
+  {
+   "q": "Consider the following statements:\nStatement-I: Cues that point to a location can make responses faster at that location.\nStatement-II: Posner's spotlight model describes attention as enhancing processing at the place where it is directed.\nWhich one of the following is correct in respect of the above statements?",
+   "o": [
+    "Statement-I is true but Statement-II is false",
+    "Both Statement-I and Statement-II are individually true but Statement-II is not the correct explanation of Statement-I",
+    "Both Statement-I and Statement-II are individually true and Statement-II is the correct explanation of Statement-I",
+    "Statement-I is false but Statement-II is true"
+   ],
+   "a": 2,
+   "w": "Both statements are true. The spotlight model explains why a cue at a location speeds responses there."
+  },
+  {
+   "q": "Which one of the following is NOT a model of attention?",
+   "o": [
+    "Broadbent's filter model",
+    "Treisman's attenuation model",
+    "Posner's spotlight model",
+    "Freud's dream model"
+   ],
+   "a": 3,
+   "w": "The first three are models of attention. Freud's dream model is a theory of dreams, not of attention."
+  },
+  {
+   "q": "What did Colin Cherry's 1953 work use, with a different message in each ear?",
+   "o": [
+    "Dichotic listening",
+    "Electroencephalography only",
+    "Radioactive tracing",
+    "Sleep recording"
+   ],
+   "a": 0,
+   "w": "Dichotic listening presents different messages to each ear. The other methods are not what Cherry used."
+  },
+  {
+   "q": "What does the spotlight metaphor describe?",
+   "o": [
+    "A light that never moves",
+    "Brain blood flow",
+    "Attention as a beam that moves to a location",
+    "A type of memory"
+   ],
+   "a": 2,
+   "w": "The spotlight metaphor describes attention as a beam that can be moved to a location, enhancing processing there."
+  },
+  {
+   "q": "What did Simons and Chabris's 1999 gorilla study show?",
+   "o": [
+    "About half of viewers missed a gorilla when counting passes",
+    "Everyone saw the gorilla",
+    "Gorillas cannot be seen on video",
+    "Only children missed the gorilla"
+   ],
+   "a": 0,
+   "w": "About half of the viewers who counted passes did not report the gorilla. The other options contradict the study."
+  },
+  {
+   "q": "Who wrote the 1973 book Attention and Effort, which proposed a limited-capacity model?",
+   "o": [
+    "Donald Broadbent",
+    "Anne Treisman",
+    "Daniel Kahneman",
+    "Colin Cherry"
+   ],
+   "a": 2,
+   "w": "Daniel Kahneman's Attention and Effort (1973) proposed that attention is a limited resource shared among tasks. The other names are linked to filter or dichotic listening work."
+  },
+  {
+   "q": "Which idea says that visual stimuli compete for processing, and attention biases that competition?",
+   "o": [
+    "Synaptic pruning",
+    "Biased competition among stimuli",
+    "Glial cell growth",
+    "Hearing of pitch"
+   ],
+   "a": 1,
+   "w": "Desimone and Duncan's biased competition model says attention biases competition between stimuli. The other options are unrelated to attention."
+  }
+ ],
+ "sources": [
+  "Broadbent, D.E. (1958). Perception and Communication. Pergamon Press.",
+  "Cherry, E.C. (1953). Some experiments on the recognition of speech, with one and with two ears. Journal of the Acoustical Society of America.",
+  "Treisman, A.M. (1964). Selective attention in man. British Medical Bulletin.",
+  "Posner, M.I., Snyder, C.R.R. and Davidson, B.J. (1980). Attention and the detection of signals. Journal of Experimental Psychology: General.",
+  "Simons, D.J. and Chabris, C.F. (1999). Gorillas in our midst: sustained inattentional blindness for dynamic events. Perception.",
+  "Deutsch, J.A. and Deutsch, D. (1963). Attention: some theoretical considerations. Psychological Review.",
+  "Kahneman, D. (1973). Attention and Effort. Prentice-Hall.",
+  "Desimone, R. and Duncan, J. (1995). Neural mechanisms of selective visual attention. Annual Review of Neuroscience.",
+  "Eriksen, C.W. and St. James, J.D. (1986). Visual attention within and around the field of focal attention: a zoom lens model. Perception and Psychophysics.",
+  "Posner, M.I. and Petersen, S.E. (1990). The attention system of the human brain. Annual Review of Neuroscience.",
+  "Tele-MANAS, National Tele Mental Health Programme, Government of India (launched 2022)."
+ ],
+ "verified": "2026-12-11"
+}

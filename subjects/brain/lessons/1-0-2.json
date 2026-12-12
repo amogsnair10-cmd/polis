@@ -1,0 +1,196 @@
+{
+ "id": "1-0-2",
+ "title": "Limbic System: Hippocampus and Amygdala",
+ "emoji": "🧭",
+ "cards": [
+  {
+   "tag": "Why this matters",
+   "h": "The memory and fear circuit deep in the brain",
+   "b": "<p>Two small structures deep in the temporal lobes shape much of what we remember and what we fear. The hippocampus helps turn experiences into lasting memories. The amygdala helps decide what is important enough to notice and react to. Both appear in news about dementia, anxiety and trauma.</p><p>The idea of a single \"limbic system\" that handles all emotion is now challenged. The parts are real, but the simple story is not. This lesson explains what each structure does, and which popular claims need care.</p>"
+  },
+  {
+   "tag": "Core idea",
+   "h": "The hippocampus: a seahorse-shaped memory hub",
+   "b": "<p>The hippocampus is named after its seahorse-like shape. It sits in the medial temporal lobe and helps form new explicit memories, such as facts and events. The famous patient H.M. had both hippocampi removed to treat severe epilepsy in 1953. Afterwards he could hold a conversation but could not form lasting new memories of events.</p><p>The hippocampus also contains place cells, neurons that fire when an animal is in a particular location. These findings link the hippocampus to spatial memory and navigation.</p>"
+  },
+  {
+   "tag": "Core idea",
+   "h": "The amygdala: a salience detector",
+   "b": "<p>The amygdala is an almond-shaped group of nuclei in the front of the temporal lobe. It is strongly involved in fear and in learning which cues predict danger. It also responds to other emotionally important events, positive or negative.</p><p>Fear conditioning is the classic test. A neutral sound is paired with a mild shock. After pairing, the sound alone triggers a fear response. The amygdala is central to this learning in rodents, and it is also active in humans during threat tasks.</p>"
+  },
+  {
+   "tag": "In picture",
+   "h": "Picture it: how the pieces connect",
+   "b": "<p>The sketch shows a simplified route. Sensory information reaches the amygdala and hippocampus, which both connect with the cortex and with the body's stress systems.</p><svg class=\"d\" viewBox=\"0 0 320 150\" role=\"img\" aria-label=\"Simplified diagram: senses, amygdala, hippocampus, cortex and body response\"><rect x=\"6\" y=\"54\" width=\"80\" height=\"34\" rx=\"8\" fill=\"#eef0f3\" stroke=\"#5d6474\"/><text x=\"46\" y=\"75\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1d2433\">Senses</text><rect x=\"120\" y=\"14\" width=\"100\" height=\"34\" rx=\"8\" fill=\"#f4dcd5\" stroke=\"#a3362a\"/><text x=\"170\" y=\"36\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1d2433\">Amygdala</text><rect x=\"120\" y=\"96\" width=\"100\" height=\"34\" rx=\"8\" fill=\"#dceaec\" stroke=\"#2f6f7a\"/><text x=\"170\" y=\"118\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1d2433\">Hippocampus</text><rect x=\"250\" y=\"54\" width=\"66\" height=\"34\" rx=\"8\" fill=\"#f1e4c6\" stroke=\"#a8792a\"/><text x=\"283\" y=\"75\" font-size=\"11\" text-anchor=\"middle\" fill=\"#1d2433\">Body</text><line x1=\"86\" y1=\"64\" x2=\"120\" y2=\"36\" stroke=\"#5d6474\" stroke-width=\"2\"/><line x1=\"86\" y1=\"78\" x2=\"120\" y2=\"110\" stroke=\"#5d6474\" stroke-width=\"2\"/><line x1=\"220\" y1=\"30\" x2=\"250\" y2=\"62\" stroke=\"#5d6474\" stroke-width=\"2\"/><line x1=\"220\" y1=\"113\" x2=\"250\" y2=\"84\" stroke=\"#5d6474\" stroke-width=\"2\"/></svg><p>Real circuits are far more complex. The diagram shows only the roles each structure is known for: fear and salience on one side, memory on the other.</p>"
+  },
+  {
+   "tag": "Key idea",
+   "h": "Place cells and the 2014 Nobel Prize",
+   "b": "<p>In 1971 John O'Keefe and Jonathan Dostrovsky reported place cells in the rat hippocampus. Each cell fired strongly when the rat was in one part of an environment. Together, place cells seemed to form a kind of internal map.</p><p>In 2005 May-Britt Moser and Edvard Moser, working with O'Keefe, described grid cells in a nearby region, which fire in a regular hexagonal pattern. The three shared the 2014 Nobel Prize in Physiology or Medicine for the brain's positioning system.</p><p>The work is among the strongest findings linking specific neurons to a cognitive function in animals.</p>"
+  },
+  {
+   "tag": "Key idea",
+   "h": "LeDoux and the fear pathway",
+   "b": "<p>Joseph LeDoux's work in rodents traced how sensory information about a threat reaches the amygdala. Inputs from the thalamus can reach the amygdala quickly, allowing a fast, rough response. A slower route through the cortex can add detail and context.</p><p>In his 1996 book <i>The Emotional Brain</i>, LeDoux argued that the amygdala is central to fear learning, and that fear is a brain process rather than a feeling alone. The research on fast and slow routes is influential, though the exact speeds and paths are still debated.</p>"
+  },
+  {
+   "tag": "Key idea",
+   "h": "London taxi drivers: a clear but limited finding",
+   "b": "<p>In 2000 Eleanor Maguire and colleagues published a study of London taxi drivers, who must learn a complex street map called The Knowledge. Their brain scans showed a larger posterior hippocampus than matched controls, and the size was linked to years of driving.</p><p>The study is often cited as proof that the brain changes with experience. It is a good example of plasticity. But it is correlational. It cannot show whether driving enlarged the hippocampus, or whether people with larger hippocampi chose the job.</p>"
+  },
+  {
+   "tag": "Debate",
+   "h": "Do adult humans make new hippocampal neurons?",
+   "b": "<p>Adult neurogenesis, the birth of new neurons, is well documented in some animals. In humans, the question is contested. Some groups report new neurons in the adult hippocampus, using staining and single-cell methods. Other groups report that such neurons are rare or very hard to detect after childhood.</p><p>In 2018 Maura Boldrini and colleagues reported that new neurons persist in the human hippocampus through ageing. The same year Sorrells and colleagues reported that such cells were very hard to find in adults. The two groups used different methods, tissue ages and markers.</p><p>The careful statement is that the question is still open. Claims that adults grow a lot of new brain cells, or that they cannot grow any, are both more certain than the evidence allows.</p>"
+  },
+  {
+   "tag": "Critique",
+   "h": "The fear centre, and the limbic system itself",
+   "b": "<p>Calling the amygdala the brain's fear centre is a simplification that appears in many articles. The amygdala responds to emotionally significant events, both positive and negative. It also takes part in attention and memory, and its activity depends on context.</p><p>The \"limbic system\" is an older concept that grouped several structures as the centre of emotion. Many anatomists and neuroscientists now see it as too loose a grouping, because the structures do different things and connect in complex ways.</p><p>The lesson for a reader is to treat \"fear centre\" and \"emotion system\" as shorthand, not as complete explanations.</p>"
+  },
+  {
+   "tag": "Indian angle",
+   "h": "Trauma, the Mental Healthcare Act and Tele-MANAS",
+   "b": "<p>Fear circuits matter in trauma and post-traumatic stress. India's Mental Healthcare Act, 2017 sets out rights for people with mental illness, including access to care and protection from certain abuses. Brain science does not change those rights, but it helps explain why trauma can be so persistent.</p><p>Tele-MANAS is a government tele-mental health helpline launched in 2022, reachable by calling 14416 or 1-800-891-4416. It offers free counselling in many languages. Trauma and anxiety services are also provided at NIMHANS in Bengaluru and other centres.</p><p>If you or someone you know is in distress, reaching out to a helpline or a doctor is a sensible first step.</p>"
+  },
+  {
+   "tag": "Go deeper",
+   "h": "Go deeper: why fear fades, and why it can return",
+   "b": "<p>Fear conditioning can be reduced by extinction. The subject hears the tone many times without the shock, and the fear response weakens. This is the basis of exposure therapy for phobias and some anxiety disorders, where a person faces the feared situation safely and repeatedly.</p><p>Extinction does not erase the original memory. Mark Bouton's work on context in extinction showed that fear can return when the person is in a different setting from the one where extinction was learned. This is called renewal. The effect has been shown in many animal studies, and it helps explain relapse after therapy.</p><p>Human studies support extinction-based therapy, but the strength and durability of effects vary between people and conditions. The lesson for a reader is that fear is changeable, but change often depends on context, and relapse is a known risk rather than a personal failure.</p>"
+  },
+  {
+   "tag": "Recap",
+   "h": "Recap: the main points",
+   "b": "<ul><li>The hippocampus, named for its seahorse shape, helps form new explicit memories.</li><li>H.M. showed the hippocampus is needed for forming new memories.</li><li>The amygdala responds to threat and to emotionally important events.</li><li>Place cells (1971) and grid cells mapped the brain's positioning system; the 2014 Nobel Prize recognised this work.</li><li>Taxi-driver findings are correlational and cannot show cause.</li><li>Adult neurogenesis in humans is contested, and the fear-centre idea is a simplification.</li></ul><p>The hippocampus and amygdala are key parts of memory and fear. The popular stories about them go further than the evidence.</p>"
+  },
+  {
+   "tag": "Exam lens",
+   "cls": "exam",
+   "h": "How exam questions test it",
+   "b": "<p><b>Likely question 1.</b> \"Describe the role of the hippocampus and amygdala in memory and emotion.\"<br>Answer outline: hippocampus and explicit memory with the H.M. case; amygdala and fear conditioning; salience; the links between them; a note on limits.</p><p><b>Likely question 2.</b> \"Critically examine the 'limbic system' concept.\"<br>Answer outline: the older idea of a central emotion system; the structures involved; the evidence that they do different things; the modern view of networks; a balanced conclusion.</p><p><b>Likely question 3.</b> \"Discuss the role of the hippocampus in spatial navigation.\"<br>Answer outline: place cells and O'Keefe; grid cells and the Mosers; the 2014 Nobel Prize; taxi-driver findings and their limits.</p>"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Consider the following statements:\n1. The hippocampus plays a central role in forming new long-term explicit memories.\n2. The amygdala is the main site where spatial maps are formed.\nWhich of the statements given above is/are correct?",
+   "o": [
+    "1 only",
+    "2 only",
+    "1 and 2 only",
+    "Neither 1 nor 2"
+   ],
+   "a": 0,
+   "w": "1 is true: the hippocampus helps form explicit memories. 2 is false: place cells and spatial maps are linked to the hippocampus."
+  },
+  {
+   "q": "Consider the following statements:\n1. O'Keefe's place cells were described in the rat hippocampus in 1971.\n2. Fear conditioning in rodents depends on the amygdala.\n3. The taxi-driver study showed a smaller posterior hippocampus in experienced drivers.\nWhich of the statements given above is/are correct?",
+   "o": [
+    "2 and 3 only",
+    "1 and 2 only",
+    "1 and 3 only",
+    "1, 2 and 3"
+   ],
+   "a": 1,
+   "w": "1 is true: O'Keefe and Dostrovsky, 1971. 2 is true: the amygdala is central to fear learning. 3 is false: the posterior hippocampus was larger in drivers."
+  },
+  {
+   "q": "Consider the following statements:\n1. Adult neurogenesis in humans is settled and uncontroversial.\n2. Extinction of fear erases the original fear memory.\n3. The amygdala is involved in fear and in responding to salient events.\nHow many of the statements given above are correct?",
+   "o": [
+    "Only two",
+    "All three",
+    "Only one",
+    "None"
+   ],
+   "a": 2,
+   "w": "1 is false: the question is contested. 2 is false: extinction does not erase the memory, and fear can return through renewal. 3 is true. Only one is correct."
+  },
+  {
+   "q": "Consider the following statements:\nStatement-I: The amygdala is an oversimplified 'fear centre' when described alone.\nStatement-II: The amygdala responds to emotionally significant events, both positive and negative.\nWhich one of the following is correct in respect of the above statements?",
+   "o": [
+    "Both Statement-I and Statement-II are individually true and Statement-II is the correct explanation of Statement-I",
+    "Statement-I is true but Statement-II is false",
+    "Statement-I is false but Statement-II is true",
+    "Both Statement-I and Statement-II are individually true but Statement-II is not the correct explanation of Statement-I"
+   ],
+   "a": 3,
+   "w": "Both are true. The amygdala also responds to positive events, which is why the fear-centre label is too simple. Statement-II is a fact that supports Statement-I but does not fully explain it, so the answer is the not-correct-explanation option."
+  },
+  {
+   "q": "Which one of the following is NOT a feature of the hippocampus described in this lesson?",
+   "o": [
+    "Controls the heartbeat",
+    "Forms new explicit memories",
+    "Contains place cells",
+    "Named for its seahorse shape"
+   ],
+   "a": 0,
+   "w": "Memory, place cells and the seahorse shape are hippocampal features in the lesson. Heartbeat control is a brainstem function, from lesson 1-0-0."
+  },
+  {
+   "q": "What is the hippocampus named after?",
+   "o": [
+    "A Greek god",
+    "Its seahorse-like shape",
+    "Its blood supply",
+    "Its colour"
+   ],
+   "a": 1,
+   "w": "The hippocampus is named for its seahorse-like shape."
+  },
+  {
+   "q": "Which patient lost the ability to form new event memories after surgery, as described in this lesson?",
+   "o": [
+    "Patient S.M.",
+    "Mr. Brown",
+    "H.M.",
+    "Patient R.T."
+   ],
+   "a": 2,
+   "w": "H.M. had both hippocampi removed in 1953 and could not form lasting new memories of events."
+  },
+  {
+   "q": "Which two researchers shared the 2014 Nobel Prize with O'Keefe for work on the brain's positioning system?",
+   "o": [
+    "Santiago Ramón y Cajal and Camillo Golgi",
+    "Alan Hodgkin and Andrew Huxley",
+    "Otto Loewi and Henry Dale",
+    "May-Britt and Edvard Moser"
+   ],
+   "a": 3,
+   "w": "May-Britt and Edvard Moser shared the 2014 Nobel Prize with John O'Keefe for place and grid cell work."
+  },
+  {
+   "q": "What did the London taxi driver study find?",
+   "o": [
+    "A larger posterior hippocampus in experienced drivers",
+    "A smaller amygdala in all drivers",
+    "No change in the hippocampus",
+    "Less grey matter in the cerebellum"
+   ],
+   "a": 0,
+   "w": "Maguire and colleagues found a larger posterior hippocampus in experienced drivers, and the study is correlational."
+  },
+  {
+   "q": "What does Tele-MANAS provide, according to this lesson?",
+   "o": [
+    "A brain scanning service",
+    "A government tele-mental health helpline",
+    "A new anaesthetic",
+    "A school curriculum"
+   ],
+   "a": 1,
+   "w": "Tele-MANAS is a government tele-mental health helpline launched in 2022, reachable at 14416."
+  }
+ ],
+ "sources": [
+  "O'Keefe, J. and Dostrovsky, J. (1971). The hippocampus as a spatial map. Brain Research.",
+  "Nobel Prize in Physiology or Medicine 2014: O'Keefe, May-Britt Moser and Edvard Moser (Nobel Foundation).",
+  "Maguire, E.A. et al. (2000). Navigation-related structural change in the hippocampi of taxi drivers. Proceedings of the National Academy of Sciences.",
+  "LeDoux, J.E. (1996). The Emotional Brain. Simon and Schuster.",
+  "Boldrini, M. et al. (2018). Human hippocampal neurogenesis persists throughout aging. Cell Stem Cell.",
+  "Sorrells, S.F. et al. (2018). Human hippocampal neurogenesis drops sharply in children to undetectable levels in adults. Nature.",
+  "Bouton, M.E. (2004). Context and behavioral processes in extinction. Learning and Memory.",
+  "Mental Healthcare Act, 2017 (India). Tele-MANAS, Ministry of Health and Family Welfare (launched 2022)."
+ ],
+ "verified": "2026-12-11"
+}

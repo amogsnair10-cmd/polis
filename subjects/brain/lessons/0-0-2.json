@@ -1,0 +1,193 @@
+{
+ "id": "0-0-2",
+ "title": "Synapses and Neurotransmitters",
+ "emoji": "🔗",
+ "cards": [
+  {
+   "tag": "Why this matters",
+   "h": "Every drug that changes mood works at a junction",
+   "b": "<p>Caffeine, nicotine, painkillers, antidepressants and many anaesthetics act at synapses. So do the drugs used to treat Parkinson's disease, and the poison in botulinum toxin, which blocks muscle commands. When you read that a drug affects \"serotonin\" or \"dopamine\", the claim is about messages crossing a tiny gap.</p><p>Synapse science is also where popular myths grow fastest. Phrases like \"chemical imbalance\" and \"the pleasure chemical\" are used loosely. This lesson shows what the junction does, and where the evidence is solid.</p>"
+  },
+  {
+   "tag": "Core idea",
+   "h": "The synapse: a gap and a chemical message",
+   "b": "<p>A synapse is the junction where one neuron passes a message to another cell. The sending side is the <b>presynaptic</b> terminal. The receiving side is the <b>postsynaptic</b> membrane. Between them lies the synaptic cleft, a tiny gap of only a few tens of nanometres.</p><p>When a spike reaches the terminal, small packets called vesicles release a chemical called a neurotransmitter into the cleft. The transmitter drifts across and binds to receptors on the other side. The binding opens channels or starts a cascade inside the receiving cell.</p><p>Most synapses in the brain work this way. A few use direct electrical coupling, but chemical synapses are the most common type.</p>"
+  },
+  {
+   "tag": "In picture",
+   "h": "Picture it: one synapse, step by step",
+   "b": "<p>The sketch shows the order of events. A spike arrives, vesicles fuse with the membrane, transmitter crosses the cleft, and receptors on the next cell respond.</p><svg class=\"d\" viewBox=\"0 0 320 130\" role=\"img\" aria-label=\"Diagram of a synapse: presynaptic terminal, cleft, postsynaptic cell and receptors\"><rect x=\"6\" y=\"30\" width=\"92\" height=\"70\" rx=\"8\" fill=\"#f1e4c6\" stroke=\"#a8792a\"/><text x=\"52\" y=\"52\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1d2433\">Sending</text><text x=\"52\" y=\"68\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1d2433\">terminal</text><circle cx=\"40\" cy=\"84\" r=\"6\" fill=\"#2f6f7a\"/><circle cx=\"60\" cy=\"88\" r=\"6\" fill=\"#2f6f7a\"/><text x=\"160\" y=\"22\" font-size=\"11\" text-anchor=\"middle\" fill=\"#5d6474\">Synaptic cleft</text><line x1=\"110\" y1=\"65\" x2=\"210\" y2=\"65\" stroke=\"#a3362a\" stroke-width=\"2\" stroke-dasharray=\"5 4\"/><text x=\"160\" y=\"58\" font-size=\"11\" text-anchor=\"middle\" fill=\"#a3362a\">Transmitter</text><rect x=\"212\" y=\"30\" width=\"102\" height=\"70\" rx=\"8\" fill=\"#dceaec\" stroke=\"#2f6f7a\"/><text x=\"263\" y=\"52\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1d2433\">Receiving</text><text x=\"263\" y=\"68\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1d2433\">cell</text><rect x=\"205\" y=\"62\" width=\"14\" height=\"6\" fill=\"#a3362a\"/><text x=\"160\" y=\"120\" font-size=\"12\" text-anchor=\"middle\" fill=\"#5d6474\">Spike arrives, then crosses the gap</text></svg><p>The gap is the place where the message changes from electrical to chemical and back again. That change is what makes drugs possible to design.</p>"
+  },
+  {
+   "tag": "Key idea",
+   "h": "Loewi's frog heart: proof of a chemical message",
+   "b": "<p>In 1921 the German-born pharmacologist Otto Loewi ran a famous experiment. He stimulated the vagus nerve of one frog heart, which slowed the beat. He then took fluid from that heart and applied it to a second heart with no nerve attached. The second heart also slowed.</p><p>The result suggested that the nerve released a chemical, which Loewi called <i>Vagusstoff</i>. Loewi shared the 1936 Nobel Prize in Physiology or Medicine with Henry Dale, who had worked on related chemicals.</p><p>This was an early demonstration that nerves communicate through chemicals as well as electricity. Later work identified the chemical as acetylcholine.</p>"
+  },
+  {
+   "tag": "Key idea",
+   "h": "Excitatory and inhibitory messages",
+   "b": "<p>Transmitters can push a cell toward firing or away from it. Glutamate is the main excitatory transmitter in the brain. It makes the receiving cell more likely to fire. GABA, short for gamma-aminobutyric acid, is the main inhibitory transmitter. It makes the receiving cell less likely to fire.</p><p>Whether a cell fires depends on the balance of excitation and inhibition it receives. Many neurons receive thousands of inputs, so the net balance is what matters. Acetylcholine is the transmitter at the junction between a motor nerve and a muscle, where it starts muscle contraction.</p><p>This balance helps explain why some drugs calm the brain and others excite it. Benzodiazepines, for example, enhance GABA's effect.</p>"
+  },
+  {
+   "tag": "Key idea",
+   "h": "Receptors: fast doors and slow switches",
+   "b": "<p>Receptors come in two broad types. Ionotropic receptors are channels that open when the transmitter binds, letting ions pass quickly. Metabotropic receptors trigger a chain of chemical steps inside the cell. These effects are slower but can last longer.</p><p>After release, transmitter is removed in one of three ways. It can be taken back into the sending cell, which is called reuptake. It can be broken down by an enzyme. Or it can drift away from the cleft. Many antidepressants block reuptake of serotonin or noradrenaline.</p><p>The same transmitter can act through different receptors in different places. That is one reason drug effects are hard to predict.</p>"
+  },
+  {
+   "tag": "Key idea",
+   "h": "Dopamine: prediction, not just pleasure",
+   "b": "<p>Dopamine is often called the pleasure chemical. That label is too simple. In a 1997 study, Wolfram Schultz, Peter Dayan and P. Read Montague recorded dopamine neurons in monkeys. The neurons fired when a reward arrived unexpectedly. When a cue predicted the reward, the firing moved to the cue. When the expected reward did not come, firing dropped.</p><p>This pattern fits the idea that dopamine signals a prediction error, the difference between expected and actual reward. It helps the brain learn what to expect.</p><p>Dopamine is linked to motivation, movement and learning. It is not a simple sensation of pleasure, and the pleasure label should be used with care.</p>"
+  },
+  {
+   "tag": "Debate",
+   "h": "Was depression caused by low serotonin?",
+   "b": "<p>For decades many textbooks and news stories said depression is caused by low serotonin, a \"chemical imbalance\". Antidepressants that raise serotonin levels were presented as corrections. The idea was popular, and it is still widely repeated.</p><p>In 2022 Joanna Moncrieff and colleagues published an umbrella review, a review of many earlier reviews. They concluded that there was no consistent evidence that depression is caused by low serotonin. Other researchers disagree about how to read the evidence and argue that serotonin's role is complex rather than absent.</p><p>The fair summary is that this debate is open. Medicines can help some people, but the simple claim that a serotonin shortage causes depression is not well supported.</p>"
+  },
+  {
+   "tag": "Critique",
+   "h": "Neuromyth: eat a transmitter, change the brain",
+   "b": "<p>A common claim says that eating a food rich in a brain chemical will raise that chemical in the brain. Most neurotransmitters, including serotonin and dopamine, do not cross the blood-brain barrier easily. Eating a food that contains them does not usually raise their levels in the brain.</p><p>There are exceptions. L-DOPA, a precursor of dopamine, does cross the barrier and is used in treating Parkinson's disease. Its success depends on that special passage, not on ordinary food.</p><p>The lesson is that diet can affect the brain in many ways, but the simple \"eat the chemical\" idea is a myth.</p>"
+  },
+  {
+   "tag": "Indian angle",
+   "h": "Drugs that act at synapses, and the law in India",
+   "b": "<p>Many psychoactive drugs act at synapses. In India their use and sale are controlled under the Narcotic Drugs and Psychotropic Substances Act, 1985. The Act sets rules for licensed medical and scientific use and for the control of drugs such as opioids and cannabis derivatives.</p><p>Ashwagandha is a plant widely used in Ayurveda and sold as a stress supplement. Some small trials report reduced stress or anxiety, but the trials are few, often small, and of mixed quality. Evidence on how it acts at synapses is not clear, so the honest answer is that it may help some people and needs better trials.</p><p>When a product claims to change a brain chemical, ask for trials in people, not only lab or animal data.</p>"
+  },
+  {
+   "tag": "Go deeper",
+   "h": "Go deeper: the vesicle cycle and what drugs can block",
+   "b": "<p>A synaptic vesicle is a small bubble of membrane filled with transmitter. When a spike arrives, calcium enters the terminal. Calcium triggers a set of proteins, including the SNARE family, to pull the vesicle against the membrane. The membrane fuses and releases the transmitter into the cleft.</p><p>After release, the vesicle membrane is recovered and refilled, so the terminal can keep working. The discovery of how vesicle traffic is controlled earned the 2013 Nobel Prize in Physiology or Medicine, shared by James Rothman, Randy Schekman and Thomas Südhof.</p><p>Because release depends on these proteins, toxins can target them. Botulinum toxin cuts SNARE proteins and blocks release at motor nerve endings, which causes paralysis. Clinical uses of botulinum toxin, such as for some muscle disorders, rely on this same action at a controlled dose.</p><p>The lesson is that a synapse is not just a gap. It is a machine with many steps, and each step can be a drug target.</p>"
+  },
+  {
+   "tag": "Recap",
+   "h": "Recap: the main points",
+   "b": "<ul><li>A synapse is a junction with a presynaptic terminal, a synaptic cleft and a postsynaptic cell.</li><li>Vesicles release neurotransmitter, which binds to receptors on the next cell.</li><li>Loewi's frog heart (1921) showed that nerves release a chemical message.</li><li>Glutamate excites and GABA inhibits. The balance decides whether a cell fires.</li><li>Ionotropic receptors act fast. Metabotropic receptors act slowly.</li><li>Dopamine signals prediction error, not simple pleasure.</li><li>The serotonin theory of depression is contested, and the 2022 umbrella review found no consistent support.</li></ul><p>Chemistry at the synapse shapes behaviour, but simple labels mislead. Look for the evidence behind each claim.</p>"
+  },
+  {
+   "tag": "Exam lens",
+   "cls": "exam",
+   "h": "How exam questions test it",
+   "b": "<p><b>Likely question 1.</b> \"Describe the structure and function of a chemical synapse.\"<br>Answer outline: presynaptic terminal, cleft and postsynaptic membrane; vesicle release triggered by calcium; receptor binding; ionotropic and metabotropic action; removal of the transmitter.</p><p><b>Likely question 2.</b> \"Examine the serotonin hypothesis of depression.\"<br>Answer outline: state the claim; describe its popularity and the antidepressant link; present the 2022 umbrella review; note the disagreement among researchers; conclude that the evidence does not support a simple chemical imbalance.</p><p><b>Likely question 3.</b> \"Dopamine is the pleasure chemical. Comment.\"<br>Answer outline: say the label is too simple; describe the reward prediction error findings; link dopamine to motivation and learning; note the role of drugs such as those that raise dopamine.</p>"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Consider the following statements:\n1. Glutamate is the main excitatory transmitter in the brain.\n2. GABA is the main excitatory transmitter at the synapse.\nWhich of the statements given above is/are correct?",
+   "o": [
+    "1 only",
+    "2 only",
+    "1 and 2 only",
+    "Neither 1 nor 2"
+   ],
+   "a": 0,
+   "w": "1 is true: glutamate excites the receiving cell. 2 is false: GABA is the main inhibitory transmitter."
+  },
+  {
+   "q": "Consider the following statements:\n1. Loewi's frog heart experiment suggested that nerves release a chemical message.\n2. Dopamine neurons in monkeys fired most when an expected reward failed to arrive.\n3. Ionotropic receptors act faster than metabotropic receptors.\nWhich of the statements given above is/are correct?",
+   "o": [
+    "2 and 3 only",
+    "1 and 3 only",
+    "1 and 2 only",
+    "1, 2 and 3"
+   ],
+   "a": 1,
+   "w": "1 is true: the fluid carried a slowing effect. 2 is false: firing dropped when the expected reward did not come. 3 is true: ionotropic receptors act quickly."
+  },
+  {
+   "q": "Consider the following statements:\n1. Most neurotransmitters cross the blood-brain barrier easily.\n2. Eating a food rich in a neurotransmitter usually raises that transmitter in the brain.\n3. L-DOPA is a precursor of dopamine that does cross the barrier.\nHow many of the statements given above are correct?",
+   "o": [
+    "Only two",
+    "All three",
+    "Only one",
+    "None"
+   ],
+   "a": 2,
+   "w": "1 is false: most do not cross easily. 2 is false: diet does not usually raise brain levels. 3 is true: L-DOPA crosses. Only one is correct."
+  },
+  {
+   "q": "Consider the following statements:\nStatement-I: The 2022 umbrella review found no consistent evidence that depression is caused by low serotonin.\nStatement-II: Antidepressants that raise serotonin always cure depression.\nWhich one of the following is correct in respect of the above statements?",
+   "o": [
+    "Both Statement-I and Statement-II are individually true and Statement-II is the correct explanation of Statement-I",
+    "Both Statement-I and Statement-II are individually true but Statement-II is not the correct explanation of Statement-I",
+    "Statement-I is false but Statement-II is true",
+    "Statement-I is true but Statement-II is false"
+   ],
+   "a": 3,
+   "w": "Statement-I is true, as the umbrella review concluded. Statement-II is false: the word always is not supported, and the lesson says medicines help some people."
+  },
+  {
+   "q": "Which one of the following is NOT a way that a neurotransmitter is removed after release, as described in this lesson?",
+   "o": [
+    "Permanent storage in the receiving cell",
+    "Reuptake into the sending cell",
+    "Breakdown by an enzyme",
+    "Drifting away from the cleft"
+   ],
+   "a": 0,
+   "w": "The first three are the removal routes named in the lesson. Permanent storage in the receiving cell is not one of them."
+  },
+  {
+   "q": "Which transmitter is the main inhibitory transmitter in the brain?",
+   "o": [
+    "Glutamate",
+    "GABA",
+    "Acetylcholine",
+    "Dopamine"
+   ],
+   "a": 1,
+   "w": "GABA is the main inhibitory transmitter. Glutamate is the main excitatory transmitter."
+  },
+  {
+   "q": "What does the synaptic cleft refer to?",
+   "o": [
+    "The long fibre that sends signals out",
+    "The sheath that insulates an axon",
+    "The tiny gap between the sending and receiving sides",
+    "The fluid inside a vesicle"
+   ],
+   "a": 2,
+   "w": "The synaptic cleft is the small gap between the presynaptic terminal and the postsynaptic membrane."
+  },
+  {
+   "q": "Which toxin cuts SNARE proteins and blocks release at motor nerve endings?",
+   "o": [
+    "Lidocaine",
+    "Caffeine",
+    "Nicotine",
+    "Botulinum toxin"
+   ],
+   "a": 3,
+   "w": "Botulinum toxin cuts SNARE proteins and blocks transmitter release, which causes paralysis at high doses."
+  },
+  {
+   "q": "Which 2013 Nobel Prize topic in this lesson relates to how vesicles release transmitter?",
+   "o": [
+    "Vesicle traffic",
+    "Dendrite growth",
+    "Retinal colour vision",
+    "Sleep stages"
+   ],
+   "a": 0,
+   "w": "The 2013 Nobel Prize was for discoveries about vesicle traffic, which controls transmitter release."
+  },
+  {
+   "q": "Which idea does the dopamine prediction-error study best support?",
+   "o": [
+    "Dopamine is only a pleasure sensation",
+    "Dopamine signals the difference between expected and actual reward",
+    "Dopamine is released only during sleep",
+    "Dopamine stops all firing in the cell"
+   ],
+   "a": 1,
+   "w": "Dopamine neurons respond to the gap between expected and actual reward, which helps learning."
+  }
+ ],
+ "sources": [
+  "Loewi, O. (1921). Über humorale Übertragbarkeit der Herznervenwirkung. Pflügers Archiv.",
+  "Schultz, W., Dayan, P. and Montague, P.R. (1997). A neural substrate of prediction and reward. Science.",
+  "Moncrieff, J. et al. (2022). The serotonin theory of depression: a systematic umbrella review of the evidence. Molecular Psychiatry.",
+  "Nobel Prize in Physiology or Medicine 2013: Rothman, Schekman and Südhof (Nobel Foundation).",
+  "Narcotic Drugs and Psychotropic Substances Act, 1985 (India)."
+ ],
+ "verified": "2026-12-11"
+}

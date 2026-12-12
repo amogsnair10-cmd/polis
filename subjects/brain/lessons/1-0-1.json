@@ -1,0 +1,193 @@
+{
+ "id": "1-0-1",
+ "title": "Cerebellum and Movement Coordination",
+ "emoji": "🎯",
+ "cards": [
+  {
+   "tag": "Why this matters",
+   "h": "Why a steady hand needs a small brain",
+   "b": "<p>Picture carrying a full cup across a room without spilling it. You do not think about each muscle. Your brain runs a quick prediction of where the cup will be, checks it against what you see and feel, and corrects in real time. A large share of that work happens in the cerebellum.</p><p>The cerebellum is involved in balance, timing, skilled movement and learning new motor habits. Damage to it can cause clumsy walking and shaky movement, and alcohol affects it quickly. This lesson explains its structure, its main job, and the debate about whether it does more.</p>"
+  },
+  {
+   "tag": "Core idea",
+   "h": "Structure: a folded cortex at the back of the brain",
+   "b": "<p>The cerebellum sits at the back of the brain, below the back part of the cerebrum. Like the cerebrum, it has an outer cortex, folded into many thin layers, and deeper nuclei that send its output to the rest of the brain.</p><p>The cortex has a striking cell type, the <b>Purkinje cell</b>, with a large, fan-shaped dendritic tree. It also has many small granule cells. Output from the Purkinje cells passes to the deep nuclei and then on to motor areas. Lesson 1-0-2 covers place cells, which belong to the hippocampus, not to the cerebellum.</p>"
+  },
+  {
+   "tag": "Core idea",
+   "h": "Timing and error correction",
+   "b": "<p>The leading view is that the cerebellum compares the movement you intend with the movement you actually make. Signals from the motor cortex carry the plan. Sensory feedback from muscles, joints and the eyes reports what happened. When the two do not match, the cerebellum helps correct the next movement.</p><p>This comparison works fast enough to fine-tune reaching, walking and speech. The cerebellum also helps set the timing of movement, so that each part of a sequence starts at the right moment.</p>"
+  },
+  {
+   "tag": "In picture",
+   "h": "Picture it: the plan, the check and the fix",
+   "b": "<p>The sketch shows the loop. The cortex sends a plan, the cerebellum compares it with feedback, and the corrected command goes to the muscles.</p><svg class=\"d\" viewBox=\"0 0 320 150\" role=\"img\" aria-label=\"Loop diagram: motor cortex plan, cerebellum comparison, muscles, sensory feedback\"><rect x=\"8\" y=\"16\" width=\"130\" height=\"36\" rx=\"8\" fill=\"#f1e4c6\" stroke=\"#a8792a\"/><text x=\"73\" y=\"39\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1d2433\">Motor cortex: plan</text><rect x=\"182\" y=\"16\" width=\"130\" height=\"36\" rx=\"8\" fill=\"#dceaec\" stroke=\"#2f6f7a\"/><text x=\"247\" y=\"39\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1d2433\">Cerebellum: compare</text><rect x=\"182\" y=\"96\" width=\"130\" height=\"36\" rx=\"8\" fill=\"#f4dcd5\" stroke=\"#a3362a\"/><text x=\"247\" y=\"119\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1d2433\">Muscles move</text><rect x=\"8\" y=\"96\" width=\"130\" height=\"36\" rx=\"8\" fill=\"#eef0f3\" stroke=\"#5d6474\"/><text x=\"73\" y=\"119\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1d2433\">Feedback from body</text><line x1=\"138\" y1=\"34\" x2=\"182\" y2=\"34\" stroke=\"#5d6474\" stroke-width=\"2\"/><line x1=\"247\" y1=\"52\" x2=\"247\" y2=\"96\" stroke=\"#5d6474\" stroke-width=\"2\"/><line x1=\"182\" y1=\"114\" x2=\"138\" y2=\"114\" stroke=\"#5d6474\" stroke-width=\"2\"/><line x1=\"73\" y1=\"96\" x2=\"73\" y2=\"52\" stroke=\"#5d6474\" stroke-width=\"2\"/><text x=\"160\" y=\"140\" font-size=\"11\" text-anchor=\"middle\" fill=\"#5d6474\">Loop repeats many times a second</text></svg><p>The loop is a simplified model. Real movement control uses several loops at once, and the cerebellum is one important node.</p>"
+  },
+  {
+   "tag": "Key idea",
+   "h": "Most of the brain's neurons, but not most of its thinking",
+   "b": "<p>The cerebellum holds most of the brain's neurons by count. Herculano-Houzel's 2009 estimate suggested roughly four in five, most of them tiny granule cells. Its size is small compared with the cerebrum, so the cerebellum is densely packed.</p><p>A large neuron count does not tell us what a region does. The cerebellum's neurons are arranged in a highly regular pattern, which suggests a specialised computing role, but the details are still under study.</p>"
+  },
+  {
+   "tag": "Key idea",
+   "h": "Marr and Albus: a theory of learning",
+   "b": "<p>In 1969 the British neuroscientist David Marr proposed a theory of how the cerebellar cortex might learn motor skills. In 1971 James Albus published a related theory. Both suggested that climbing fibres from the brain's signal centres teach Purkinje cells, changing the strength of synapses that carry the movement signal.</p><p>These theories helped shape the idea that the cerebellum is a learning machine for movement. They were influential, although later experiments changed some details.</p>"
+  },
+  {
+   "tag": "Key idea",
+   "h": "Eyeblink conditioning: learning a timed response",
+   "b": "<p>In eyeblink conditioning, a tone is paired with a puff of air to the eye. After repeated pairings, the subject blinks in response to the tone alone, before the puff arrives. This timed response is a classic way to study learning.</p><p>Studies in animals and humans show that the cerebellum is needed for this learned, timed blink. Damage to the cerebellum can disrupt the learning or the timing, while the basic blink reflex may remain.</p>"
+  },
+  {
+   "tag": "Key idea",
+   "h": "When the cerebellum is damaged: ataxia",
+   "b": "<p>Damage to the cerebellum causes ataxia, a loss of coordination. People may walk with a wide, unsteady gait, speak in a slurred or jerky way, and struggle with fine movements such as buttoning a shirt. Eye movements can also become less smooth.</p><p>Ataxia shows what the cerebellum contributes. The muscles are not weak. The timing and fine tuning of movement are off.</p><p>Alcohol affects the cerebellum quickly, which is one reason unsteady walking and slurred speech are used as signs of intoxication.</p>"
+  },
+  {
+   "tag": "Debate",
+   "h": "Does the cerebellum help thinking, too?",
+   "b": "<p>In 1991 Jeremy Schmahmann proposed that the cerebellum also contributes to cognition, a view sometimes called the dysmetria of thought. Studies have linked parts of the cerebellum to language, attention and emotion. Some patients with cerebellar damage show subtle problems with planning and language.</p><p>The debate is about how much. Some authors claim the cerebellum is a general computer for thought. Others argue that the cognitive role is smaller, and that many findings are indirect or come from small studies. The claim that the cerebellum makes you smarter is not supported.</p><p>The careful view is that movement and timing are its best-established roles. A cognitive role is plausible, but the size of that role is still contested.</p>"
+  },
+  {
+   "tag": "Indian angle",
+   "h": "Ataxia, balance and yoga in India",
+   "b": "<p>Inherited ataxias, a group of diseases that damage the cerebellum and its connections, are studied in India. Neurology centres and genetic clinics provide diagnosis, rehabilitation and counselling. Physiotherapy for balance and coordination is an important part of care.</p><p>Yoga and tai chi are often promoted for balance. Some small trials report better balance in older adults, but the trials vary in quality, and the evidence on falls is mixed. The honest position is that balance practice may help, while claims that yoga repairs the cerebellum are not supported.</p><p>I am not sure of current national figures on ataxia in India, so check specialist sources before quoting numbers.</p>"
+  },
+  {
+   "tag": "Go deeper",
+   "h": "Go deeper: the forward model and why it matters",
+   "b": "<p>Many researchers use the idea of a forward model to explain the cerebellum. A forward model is an internal copy of the body and the task. It predicts what a movement will do before sensory feedback arrives. The brain can then compare the prediction with the actual result and correct errors quickly.</p><p>Daniel Wolpert, Chris Miall and Mitsuo Kawato's 1998 review argued that the cerebellum is a good place for such internal models, because it has the right connections and learning rules. The idea helps explain why people can make fast corrections, and why damage causes errors that look like poor timing.</p><p>The model has limits. It is a theory supported by many studies, but not every finding fits it, and the same ideas are now applied to cognition with less certainty. The lesson for a reader is to see the forward model as a strong hypothesis, not a closed case.</p>"
+  },
+  {
+   "tag": "Recap",
+   "h": "Recap: the main points",
+   "b": "<ul><li>The cerebellum sits at the back of the brain, with a folded cortex, Purkinje cells and deep nuclei.</li><li>Its main, best-supported job is comparing intended and actual movement, and correcting it.</li><li>The cerebellum holds most of the brain's neurons by count, but neuron count does not show function.</li><li>Marr (1969) and Albus (1971) proposed learning theories for cerebellar movement.</li><li>Eyeblink conditioning shows its role in learned, timed responses.</li><li>Ataxia is the loss of coordination after damage. The cognitive role is debated.</li></ul><p>The cerebellum is best known for smooth movement. Its role in thought is still an open question.</p>"
+  },
+  {
+   "tag": "Exam lens",
+   "cls": "exam",
+   "h": "How exam questions test it",
+   "b": "<p><b>Likely question 1.</b> \"Describe the structure and functions of the cerebellum.\"<br>Answer outline: location; folded cortex, Purkinje and granule cells, deep nuclei; movement coordination and timing; ataxia after damage; a note on cognitive roles.</p><p><b>Likely question 2.</b> \"Explain the role of the cerebellum in motor learning.\"<br>Answer outline: the plan and feedback comparison; Marr and Albus theories; eyeblink conditioning as evidence; the forward model as a modern framing.</p><p><b>Likely question 3.</b> \"Is the cerebellum only a movement organ? Discuss.\"<br>Answer outline: its established role in movement and timing; the Schmahmann proposal; the evidence and its limits; a balanced verdict.</p>"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Consider the following statements:\n1. The cerebellum sits at the back of the brain.\n2. Damage to the cerebellum usually causes loss of factual memory rather than problems with balance.\nWhich of the statements given above is/are correct?",
+   "o": [
+    "1 only",
+    "2 only",
+    "1 and 2 only",
+    "Neither 1 nor 2"
+   ],
+   "a": 0,
+   "w": "1 is true: the cerebellum is at the back. 2 is false: cerebellar damage causes ataxia, a loss of coordination and balance."
+  },
+  {
+   "q": "Consider the following statements:\n1. Purkinje cells are found in the cerebellar cortex.\n2. Eyeblink conditioning depends on the cerebellum.\n3. The cerebellum mainly controls the sense of smell.\nWhich of the statements given above is/are correct?",
+   "o": [
+    "2 and 3 only",
+    "1 and 2 only",
+    "1 and 3 only",
+    "1, 2 and 3"
+   ],
+   "a": 1,
+   "w": "1 is true: Purkinje cells are a feature of the cortex. 2 is true: eyeblink conditioning needs the cerebellum. 3 is false: its main role is movement and timing."
+  },
+  {
+   "q": "Consider the following statements:\n1. The cerebellum holds most of the brain's neurons by one count.\n2. Damage to the cerebellum can cause ataxia.\n3. The cerebellum has no role in learning.\nHow many of the statements given above are correct?",
+   "o": [
+    "Only one",
+    "All three",
+    "Only two",
+    "None"
+   ],
+   "a": 2,
+   "w": "1 is true: the four-in-five estimate. 2 is true: ataxia. 3 is false: the cerebellum helps learn movement and timed responses. Two are correct."
+  },
+  {
+   "q": "Consider the following statements:\nStatement-I: The cerebellum helps correct movements that miss their target.\nStatement-II: The cerebellum compares the intended movement with feedback about the actual movement.\nWhich one of the following is correct in respect of the above statements?",
+   "o": [
+    "Statement-I is true but Statement-II is false",
+    "Statement-I is false but Statement-II is true",
+    "Both Statement-I and Statement-II are individually true but Statement-II is not the correct explanation of Statement-I",
+    "Both Statement-I and Statement-II are individually true and Statement-II is the correct explanation of Statement-I"
+   ],
+   "a": 3,
+   "w": "Both are true. The comparison of plan and feedback is the mechanism that corrects a movement, so Statement-II explains Statement-I."
+  },
+  {
+   "q": "Which one of the following is NOT a feature of the cerebellum described in this lesson?",
+   "o": [
+    "Hippocampal place cells",
+    "Purkinje cells",
+    "Eyeblink conditioning",
+    "Ataxia after damage"
+   ],
+   "a": 0,
+   "w": "Purkinje cells, eyeblink conditioning and ataxia are cerebellar features in the lesson. Place cells belong to the hippocampus."
+  },
+  {
+   "q": "Which brain part, at the back of the brain, mainly coordinates movement and timing?",
+   "o": [
+    "Medulla",
+    "Cerebellum",
+    "Thalamus",
+    "Amygdala"
+   ],
+   "a": 1,
+   "w": "The cerebellum is at the back of the brain and is best known for movement coordination and timing."
+  },
+  {
+   "q": "What are the large, fan-shaped neurons of the cerebellar cortex called?",
+   "o": [
+    "Pyramidal cells",
+    "Schwann cells",
+    "Purkinje cells",
+    "Microglia"
+   ],
+   "a": 2,
+   "w": "Purkinje cells have a large dendritic tree and sit in the cerebellar cortex."
+  },
+  {
+   "q": "What term describes loss of coordination after cerebellar damage?",
+   "o": [
+    "Aphasia",
+    "Amnesia",
+    "Apnoea",
+    "Ataxia"
+   ],
+   "a": 3,
+   "w": "Ataxia is the loss of coordination. Aphasia is a language problem, amnesia is memory loss, and apnoea is a pause in breathing."
+  },
+  {
+   "q": "Which learning test pairs a tone with an air puff to the eye?",
+   "o": [
+    "Eyeblink conditioning",
+    "Split-brain testing",
+    "Dichotic listening",
+    "Wada test"
+   ],
+   "a": 0,
+   "w": "In eyeblink conditioning, a tone is paired with an air puff until the blink comes to the tone alone."
+  },
+  {
+   "q": "According to one count mentioned in this lesson, what share of the brain's neurons does the cerebellum hold?",
+   "o": [
+    "About one in ten",
+    "About four in five",
+    "About half",
+    "Fewer than one in a hundred"
+   ],
+   "a": 1,
+   "w": "Herculano-Houzel's 2009 estimate suggested roughly four in five, most of them small granule cells."
+  }
+ ],
+ "sources": [
+  "Herculano-Houzel, S. (2009). The human brain in numbers: a linearly scaled-up primate brain. Frontiers in Human Neuroscience.",
+  "Marr, D. (1969). A theory of cerebellar cortex. Journal of Physiology.",
+  "Albus, J.S. (1971). A theory of cerebellar function. Mathematical Biosciences.",
+  "Schmahmann, J.D. (1991). An emerging concept: the cerebellar contribution to higher function. Archives of Neurology.",
+  "Wolpert, D.M., Miall, R.C. and Kawato, M. (1998). Internal models in the cerebellum. Trends in Cognitive Sciences."
+ ],
+ "verified": "2026-12-11"
+}

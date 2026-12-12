@@ -1,0 +1,192 @@
+{
+ "id": "0-0-1",
+ "title": "The Action Potential: Electric Spikes",
+ "emoji": "⚡",
+ "cards": [
+  {
+   "tag": "Why this matters",
+   "h": "Why nerve signals are spikes, not a steady current",
+   "b": "<p>Touch a hot pan and your hand pulls back in a fraction of a second. That speed depends on nerve cells sending brief electrical pulses called action potentials, or spikes. Pain, sight, hearing and the commands that move your muscles all travel this way.</p><p>Drugs can interfere with the spike. Local anaesthetics such as lidocaine block the channels that let the spike form, which is why a dentist's injection numbs a tooth. Many poisons, including some snake venoms, also work on the spike or on the junctions it reaches.</p><p>This lesson explains what a spike is, how it forms, and why its shape matters for the rest of brain science.</p>"
+  },
+  {
+   "tag": "Core idea",
+   "h": "Resting state: the cell is charged",
+   "b": "<p>A neuron at rest has a voltage across its membrane. The inside is negative compared with the outside, roughly minus 70 millivolts in a typical cell. This is the resting potential.</p><p>The difference comes from ions, which are electrically charged atoms. Sodium is high outside the cell and low inside. Potassium is high inside and low outside. Membrane pumps, including the sodium-potassium pump, keep this uneven arrangement going. Channels in the membrane let ions move only when they open.</p><p>A resting neuron is not inactive. It is a charged cell waiting for a trigger, and the balance of ions sets how easily it will fire.</p>"
+  },
+  {
+   "tag": "Core idea",
+   "h": "The spike: a fast flip of the voltage",
+   "b": "<p>When an incoming signal pushes the voltage past a threshold, roughly minus 55 millivolts in many cells, voltage-gated sodium channels open. Sodium rushes in, and the inside becomes positive for a moment, to a peak of roughly plus 30 to 40 millivolts.</p><p>Then sodium channels close and potassium channels open. Potassium leaves the cell, and the voltage falls back toward rest. The cell may dip slightly below its resting level before settling.</p><p>The whole event takes about a millisecond in many neurons. The spike does not weaken as it travels, because each section of the axon regenerates it.</p>"
+  },
+  {
+   "tag": "In picture",
+   "h": "Picture it: the shape of one spike",
+   "b": "<p>The sketch shows the voltage over time. It rests, crosses threshold, peaks, falls and then settles. The shape is the same every time, which is why the spike is called all-or-nothing.</p><svg class=\"d\" viewBox=\"0 0 320 150\" role=\"img\" aria-label=\"Sketch of a spike: voltage rises past threshold, peaks, falls and settles\"><line x1=\"30\" y1=\"20\" x2=\"30\" y2=\"125\" stroke=\"#5d6474\"/><line x1=\"30\" y1=\"125\" x2=\"300\" y2=\"125\" stroke=\"#5d6474\"/><line x1=\"30\" y1=\"80\" x2=\"300\" y2=\"80\" stroke=\"#a3362a\" stroke-dasharray=\"4 3\"/><text x=\"290\" y=\"74\" font-size=\"11\" text-anchor=\"end\" fill=\"#a3362a\">Threshold</text><polyline points=\"30,100 90,100 120,100 135,35 150,30 170,45 190,100 220,108 240,100 300,100\" fill=\"none\" stroke=\"#2f6f7a\" stroke-width=\"3\"/><text x=\"150\" y=\"22\" font-size=\"11\" text-anchor=\"middle\" fill=\"#1d2433\">Peak</text><text x=\"60\" y=\"94\" font-size=\"11\" fill=\"#1d2433\">Rest</text><text x=\"230\" y=\"140\" font-size=\"11\" text-anchor=\"middle\" fill=\"#5d6474\">Time</text></svg><p>Notice that the spike peak is roughly the same size whether the trigger was just over threshold or far above it. The size of the spike does not carry the strength of the input.</p>"
+  },
+  {
+   "tag": "Key idea",
+   "h": "Hodgkin and Huxley: measuring the squid axon",
+   "b": "<p>In 1952 the British physiologists Alan Hodgkin and Andrew Huxley published a quantitative model of the action potential. They worked on the giant axon of the squid, which is thick enough to insert electrodes and measure the ion currents directly.</p><p>Their equations described how sodium and potassium conductances change with voltage and time. The model predicted the spike shape and speed closely, and it became the template for later work on ion channels. Hodgkin and Huxley shared the 1963 Nobel Prize in Physiology or Medicine with John Eccles.</p><p>The model was built on a small animal's axon, not the human brain. Yet the same basic mechanism is found across many types of neuron.</p>"
+  },
+  {
+   "tag": "Key idea",
+   "h": "All-or-nothing, and how the brain codes strength",
+   "b": "<p>If the signal reaches threshold, a full spike fires. If it does not, nothing fires. This is the all-or-nothing law. It means the spike is a digital event, but the brain still codes strength.</p><p>The usual answer is firing rate. A strong input makes a neuron fire more spikes per second, while a weak input makes fewer. Timing also matters. Some neurons fire in precise patterns, and the gaps between spikes can carry information.</p><p>So a hard press on a button and a light press may produce spikes of the same size. The difference is how often, and when, those spikes occur.</p>"
+  },
+  {
+   "tag": "Key idea",
+   "h": "Speed: myelin and jumping along the axon",
+   "b": "<p>Unmyelinated axons conduct spikes slowly, by spreading the change in voltage along the fibre. Many long axons are wrapped in myelin, a fatty sheath made by glial cells. The sheath has gaps called nodes of Ranvier, where the axon is exposed.</p><p>In a myelinated axon the spike effectively jumps from node to node. This is called saltatory conduction. It is much faster than conduction in a plain fibre of the same size. The fastest myelinated fibres conduct at more than 100 metres per second.</p><p>Myelin is therefore a speed-up device. Lesson 0-0-3 covers the glial cells that make it.</p>"
+  },
+  {
+   "tag": "Debate",
+   "h": "Do spikes carry all the information?",
+   "b": "<p>Most neuroscientists agree that spikes are the main way neurons send information over distance. The debate is about what the spike pattern encodes. Some researchers stress firing rate. Others argue that precise timing between spikes, across many neurons, carries much of the meaning.</p><p>Neurons also change their voltage without spiking. These small changes can shape whether a later input triggers a spike, and they help in local processing. Chemical signals called neuromodulators can change how easily a neuron fires over seconds or minutes.</p><p>The honest position is that spikes are essential, but the full code is not yet settled. Claims that one coding scheme explains everything should be treated with caution.</p>"
+  },
+  {
+   "tag": "Critique",
+   "h": "Neuromyth: the brain is a simple electric wire",
+   "b": "<p>A common image compares neurons to electric wires and the brain to a circuit board. The picture is useful but misleading. Wires carry current fast, because electrons move through metal. A spike works differently. Ions move across the membrane through channels, and the spike is rebuilt at each stretch of the axon.</p><p>This is why conduction in an unmyelinated axon is slow, and why the spike does not travel like a pulse in a copper cable. It also explains why damage to the membrane or to the myelin can slow or block messages.</p><p>Use the wire image as a first sketch, then correct it. The brain is a living system, not a machine built from metal parts.</p>"
+  },
+  {
+   "tag": "Indian angle",
+   "h": "Snakebite: when venoms block the spike",
+   "b": "<p>Several of India's venomous snakes, including the common krait and the Indian cobra, carry neurotoxins. Some neurotoxins block the release of chemical messages at the junction between a nerve and a muscle. Others interfere with the channels that create the spike. The result can be paralysis, including of the breathing muscles.</p><p>Snakebite is a major public health problem in India and across South Asia. The standard treatment is antivenom, given as early as possible, along with supportive care. The World Health Organization has published a global strategy on snakebite envenoming.</p><p>Knowing how the spike works helps explain why a neurotoxic bite can be so dangerous, even when the snake itself is not seen again.</p>"
+  },
+  {
+   "tag": "Go deeper",
+   "h": "Go deeper: why the spike cannot run backwards",
+   "b": "<p>Sodium channels do not stay open. After opening, they enter a short inactivated state in which they cannot open again. This is the absolute refractory period, and it lasts about a millisecond in many neurons. During this window a new spike cannot start in that patch of membrane.</p><p>Because the patch behind the spike is refractory, the spike can only move forward along the axon. This one-way movement is a key reason the axon works as a wire for messages rather than an echo chamber.</p><p>The Hodgkin and Huxley model captures these properties with gating variables that describe how channels open and close. The model is a simplification, and later work added many more channel types. The core lesson holds: the spike is a timed sequence of channel changes, set by voltage.</p><p>Drugs that block sodium channels, such as the poison tetrodotoxin found in some pufferfish, stop spikes. Their effects show how central the channels are.</p>"
+  },
+  {
+   "tag": "Recap",
+   "h": "Recap: the main points",
+   "b": "<ul><li>At rest, the inside of a neuron is negative, about minus 70 millivolts in a typical cell.</li><li>Above threshold, sodium rushes in and the voltage flips positive, then potassium restores rest.</li><li>The spike is all-or-nothing. Its size does not carry the strength of the input.</li><li>Firing rate and timing carry information, and how the code works is still debated.</li><li>Myelin lets spikes jump between nodes, which makes conduction much faster.</li><li>Hodgkin and Huxley built the model on the squid giant axon in 1952.</li></ul><p>The spike is the basic message of the nervous system. Its shape is fixed, but the pattern of spikes carries the meaning.</p>"
+  },
+  {
+   "tag": "Exam lens",
+   "cls": "exam",
+   "h": "How exam questions test it",
+   "b": "<p><b>Likely question 1.</b> \"Explain the mechanism of the action potential.\"<br>Answer outline: resting potential and ion gradients; threshold; sodium influx and depolarisation; potassium efflux and repolarisation; refractory period; one-way propagation.</p><p><b>Likely question 2.</b> \"Explain how myelin increases the speed of nerve conduction.\"<br>Answer outline: describe the myelin sheath made by glia; nodes of Ranvier; saltatory conduction; the speed gain over an unmyelinated fibre; diseases of myelin as an example.</p><p><b>Likely question 3.</b> \"Is the action potential the only means by which neurons code information? Discuss.\"<br>Answer outline: rate coding and timing; subthreshold events; neuromodulators; the state of the debate; a balanced conclusion.</p>"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Consider the following statements:\n1. At rest, the inside of a neuron is negatively charged compared with the outside.\n2. The action potential is a slow, gradual rise in voltage that spreads like a tide.\nWhich of the statements given above is/are correct?",
+   "o": [
+    "1 only",
+    "2 only",
+    "1 and 2 only",
+    "Neither 1 nor 2"
+   ],
+   "a": 0,
+   "w": "1 is true: the resting inside is negative, about minus 70 millivolts. 2 is false: the spike is a fast flip of the voltage, not a slow rise."
+  },
+  {
+   "q": "Consider the following statements:\n1. The spike is all-or-nothing: once threshold is reached, the spike has the same size.\n2. Sodium channels open and sodium rushes in during the rising phase.\n3. Myelin sheaths slow the spike down by blocking it.\nWhich of the statements given above is/are correct?",
+   "o": [
+    "2 and 3 only",
+    "1 and 2 only",
+    "1 and 3 only",
+    "1, 2 and 3"
+   ],
+   "a": 1,
+   "w": "1 is true: the spike is all-or-nothing. 2 is true: sodium enters in the rising phase. 3 is false: myelin speeds conduction by allowing the spike to jump."
+  },
+  {
+   "q": "Consider the following statements:\n1. Spike speed in myelinated fibres is the same as in unmyelinated fibres of the same size.\n2. The size of a spike tells the brain how strong a stimulus is.\n3. Hodgkin and Huxley's model was based on the squid giant axon.\nHow many of the statements given above are correct?",
+   "o": [
+    "Only two",
+    "All three",
+    "Only one",
+    "None"
+   ],
+   "a": 2,
+   "w": "1 is false: myelinated fibres are much faster. 2 is false: spike size is fixed, and strength is coded by firing rate. 3 is true. Only one is correct."
+  },
+  {
+   "q": "Consider the following statements:\nStatement-I: Myelin increases the speed of nerve conduction.\nStatement-II: Myelin lets the spike jump between the nodes of Ranvier.\nWhich one of the following is correct in respect of the above statements?",
+   "o": [
+    "Both Statement-I and Statement-II are individually true but Statement-II is not the correct explanation of Statement-I",
+    "Statement-I is true but Statement-II is false",
+    "Statement-I is false but Statement-II is true",
+    "Both Statement-I and Statement-II are individually true and Statement-II is the correct explanation of Statement-I"
+   ],
+   "a": 3,
+   "w": "Both are true. Jumping between nodes is the mechanism that makes myelinated conduction faster, so Statement-II explains Statement-I."
+  },
+  {
+   "q": "Which one of the following is NOT a step in the action potential described in this lesson?",
+   "o": [
+    "The spike jumps across the synaptic cleft",
+    "Sodium channels open and sodium enters",
+    "Potassium channels open and potassium leaves",
+    "The voltage returns toward rest"
+   ],
+   "a": 0,
+   "w": "The first three are steps in the spike. The spike stays inside the axon. Crossing to the next cell is the job of the synapse."
+  },
+  {
+   "q": "What is the approximate resting voltage inside a typical neuron?",
+   "o": [
+    "About plus 30 millivolts",
+    "About minus 70 millivolts",
+    "About zero millivolts",
+    "About minus 200 millivolts"
+   ],
+   "a": 1,
+   "w": "The resting inside is about minus 70 millivolts in a typical cell. The peak of a spike is about plus 30 to 40."
+  },
+  {
+   "q": "What did Hodgkin and Huxley use for their 1952 measurements?",
+   "o": [
+    "The optic nerve of a cat",
+    "The human sciatic nerve",
+    "The squid giant axon",
+    "A snake venom gland"
+   ],
+   "a": 2,
+   "w": "Hodgkin and Huxley measured ion currents in the giant axon of the squid, which is thick enough for electrodes."
+  },
+  {
+   "q": "Which property of myelin makes nerve signals travel faster?",
+   "o": [
+    "It produces extra sodium inside the cell",
+    "It removes potassium from the axon",
+    "It blocks every spike",
+    "It insulates the axon, so the spike can jump between nodes"
+   ],
+   "a": 3,
+   "w": "Myelin insulates stretches of the axon, so the spike jumps from node to node, which is much faster."
+  },
+  {
+   "q": "Which local anaesthetic is named in this lesson as blocking the channels that form the spike?",
+   "o": [
+    "Lidocaine",
+    "Aspirin",
+    "Insulin",
+    "Paracetamol"
+   ],
+   "a": 0,
+   "w": "Lidocaine blocks the channels that let the spike form, which numbs the area."
+  },
+  {
+   "q": "According to the all-or-nothing idea, what happens once a signal reaches threshold?",
+   "o": [
+    "A spike grows with the input",
+    "A full spike of fixed size fires",
+    "The dendrites decide the size",
+    "The spike sets its size at random"
+   ],
+   "a": 1,
+   "w": "Once threshold is reached, a full spike of the same size fires. Size does not change with the input."
+  }
+ ],
+ "sources": [
+  "Hodgkin, A.L. and Huxley, A.F. (1952). A quantitative description of membrane current and its application to conduction and excitation in nerve. Journal of Physiology.",
+  "Nobel Prize in Physiology or Medicine 1963: Hodgkin, Huxley and Eccles (Nobel Foundation).",
+  "Kandel, E.R., Koester, J.D., Mack, S.H. and Siegelbaum, S.A. Principles of Neural Science (current edition).",
+  "World Health Organization (2019). Snakebite envenoming: a strategy for prevention and control."
+ ],
+ "verified": "2026-12-11"
+}

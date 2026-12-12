@@ -1,0 +1,190 @@
+{
+ "id": "5-1-2",
+ "title": "Multitasking: Myths and Limits",
+ "emoji": "🔀",
+ "cards": [
+  {
+   "tag": "Why this matters",
+   "h": "Can you really do two things at once?",
+   "b": "<p>Many people say they are good at multitasking. Yet lab studies show that when two tasks compete for the same mental resources, performance drops. At the same time, most of us can walk and talk without trouble, and we can often hum while we cook.</p><p>The question is not whether the brain can do two things. The question is when it can, when it cannot, and what happens to the second task when attention moves. Answering it explains why an email check can slow down a report, and why a phone call can make driving riskier.</p><p>This lesson separates the myths of multitasking from what the evidence supports.</p>"
+  },
+  {
+   "tag": "Core idea",
+   "h": "Most multitasking is rapid switching",
+   "b": "<p>When people appear to multitask, they usually switch quickly between tasks. Each switch needs the brain to reload the goals and rules for the new task. The reloading takes time, and that time is called a <b>switch cost</b>.</p><p>Tasks that are automatic, such as walking or typing a familiar phrase, can run side by side with little trouble. Tasks that need conscious control, such as solving a new problem, compete with each other. Researchers such as Stuart Monsell, in a 2003 review, described switching as a process that involves the prefrontal cortex and parietal regions.</p><svg class=\"d\" viewBox=\"0 0 320 84\"><rect x=\"8\" y=\"22\" width=\"60\" height=\"36\" rx=\"6\" fill=\"#dceaec\" stroke=\"#2f6f7a\"/><text x=\"38\" y=\"45\" text-anchor=\"middle\" font-size=\"12\" fill=\"#1d2433\">Task A</text><rect x=\"92\" y=\"22\" width=\"60\" height=\"36\" rx=\"6\" fill=\"#f1e4c6\" stroke=\"#a8792a\"/><text x=\"122\" y=\"45\" text-anchor=\"middle\" font-size=\"12\" fill=\"#1d2433\">Task B</text><rect x=\"176\" y=\"22\" width=\"60\" height=\"36\" rx=\"6\" fill=\"#dceaec\" stroke=\"#2f6f7a\"/><text x=\"206\" y=\"45\" text-anchor=\"middle\" font-size=\"12\" fill=\"#1d2433\">Task A</text><rect x=\"260\" y=\"22\" width=\"52\" height=\"36\" rx=\"6\" fill=\"#f4dcd5\" stroke=\"#a3362a\"/><text x=\"286\" y=\"45\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1d2433\">Task B</text><text x=\"160\" y=\"78\" text-anchor=\"middle\" font-size=\"10\" fill=\"#5d6474\">each arrow between blocks is a switch cost</text></svg>"
+  },
+  {
+   "tag": "Key study",
+   "h": "Rubinstein, Meyer and Evans (2001): the cost of the switch",
+   "b": "<p>In 2001 Joshua Rubinstein, David Meyer and Jeffrey Evans asked people to switch between simple tasks, such as judging whether a number was odd or even, and sorting shapes by a rule. Responses on switch trials were slower than on repeat trials.</p><p>Participants were sometimes told in advance which task was coming. Preparation reduced the cost, but part of it remained even with advance warning. The result suggested that reconfiguring the mind for a new task takes time, and that some of that time cannot be prepared in advance.</p><p>The study is one of many showing that switching is not free, even for very simple tasks.</p>"
+  },
+  {
+   "tag": "Key study",
+   "h": "Driving while talking",
+   "b": "<p>In 2001 David Strayer and William Johnston used a driving simulator. Drivers who were talking on a mobile phone reacted more slowly to braking vehicles and missed more road signals than drivers who were not on the phone. Their attention was partly taken up by the conversation.</p><p>Later studies by several groups found that hands-free devices did not remove most of the effect. This suggests that the cost comes from the mental load of the conversation, not only from holding the phone.</p><p>Lab simulations have limits. Real traffic is more varied, and results differ between drivers. Still, the pattern has been consistent enough that many road safety guides advise against phone conversations while driving.</p>"
+  },
+  {
+   "tag": "Key idea",
+   "h": "Attention residue: the thought that stays behind",
+   "b": "<p>In 2009 Sophie Leroy proposed the idea of <b>attention residue</b>. When people switch to a new task while still thinking about the old one, part of their attention stays behind. The leftover thoughts reduce performance on the new task.</p><p>Leroy's studies suggested that the effect is strongest when the earlier task was left unfinished. This is a useful way to explain why an interrupted task can seem to follow you into the next one.</p><p>The idea is still being tested, and its size in everyday work is not well measured. Treat it as a helpful model supported by small studies, not as a precise law.</p>"
+  },
+  {
+   "tag": "Debate",
+   "h": "Are heavy media multitaskers worse at filtering?",
+   "b": "<p>In 2009 Eyal Ophir, Clifford Nass and Anthony Wagner compared heavy and light media multitaskers. Heavy multitaskers did worse on a task-switching test. They were also more distracted by irrelevant stimuli, which suggested weaker filtering of distractions.</p><p>Later studies have found weaker or mixed results. It is also unclear which way the link runs. Poor control may lead some people to multitask more, rather than multitasking causing poor control. Surveys of self-reported habits are also open to error.</p><p>The honest position is that the 2009 finding is interesting but not settled. It should not be used as proof that media use damages attention.</p>"
+  },
+  {
+   "tag": "Myth check",
+   "h": "The supertasker myth and the practice myth",
+   "b": "<p>A common claim is that everyone can become a multitasker with practice. The evidence is more limited. Practice helps when one task becomes automatic. A person who has walked for years can walk while talking. Learning a new, complex skill while doing another demanding task is much harder.</p><p>David Strayer and Jason Watson described <b>supertaskers</b> in 2010. These are people who can perform two demanding tasks with little loss. In their study, only a small minority, about 2 or 3 in 100, reached this level.</p><p>Be wary of claims about gender differences in multitasking. The evidence for them is weak and inconsistent.</p>"
+  },
+  {
+   "tag": "Indian angle",
+   "h": "Phones, roads and the Indian evidence",
+   "b": "<p>Indian road rules ban holding a phone while driving. Enforcement varies across cities and states, and many drivers still use phones at the wheel. Road safety in India is a large public health issue, and phone use is one factor among many.</p><p>Most of the strong research on phones and driving comes from the United States, Europe and Australia. Indian studies exist but are fewer and often smaller. Local traffic conditions, vehicle types and roads may change the size of the effect.</p><p><b>Evidence level:</b> the lab finding that talking reduces driving performance is well replicated. The size of the risk on Indian roads is less precisely measured. Do not treat any single figure as the Indian answer without checking the source.</p>"
+  },
+  {
+   "tag": "In real life",
+   "h": "A one-week focus test",
+   "b": "<p>Try this for a week. When you are interrupted, write down the task you were on and the next step. Then notice how long it takes you to return to the first task. Many people find that the return takes longer than they expect.</p><p>Simple changes can help. Batch similar tasks, such as answering messages at set times. Turn off alerts that are not urgent. Close tabs that you do not need. Keep the next step visible on a note.</p><p>The point is not to become a perfect single-tasker. It is to notice the switch cost, so that you can choose when to pay it. Results will differ between people and jobs.</p>"
+  },
+  {
+   "tag": "Go deeper",
+   "h": "Go deeper: the bottleneck that will not open",
+   "b": "<p>Psychologists have studied the <b>psychological refractory period</b> for decades. When two stimuli arrive close together, and each needs a separate response, the second response is often delayed. The delay is larger when the gap between the stimuli is shorter.</p><p>In 1994 Harold Pashler reviewed evidence for a <b>central bottleneck</b>. On this view, some stage of decision or response selection can handle only one task at a time, even though sensing and moving can happen in parallel. Pashler's review was influential, but the bottleneck's exact location is still debated. Some researchers place it in memory, others in response selection, and others argue that the bottleneck depends on how the tasks are practised.</p><p>Brain imaging studies have found that frontal and parietal regions are active during both switching and dual-task performance. These overlapping areas suggest that the brain has a shared control system, which explains why demanding tasks can interfere even when they use different senses. This is a model with support, not a complete account.</p><p>The bottleneck view makes a testable prediction. Tasks that need the same decision stage should interfere most, while tasks that use different stages, such as a button press and a spoken word, should interfere less. Many experiments have tested this, and the results broadly fit the model, though exceptions have been reported.</p>"
+  },
+  {
+   "tag": "Recap",
+   "h": "Recap: the main points",
+   "b": "<ul><li>Most multitasking is rapid switching, and each switch has a cost.</li><li>Automatic tasks can run together more easily than tasks that need conscious control.</li><li>Rubinstein and colleagues (2001): part of the switch cost remains even with warning.</li><li>Strayer and Johnston (2001): talking on a phone impairs simulated driving.</li><li>Leroy (2009): thoughts of an earlier task can linger as attention residue.</li><li>Ophir and colleagues (2009): an interesting but contested link to media multitasking.</li></ul><p>The myth is that the brain does two demanding things at once. The evidence says it mostly switches, and the switching has a price.</p>"
+  },
+  {
+   "tag": "Exam lens",
+   "cls": "exam",
+   "h": "How exam questions test it",
+   "b": "<p><b>Likely question 1.</b> \"Multitasking is a myth. Discuss with reference to the cognitive basis of task switching.\"<br>Answer outline: define switch cost; cite Rubinstein and colleagues; explain automatic versus controlled processing; note the supertasker exception; conclude that most multitasking is switching.</p><p><b>Likely question 2.</b> \"Discuss the risks of mobile phone use while driving.\"<br>Answer outline: describe the Strayer and Johnston simulator findings; explain why hands-free devices did not remove the effect; add the Indian road safety context with a note on evidence limits.</p><p><b>Likely question 3.</b> \"Critically examine the claim that heavy media use weakens attention.\"<br>Answer outline: cite Ophir and colleagues; note later mixed results; discuss the direction of causation; mention the limits of self-report.</p>"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Consider the following statements:\n1. Most multitasking is rapid switching between tasks, and each switch has a cost.\n2. Heavy media multitaskers were shown to be better at filtering out distractions.\nWhich of the statements given above is/are correct?",
+   "o": [
+    "2 only",
+    "1 and 2 only",
+    "Neither 1 nor 2",
+    "1 only"
+   ],
+   "a": 3,
+   "w": "1 is true: switching has a cost. 2 is false: Ophir and colleagues found heavy multitaskers were more distracted by irrelevant stimuli."
+  },
+  {
+   "q": "Consider the following statements:\n1. Automatic tasks, such as walking while talking, can run together more easily than tasks that need conscious control.\n2. Rubinstein and colleagues found that switch costs disappeared completely when participants knew the next task in advance.\n3. Watson and Strayer described a small group of supertaskers who could perform two demanding tasks with little loss.\nWhich of the statements given above is/are correct?",
+   "o": [
+    "1 and 3 only",
+    "2 and 3 only",
+    "1 and 2 only",
+    "1, 2 and 3"
+   ],
+   "a": 0,
+   "w": "1 is true. 2 is false: part of the cost remained even with advance warning. 3 is true. So 1 and 3 are correct."
+  },
+  {
+   "q": "Consider the following pairs:\n1. Sophie Leroy: attention residue after switching\n2. Rubinstein and colleagues: switch costs vanish entirely with advance notice\n3. Strayer and Johnston: a hands-free phone removes all driving distraction\nHow many pairs are correctly matched?",
+   "o": [
+    "Only two",
+    "Only one",
+    "All three",
+    "None"
+   ],
+   "a": 1,
+   "w": "1 is correct: Leroy proposed attention residue. 2 is wrong: part of the switch cost remained. 3 is wrong: hands-free devices did not remove most of the effect. One is correct."
+  },
+  {
+   "q": "Consider the following statements:\nStatement-I: Heavy media multitaskers may perform worse on task-switching tests.\nStatement-II: Later studies have found weaker or mixed results for this claim.\nWhich one of the following is correct in respect of the above statements?",
+   "o": [
+    "Statement-I is false but Statement-II is true",
+    "Both Statement-I and Statement-II are individually true but Statement-II is not the correct explanation of Statement-I",
+    "Statement-I is true but Statement-II is false",
+    "Both Statement-I and Statement-II are individually true and Statement-II is the correct explanation of Statement-I"
+   ],
+   "a": 1,
+   "w": "Both are true. Statement-II reports later, mixed results, which is a counterpoint and not an explanation of Statement-I."
+  },
+  {
+   "q": "Which one of the following is NOT an example of a task that runs easily alongside another?",
+   "o": [
+    "Walking while talking",
+    "Typing a familiar phrase",
+    "Doing a familiar routine while humming",
+    "Learning a complex new skill while doing a demanding task"
+   ],
+   "a": 3,
+   "w": "Walking, typing a familiar phrase and familiar routines are automatic. Learning a complex new skill while doing another demanding task is much harder."
+  },
+  {
+   "q": "What is the name for the extra cost of changing from one task to another?",
+   "o": [
+    "Switch cost",
+    "Dual dividend",
+    "Alerting gain",
+    "Spatial bias"
+   ],
+   "a": 0,
+   "w": "The extra time needed to reload the goals and rules for a new task is called the switch cost."
+  },
+  {
+   "q": "What were people who perform two demanding tasks with little loss called?",
+   "o": [
+    "Supertaskers",
+    "Alerters",
+    "Neglecters",
+    "Dreamers"
+   ],
+   "a": 0,
+   "w": "Watson and Strayer called these people supertaskers. Only a small minority reach this level."
+  },
+  {
+   "q": "In the driving study by Strayer and Johnston (2001), what happened to drivers who were on the phone?",
+   "o": [
+    "They drove faster and safer",
+    "They never missed a signal",
+    "They reacted more slowly to braking vehicles",
+    "Their vision improved"
+   ],
+   "a": 2,
+   "w": "Phone-using drivers reacted more slowly to braking vehicles and missed more road signals in the simulator."
+  },
+  {
+   "q": "What did Leroy's attention residue describe?",
+   "o": [
+    "A type of brain injury",
+    "Thoughts of the previous task linger after a switch",
+    "Eyes getting tired during long screens",
+    "Memory loss with age"
+   ],
+   "a": 1,
+   "w": "Attention residue is the part of attention that stays on an earlier task after a switch, which lowers performance on the new one."
+  },
+  {
+   "q": "Heavy media multitaskers were compared with which group in the 2009 study by Ophir and colleagues?",
+   "o": [
+    "Professional pilots",
+    "Children under five",
+    "Retired teachers",
+    "Light media multitaskers"
+   ],
+   "a": 3,
+   "w": "Ophir and colleagues compared heavy and light media multitaskers."
+  }
+ ],
+ "sources": [
+  "Rubinstein, J.S., Meyer, D.E. and Evans, J.E. (2001). Executive control of cognitive processes in task switching. Journal of Experimental Psychology: Human Perception and Performance.",
+  "Strayer, D.L. and Johnston, W.A. (2001). Driven to distraction: dual-task studies of simulated driving and conversing on a cellular telephone. Psychological Science.",
+  "Leroy, S. (2009). Why is it so hard to do my work? The challenge of attention residue when switching between work tasks. Organizational Behavior and Human Decision Processes.",
+  "Ophir, E., Nass, C. and Wagner, A.D. (2009). Cognitive control in media multitaskers. PNAS.",
+  "Watson, J.M. and Strayer, D.L. (2010). Supertaskers: profiles in extraordinary multitasking ability. Psychonomic Bulletin and Review.",
+  "Monsell, S. (2003). Task switching. Trends in Cognitive Sciences.",
+  "Pashler, H. (1994). Dual-task interference in simple tasks: data and theory. Psychological Bulletin."
+ ],
+ "verified": "2026-12-11"
+}

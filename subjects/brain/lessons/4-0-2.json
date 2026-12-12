@@ -1,0 +1,194 @@
+{
+ "id": "4-0-2",
+ "title": "The Hippocampus and Memory Formation",
+ "emoji": "🧠",
+ "cards": [
+  {
+   "tag": "Why this matters",
+   "h": "A brain that cannot make new memories",
+   "b": "<p>Imagine meeting a friend every morning and never recognising them. You chat happily for a few minutes, then the conversation is gone. Some people with severe damage to the brain live like this. Their past is often intact, and they can talk, reason and read, yet they cannot store new facts about their own lives.</p><p>The brain structure most linked to this problem is the hippocampus. It is small, but it is central to how experiences become lasting memories. This lesson asks what it does, how scientists know, and where the evidence is still uncertain.</p>"
+  },
+  {
+   "tag": "Core idea",
+   "h": "Where it sits and what it seems to do",
+   "b": "<p>The hippocampus is a pair of curved structures, one in each half of the brain, deep inside the temporal lobe. Its name comes from the Greek word for seahorse, which the shape is said to resemble. It belongs to the medial temporal lobe, alongside nearby areas such as the entorhinal cortex.</p><p>The most widely accepted view is that the hippocampus <b>binds</b> the separate parts of an experience into one memory. A party may involve a room, faces, a song and a feeling. The hippocampus helps link these, so that a later cue, such as the song, can bring back the whole scene.</p><svg class=\"d\" viewBox=\"0 0 320 92\"><rect x=\"4\" y=\"24\" width=\"92\" height=\"44\" rx=\"8\" fill=\"#dceaec\" stroke=\"#2f6f7a\"/><text x=\"50\" y=\"44\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1d2433\">Sensory cortex</text><text x=\"50\" y=\"58\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1d2433\">sights, sounds</text><text x=\"114\" y=\"50\" text-anchor=\"middle\" font-size=\"18\" fill=\"#5d6474\">&#8594;</text><rect x=\"128\" y=\"24\" width=\"92\" height=\"44\" rx=\"8\" fill=\"#f1e4c6\" stroke=\"#a8792a\"/><text x=\"174\" y=\"44\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1d2433\">Hippocampus</text><text x=\"174\" y=\"58\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1d2433\">binds the parts</text><text x=\"238\" y=\"50\" text-anchor=\"middle\" font-size=\"18\" fill=\"#5d6474\">&#8594;</text><rect x=\"252\" y=\"24\" width=\"64\" height=\"44\" rx=\"8\" fill=\"#dceaec\" stroke=\"#2f6f7a\"/><text x=\"284\" y=\"44\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1d2433\">Cortex</text><text x=\"284\" y=\"58\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1d2433\">stores</text></svg><p>This is a working model, not a complete account. It explains many findings, but it does not say exactly how the binding happens.</p>"
+  },
+  {
+   "tag": "Key idea",
+   "h": "Long-term potentiation: the connection gets stronger",
+   "b": "<p>In 1973 Tim Bliss and Terje Lømo, working in Oslo, reported a striking result in anaesthetised rabbits. A short burst of high-frequency electrical stimulation to a pathway that feeds the hippocampus made the connected neurons respond more strongly. The boost lasted for hours. They called it <b>long-term potentiation</b>, or LTP.</p><p>LTP is a lasting strengthening of the connection between neurons. Many researchers think it is one of the cellular mechanisms behind learning. If a connection is strengthened after an experience, the experience can be recalled later.</p><p>Caution is needed. LTP has been studied in animals and in slices of brain tissue, and its exact role in human memory is still being tested. It is a strong candidate, not a proven full explanation.</p>"
+  },
+  {
+   "tag": "Key study",
+   "h": "Place cells: the hippocampus maps space",
+   "b": "<p>In 1971 John O'Keefe and Jonathan Dostrovsky recorded single neurons in rats as the animals moved around a room. Some cells fired strongly only when the rat was in one particular spot. They named these <b>place cells</b>. Different cells fired in different places, which suggested an internal map of space.</p><p>Later work found <b>grid cells</b> in the nearby entorhinal cortex. They fire in a regular, repeating pattern across an area. In 2014 O'Keefe, May-Britt Moser and Edvard Moser shared the Nobel Prize in Physiology or Medicine for these discoveries.</p><p>Place cells explain how animals find their way. Whether the same system also stores ordinary life events is still an open question, and it is one of the reasons the field is active.</p>"
+  },
+  {
+   "tag": "Key study",
+   "h": "London taxi drivers: a bigger back hippocampus",
+   "b": "<p>In 2000 Eleanor Maguire and colleagues compared the brain scans of licensed London taxi drivers with those of other people. Drivers must learn a large network of streets, a task known as \"The Knowledge\". The team found that the back part of the hippocampus was larger in the drivers. The longer a driver had been working, the larger this region tended to be.</p><p>The study was published in the <i>Proceedings of the National Academy of Sciences</i>, and it is often cited. Its design matters. The scans showed a link at one point in time. They did not prove that driving made the hippocampus grow. Drivers may have had stronger spatial ability before they started.</p><p>A careful reader asks three questions: is the link cause or effect, does the result hold in other groups, and could the sample be unusual? Each question shapes how far the finding can be trusted.</p>"
+  },
+  {
+   "tag": "Key idea",
+   "h": "Replay: recent experience is rehearsed",
+   "b": "<p>In 1994 Matthew Wilson and Bruce McNaughton recorded place cells in rats while the animals ran around a track. Later, during sleep, the same cells fired in patterns that matched the earlier run. The brain appeared to replay recent experience, often in a faster, compressed form.</p><p>Replay is one reason many scientists think sleep helps memory. It may help move information from the hippocampus into the cortex over time. The support is strongest in animals. In humans, researchers study replay with brain recordings and brain scans, and the picture is still being filled in.</p><p>Replay also appears during quiet waking rest, not only in sleep. Its timing and its exact purpose are active research topics.</p>"
+  },
+  {
+   "tag": "Debate",
+   "h": "How long does the hippocampus hold a memory?",
+   "b": "<p>The <b>standard consolidation</b> model, developed in the 1990s by Larry Squire and colleagues, says the hippocampus is needed for a period after learning. Over weeks or months, memories become stable in the cortex and no longer depend on the hippocampus. On this view, old memories should survive damage to the hippocampus.</p><p>Lynn Nadel and Morris Moscovitch proposed <b>multiple trace theory</b> in 1997. They argue that the hippocampus stays involved whenever a rich, personal memory is recalled. On this view, detailed episodic memories keep relying on it, even when they are old.</p><p>Both views fit some results, and the argument continues. The honest answer depends on the type of memory and on the case being studied.</p>"
+  },
+  {
+   "tag": "Critique",
+   "h": "Neuromyth: memories have one address",
+   "b": "<p>A common picture is that memories sit in one box, and the hippocampus is the filing cabinet. That picture is misleading. The hippocampus helps bind and index memories, but the details are spread across many cortical areas. Damage to the hippocampus usually causes trouble forming new memories. It does not wipe out everything at once.</p><p>Another myth says memory works like a video that plays back perfectly. Memory is reconstructive. Each recall rebuilds the memory, and the rebuilt version can change. This is true for healthy people too, not only for patients.</p><p>Some brain-training products claim to boost the hippocampus. Research suggests that practice on one task often does not transfer to everyday memory. Treat broad promises with caution.</p>"
+  },
+  {
+   "tag": "Indian angle",
+   "h": "Brahmi, medhya rasayana and honest evidence",
+   "b": "<p>Ayurvedic texts describe <i>medhya rasayana</i>, a group of herbs said to support the mind and memory. Brahmi, known scientifically as <i>Bacopa monnieri</i>, is among the most studied. Some trials report small gains in memory tests. Many of them are short, small or weakly controlled, and the results are mixed.</p><p>Bacopa research deserves a fair hearing, but no herb replaces sleep, exercise, treatment for depression or sleep apnoea, or medical advice. If a product promises to boost your hippocampus, ask what the trial measured and how large the effect was.</p><p>India has institutes such as NIMHANS in Bengaluru that work on brain and mental health. Any claim, traditional or modern, should meet the same test: well-designed trials, published data and honest effect sizes.</p>"
+  },
+  {
+   "tag": "Go deeper",
+   "h": "Go deeper: do adults grow new hippocampal neurons?",
+   "b": "<p>Neurogenesis means the birth of new neurons. In 1998 Peter Eriksson and colleagues reported signs of new neurons in the adult human hippocampus. Their evidence came from patients who had been given a labelling chemical as part of cancer care. The finding was exciting. It suggested that the adult brain keeps making neurons, which might support learning and mood.</p><p>The question then became heated. In 2018 Maura Boldrini and colleagues reported that neurogenesis continued through adult life in post-mortem brains. In the same year Shawn Sorrells and colleagues reported that new neurons were very rare, or undetectable, in adult human brains. They linked part of the difference to the markers used to identify young cells.</p><p>The disagreement is partly technical. Teams use different antibodies, tissue handling and timing after death, and each choice can change the count. Some researchers are also unsure whether immature-looking cells are truly new neurons. The honest state of the field is that adult human neurogenesis is contested. Claims that exercise or a supplement grows new hippocampal neurons in people go well beyond what is known.</p>"
+  },
+  {
+   "tag": "Recap",
+   "h": "Recap: the main points",
+   "b": "<ul><li>The hippocampus helps bind the parts of an experience into one memory.</li><li>Long-term potentiation (1973) is a lasting strengthening of neuron connections, a strong candidate for learning.</li><li>Place cells (1971) and grid cells help map space. The 2014 Nobel Prize was shared by O'Keefe and the Mosers.</li><li>London taxi drivers showed a larger back hippocampus (2000). That is a link, not proof of cause.</li><li>Replay during sleep and rest may help move memories toward the cortex.</li><li>Scientists still debate how long the hippocampus is needed for a memory.</li></ul><p>The hippocampus matters most for forming new memories. Its exact role over time is still argued about.</p>"
+  },
+  {
+   "tag": "Exam lens",
+   "cls": "exam",
+   "h": "How exam questions test it",
+   "b": "<p><b>Likely question 1.</b> \"Discuss the role of the hippocampus in memory formation.\"<br>Answer outline: place the hippocampus in the medial temporal lobe; explain binding; describe place cells and replay as evidence; end with the standard consolidation versus multiple trace debate.</p><p><b>Likely question 2.</b> \"Critically examine the evidence from London taxi drivers.\"<br>Answer outline: describe the 2000 scan study; note the link with years of experience; discuss cause and effect and the sample; mention that later work is needed.</p><p><b>Likely question 3.</b> \"Long-term potentiation is the cellular basis of memory. Comment.\"<br>Answer outline: define LTP and the 1973 result; give the support from animal studies; state the limits of slices and animals; conclude with a balanced view.</p>"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Consider the following statements:\n1. The hippocampus lies in the medial temporal lobe, one on each side of the brain.\n2. Damage to the hippocampus always wipes out every memory formed before the damage.\nWhich of the statements given above is/are correct?",
+   "o": [
+    "2 only",
+    "1 only",
+    "1 and 2 only",
+    "Neither 1 nor 2"
+   ],
+   "a": 1,
+   "w": "1 is true: the hippocampus is in the medial temporal lobe. 2 is false: the word always is wrong, since older memories often survive damage, depending on the case."
+  },
+  {
+   "q": "Consider the following statements:\n1. Long-term potentiation is a long-lasting weakening of connections between neurons.\n2. Place cells are found mainly in the frontal lobe of the cortex.\nWhich of the statements given above is/are correct?",
+   "o": [
+    "1 only",
+    "2 only",
+    "1 and 2 only",
+    "Neither 1 nor 2"
+   ],
+   "a": 3,
+   "w": "1 is false: long-term potentiation is a strengthening, not a weakening. 2 is false: place cells were found in the hippocampus, not mainly in the frontal lobe."
+  },
+  {
+   "q": "Consider the following pairs:\n1. Bliss and Lømo: long-term potentiation (1973)\n2. O'Keefe and Dostrovsky: grid cells (1971)\n3. Wilson and McNaughton: replay of place-cell patterns during sleep (1994)\nHow many pairs are correctly matched?",
+   "o": [
+    "Only one",
+    "Only two",
+    "All three",
+    "None"
+   ],
+   "a": 1,
+   "w": "1 is correct. 2 is wrong: O'Keefe and Dostrovsky reported place cells in 1971, and grid cells were found later. 3 is correct. Two pairs are correct."
+  },
+  {
+   "q": "Consider the following statements:\nStatement-I: People with severe hippocampal damage can have difficulty forming new long-term memories.\nStatement-II: The hippocampus helps bind the separate parts of an experience into one memory.\nWhich one of the following is correct in respect of the above statements?",
+   "o": [
+    "Both Statement-I and Statement-II are individually true and Statement-II is the correct explanation of Statement-I",
+    "Both Statement-I and Statement-II are individually true but Statement-II is not the correct explanation of Statement-I",
+    "Statement-I is true but Statement-II is false",
+    "Statement-I is false but Statement-II is true"
+   ],
+   "a": 0,
+   "w": "Both statements are true. If the hippocampus binds the parts of an experience, then damage to it would weaken the formation of new memories."
+  },
+  {
+   "q": "Which one of the following is NOT a finding linked to the hippocampus?",
+   "o": [
+    "Place cells that fire when an animal is in one spot",
+    "Replay of recent activity during sleep",
+    "A larger back part of the hippocampus in London taxi drivers",
+    "A hippocampus located in the frontal lobe"
+   ],
+   "a": 3,
+   "w": "The first three are findings linked to the hippocampus. The hippocampus sits in the temporal lobe, not the frontal lobe, so the last option is the one that is not a finding."
+  },
+  {
+   "q": "What is long-term potentiation?",
+   "o": [
+    "A loss of memory after a head injury",
+    "A type of sleep stage",
+    "A lasting strengthening of connections between neurons",
+    "A hormone released by the heart"
+   ],
+   "a": 2,
+   "w": "Long-term potentiation is a lasting strengthening of the connection between neurons. The other options are unrelated to memory."
+  },
+  {
+   "q": "Which two people shared the 2014 Nobel Prize in Physiology or Medicine with John O'Keefe for work on place and grid cells?",
+   "o": [
+    "Eleanor Maguire and Matthew Wilson",
+    "May-Britt and Edvard Moser",
+    "Larry Squire and Tim Bliss",
+    "Lynn Nadel and Morris Moscovitch"
+   ],
+   "a": 1,
+   "w": "May-Britt Moser and Edvard Moser shared the 2014 prize with O'Keefe for place and grid cells. The other pairs worked on different questions."
+  },
+  {
+   "q": "In multiple trace theory, what do rich, detailed personal memories keep relying on?",
+   "o": [
+    "The hippocampus, each time they are recalled",
+    "Only the frontal lobe",
+    "The retina of the eye",
+    "Nothing once a week has passed"
+   ],
+   "a": 0,
+   "w": "Multiple trace theory says the hippocampus stays involved whenever a rich personal memory is recalled. The other options are not part of the theory."
+  },
+  {
+   "q": "What did the 2000 scan study of London taxi drivers link to years of work on the job?",
+   "o": [
+    "Loss of all spatial memory",
+    "No change in brain size",
+    "A smaller back part of the hippocampus",
+    "A larger back part of the hippocampus"
+   ],
+   "a": 3,
+   "w": "The study found the back of the hippocampus tended to be larger in drivers, and larger with more years of work. The study showed a link, not proof of cause."
+  },
+  {
+   "q": "Which of these is a common neuromyth about memory?",
+   "o": [
+    "Memories are stored in one exact spot, like a file",
+    "Memory can be partly rebuilt each time it is recalled",
+    "Sleep helps memory consolidation",
+    "Long-term potentiation is a cellular mechanism of learning"
+   ],
+   "a": 0,
+   "w": "The idea that memories sit in one exact spot is a myth. The details are spread across many cortical areas. The other three options are claims that research supports."
+  }
+ ],
+ "sources": [
+  "Bliss, T.V.P. and Lømo, T. (1973). Long-lasting potentiation of synaptic transmission in the dentate area of the anaesthetized rabbit following stimulation of the perforant path. Journal of Physiology.",
+  "O'Keefe, J. and Dostrovsky, J. (1971). The hippocampus as a spatial map. Brain Research.",
+  "Nobel Prize in Physiology or Medicine 2014 (O'Keefe, M-B. Moser and E. Moser), nobelprize.org.",
+  "Maguire, E.A. et al. (2000). Navigation-related structural change in the hippocampi of taxi drivers. Proceedings of the National Academy of Sciences.",
+  "Wilson, M.A. and McNaughton, B.L. (1994). Reactivation of hippocampal ensemble memories during sleep. Science.",
+  "Squire, L.R. and Alvarez, P. (1995). Retrograde amnesia and memory consolidation: a neurobiological perspective. Current Opinion in Neurobiology.",
+  "Nadel, L. and Moscovitch, M. (1997). Memory consolidation, retrograde amnesia and the hippocampal complex. Current Opinion in Neurobiology.",
+  "Eriksson, P.S. et al. (1998). Neurogenesis in the adult human hippocampus. Nature Medicine.",
+  "Boldrini, M. et al. (2018). Human hippocampal neurogenesis persists throughout aging. Cell Stem Cell.",
+  "Sorrells, S.F. et al. (2018). Human hippocampal neurogenesis drops sharply in children to undetectable levels in adults. Nature.",
+  "Diekelmann, S. and Born, J. (2010). The memory function of sleep. Nature Reviews Neuroscience."
+ ],
+ "verified": "2026-12-11"
+}
