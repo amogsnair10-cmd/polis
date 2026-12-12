@@ -6,7 +6,7 @@
   {
    "tag": "Why this matters",
    "h": "Why the first seconds of a quake matter",
-   "b": "<p>On 26 January 2001 a major earthquake struck Gujarat, in western India. The shaking lasted well under a minute. Many thousands of people died, and most of the deaths came from collapsing buildings.</p><p>Seismologists cannot stop an earthquake, but they can measure it. Two questions follow every quake: how big was it, and how hard did the ground shake where I live? This lesson explains the waves that carry the energy and the scales used to answer both questions.</p><p>The answers guide building codes, warnings and relief. A single magnitude number does not tell you what happened in your town.</p>"
+   "b": "<p>On 26 January 2001 a major earthquake struck Gujarat, in western India. Many thousands of people died, and most of the deaths came from collapsing buildings.</p><p>Seismologists cannot stop an earthquake, but they can measure it. Two questions follow every quake: how big was it, and how hard did the ground shake where I live? This lesson explains the waves that carry the energy and the scales used to answer both questions.</p><p>The answers guide building codes, warnings and relief. A single magnitude number does not tell you what happened in your town.</p>"
   },
   {
    "tag": "Core idea",
@@ -31,7 +31,7 @@
   {
    "tag": "Key study",
    "h": "Richter and the magnitude scale (1935)",
-   "b": "<p>In 1935 Charles Richter and Beno Gutenberg, working in California, introduced a magnitude scale for local earthquakes in southern California. Richter used the largest wave amplitude on a seismograph and corrected it for distance from the quake.</p><p>The scale is logarithmic. Each whole-number step means the wave amplitude is about ten times larger. The energy released rises by about 32 times for each step.</p><p>The scale was a breakthrough because it gave one number for each quake, based on instrument readings rather than on what people felt.</p>"
+   "b": "<p>In 1935 Charles Richter, working with Beno Gutenberg in California, published a magnitude scale for local earthquakes in southern California. Richter used the largest wave amplitude on a seismograph and corrected it for distance from the quake.</p><p>The scale is logarithmic. Each whole-number step means the wave amplitude is about ten times larger. The energy released rises by about 32 times for each step.</p><p>The scale was a breakthrough because it gave one number for each quake, based on instrument readings rather than on what people felt.</p>"
   },
   {
    "tag": "Debate",
@@ -107,7 +107,7 @@
     "Statement-I is true but Statement-II is false",
     "Statement-I is false but Statement-II is true"
    ],
-   "a": 3,
+   "a": 1,
    "w": "Both statements are true. Statement-II describes what Mw measures, but it does not explain why Mw is preferred for large quakes, which is that Richter underestimates them."
   },
   {
@@ -179,7 +179,7 @@
  ],
  "sources": [
   "Richter, C.F. (1935). An instrumental earthquake magnitude scale. Bulletin of the Seismological Society of America.",
-  "Kanamori, H. (1977). The energy release in great earthquakes. Journal of Geophysical Research.",
+  "Kanamori, H. (1977). The energy release in great earthquakes. Journal of Geophysical Research, 82(20), 2981-2987.",
   "Stein, S. and Wysession, M. (2003). An Introduction to Seismology, Earthquakes, and Earth Structure. Blackwell.",
   "Bureau of Indian Standards. IS 1893 (Part 1): Criteria for Earthquake Resistant Design of Structures. Latest edition.",
   "National Centre for Seismology, Ministry of Earth Sciences, India.",

@@ -26,7 +26,7 @@
   {
    "tag": "Key study",
    "h": "Parkfield, California: a forecast that came late",
-   "b": "<p>In 1985 scientists in the United States set up a long-term test on the San Andreas Fault at Parkfield, California. Using the regular pattern of earlier quakes there, they forecast a magnitude 6 quake by 1993.</p><p>The quake did come, but not until 2004. The forecast was right about the size and place, and wrong about the date. The experiment also gathered a large amount of data on the fault, which still helps later research.</p>"
+   "b": "<p>In 1985 scientists in the United States set up a long-term test on the San Andreas Fault at Parkfield, California. Using the regular pattern of earlier quakes there, they forecast a magnitude 5.5 to 6 quake by 1993.</p><p>The quake did come, but not until 2004. The forecast was right about the size and place, and wrong about the date. The experiment also gathered a large amount of data on the fault, which still helps later research.</p>"
   },
   {
    "tag": "Debate",
@@ -56,7 +56,7 @@
   {
    "tag": "Recap",
    "h": "Recap: the main points",
-   "b": "<p><ul><li>A prediction names time, place and size. A forecast gives probabilities. An early warning acts after a quake has started.</li><li>Aftershocks fall off with time (Omori's law), and small quakes are far more common than large ones.</li><li>Foreshocks can only be recognised after the main shock.</li><li>The 1985 Parkfield forecast of a magnitude 6 quake by 1993 came true in 2004.</li><li>Early warning uses the faster P-waves to give a short lead time.</li><li>The Koyna earthquake of 1967 followed reservoir filling, an example of human-triggered seismicity.</li></ul><p>Plan for every day, not for a predicted one.</p></p>"
+   "b": "<p><ul><li>A prediction names time, place and size. A forecast gives probabilities. An early warning acts after a quake has started.</li><li>Aftershocks fall off with time (Omori's law), and small quakes are far more common than large ones.</li><li>Foreshocks can only be recognised after the main shock.</li><li>The 1985 Parkfield forecast of a magnitude 5.5 to 6 quake by 1993 came true in 2004.</li><li>Early warning uses the faster P-waves to give a short lead time.</li><li>The Koyna earthquake of 1967 followed reservoir filling, an example of human-triggered seismicity.</li></ul><p>Plan for every day, not for a predicted one.</p></p>"
   },
   {
    "tag": "Exam lens",
@@ -89,7 +89,7 @@
    "w": "1 is true: P-waves arrive first and give a short head start. 2 is false: most foreshocks are not followed by larger quakes, and a foreshock is known only later. 3 is true."
   },
   {
-   "q": "Consider the following statements:\n1. The Koyna earthquake of 1967 is linked to a reservoir.\n2. The 1985 Parkfield forecast gave a magnitude 6 quake by 1993, and it came that year.\n3. Scientists convicted in 2012 over L'Aquila were cleared on appeal in 2014.\nHow many of the statements given above are correct?",
+   "q": "Consider the following statements:\n1. The Koyna earthquake of 1967 is linked to a reservoir.\n2. The 1985 Parkfield forecast gave a magnitude 5.5 to 6 quake by 1993, and it came that year.\n3. Scientists convicted in 2012 over L'Aquila were cleared on appeal in 2014.\nHow many of the statements given above are correct?",
    "o": [
     "Only two",
     "Only one",
@@ -182,7 +182,7 @@
   "Bakun, W.H. and Lindh, A.G. (1985). The Parkfield, California, earthquake prediction experiment. Science.",
   "Stein, S. and Wysession, M. (2003). An Introduction to Seismology, Earthquakes, and Earth Structure. Blackwell.",
   "Gupta, H.K. (2002). A review of recent studies of triggered earthquakes by artificial water reservoirs. Earth-Science Reviews.",
-  "Italian court proceedings in the L'Aquila case (2012 first-instance verdict; 2014 appeal verdict), as reported in standard news coverage."
+  "ANSA, 10 November 2014, report on the L'Aquila appeal verdict (Earthquake scientists acquitted in L'Aquila ruling)."
  ],
  "verified": "2026-12-11"
 }
