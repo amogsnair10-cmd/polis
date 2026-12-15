@@ -19,7 +19,7 @@ function string(f,kind){const k=kind+Math.round(f);if(cache[k])return cache[k];c
   const damp=kind==='sha'?.994:.9975,mix=kind==='sha'?.35:.5;let j=0,prev=0;
   for(let i=0;i<n;i++){const x=ring[j],y=damp*(mix*x+(1-mix)*prev);prev=x;ring[j]=y;
     /* sawari: a light buzz the shamisen gets from its open string touching the neck */
-    d[i]=kind==='sha'?y+.18*Math.tanh(y*6)*Math.exp(-i/(sr*.25)):y;j=(j+1)%p}
+    d[i]=y;j=(j+1)%p}
   return cache[k]=buf}
 function pluck(t,f,kind,v,bend){const s=ctx.createBufferSource();s.buffer=string(f,kind);
   if(bend){s.playbackRate.setValueAtTime(1,t+.08);s.playbackRate.linearRampToValueAtTime(Math.pow(2,bend/12),t+.22)}
@@ -44,38 +44,38 @@ function piano(t,f,v,d){d=d||2.4;const g=ctx.createGain(),lp=ctx.createBiquadFil
   [[1,1],[2.002,.45],[3.006,.2],[4.012,.1],[5.02,.05]].forEach(([m,a],i)=>{const o=ctx.createOscillator(),pg=ctx.createGain();o.type=i?'sine':'triangle';o.frequency.value=f*m;o.detune.value=(Math.random()-.5)*4;pg.gain.value=a;o.connect(pg);pg.connect(g);o.start(t);o.stop(t+d+.05)});
   g.connect(lp);lp.connect(out);const sg=ctx.createGain();sg.gain.value=.6;lp.connect(sg);sg.connect(rev)}
 /* string pad: detuned saws, slow swell, dark filter */
-function pad(t,fs,d,v){const g=ctx.createGain(),lp=ctx.createBiquadFilter();lp.type='lowpass';lp.frequency.value=1100;lp.Q.value=.5;
+function pad(t,fs,d,v){const g=ctx.createGain(),lp=ctx.createBiquadFilter();lp.type='lowpass';lp.frequency.value=700;lp.Q.value=.3;
   g.gain.setValueAtTime(.0001,t);g.gain.linearRampToValueAtTime(v,t+d*.4);g.gain.linearRampToValueAtTime(.0001,t+d);
-  fs.forEach(f=>[-7,0,7].forEach(dt=>{const o=ctx.createOscillator();o.type='sawtooth';o.frequency.value=f;o.detune.value=dt;o.connect(lp);o.start(t);o.stop(t+d+.05)}));
+  fs.forEach(f=>[-7,0,7].forEach(dt=>{const o=ctx.createOscillator();o.type='sine';o.frequency.value=f;o.detune.value=dt;o.connect(lp);o.start(t);o.stop(t+d+.05)}));
   lp.connect(g);g.connect(out);const sg=ctx.createGain();sg.gain.value=.9;g.connect(sg);sg.connect(rev)}
 const hz=m=>440*Math.pow(2,(m-69)/12);
 /* D minor, the bittersweet folk-anime loop: i - VI - VII - v, sometimes i - iv - VI - VII */
 const PROGS=[[[50,53,57],[46,50,53],[48,52,55],[45,48,52]],[[50,53,57],[43,46,50],[46,50,53],[48,52,55]]];
-/* melody notes in D minor with the Japanese colour (Eb) only over D minor */
-const MEL=[62,64,65,67,69,70,72,74,76,77,79,81];
-let prog=PROGS[0],chord=prog[0],motif=null,bar=0,sec=0;
-function makeMotif(c){const p=[];let i=MEL.indexOf(c[0]+12);if(i<0)i=0;i+=2+Math.floor(Math.random()*3);
-  for(let s=0;s<16;s++){const strong=s%4===0;if(Math.random()<(strong?.9:s%2?.35:.55)){i+=[-2,-1,-1,0,1,1,2,3][Math.floor(Math.random()*8)];i=Math.max(0,Math.min(MEL.length-1,i));p.push(MEL[i])}else p.push(null)}
-  return p}
-const SP=60/84/4; /* sixteenth notes at 84 bpm */
-function tick(){const now=ctx.currentTime;while(next<now+.3){const s=step%16;
-    if(s===0){if(bar%4===0){if(bar%16===0){sec=(bar/16)%3;prog=PROGS[Math.random()<.65?0:1]}}chord=prog[bar%4];
-      /* a motif repeats over two bars, then answers itself, the way folk melodies do */
-      if(bar%2===0)motif=makeMotif(chord);bar++;
-      pad(next,chord.map(m=>hz(m)),SP*16+.3,sec===0?.025:.04);
-      pluck(next,hz(chord[0]-12),'koto',.35)}
-    /* rolling piano arpeggio: up and down the chord, two octaves */
-    const arp=[0,1,2,3,4,3,2,1],ch=chord,tones=[ch[0]-12,ch[0]-5,ch[0],ch[1],ch[2],ch[0]+12];
-    piano(next,hz(tones[[0,2,3,4,5,4,3,2][s%8]]),s%4===0?.14:.09,1.8);
-    /* lead: shamisen in the driving section, koto in the gentle one, flute on top in the big one */
-    const n=motif[s];if(n){const f=hz(sec===1?n:n);
-      if(sec===0){if(s%2===0)pluck(next,f,'koto',.4,Math.random()<.1?1:0)}
-      else pluck(next,f,'sha',.45,Math.random()<.1?2:0);
-      if(sec===2&&s%4===0&&Math.random()<.6)flute(next,f*2,SP*6,.08)}
-    if(sec>0){if(s===0||s===10)drum(next,.35);if(s===6&&Math.random()<.5)drum(next,.2)}else if(s===0&&bar%2)drum(next,.2);
-    next+=SP*(s%2?.94:1.06);step++}}
+/* written melodies (original), [midi, length in eighths], 32 eighths = 4 bars over Dm Bb C Am */
+const PH=[
+ [[69,2],[74,2],[76,1],[77,3],[76,2],[74,2],[70,4],[72,2],[74,2],[76,4],[69,8]],
+ [[77,2],[76,1],[74,1],[76,4],[74,2],[72,2],[70,4],[67,2],[69,2],[72,2],[74,2],[76,8]],
+ [[81,3],[79,1],[77,2],[76,2],[77,4],[74,4],[76,2],[77,2],[79,4],[76,4],[69,4]],
+ [[74,4],[72,2],[70,2],[69,6],[67,2],[69,2],[72,2],[76,4],[74,8]]];
+/* form: piano alone, koto sings, koto answers, flute sings, flute climbs, everyone resolves */
+const FORM=[[-1,'none'],[0,'koto'],[1,'koto'],[0,'flute'],[2,'flute'],[3,'both']];
+let prog=PROGS[0],chord=prog[0],bar=0,sec=0,ev={};
+function plan(){const [ph,inst]=FORM[sec];ev={};if(ph<0)return;let at=0;PH[ph].forEach(([n,l])=>{ev[at]=[n,l,inst];at+=l})}
+const SP=60/70/2; /* eighth notes at 70 bpm */
+function tick(){const now=ctx.currentTime;while(next<now+.4){const s=step%8,e=step%32;
+    if(e===0){sec=Math.floor(bar/4)%FORM.length;plan()}
+    if(s===0){chord=prog[bar%4];bar++;pad(next,chord.map(m=>hz(m)),SP*8+.4,.035);pluck(next,hz(chord[0]-12),'koto',.3)}
+    /* slow rolling piano: low root, then up and back down */
+    const ch=chord,t=[ch[0]-12,ch[2]-12,ch[0],ch[1],ch[2],ch[1],ch[0],ch[2]-12];
+    piano(next,hz(t[s]),s===0?.09:.055,2.6);
+    const m=ev[e];if(m){const [n,l,inst]=m,f=hz(n);
+      if(inst==='koto'||inst==='both')pluck(next,f,'koto',.55,l>=4&&Math.random()<.3?1:0);
+      if(inst==='flute'||inst==='both')flute(next,f,SP*l+.15,.11);
+      if(inst==='flute'&&l>=3)pluck(next,f/2,'sha',.25)}
+    if(sec>=3&&s===0)drum(next,.28);
+    next+=SP;step++}}
 function fade(to,t){if(!out)return;const n=ctx.currentTime;out.gain.cancelScheduledValues(n);out.gain.setValueAtTime(out.gain.value,n);out.gain.linearRampToValueAtTime(to,n+t)}
-function start(){if(playing||!on())return;if(!setup())return;if(ctx.state==='suspended')ctx.resume();playing=true;next=ctx.currentTime+.1;step=0;bar=0;
+function start(){if(playing||!on())return;if(!setup())return;if(ctx.state==='suspended')ctx.resume();playing=true;next=ctx.currentTime+.1;step=0;bar=0;sec=0;prog=PROGS[0];
   fade(lvl()/100*.9,2);timer=setInterval(tick,100)}
 function stop(){if(!playing)return;playing=false;fade(0,.8);setTimeout(()=>{if(!playing){clearInterval(timer);timer=null}},900)}
 window.Music={get on(){return on()},get vol(){return lvl()},
