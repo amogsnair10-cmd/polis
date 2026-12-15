@@ -1,15 +1,12 @@
 /* Music: an original, endlessly generated calm piece in a Japanese folk style.
    Plucked strings (shamisen-like and koto-like, made with Karplus-Strong), a breathy bamboo flute
-   and a soft low drum, all on the Miyako-bushi scale. No audio files. Off by default; switch in Me. */
+   and rolling piano arpeggios, a string pad and a soft low drum, in D minor. No audio files. Off by default; switch in Me. */
 (()=>{
 const ls={get:k=>{try{return localStorage.getItem(k)}catch(e){return null}},set:(k,v)=>{try{localStorage.setItem(k,v)}catch(e){}}};
 const on=()=>ls.get('lb:mus')==='1';
 const lvl=()=>{const v=parseInt(ls.get('lb:mvol'),10);return isNaN(v)?40:Math.max(0,Math.min(100,v))};
-let ctx=null,out=null,rev=null,timer=null,next=0,beat=0,phrase=[],step=0,root=0,playing=false;
+let ctx=null,out=null,rev=null,timer=null,next=0,step=0,playing=false;
 const cache={};
-/* Miyako-bushi on D: D Eb G A Bb, over three octaves */
-const BASE=[0,1,5,7,8],D3=146.83;
-const note=i=>{const o=Math.floor(i/5),s=((i%5)+5)%5;return D3*Math.pow(2,o+BASE[s]/12)};
 function setup(){if(ctx)return ctx;const C=window.AudioContext||window.webkitAudioContext;if(!C)return null;ctx=new C();
   out=ctx.createGain();out.gain.value=0;const lp=ctx.createBiquadFilter();lp.type='lowpass';lp.frequency.value=7000;out.connect(lp);lp.connect(ctx.destination);
   /* a wide wooden-room echo */
@@ -41,23 +38,44 @@ function flute(t,f,d,v){const o=ctx.createOscillator(),o2=ctx.createOscillator()
 /* soft low drum */
 function drum(t,v){const o=ctx.createOscillator(),g=ctx.createGain();o.frequency.setValueAtTime(120,t);o.frequency.exponentialRampToValueAtTime(55,t+.3);
   g.gain.setValueAtTime(v,t);g.gain.exponentialRampToValueAtTime(.0001,t+.6);o.connect(g);g.connect(out);o.start(t);o.stop(t+.7)}
-/* a new 16-step phrase: a gentle random walk that lands on the home note */
-function newPhrase(){const p=[];let i=5+root;for(let s=0;s<16;s++){
-    if(Math.random()<(s%4===0?.95:.45)){i+=[-2,-1,-1,0,1,1,2][Math.floor(Math.random()*7)];i=Math.max(3,Math.min(12,i));p.push(i)}else p.push(null)}
-  p[15]=null;p[14]=5+root;return p}
-const SP=60/76/2; /* eighth notes at 76 bpm */
+/* soft piano: a few slightly stretched partials, felt-hammer thump, long fade */
+function piano(t,f,v,d){d=d||2.4;const g=ctx.createGain(),lp=ctx.createBiquadFilter();lp.type='lowpass';lp.frequency.setValueAtTime(Math.min(9000,f*8),t);lp.frequency.exponentialRampToValueAtTime(Math.max(400,f*2),t+d);
+  g.gain.setValueAtTime(.0001,t);g.gain.exponentialRampToValueAtTime(v,t+.006);g.gain.exponentialRampToValueAtTime(v*.35,t+.35);g.gain.exponentialRampToValueAtTime(.0001,t+d);
+  [[1,1],[2.002,.45],[3.006,.2],[4.012,.1],[5.02,.05]].forEach(([m,a],i)=>{const o=ctx.createOscillator(),pg=ctx.createGain();o.type=i?'sine':'triangle';o.frequency.value=f*m;o.detune.value=(Math.random()-.5)*4;pg.gain.value=a;o.connect(pg);pg.connect(g);o.start(t);o.stop(t+d+.05)});
+  g.connect(lp);lp.connect(out);const sg=ctx.createGain();sg.gain.value=.6;lp.connect(sg);sg.connect(rev)}
+/* string pad: detuned saws, slow swell, dark filter */
+function pad(t,fs,d,v){const g=ctx.createGain(),lp=ctx.createBiquadFilter();lp.type='lowpass';lp.frequency.value=1100;lp.Q.value=.5;
+  g.gain.setValueAtTime(.0001,t);g.gain.linearRampToValueAtTime(v,t+d*.4);g.gain.linearRampToValueAtTime(.0001,t+d);
+  fs.forEach(f=>[-7,0,7].forEach(dt=>{const o=ctx.createOscillator();o.type='sawtooth';o.frequency.value=f;o.detune.value=dt;o.connect(lp);o.start(t);o.stop(t+d+.05)}));
+  lp.connect(g);g.connect(out);const sg=ctx.createGain();sg.gain.value=.9;g.connect(sg);sg.connect(rev)}
+const hz=m=>440*Math.pow(2,(m-69)/12);
+/* D minor, the bittersweet folk-anime loop: i - VI - VII - v, sometimes i - iv - VI - VII */
+const PROGS=[[[50,53,57],[46,50,53],[48,52,55],[45,48,52]],[[50,53,57],[43,46,50],[46,50,53],[48,52,55]]];
+/* melody notes in D minor with the Japanese colour (Eb) only over D minor */
+const MEL=[62,64,65,67,69,70,72,74,76,77,79,81];
+let prog=PROGS[0],chord=prog[0],motif=null,bar=0,sec=0;
+function makeMotif(c){const p=[];let i=MEL.indexOf(c[0]+12);if(i<0)i=0;i+=2+Math.floor(Math.random()*3);
+  for(let s=0;s<16;s++){const strong=s%4===0;if(Math.random()<(strong?.9:s%2?.35:.55)){i+=[-2,-1,-1,0,1,1,2,3][Math.floor(Math.random()*8)];i=Math.max(0,Math.min(MEL.length-1,i));p.push(MEL[i])}else p.push(null)}
+  return p}
+const SP=60/84/4; /* sixteenth notes at 84 bpm */
 function tick(){const now=ctx.currentTime;while(next<now+.3){const s=step%16;
-    if(s===0){if(beat%4===0){root=[0,0,-1,2][Math.floor(Math.random()*4)];phrase=newPhrase()}beat++}
-    const n=phrase[s],sec=beat%8>=4;
-    if(n!==null){const f=note(n);
-      if(sec){pluck(next,f,'koto',.45,Math.random()<.15?1:0);if(s%2===0&&Math.random()<.5)pluck(next+SP*.5,note(n+5),'koto',.15)}
-      else pluck(next,f,'sha',.5,Math.random()<.12?2:0)}
-    if(s===0||s===8)pluck(next,note(root),'koto',.3);                     /* low drone string */
-    if(s===0&&beat%2===0)drum(next,.35);if(s===10&&Math.random()<.4)drum(next,.18);
-    if(s===0&&beat%4===3)flute(next,note(10+root+[0,2,3][Math.floor(Math.random()*3)]),SP*12,.12);
-    next+=SP*(s%2?.9:1.1);step++}}
+    if(s===0){if(bar%4===0){if(bar%16===0){sec=(bar/16)%3;prog=PROGS[Math.random()<.65?0:1]}}chord=prog[bar%4];
+      /* a motif repeats over two bars, then answers itself, the way folk melodies do */
+      if(bar%2===0)motif=makeMotif(chord);bar++;
+      pad(next,chord.map(m=>hz(m)),SP*16+.3,sec===0?.025:.04);
+      pluck(next,hz(chord[0]-12),'koto',.35)}
+    /* rolling piano arpeggio: up and down the chord, two octaves */
+    const arp=[0,1,2,3,4,3,2,1],ch=chord,tones=[ch[0]-12,ch[0]-5,ch[0],ch[1],ch[2],ch[0]+12];
+    piano(next,hz(tones[[0,2,3,4,5,4,3,2][s%8]]),s%4===0?.14:.09,1.8);
+    /* lead: shamisen in the driving section, koto in the gentle one, flute on top in the big one */
+    const n=motif[s];if(n){const f=hz(sec===1?n:n);
+      if(sec===0){if(s%2===0)pluck(next,f,'koto',.4,Math.random()<.1?1:0)}
+      else pluck(next,f,'sha',.45,Math.random()<.1?2:0);
+      if(sec===2&&s%4===0&&Math.random()<.6)flute(next,f*2,SP*6,.08)}
+    if(sec>0){if(s===0||s===10)drum(next,.35);if(s===6&&Math.random()<.5)drum(next,.2)}else if(s===0&&bar%2)drum(next,.2);
+    next+=SP*(s%2?.94:1.06);step++}}
 function fade(to,t){if(!out)return;const n=ctx.currentTime;out.gain.cancelScheduledValues(n);out.gain.setValueAtTime(out.gain.value,n);out.gain.linearRampToValueAtTime(to,n+t)}
-function start(){if(playing||!on())return;if(!setup())return;if(ctx.state==='suspended')ctx.resume();playing=true;next=ctx.currentTime+.1;step=0;beat=0;
+function start(){if(playing||!on())return;if(!setup())return;if(ctx.state==='suspended')ctx.resume();playing=true;next=ctx.currentTime+.1;step=0;bar=0;
   fade(lvl()/100*.9,2);timer=setInterval(tick,100)}
 function stop(){if(!playing)return;playing=false;fade(0,.8);setTimeout(()=>{if(!playing){clearInterval(timer);timer=null}},900)}
 window.Music={get on(){return on()},get vol(){return lvl()},
